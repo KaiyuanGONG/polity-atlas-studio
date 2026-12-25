@@ -32,7 +32,7 @@ export function aboutPage(x: Ctx): Element[] {
     h('dl', { class: 'states' }, (['stated', 'deferred', 'silent', 'excluded', 'na', 'open'] as State[]).map(row)),
     open ? h('p', null, L(`分簇用的各项里，现在还有 ${open} 处没核实，分在 ${where} 国，会陆续补上。`, `Among the items used for grouping, ${open} answers in ${where} countries are not verified yet. They will be filled in over time.`)) : null,
     h('h2', { id: 'without' }, L('还没有资料的国家', 'Countries without data yet')),
-    h('p', null, L(`联合国有 ${all.length + names.length} 个会员国，这里有 ${all.length} 国。下面 ${names.length} 国还没有资料：`, `The United Nations has ${all.length + names.length} members and ${all.length} are here. There is no data yet for these ${names.length}:`)),
+    h('p', null, L(`收录范围按联合国会员国名单，一共 ${all.length + names.length} 国，这里有 ${all.length} 国。下面 ${names.length} 国还没有资料：`, `Coverage follows the list of United Nations member states. There are ${all.length + names.length}, and ${all.length} are here. There is no data yet for these ${names.length}:`)),
     h('ul', { class: 'names' }, names.map((n) => h('li', null, n))),
     h('h2', null, L('我们不写什么', 'What we leave out')),
     p('不写现任人物的名字，不画国旗、国徽、国界和地图，也不给国家贴“总统制”“议会制”这类标签。条文点名某个政党的，星图和列表里写成“宪法指明的政党”。', 'We do not name sitting office-holders, and we draw no flags, emblems, borders or maps. We do not label countries “presidential” or “parliamentary”. Where a constitution names a party, the star map and lists say “the party named in the constitution”.'),

@@ -1,6 +1,6 @@
 # Polity Atlas · 政体星图
 
-**简体中文** · [English](README.en.md)　 [在自己电脑上打开 ↓](#本地运行)
+**简体中文** · [English](README.en.md)　 [打开网站 ↗](https://polity.noreason.fun/)
 
 总统和总理，谁任命谁，谁能让谁下台？171 个国家的答案都在这里，做成了一片星空和一座座能拉动的纸大厦。免费，免登录。
 
@@ -28,7 +28,7 @@
 
 第一次用，点页面上的「第一次来？」，拿西班牙走五步，就会看别的国家了。
 
-资料照各国官方文本整理，查到 2026 年 12 月下旬，每国都另外复核过一遍。没有请法律专业人士审校，别当法律意见用。联合国会员国里还有 22 个没做，它们的宪法中止了、正在过渡、效力有争议，或者拿不到现行全文。[概念体系](ontology/README.md) · [数据怎么读](contract/README.md) · [参考过的资料](ontology/REFERENCES.md)
+资料照各国官方文本整理，查到 2026 年 12 月下旬，每国都另外复核过一遍。没有请法律专业人士审校，别当法律意见用。收录范围按联合国会员国名单，还有 22 国没做，它们的宪法中止了、正在过渡、效力有争议，或者拿不到现行全文。[概念体系](ontology/README.md) · [数据怎么读](contract/README.md) · [参考过的资料](ontology/REFERENCES.md)
 
 ## 本地运行
 
@@ -44,7 +44,7 @@ npm run dev
 
 打开 [localhost:5173](http://localhost:5173)。改了 `data/` 里的资料，再运行一次 `npm run data`。
 
-网页用 TypeScript、PixiJS 和自己写的 WebGL2 纸模引擎，打包出来全是静态文件。资料用 Python 核对和生成。网址定在 polity.noreason.fun，还没有开放。
+网页用 TypeScript、PixiJS 和自己写的 WebGL2 纸模引擎，打包出来全是静态文件。资料用 Python 核对和生成。网站在 [polity.noreason.fun](https://polity.noreason.fun/)。
 
 [网页](web/README.md) · [维护](docs/maintenance.md) · [许可](LICENSE.md)，可以拿去学、拿去改，不能商用。
 

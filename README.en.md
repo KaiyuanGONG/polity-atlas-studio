@@ -1,6 +1,6 @@
 # Polity Atlas
 
-[简体中文](README.md) · **English**　 [Open it on your computer ↓](#run-locally)
+[简体中文](README.md) · **English**　 [Open the atlas ↗](https://polity.noreason.fun/)
 
 Who appoints the prime minister, and who can remove them? The answers for 171 countries, as a star map and a shelf of pull-tab paper buildings. Free, no account.
 
@@ -28,7 +28,7 @@ Eight of the models were drawn one by one. The other 163 share a set of parts, p
 
 New here? Tap **New here?** and take five short steps through Spain. After that you can read any other country.
 
-The entries follow each country’s official texts as they stood in late December 2026, and every country was checked a second time. No legal professional has reviewed them, so please don’t treat them as legal advice. 22 UN members are still missing. Their constitutions are suspended, disputed or in transition, or no full current text could be found. The notes on [concepts](ontology/README.md), [reading the data](contract/README.md) and [references](ontology/REFERENCES.md) are in Chinese.
+The entries follow each country’s official texts as they stood in late December 2026, and every country was checked a second time. No legal professional has reviewed them, so please don’t treat them as legal advice. Coverage follows the list of United Nations member states, and 22 of them are still missing. Their constitutions are suspended, disputed or in transition, or no full current text could be found. The notes on [concepts](ontology/README.md), [reading the data](contract/README.md) and [references](ontology/REFERENCES.md) are in Chinese.
 
 ## Run locally
 
@@ -44,7 +44,7 @@ npm run dev
 
 Open [localhost:5173](http://localhost:5173). After changing anything in `data/`, run `npm run data` again.
 
-TypeScript, PixiJS and a small WebGL2 engine written for the paper models. The build is static files only. Python checks and prepares the data. The site will live at polity.noreason.fun, which isn’t open yet.
+TypeScript, PixiJS and a small WebGL2 engine written for the paper models. The build is static files only. Python checks and prepares the data. The site is at [polity.noreason.fun](https://polity.noreason.fun/).
 
 [Web app](web/README.md) · [Maintenance](docs/maintenance.md) · [Licence](LICENSE.md): learn from it and change it, but not for commercial use.
 

@@ -50,7 +50,7 @@ npm run preview   看打包好的
 
 `dist/` 全是静态文件，用的是相对路径，放在哪个目录下都能打开。页面地址写在 `#` 后面，服务器不用设转发。
 
-`vercel.json` 写好了构建命令、安全规则和缓存。构建要用 Python 3.11 以上，托管平台没有的话，在本机打包好再传 `dist/`。分享图是 `public/share.jpg`，网址写在 `index.html` 开头，换域名时一起改。
+正式网站由 Vercel 托管，仓库的 main 一更新就重新打包。`vercel.json` 写好了构建命令、安全规则和缓存。构建要用 Python 3.11 以上，托管平台没有的话，在本机打包好再传 `dist/`。分享图是 `public/share.jpg`，网址写在 `index.html` 开头，换域名时一起改。
 
 ## 文件在哪
 
