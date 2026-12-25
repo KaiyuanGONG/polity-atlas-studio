@@ -1,0 +1,1235 @@
+{
+ "country": "TL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "东帝汶",
+   "en": "Timor-Leste"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会（立法机关）",
+   "en": "National Parliament as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "国民议会",
+   "en": "National Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "国民议会议员",
+   "en": "Members of the National Parliament"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "lawmaking",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court of Justice"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般事项：国民议会通过",
+   "en": "Ordinary matters: passage by Parliament"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "共和政体和国旗：经全国公投",
+   "en": "Republican form of government and the flag: by national referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市",
+   "en": "Municipalities"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "zh": "欧库西和阿陶罗",
+   "en": "Oe-Cusse Ambeno and Ataúro"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "戒严和紧急状态",
+   "en": "States of siege and emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 1.º, n.º 1",
+    "quote": "é um Estado de direito democrático, soberano, independente e unitário",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 5.º, n.º 1",
+    "quote": "O Estado respeita, na sua organização territorial, o princípio da descentralização da administração pública.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 156.º, n.º 1, al. c)",
+    "quote": "c) A forma republicana de governo;",
+    "source": "const"
+   },
+   "note": {
+    "zh": "列为修宪必须尊重的事项，只能经全国公投修改。第1条的国名也写共和国。",
+    "en": "Listed among the matters any revision must respect, and changeable only by national referendum. The name in Article 1 is also a republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "TL-07"
+   ],
+   "cite": {
+    "article": "Artigo 103.º",
+    "quote": "O Governo é o órgão de soberania responsável pela condução e execução da política geral do país e o órgão superior da Administração Pública.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "TL-23"
+   ],
+   "cite": {
+    "article": "Artigo 46.º, n.º 2",
+    "quote": "Todo o cidadão tem o direito de constituir e de participar em partidos políticos.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "TL-20"
+   ],
+   "cite": {
+    "article": "Artigo 120.º",
+    "quote": "Os Tribunais não podem aplicar normas contrárias à Constituição ou aos princípios nela consagrados.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各级法院都不得适用违宪规范，可以上诉到最高法院。只有最高法院能宣告规范违宪并对所有人有效。没有另设宪法法院。",
+    "en": "No court may apply an unconstitutional rule, with appeal to the Supreme Court. Only the Supreme Court can declare a rule unconstitutional with effect for all. There is no separate constitutional court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 26.º, n.º 1",
+    "quote": "A todos é assegurado o acesso aos tribunais para defesa dos seus direitos e interesses legalmente protegidos.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 27.º, n.º 2",
+    "quote": "Os cidadãos podem apresentar queixas por acções ou omissões dos poderes públicos ao Provedor de Direitos Humanos e Justiça",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能提建议。",
+    "en": "It can only recommend."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 48.º",
+    "quote": "Todo o cidadão tem o direito de apresentar petições, queixas e reclamações, individual ou colectivamente, perante os órgãos de soberania ou quaisquer autoridades, para defesa dos seus direitos",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 129.º, n.º 3",
+    "quote": "Compete ao Tribunal Superior Administrativo, Fiscal e de Contas, como instância única, a fiscalização da legalidade das despesas públicas e o julgamento das contas do Estado.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 27.º, n.º 1",
+    "quote": "O Provedor de Direitos Humanos e Justiça é um órgão independente que tem por função apreciar e procurar satisfazer as queixas dos cidadãos contra os poderes públicos",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "也管人权。",
+    "en": "It covers human rights as well."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 65.º, n.º 6",
+    "quote": "A supervisão do recenseamento e dos actos eleitorais cabe a um órgão independente",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "TL-21"
+   ],
+   "cite": {
+    "article": "Artigo 128.º, n.º 1",
+    "quote": "O Conselho Superior da Magistratura Judicial é o órgão de gestão e disciplina dos magistrados judiciais",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "中央银行一条只写保障管理自主，没有写独立行使职权，没有算进来。",
+    "en": "The central bank clause protects only autonomy of management, not independent exercise of its functions, so it is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ],
+   "note": {
+    "zh": "空白票不算。",
+    "en": "Blank votes do not count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Lei eleitoral para o Presidente da República, arts. 11.º n.º 1 e 49.º",
+    "quote": "Aplicam-se à segunda votação as disposições gerais da presente lei, com as devidas adaptações.",
+    "source": "presLaw"
+   },
+   "note": {
+    "zh": "总统选举法第49条写第二轮适用本法一般规定；第11条第1款规定按有效票的多数当选，空白票不计。",
+    "en": "Article 49 of the presidential election law applies its general provisions to the second ballot. Article 11(1) elects by a majority of the valid votes, blank votes excluded."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "TL-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 47.º, n.º 1",
+    "quote": "Todo o cidadão maior de dezassete anos tem o direito de votar e de ser eleito.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ],
+   "cite": {
+    "article": "Artigo 75.º, n.º 3",
+    "quote": "O mandato do Presidente da República pode ser renovado uma única vez.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写只能续任一次，没有区分是否连续。",
+    "en": "The text allows renewal only once and does not distinguish consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至84条，没有人能以一纸决定免去总统。",
+    "en": "Articles 74 to 84 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "TL-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院定罪即去职，未经同意离境也丧失职务。永久失能和丧失职务同样由最高法院认定。",
+    "en": "Conviction by the Supreme Court removes the President, and leaving the country without consent forfeits the office. The same Court confirms permanent incapacity and loss of office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TL-02"
+   ],
+   "note": {
+    "zh": "全体议员三分之二同意。",
+    "en": "Two thirds of all members must agree."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "TL-02"
+   ],
+   "note": {
+    "zh": "五分之一议员提议。",
+    "en": "A fifth of members propose it."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TL-07"
+   ],
+   "cite": {
+    "article": "Artigo 106.º, n.º 2",
+    "quote": "Os restantes membros do Governo são nomeados pelo Presidente da República, sob proposta do Primeiro-Ministro.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TL-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TL-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第103至112条，没有写固定任期。",
+    "en": "Articles 103 to 112 were read and give no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-13"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "There is no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-13"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "There is no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "TL-03",
+    "TL-04"
+   ],
+   "note": {
+    "zh": "人选由得票最多的政党或占议会多数的联盟指定。条文没有写总统能否拒绝。",
+    "en": "The party with most votes, or the alliance with a parliamentary majority, names the person. The text does not say whether the President can refuse."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "TL-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TL-08",
+    "TL-09",
+    "TL-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TL-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "TL-08",
+    "TL-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-06",
+    "TL-10"
+   ],
+   "cite": {
+    "article": "Artigo 109.º, n.º 2",
+    "quote": "até ao seu encerramento qualquer bancada parlamentar pode pedir a sua rejeição ou o Governo solicitar um voto de confiança",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第106至109条。纲领须交议会审议，但只有议会党团要求否决或政府请求信任时才表决，不通过表决也能继续执政。连续两次否决，政府去职。",
+    "en": "Articles 106 to 109 were read. The programme must go to Parliament, but a vote is held only if a bench moves rejection or the Government asks for confidence. Without one the Government carries on. Two rejections in a row end it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "TL-08",
+    "TL-09",
+    "TL-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第110至112条，没有要求先选出接任人。",
+    "en": "Articles 110 to 112 were read and do not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TL-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TL-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在六十天以上组不成政府或通不过预算的严重危机中，并须先听取意见。",
+    "en": "Only in a serious crisis where no government can be formed or no budget passed for over sixty days, and after hearing opinions."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 65,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "cite": {
+    "article": "Artigo 9.º",
+    "quote": "Na eleição do Parlamento Nacional existe um só círculo eleitoral, equivalente a todo o território nacional",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "cite": {
+    "article": "Artigo 13.º, n.º 1",
+    "quote": "segundo o método da média mais alta de Hondt",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 13.º, n.º 1",
+    "quote": "A conversão dos votos em mandatos faz-se de acordo com o sistema de representação proporcional",
+    "source": "elecLaw"
+   },
+   "note": {
+    "zh": "按一次投票的结果分席。",
+    "en": "Seats are allocated from a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "cite": {
+    "article": "Artigo 13.º, n.º 2",
+    "quote": "As listas que obtiverem menos de 4% do total dos votos válidos, excluídos os votos em branco, não têm direito à atribuição de mandatos.",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 43.º, n.º 1",
+    "quote": "O eleitor assinala a sua escolha colocando um sinal ou perfurando o quadrado em branco que figure na linha correspondente à candidatura em que pretende votar.",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 11.º",
+    "quote": "dispondo cada eleitor de um voto singular de lista",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 65,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 47.º, n.º 1",
+    "quote": "Todo o cidadão maior de dezassete anos tem o direito de votar e de ser eleito.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第92至101条，没有届数或年数限制。",
+    "en": "Articles 92 to 101 were read and set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第92至101条，没有届数或年数限制。",
+    "en": "Articles 92 to 101 were read and set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第92至101条，没有届数或年数限制。",
+    "en": "Articles 92 to 101 were read and set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第92至101条和选举法第16条，没有人能以一纸决定免去议员。",
+    "en": "Articles 92 to 101 of the Constitution and Article 16 of the electoral law were read. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 16.º, n.º 2",
+    "quote": "A perda de mandato é declarada pela Mesa do Parlamento Nacional, sob proposta do partido político em cujas listas o Deputado, cuja perda de mandato se propõe declarar, foi eleito",
+    "source": "elecLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由议会主席团宣告，可以诉诸全会，再上诉到最高法院。情形有缺席过多、改换政党、违反党团纪律和判刑两年以上。",
+    "en": "Declared by the presiding board, with appeal to the full house and then to the Supreme Court. Grounds are missed sittings, changing party, breaking bench discipline and a sentence of over two years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 16.º, n.º 2",
+    "quote": "sob proposta do partido político em cujas listas o Deputado",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "TL-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TL-18"
+   ],
+   "note": {
+    "zh": "第95条所列事项要到会议员三分之二，并超过在任议员的一半。",
+    "en": "Matters listed in Article 95 need two thirds of members present and more than half of sitting members."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "TL-20"
+   ],
+   "cite": {
+    "article": "Artigo 153.º",
+    "quote": "detendo força obrigatória geral, nos processos de fiscalização abstracta e concreta, quando se pronunciem no sentido da inconstitucionalidade",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 152.º, n.º 1, al. a)",
+    "quote": "a) Que recusem a aplicação de qualquer norma com fundamento na sua inconstitucionalidade;",
+    "source": "const"
+   },
+   "note": {
+    "zh": "下级法院在案件里拒绝适用。",
+    "en": "A lower court refuses to apply the rule in the case."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "TL-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TL-24"
+   ],
+   "cite": {
+    "article": "Artigo 155.º, n.º 1",
+    "quote": "As alterações da Constituição são aprovadas por maioria de dois terços dos deputados em efectividade de funções.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第154至157条列完了步骤，只有共和政体和国旗两项写了公投。",
+    "en": "Articles 154 to 157 set out every step, with a referendum only for the republican form and the flag."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "TL-24"
+   ],
+   "note": {
+    "zh": "第155条的票数对所有修改适用。公投怎样同议会表决衔接，留给法律规定，那部法律手上没有。",
+    "en": "The majority in Article 155 covers every amendment. How the referendum fits with the vote in Parliament is left to a law that was not at hand."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 156.º, n.º 2",
+    "quote": "As matérias constantes das alíneas c) e i) podem ser revistas através de referendo nacional, nos termos da lei.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "TL-22"
+   ],
+   "cite": {
+    "article": "Artigo 21.º",
+    "quote": "Os municípios dispõem de poder regulamentar próprio, nos limites da Constituição",
+    "source": "localLaw"
+   },
+   "note": {
+    "zh": "规章权写在第23/2021号地方法第21条。宪法第72条只写设地方权力机关，职权由法律规定。每个市要另外立法才正式设立。",
+    "en": "The power to make regulations is in Article 21 of the local government law, Law 23/2021. Article 72 of the Constitution only provides for local power and leaves its functions to law. Each municipality needs a separate law to be formally set up."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 71.º, n.º 2",
+    "quote": "Oe-Cusse Ambeno rege-se por uma política administrativa e um regime económico especiais.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法只写特别行政和经济安排，具体职权由法律规定，那部法律手上没有。",
+    "en": "The Constitution only provides for special administrative and economic arrangements. The powers are left to a law that was not at hand."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 5.º, n.º 3",
+    "quote": "Oe-Cusse Ambeno e Ataúro gozam de tratamento administrativo e económico especial.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Artigo 85.º, al. g)",
+    "quote": "g) Declarar o estado de sítio ou o estado de emergência, mediante autorização do Parlamento Nacional",
+    "source": "const"
+   },
+   "note": {
+    "zh": "须先得到议会授权，并听取国务委员会、政府等意见。",
+    "en": "It needs Parliament’s authorisation first, after hearing the Council of State, the Government and others."
+   }
+  }
+ ]
+}

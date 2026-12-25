@@ -1,0 +1,1398 @@
+{
+ "country": "NO",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "挪威",
+   "en": "Norway"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "国王或女王",
+   "en": "King or Queen"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "国务会议",
+   "en": "Council of State"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "storting",
+   "zh": "议会（Storting）",
+   "en": "Storting",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeatsDistrict",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区直接席位",
+   "en": "Direct constituency seats"
+  },
+  {
+   "id": "soleChamberSeatsCompensatory",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "调剂席位",
+   "en": "Levelling seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "法律的批准",
+   "en": "Sanction of laws"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "judicialReview",
+   "zh": "法院对法律的审查",
+   "en": "Judicial review of statutes"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Amendment of the Constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "郡",
+   "en": "Counties"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Kongeriket Norge er et fritt, selvstendig, udelelig og uavhendelig rike.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文用词是“不可分割”。",
+    "en": "The word used is “indivisible”."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Dets regjeringsform er innskrenket og arvelig monarkisk.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "NO-06"
+   ],
+   "cite": {
+    "article": "§ 3",
+    "quote": "Den utøvende makt er hos kongen eller hos dronningen",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "practice",
+   "claims": [
+    "NO-04",
+    "NO-05"
+   ],
+   "cite": {
+    "article": "kommentarer til forretningsordenen",
+    "quote": "den samlede regjering, dvs. Kongen i statsråd",
+    "source": "fo"
+   },
+   "note": {
+    "zh": "惯例：议会网站和议事规则注释把“国王会同国务会议”当作政府。条文的写法不同：第30条写国王听取意见后按自己的判断决定，第31条写国王的决定须经副署才有效，第5条写责任由国务会议承担。",
+    "en": "By convention the “King in Council” means the Government, as the parliament’s own commentary puts it. The text reads differently: section 30 has the King decide by his own judgement after hearing the Council, section 31 makes decisions valid only when countersigned, and section 5 places responsibility on the Council."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "NO-24"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "NO-21"
+   ],
+   "cite": {
+    "article": "§ 89",
+    "quote": "I saker som reises for domstolene, har domstolene rett og plikt til å prøve om det strider mot Grunnloven å anvende en lovbestemmelse",
+    "source": "grl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 95",
+    "quote": "Enhver har rett til å få sin sak avgjort av en uavhengig og upartisk domstol innen rimelig tid.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 75 bokstav k",
+    "quote": "å utnevne fem revisorer som årlig skal gjennomse statens regnskaper",
+    "source": "grl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 75 bokstav l",
+    "quote": "å føre kontroll med den offentlige forvaltning og alle som virker i dens tjeneste, for å søke å sikre at det ikke øves urett mot den enkelte borger",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会任命一人监督公共行政，防止对公民不公，即议会监察专员。宪法没有写受理申诉。另设国家选举委员会，可以认定选举无效（第64、72条）。",
+    "en": "One person appointed by the Storting to oversee public administration and prevent injustice to citizens, the Parliamentary Ombud. The Constitution does not mention complaints. A National Election Board may hold an election invalid (sections 64 and 72)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 90",
+    "quote": "Dommere utnevnes av Kongen etter innstilling fra et uavhengig råd.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法只写它独立并推荐法官人选，组成由法律定。",
+    "en": "The Constitution says only that it is independent and recommends judges; its make-up is set by statute."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NO-03",
+    "NO-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文没有“国家元首”一词。国王任免国务会议、签署法律、对外缔约和派遣使节（第12、22、26、78条）。",
+    "en": "The words head of state do not appear in the Constitution. The King appoints and dismisses the Council, signs laws, concludes treaties and sends envoys (sections 12, 22, 26 and 78)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "NO-01"
+   ],
+   "note": {
+    "zh": "1990年以前出生的仍是男先于女；1971年以前出生的适用1905年的旧条文。",
+    "en": "Among those born before 1990 men still come before women; the 1905 text applies to those born before 1971."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "NO-01"
+   ],
+   "note": {
+    "zh": "没有继承人时，国王可以向议会推荐，议会不同意的由议会定；王室绝嗣的由议会选出（第7、48条）。",
+    "en": "If there is no heir, the King may propose one, but the Storting decides if it disagrees; if the royal line has died out, the Storting elects a new King or Queen (sections 7 and 48)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第3至11条和第34至48条没有写任期。",
+    "en": "Sections 3 to 11 and 34 to 48 give no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写谁能以决定免去国王。",
+    "en": "A search of the full text finds nobody who can dismiss the King by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "NO-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "未经议会同意，每次在国外停留超过六个月的，本人失去王位。",
+    "en": "A King who stays abroad for more than six months at a time without the Storting’s consent personally loses the crown."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "NO-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "NO-03",
+    "NO-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法写国务会议有一名首相，由其副署国王的决定，没有另写领导职权。",
+    "en": "The Constitution provides for a Prime Minister in the Council, who countersigns the King’s decisions; powers of leadership are not described separately."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "NO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "NO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第12至31条没有写年数。",
+    "en": "Sections 12 to 31 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "NO-04"
+   ],
+   "note": {
+    "zh": "惯例：国王任命议会愿意接受的政府，由离任首相或议长建议把组阁任务交给谁。条文不同：第12条写国王“自己选择”国务会议，没有写标准。",
+    "en": "By convention the King appoints a government the Storting will accept, advised by the outgoing Prime Minister or the President of the Storting. The text differs: section 12 says the King himself chooses a Council and sets no criterion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "NO-25",
+    "NO-09"
+   ],
+   "note": {
+    "zh": "这是第22条的写法：国王听取国务会议意见后可以免职，没有列理由。议会通过不信任决议后，首相须递交辞呈，国王必须批准（第15条）。",
+    "en": "This follows section 22: the King may dismiss after hearing the Council, with no grounds listed. After a no-confidence resolution the Prime Minister must resign and the King must accept (section 15)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "NO-07",
+    "NO-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NO-25"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "NO-08",
+    "NO-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-03",
+    "NO-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第12至15条没有要求议会表决。议会网站写只要议会不反对即可。",
+    "en": "Sections 12 to 15 require no vote. The Storting’s website says a government needs only not to be opposed."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "NO-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "决议针对整个国务会议的。",
+    "en": "When the resolution targets the whole Council."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "NO-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "决议只针对一名成员的。",
+    "en": "When it targets one member only."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第15条没有要求先选出接任人。",
+    "en": "Section 15 does not require a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NO-07"
+   ],
+   "note": {
+    "zh": "第15条没有写票数，按议事规则的一般规定。",
+    "en": "Section 15 gives no majority; the general rule in the rules of procedure applies."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NO-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 169,
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NO-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能让议会提前改选。第71条写议员连续任职四年；议会委员会2007年的报告也写明没有解散权。",
+    "en": "A search of the full text finds nobody who can bring about an early election. Section 71 has members serve four consecutive years, and a committee report of 2007 confirms there is no right of dissolution."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-3",
+    "quote": "Alle valgdistriktene skal ha minst fire mandater.",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "每个选区至少4席，其中1席是调剂席位。各区席数每次选举前重算，手上没有最新的分配表。",
+    "en": "Each district has at least four seats, one of them a levelling seat. Numbers are recalculated before every election, and the latest table is not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "modifiedSainteLague",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "forholdstallsvalg etter Sainte-Laguës metode med 1,4 som det første delingstallet",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "第一个除数是1.4。",
+    "en": "The first divisor is 1.4."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "og således videre inntil alle mandater er fordelt",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "一次投票分完全部席位。",
+    "en": "All seats are filled from a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-4",
+    "quote": "Mandatene skal fordeles på grunnlag av listenes stemmetall i valgdistriktet.",
+    "source": "vl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59条和选举法第11-4条，直接席位没有写最低得票比例。",
+    "en": "Section 59 of the Constitution and section 11-4 of the election Act set no minimum share for direct seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-4",
+    "quote": "Mandatene skal fordeles på grunnlag av listenes stemmetall i valgdistriktet.",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-5, § 6-10",
+    "quote": "skal distriktsvalgstyret kåre de valgte representantene i den rekkefølgen de står oppført på valglisten",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "个人票只用于郡和市镇选举（第6-10条），议会选举按名单顺序当选。",
+    "en": "Personal votes exist only in county and municipal elections (section 6-10); Storting candidates are elected in list order."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-4",
+    "quote": "Mandatene skal fordeles på grunnlag av listenes stemmetall i valgdistriktet.",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "Utjevningsmandatene fordeles på grunnlag av partienes samlede stemmetall i hele riket.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NO-15"
+   ],
+   "note": {
+    "zh": "选举当年满18岁也可以。",
+    "en": "Turning 18 in the election year is enough."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NO-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去议员或议员因何失去席位。议会可以就违反宪法义务向弹劾法院起诉议员（第86条），没有写判决是否免职。",
+    "en": "A search of the full text finds nobody who can remove a member and no ground for losing a seat. The Storting may prosecute members before the Court of Impeachment for breach of constitutional duties (section 86), but the effect on the seat is not stated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去议员或议员因何失去席位。议会可以就违反宪法义务向弹劾法院起诉议员（第86条），没有写判决是否免职。",
+    "en": "A search of the full text finds nobody who can remove a member and no ground for losing a seat. The Storting may prosecute members before the Court of Impeachment for breach of constitutional duties (section 86), but the effect on the seat is not stated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 19,
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ],
+   "cite": {
+    "article": "§ 59",
+    "quote": "Utjevningsmandatene fordeles på grunnlag av partienes samlede stemmetall i hele riket.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "按全国得票一起计算，所以全国算一个选区；算完后再在19个选区各放一席。",
+    "en": "They are worked out together from nationwide votes, so the whole country counts as one district; one seat is then placed in each of the 19 constituencies."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "modifiedSainteLague",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "forholdstallsvalg etter Sainte-Laguës metode med 1,4 som det første delingstallet",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "第一个除数是1.4。",
+    "en": "The first divisor is 1.4."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "og således videre inntil alle mandater er fordelt",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "一次投票分完全部席位。",
+    "en": "All seats are filled from a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ],
+   "cite": {
+    "article": "§ 59",
+    "quote": "har fått minst fire prosent av de godkjente stemmene i hele riket",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "政党还须登记，并在全部选区提出名单。",
+    "en": "The party must also be registered and stand in every district."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "Utjevningsmandatene går til de partiene som har fått færre direktevalgte mandater enn det som følger av denne beregningen.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 11-5, § 6-10",
+    "quote": "skal distriktsvalgstyret kåre de valgte representantene i den rekkefølgen de står oppført på valglisten",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "个人票只用于郡和市镇选举（第6-10条），议会选举按名单顺序当选。",
+    "en": "Personal votes exist only in county and municipal elections (section 6-10); Storting candidates are elected in list order."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "Utjevningsmandatene fordeles på grunnlag av partienes samlede stemmetall i hele riket.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "用投给选区名单的同一票。",
+    "en": "The same vote as for the constituency list."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 59",
+    "quote": "Utjevningsmandatene fordeles på grunnlag av partienes samlede stemmetall i hele riket.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 19,
+   "basis": "law",
+   "claims": [
+    "NO-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NO-15"
+   ],
+   "note": {
+    "zh": "选举当年满18岁也可以。",
+    "en": "Turning 18 in the election year is enough."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NO-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去议员或议员因何失去席位。议会可以就违反宪法义务向弹劾法院起诉议员（第86条），没有写判决是否免职。",
+    "en": "A search of the full text finds nobody who can remove a member and no ground for losing a seat. The Storting may prosecute members before the Court of Impeachment for breach of constitutional duties (section 86), but the effect on the seat is not stated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71",
+    "quote": "De valgte representantene er medlemmer av Stortinget i fire sammenhengende år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去议员或议员因何失去席位。议会可以就违反宪法义务向弹劾法院起诉议员（第86条），没有写判决是否免职。",
+    "en": "A search of the full text finds nobody who can remove a member and no ground for losing a seat. The Storting may prosecute members before the Court of Impeachment for breach of constitutional duties (section 86), but the effect on the seat is not stated."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "NO-18"
+   ],
+   "note": {
+    "zh": "不批准的，把法案退回议会，当时这次年度议会不能再提交。国王的决定须经副署（第31条）。",
+    "en": "If assent is refused, the bill goes back and cannot be resubmitted to the same Storting. The King’s decision needs a countersignature (section 31)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NO-18",
+    "NO-07"
+   ],
+   "cite": {
+    "article": "§ 79",
+    "quote": "Er en lovbeslutning blitt uforandret antatt av to storting, sammensatt etter to på hinannen følgende valg",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "没有写更高的票数，但要由先后两次选举产生的两届议会原样通过，中间至少隔两次年度议会。",
+    "en": "No higher majority is set, but two Stortings formed after two successive elections must pass the bill unchanged, with at least two annual sessions in between."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 89",
+    "quote": "om det strider mot Grunnloven å anvende en lovbestemmelse",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审查的是在本案适用某条法律是否违宪。",
+    "en": "The question is whether applying the provision in the case is unconstitutional."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "NO-20"
+   ],
+   "cite": {
+    "article": "§ 121",
+    "quote": "to tredjedeler av Stortinget bør være enige i en slik forandring",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "原文是“议会的三分之二”；第73条另写开会须有三分之二议员到场，议事规则注释称为三分之二多数，所以按所投的票记。",
+    "en": "The wording is “two thirds of the Storting”. Section 73 separately requires two thirds of members to be present, and the commentary on the rules calls this a two-thirds majority, so it is recorded as a share of the votes."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NO-20"
+   ],
+   "note": {
+    "zh": "第121条列完全部步骤，没有公投。",
+    "en": "Section 121 lists every step and includes no referendum."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NO-20"
+   ],
+   "note": {
+    "zh": "一届议会提出，下一次选举后的议会才能表决。",
+    "en": "Proposed in one Storting and decided only after the next election."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NO-20"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "NO-23"
+   ],
+   "cite": {
+    "article": "§ 49",
+    "quote": "Innbyggerne har rett til å styre lokale anliggender gjennom lokale folkevalgte organer.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "宪法只写居民通过民选机构管理地方事务，细节由法律规定。",
+    "en": "The Constitution says only that residents govern local affairs through elected bodies, with details set by statute."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "NO-23"
+   ],
+   "cite": {
+    "article": "§ 49",
+    "quote": "Innbyggerne har rett til å styre lokale anliggender gjennom lokale folkevalgte organer.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "宪法只写居民通过民选机构管理地方事务，细节由法律规定。",
+    "en": "The Constitution says only that residents govern local affairs through elected bodies, with details set by statute."
+   }
+  }
+ ]
+}

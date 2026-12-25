@@ -1,0 +1,74 @@
+@prefix pa: <urn:polity-atlas:vocab:> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:polity-atlas:vocab> a owl:Ontology ;
+    owl:versionInfo "0.1.0" ;
+    rdfs:label "政治制度图谱研究本体"@zh, "Polity Atlas research ontology"@en .
+
+pa:Entity a owl:Class .
+pa:State a owl:Class ; rdfs:subClassOf pa:Entity .
+pa:Body a owl:Class ; rdfs:subClassOf pa:Entity, org:Organization .
+pa:Chamber a owl:Class ; rdfs:subClassOf pa:Body .
+pa:Office a owl:Class ; rdfs:subClassOf pa:Entity ;
+    rdfs:seeAlso org:Post ;
+    rdfs:comment "Office as an institutional position. A specific organization link is not assumed."@en .
+pa:Group a owl:Class ; rdfs:subClassOf pa:Entity .
+pa:Person a owl:Class ; rdfs:subClassOf pa:Entity, prov:Person .
+pa:Function a owl:Class ; rdfs:subClassOf pa:Entity .
+pa:Procedure a owl:Class ; rdfs:subClassOf pa:Entity .
+pa:Category a owl:Class ; rdfs:subClassOf pa:Entity, skos:Concept .
+[] a owl:AllDisjointClasses ; owl:members ( pa:State pa:Body pa:Group pa:Person pa:Office
+    pa:Function pa:Procedure pa:Category pa:Claim pa:Citation pa:SourceVersion ) .
+
+pa:Claim a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "Every assertion has a direction, a modality and a layer. No unconditional actor-to-object edge is entailed."@en .
+pa:LawClaim a owl:Class ; rdfs:subClassOf pa:Claim .
+pa:PracticeClaim a owl:Class ; rdfs:subClassOf pa:Claim .
+pa:EventClaim a owl:Class ; rdfs:subClassOf pa:Claim .
+pa:ClassificationClaim a owl:Class ; rdfs:subClassOf pa:Claim .
+[] a owl:AllDisjointClasses ; owl:members (pa:LawClaim pa:PracticeClaim pa:EventClaim pa:ClassificationClaim) .
+pa:SourceVersion a owl:Class ; rdfs:subClassOf prov:Entity .
+pa:Citation a owl:Class ; rdfs:subClassOf prov:Entity .
+pa:Action a owl:Class ; rdfs:subClassOf skos:Concept .
+pa:Route a owl:Class .
+pa:Step a owl:Class .
+pa:Threshold a owl:Class .
+pa:Edition a owl:Class ; rdfs:subClassOf prov:Entity .
+pa:subject a owl:ObjectProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Entity .
+pa:object a owl:ObjectProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Entity .
+pa:action a owl:ObjectProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Action .
+pa:jurisdiction a owl:ObjectProperty ; rdfs:range pa:State .
+pa:cites a owl:ObjectProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Citation ;
+    rdfs:subPropertyOf prov:wasDerivedFrom .
+pa:source a owl:ObjectProperty ; rdfs:domain pa:Citation ; rdfs:range pa:SourceVersion ;
+    rdfs:subPropertyOf prov:wasDerivedFrom .
+pa:conflictsWith a owl:ObjectProperty, owl:SymmetricProperty, owl:IrreflexiveProperty ;
+    rdfs:domain pa:Claim ; rdfs:range pa:Claim .
+pa:after a owl:ObjectProperty, owl:IrreflexiveProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Claim ;
+    rdfs:comment "A documented predecessor on at least one path. It neither implies causation nor closes the set of paths."@en .
+pa:hasRoute a owl:ObjectProperty ; rdfs:domain pa:Procedure ; rdfs:range pa:Route .
+pa:step a owl:ObjectProperty ; rdfs:domain pa:Route ; rdfs:range pa:Step .
+pa:member a owl:ObjectProperty ; rdfs:domain pa:Step ; rdfs:range pa:Claim .
+pa:context a owl:ObjectProperty ; rdfs:domain pa:Route ; rdfs:range pa:Claim .
+pa:threshold a owl:ObjectProperty ; rdfs:domain pa:Claim ; rdfs:range pa:Threshold .
+pa:validFrom a owl:DatatypeProperty ; rdfs:range xsd:date ; rdfs:comment "Inclusive."@en .
+pa:validTo a owl:DatatypeProperty ; rdfs:range xsd:date ; rdfs:comment "Exclusive."@en .
+pa:observedOn a owl:DatatypeProperty ; rdfs:range xsd:date .
+pa:accessed a owl:DatatypeProperty ; rdfs:range xsd:date .
+pa:mode a owl:DatatypeProperty ; rdfs:domain pa:Claim ; rdfs:range xsd:string .
+pa:layer a owl:DatatypeProperty ; rdfs:domain pa:Claim ; rdfs:range xsd:string .
+pa:locator a owl:DatatypeProperty ; rdfs:domain pa:Citation ; rdfs:range xsd:string .
+pa:condition a owl:DatatypeProperty ; rdfs:domain pa:Claim .
+pa:positionGroup a owl:DatatypeProperty ; rdfs:domain pa:ClassificationClaim .
+pa:scheme a owl:DatatypeProperty ; rdfs:domain pa:ClassificationClaim .
+pa:grade a owl:DatatypeProperty ; rdfs:domain pa:SourceVersion .
+pa:days a owl:DatatypeProperty ; rdfs:domain pa:Claim ; rdfs:range xsd:integer .
+pa:years a owl:DatatypeProperty ; rdfs:domain pa:Claim ; rdfs:range xsd:integer .
+pa:position a owl:DatatypeProperty ; rdfs:domain pa:Step ; rdfs:range xsd:integer .
+pa:operator a owl:DatatypeProperty ; rdfs:domain pa:Step .
+

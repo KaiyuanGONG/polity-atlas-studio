@@ -1,0 +1,1348 @@
+{
+ "country": "NL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "荷兰王国",
+   "en": "Netherlands (Kingdom of the)"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "councilOfMinisters",
+   "zh": "大臣会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "statesGeneral",
+   "zh": "议会",
+   "en": "States General"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "secondChamber",
+   "zh": "众议院（二院）",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondMembers",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "House seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "firstChamber",
+   "zh": "参议院（一院）",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstMembers",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "法律的批准",
+   "en": "Ratification of bills"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "zh": "加勒比荷兰的公共实体",
+   "en": "Public bodies in the Caribbean Netherlands"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-22"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写单一制、联邦制或地方分权的自称。第124条起写省和市镇管理自己的事务。",
+    "en": "A search of the full text finds no self-description as unitary, federal or decentralised. Articles 124 onwards leave provinces and municipalities their own affairs."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 91 en 142",
+    "quote": "Statuut voor het Koninkrijk der Nederlanden",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "依据是国名里的“王国”。宪法没有另写政体。",
+    "en": "Based on “Kingdom” in the name of the state. The Constitution has no separate clause on the form of state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "NL-06"
+   ],
+   "cite": {
+    "article": "art. 45, derde lid",
+    "quote": "De ministerraad beraadslaagt en besluit over het algemeen regeringsbeleid en bevordert de eenheid van dat beleid.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "没有“行政权属于”一句。第45条写政府总体政策由大臣会议讨论和决定；第42条写国王和大臣合起来是政府。",
+    "en": "There is no clause vesting executive power. Article 45 has the Council of Ministers decide general government policy; under Article 42 the King and the ministers together form the Government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-23"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有出现“政党”。第8条只写一般结社权。",
+    "en": "A search of the full text finds no mention of parties. Article 8 covers association in general."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 120",
+    "quote": "De rechter treedt niet in de beoordeling van de grondwettigheid van wetten en verdragen.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "法院仍可以因法律同条约冲突而不适用它（第94条）。",
+    "en": "Courts may still set aside an Act that conflicts with a treaty (Article 94)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 17 en 112",
+    "quote": "Aan de rechterlijke macht is opgedragen de berechting van geschillen over burgerlijke rechten en over schuldvorderingen.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 78a, eerste lid",
+    "quote": "De Nationale ombudsman verricht op verzoek of uit eigen beweging onderzoek naar gedragingen van bestuursorganen van het Rijk",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 76",
+    "quote": "De Algemene Rekenkamer is belast met het onderzoek van de ontvangsten en uitgaven van het Rijk.",
+    "source": "gw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 78a, eerste lid",
+    "quote": "De Nationale ombudsman verricht op verzoek of uit eigen beweging onderzoek naar gedragingen van bestuursorganen van het Rijk",
+    "source": "gw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NL-05",
+    "NL-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文没有“国家元首”一词。任命大臣和批准法律的命令由国王签名，并由大臣副署。",
+    "en": "The words head of state do not appear. The King signs the decrees appointing ministers and ratifies bills, with a minister’s countersignature."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "NL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "NL-01"
+   ],
+   "note": {
+    "zh": "没有继承人时，由新选出的两院联席会议以三分之二指定（第30条）。",
+    "en": "If there is no heir, newly elected houses in joint session appoint one by two thirds (Article 30)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第24至41条没有写任期。",
+    "en": "Articles 24 to 41 give no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写谁能免去国王。未经法律同意结婚的，视为退位（第28条）；不能履职由两院联席会议认定，只设摄政（第35、37条）。",
+    "en": "A search of the full text finds nobody who can remove the King. Marrying without statutory consent counts as abdication (Article 28); incapacity, declared by the houses in joint session, leads only to a regency (Articles 35 and 37)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "NL-02"
+   ],
+   "note": {
+    "zh": "只限一种情形：国王未经法律同意结婚，即视为退位。没有写谁能以决定免去国王；不能履职由两院联席会议认定，只设摄政（第35、37条）。",
+    "en": "One case only: a King who marries without statutory consent thereby abdicates. Nobody is given power to remove the King; incapacity, declared by the houses in joint session, leads only to a regency (Articles 35 and 37)."
+   },
+   "complete": true,
+   "cite": {
+    "article": "art. 28, eerste lid",
+    "quote": "De Koning, een huwelijk aangaande buiten bij de wet verleende toestemming, doet daardoor afstand van het koningschap.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "NL-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "NL-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相是大臣会议主席。",
+    "en": "The Prime Minister chairs the Council of Ministers."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NL-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "NL-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "NL-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第42至49条没有写年数。",
+    "en": "Articles 42 to 49 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "practice",
+   "claims": [
+    "NL-03",
+    "NL-04"
+   ],
+   "note": {
+    "zh": "惯例：众议院指定协商人和组阁人，各党团谈成联合协议，组阁人一般就是下一任首相，国王照此任命。第43条只写用国王命令任命，没有写人选标准。",
+    "en": "By convention the lower house names the negotiators and the formateur, the parties settle a coalition agreement, and the King appoints the result; the formateur usually becomes Prime Minister. Article 43 says only that appointment is by royal decree."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "NL-09",
+    "NL-10"
+   ],
+   "note": {
+    "zh": "这是第43条的写法：用国王命令免职，没有列理由，命令须有大臣或国务秘书副署（第47条）。惯例是首相先递交辞呈，国王留内阁处理日常事务，到新内阁就任时才免职。",
+    "en": "This is how Article 43 reads: dismissal is by royal decree with no grounds listed, and the decree needs the countersignature of a minister or state secretary (Article 47). By convention the Prime Minister first offers resignation, the cabinet stays as caretaker, and dismissal follows when the new cabinet takes office."
+   },
+   "cite": {
+    "article": "art. 43",
+    "quote": "De minister-president en de overige ministers worden bij koninklijk besluit benoemd en ontslagen.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "practice",
+   "claims": [
+    "NL-08"
+   ],
+   "note": {
+    "zh": "惯例：众议院多数通过不信任动议的，须辞职。",
+    "en": "By convention, a no-confidence motion passed by a majority of the lower house requires resignation."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NL-10"
+   ],
+   "note": {
+    "zh": "第43条写用国王命令免职，须有大臣或国务秘书副署。",
+    "en": "Article 43 provides for dismissal by royal decree, countersigned by a minister or state secretary."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "practice",
+   "claims": [
+    "NL-08"
+   ],
+   "note": {
+    "zh": "惯例：失去众议院信任须辞职。",
+    "en": "By convention, loss of the lower house’s confidence requires resignation."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-03",
+    "NL-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第42至49条和众议院议事规则第11.1条，没有要求议会在就任前后表决。",
+    "en": "Articles 42 to 49 and rule 11.1 of the lower house require no vote before or after appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "practice",
+   "claims": [
+    "NL-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：针对整个内阁的动议通过，内阁须辞职。宪法没有写不信任表决。",
+    "en": "By convention the cabinet must resign if the motion targets it as a whole. The Constitution does not mention no-confidence votes."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "practice",
+   "claims": [
+    "NL-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：动议只针对某个大臣的，由该大臣辞职。",
+    "en": "By convention a minister singled out by the motion resigns."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写不信任表决；政府网站的说明也没有要求先选出接任人。",
+    "en": "The Constitution does not mention such votes, and the Government’s own explanation requires no successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NL-08"
+   ],
+   "cite": {
+    "article": "art. 67, tweede lid",
+    "quote": "Besluiten worden genomen bij meerderheid van stemmen.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "按议会作决定的一般规则。",
+    "en": "The general rule for decisions of the houses."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "NL-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第64条写用国王命令解散，国王和大臣都要签名。政府手册写由大臣会议决定。",
+    "en": "Article 64 requires a royal decree signed by the King and a minister. The Government’s handbook says the Council of Ministers decides."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 30",
+    "quote": "Na de indiening van het voorstel worden de kamers ontbonden.",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限没有王位继承人、须由议会指定的情形。",
+    "en": "Only when there is no heir and Parliament must appoint one."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NL-13"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "NL-E01"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "NL-E02"
+   ],
+   "note": {
+    "zh": "条文先按商数给整席，余席逐个给“再得一席后平均每席票数最多”的名单。结果和洪德法相同，这里按条文的写法归类。",
+    "en": "The law first gives whole seats by quota, then gives each remaining seat to the list with the highest average votes per seat. The result matches D’Hondt; it is recorded here by how the law is worded."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NL-E02"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 150,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "NL-13",
+    "NL-E02"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "NL-13",
+    "NL-E02"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "NL-E01",
+    "NL-E03"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "NL-E01"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "NL-12",
+    "NL-13"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NL-15"
+   ]
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ],
+   "note": {
+    "zh": "解散后选出的众议院，任期由法律定，最长五年。",
+    "en": "After a dissolution the term is set by statute, at most five years."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67, derde lid",
+    "quote": "De leden stemmen zonder last.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条写议员表决不受指示。",
+    "en": "Nothing lets anyone dismiss a member. Article 67 says members vote without instructions."
+   }
+  },
+  {
+   "obj": "secondMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kieswet art. X 1, X 3",
+    "quote": "houdt hij op lid te zijn",
+    "source": "kieswet"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不再符合资格，或兼任不相容职务的，丧失议席；有争议时由本院决定。",
+    "en": "A member who no longer qualifies or holds an incompatible office loses the seat; the house itself decides disputes."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "NL-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第64条写用国王命令解散，国王和大臣都要签名。",
+    "en": "Article 64 requires a royal decree signed by the King and a minister."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 30",
+    "quote": "Na de indiening van het voorstel worden de kamers ontbonden.",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限没有王位继承人、须由议会指定的情形。",
+    "en": "Only when there is no heir and Parliament must appoint one."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "NL-14"
+   ],
+   "note": {
+    "zh": "由省议会议员等地方代表选出。",
+    "en": "Elected by members of the provincial councils and similar bodies."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "NL-E05"
+   ]
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "NL-E05"
+   ],
+   "note": {
+    "zh": "条文先按商数给整席，余席逐个给“再得一席后平均每席票数最多”的名单。结果和洪德法相同，这里按条文的写法归类。",
+    "en": "The law first gives whole seats by quota, then gives each remaining seat to the list with the highest average votes per seat. The result matches D’Hondt; it is recorded here by how the law is worded."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NL-E05"
+   ]
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "法律没有写门槛。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "NL-E04",
+    "NL-E05"
+   ]
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "NL-E04"
+   ]
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ]
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NL-12"
+   ],
+   "note": {
+    "zh": "解散后选出的参议院只做完原来的任期。",
+    "en": "After a dissolution the new Senate only completes the original term."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 52, eerste lid",
+    "quote": "De zittingsduur van beide kamers is vier jaren.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67, derde lid",
+    "quote": "De leden stemmen zonder last.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条写议员表决不受指示。",
+    "en": "Nothing lets anyone dismiss a member. Article 67 says members vote without instructions."
+   }
+  },
+  {
+   "obj": "firstMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kieswet art. X 1, X 3",
+    "quote": "houdt hij op lid te zijn",
+    "source": "kieswet"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不再符合资格，或兼任不相容职务的，丧失议席；有争议时由本院决定。",
+    "en": "A member who no longer qualifies or holds an incompatible office loses the seat; the house itself decides disputes."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "NL-19"
+   ],
+   "cite": {
+    "article": "art. 87; add. art. XIX",
+    "quote": "De Koning houdt het voorstel in overweging.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "第87条写法案须经国王批准才成为法律，两边要互相告知决定。附加条款第19条保留了不批准时的用语。国王的决定须有大臣签名（第47条），所以由政府决定。",
+    "en": "Under Article 87 a bill becomes law only when ratified by the King, and each side notifies the other of its decision. Additional Article XIX keeps the formula for withholding ratification. The decision needs a minister’s signature (Article 47), so it is the Government’s."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NL-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81至88条没有写议会能不能推翻。",
+    "en": "Articles 81 to 88 do not say whether the States General can override."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "NL-24"
+   ],
+   "note": {
+    "zh": "第二轮的要求，两院各须达到。第一轮按普通法律通过。",
+    "en": "Required in each house at the second reading. The first reading passes like an ordinary bill."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NL-24"
+   ],
+   "note": {
+    "zh": "第137至139条列完全部步骤，没有公投。",
+    "en": "Articles 137 to 139 list every step and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NL-24"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NL-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "NL-22"
+   ],
+   "cite": {
+    "article": "art. 127",
+    "quote": "Provinciale staten en de gemeenteraad stellen, behoudens bij de wet of door hen krachtens de wet te bepalen uitzonderingen, de provinciale onderscheidenlijk de gemeentelijke verordeningen vast.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "NL-22"
+   ],
+   "cite": {
+    "article": "art. 127",
+    "quote": "Provinciale staten en de gemeenteraad stellen, behoudens bij de wet of door hen krachtens de wet te bepalen uitzonderingen, de provinciale onderscheidenlijk de gemeentelijke verordeningen vast.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 132a",
+    "quote": "De artikelen 124 , 125 en 127 tot en met 132 zijn ten aanzien van deze openbare lichamen van overeenkomstige toepassing.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 132a",
+    "quote": "De artikelen 124 , 125 en 127 tot en met 132 zijn ten aanzien van deze openbare lichamen van overeenkomstige toepassing.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "可以因特殊情况另定规则和措施。阿鲁巴、库拉索和圣马丁的地位由《王国规约》定，手上没有这份原文。",
+    "en": "Special rules may be made for their distinct circumstances. The position of Aruba, Curaçao and Sint Maarten is set by the Charter for the Kingdom, whose text is not on file."
+   }
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "reviewProcedure",
+   "claims": [
+    "NL-20"
+   ],
+   "note": {
+    "zh": "宪法第120条写明法官不审查法律和条约是否合宪，所以没有这种程序。法院可以拿条约对照法律（第94条）。政府2026年6月提出修宪法案，要部分取消这条禁令，还没有通过。",
+    "en": "Article 120 bars courts from reviewing whether Acts and treaties are constitutional, so no such procedure exists. Courts may test Acts against treaties (Article 94). A bill of June 2026 to lift part of the ban has not been adopted."
+   }
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+  "country": "MH",
+  "entities": {
+    "voters": [
+      "Group",
+      "选民",
+      "Qualified voters",
+      "Qualified voters"
+    ],
+    "nitijela": [
+      "Chamber",
+      "议会（尼蒂杰拉）",
+      "Nitijela (Parliament)",
+      "Nitijela"
+    ],
+    "members": [
+      "Group",
+      "议员",
+      "Members of the Nitijela",
+      "Members of the Nitijela"
+    ],
+    "candidates": [
+      "Group",
+      "参选人",
+      "Candidates for the Nitijela",
+      "Candidates for the Nitijela"
+    ],
+    "president": [
+      "Office",
+      "总统",
+      "President",
+      "President"
+    ],
+    "ministers": [
+      "Office",
+      "部长",
+      "Ministers",
+      "Ministers"
+    ],
+    "cabinet": [
+      "Body",
+      "内阁",
+      "Cabinet",
+      "Cabinet"
+    ],
+    "cabinetMembers": [
+      "Group",
+      "内阁成员（当选总统和部长）",
+      "Members of the Cabinet (President elect and Ministers)",
+      "Members of the Cabinet"
+    ],
+    "speaker": [
+      "Office",
+      "议长",
+      "Speaker of the Nitijela",
+      "Speaker"
+    ],
+    "iroij": [
+      "Body",
+      "酋长委员会",
+      "Council of Iroij",
+      "Council of Iroij"
+    ],
+    "executiveAuthority": [
+      "Function",
+      "行政权",
+      "Executive authority",
+      "Executive authority"
+    ],
+    "presidentialFunctions": [
+      "Function",
+      "总统职务",
+      "Functions of the President",
+      "Functions of the President"
+    ],
+    "bill": [
+      "Procedure",
+      "法案",
+      "Bill",
+      "Bill"
+    ],
+    "nitijelaElection": [
+      "Procedure",
+      "议员选举",
+      "Election of members of the Nitijela",
+      "Election of members of the Nitijela"
+    ],
+    "highCourt": [
+      "Body",
+      "高等法院",
+      "High Court",
+      "High Court"
+    ],
+    "supremeCourt": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Supreme Court"
+    ],
+    "judges": [
+      "Office",
+      "最高法院和高等法院法官",
+      "Judges of the Supreme Court and the High Court",
+      "Judges of the Supreme Court and the High Court"
+    ],
+    "constitutionalReview": [
+      "Procedure",
+      "合宪审查",
+      "Review of constitutionality",
+      "Questions as to the interpretation or effect of the Constitution"
+    ],
+    "localGovernments": [
+      "Body",
+      "地方政府",
+      "Local governments",
+      "Local governments"
+    ],
+    "localAffairs": [
+      "Function",
+      "地方事务",
+      "Local affairs",
+      "Ordinances for the local area"
+    ],
+    "amendment": [
+      "Procedure",
+      "修改宪法",
+      "Amendment of the Constitution",
+      "Amendment of the Constitution"
+    ]
+  },
+  "sources": {
+    "constitution": {
+      "title": "Constitution of the Republic of the Marshall Islands · Marshall Islands Judiciary",
+      "url": "https://rmicourts.org/wp-content/uploads/2025-Const.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "Consolidated text including the amendments approved by the referendum of 25 April 2025",
+      "accessed": "2026-12-23"
+    },
+    "era": {
+      "title": "Elections and Referenda Act 1980 · Nitijela",
+      "url": "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/1980/1980-0020/1980-0020_8.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "2 MIRC Ch. 1 · consolidated text including P.L. 2026-79",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "MH-01",
+      "s": "nitijela",
+      "v": "elects",
+      "o": "president",
+      "mode": "duty",
+      "path": "entry",
+      "zh": "总统是国家元首，由议会秘密投票，从议员里选出，要全体议员过半数。每次大选后的第一次会议就选。总统离开议席或辞职后，也要重新选。",
+      "en": "The President is head of state and is elected by the Nitijela from among its members, by secret ballot and by a majority of the total membership. The election is held at the first meeting after each general election, and again if the President's seat is vacated or the President resigns.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 2(1)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 3(1)–(3)"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "when": [
+        "宪法没有给总统单写任期年数，也没有写连任次数。",
+        "The Constitution sets no separate number of years for the President and no limit on re-election."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-02",
+      "s": "president",
+      "v": "proposesCandidateFor",
+      "o": "ministers",
+      "mode": "duty",
+      "path": "entry",
+      "zh": "当选总统要从其他议员里提名 6 到 10 名部长，本人须同意。七天内没有提满 6 人，这次总统选举就作废，议会重新选。",
+      "en": "The President elect must nominate 6 to 10 other members of the Nitijela, with their consent, as Ministers. If at least 6 are not nominated within seven days, the election of the President has no effect and the Nitijela votes again.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 4(1), (3)"
+        ]
+      ],
+      "after": [
+        "MH-01"
+      ],
+      "days": 7,
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-03",
+      "s": "speaker",
+      "v": "appoints",
+      "o": "cabinetMembers",
+      "mode": "duty",
+      "path": "entry",
+      "zh": "收到提名后，议长签署文书，任命当选总统和被提名的部长。条文写的是“应当任命”，没有给议长挑人的余地。",
+      "en": "On receiving the nominations, the Speaker signs the instrument appointing the President elect and the nominated Ministers. The text says “shall … appoint” and gives the Speaker no choice of persons.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 4(2)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 6(2)"
+        ]
+      ],
+      "after": [
+        "MH-02"
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-04",
+      "s": "president",
+      "v": "dismisses",
+      "o": "ministers",
+      "mode": "option",
+      "path": "role",
+      "zh": "总统可以签署文书撤销部长的任命。部长不满 10 人时，总统可以随时再提名议员当部长，由议长任命。",
+      "en": "The President may revoke a Minister's appointment by signed instrument. Whenever there are fewer than 10 Ministers, the President may nominate another member of the Nitijela, whom the Speaker appoints.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 8(1)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 6(1)–(2)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "when": [
+        "部长自己书面向总统辞职，或者因为议会解散以外的原因失去议席，也就离任。",
+        "A Minister also leaves office by resigning in writing to the President, or by vacating the seat in the Nitijela for any reason other than its dissolution."
+      ]
+    },
+    {
+      "id": "MH-05",
+      "s": "cabinet",
+      "v": "exercises",
+      "o": "executiveAuthority",
+      "mode": "power",
+      "path": "role",
+      "zh": "行政权归内阁。内阁由总统和部长组成，都是议员。总统主持内阁会议，决定由到会的内阁成员作出。",
+      "en": "Executive authority is vested in the Cabinet, made up of the President and the Ministers, all of them members of the Nitijela. The President presides at its meetings, and decisions are taken by the Cabinet members present.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 1(1)–(3)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 2(1)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 10(6)–(7)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-06",
+      "s": "cabinet",
+      "v": "accountableTo",
+      "o": "nitijela",
+      "mode": "duty",
+      "path": "role",
+      "zh": "内阁成员集体向议会负责。公共开支也由内阁向议会交代。",
+      "en": "Members of the Cabinet are collectively responsible to the Nitijela. The Cabinet is also accountable to it for all public expenditure.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 1(1)–(2), (3)(c)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-07",
+      "s": "nitijela",
+      "v": "withdrawsConfidenceFrom",
+      "o": "cabinet",
+      "mode": "power",
+      "path": "exit",
+      "zh": "至少 4 名不在内阁的议员可以预告不信任动议，预告后第 5 到第 10 天之间表决。全体议员过半数赞成，就视为总统已经辞职。",
+      "en": "Four or more members outside the Cabinet may give notice of a motion of no confidence, which is voted on 5 to 10 days later. If a majority of the total membership carries it, the President is deemed to have resigned.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 7(1)–(3)"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-08",
+      "s": "nitijela",
+      "v": "elects",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "zh": "不信任通过后，议会要在 14 天内选出总统。选不出，不信任表决和总统的辞职都失效。此后 90 天内一般不能再预告不信任动议。",
+      "en": "After a vote of no confidence, the Nitijela has 14 days to elect a President. If it does not, both the vote and the resignation lapse, and notice of a new motion generally cannot be given for 90 days.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 7(4)–(5)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 3(3)(b)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 2(2)"
+        ]
+      ],
+      "branch": "replacement",
+      "after": [
+        "MH-07"
+      ],
+      "days": 14,
+      "threshold": "majorityOfMembers",
+      "when": [
+        "原内阁成员留任到继任者获得任命。90 天内如果已选出总统并任命了内阁，可以提前再提。",
+        "Cabinet members stay in office until their successors are appointed. The 90-day bar ends early if a Cabinet has been appointed after the election of a President."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-09",
+      "s": "president",
+      "v": "tendersResignationTo",
+      "o": "speaker",
+      "mode": "option",
+      "path": "exit",
+      "zh": "总统可以随时书面向议长辞职，提出后不能收回。部长少于 6 人而总统 30 天内没有补提名，也视为已经辞职。",
+      "en": "The President may resign at any time in writing to the Speaker, and the resignation cannot be withdrawn. The President is also deemed to have resigned if the number of Ministers falls below 6 and no nomination is made within 30 days.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 3(4)–(5)"
+        ],
+        [
+          "constitution",
+          "Article V, Section 8(2)–(3)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-10",
+      "s": "ministers",
+      "v": "actsAs",
+      "o": "presidentialFunctions",
+      "mode": "duty",
+      "path": "exit",
+      "zh": "总统暂时不能履职，或者离开了议席，由议长任命一名部长代行总统职务。总统离开议席的，代行到新内阁获得任命。",
+      "en": "If the President is temporarily unable to act, or vacates the seat in the Nitijela, the Speaker appoints a Minister to perform the functions of President. After a vacated seat, this lasts until a new Cabinet is appointed.",
+      "refs": [
+        [
+          "constitution",
+          "Article V, Section 9(1)–(2)"
+        ]
+      ],
+      "branch": "acting",
+      "when": [
+        "暂时不能履职时，由总统提出请求，总统提不了就由内阁提出。总统离开议席时，由内阁提出请求，七天内没有请求的，议长自行决定人选。",
+        "For temporary inability, the request comes from the President or, failing that, the Cabinet. After a vacated seat, the Cabinet makes the request; if none arrives within 7 days, the Speaker chooses alone."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-11",
+      "s": "president",
+      "v": "dissolves",
+      "o": "nitijela",
+      "mode": "option",
+      "path": "role",
+      "zh": "只有两种情形，总统可以提前解散议会：不信任两次通过又两次失效，其间没有换过总统；或者议会着手选总统后 30 天，内阁还没有任命。",
+      "en": "The President may dissolve the Nitijela early in only two cases: a motion of no confidence has twice been carried and twice lapsed with no other President in between, or no Cabinet has been appointed within 30 days after the Nitijela proceeded to elect a President.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 13(1)–(3)"
+        ]
+      ],
+      "days": 30,
+      "when": [
+        "这项权力出现后 30 天内不用就失效。第二种情形不包括不信任之后的选举。解散后的第七个星期一举行大选。",
+        "The power lapses if not used within 30 days. The second case excludes elections following a vote of no confidence. A general election is held on the seventh Monday after dissolution."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-12",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "members",
+      "mode": "power",
+      "path": "term",
+      "zh": "议会只有一院，33 名议员，由 24 个选区的选民直接选出。选区有几席就能投几票，得票最多的当选，不要求过半。",
+      "en": "The Nitijela is a single chamber of 33 members, directly elected in 24 electoral districts. Voters have as many votes as there are seats, and the candidates with the most votes win, with or without a majority.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 1(1)"
+        ],
+        [
+          "constitution",
+          "Article IV, Section 2(1)–(2)"
+        ],
+        [
+          "constitution",
+          "Article IV, Section 12(1)–(3)"
+        ]
+      ],
+      "years": 4,
+      "threshold": "mostVotes",
+      "when": [
+        "大选每四年一次。到第四年 9 月 30 日议会自动解散，11 月第三个星期一投票。提前解散后的大选如果在 4 月 30 日或以前举行，自动解散改在第三年的 9 月 30 日。",
+        "General elections are held every fourth year. The Nitijela is dissolved automatically on 30 September of that year and voting is on the third Monday in November. If an early general election was held on or before 30 April, automatic dissolution falls on 30 September of the third year instead."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-13",
+      "s": "voters",
+      "v": "useBallot",
+      "o": "nitijelaElection",
+      "mode": "duty",
+      "path": "term",
+      "zh": "年满 18 岁的公民有投票权，选举法把投票写成权利，也写成义务。被证明精神失常的，因重罪在服刑、假释或缓刑的，不能投票。",
+      "en": "Citizens aged 18 or over may vote, and the elections Act calls voting both a right and a duty. People certified insane, or serving a sentence, on parole or on probation for a felony, may not vote.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 3(1)–(3)"
+        ],
+        [
+          "era",
+          "§105(1)–(2)"
+        ]
+      ],
+      "when": [
+        "每人只能在一个选区投票，可以是居住地，也可以是有土地权利的地方。",
+        "Each person votes in one district only, either where they live or where they have land rights."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-14",
+      "s": "highCourt",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "duty",
+      "path": "term",
+      "zh": "参选人须有投票权、年满 21 岁、因出生享有土地权利，并且是出生即有国籍的公民。还要本选区 25 名选民提名。资格争议由高等法院裁定。",
+      "en": "Candidates must be qualified voters aged 21 or over, have land rights by birth and be natural born citizens. They need nomination by 25 voters of the district. Disputes over qualification are decided by the High Court.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 4(1)–(3)"
+        ],
+        [
+          "constitution",
+          "Article IV, Section 9"
+        ],
+        [
+          "era",
+          "§109A(1)"
+        ],
+        [
+          "era",
+          "§145(1)"
+        ]
+      ],
+      "when": [
+        "土地权利和出生国籍的要求是 2025 年公投加进宪法的。选举法还规定，犯过重罪的人未获赦免不能参选。",
+        "The land-rights and natural-born requirements were added by the 2025 referendum. The elections Act also bars anyone convicted of a felony who has not been pardoned."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-15",
+      "s": "members",
+      "v": "initiates",
+      "o": "bill",
+      "mode": "power",
+      "path": "role",
+      "zh": "任何议员都可以提出法案。内阁负责向议会建议立法，包括征税和公共开支的方案。",
+      "en": "Any member of the Nitijela may introduce a bill. The Cabinet recommends legislative proposals to the Nitijela, including those on taxes and public expenditure.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 18"
+        ],
+        [
+          "constitution",
+          "Article V, Section 1(3)(b)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-16",
+      "s": "nitijela",
+      "v": "votesOn",
+      "o": "bill",
+      "mode": "power",
+      "path": "role",
+      "zh": "法案要读三次，由出席并投票的议员过半数通过。到会人数不能少于全体的一半。",
+      "en": "A bill must be read three times and is decided by a majority of the members present and voting. At least half of the total membership must be present.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 15(3), (8), (10)"
+        ]
+      ],
+      "threshold": "majorityVotesCast",
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-17",
+      "s": "iroij",
+      "v": "asksReconsiderationOf",
+      "o": "bill",
+      "mode": "option",
+      "path": "role",
+      "zh": "酋长委员会有 12 名成员。议会三读通过的法案如果涉及习惯法、传统做法或土地制度，它可以在七天内请议会重新考虑。议会可以放弃、修改或者维持原案。",
+      "en": "The Council of Iroij has 12 members. If a bill adopted on third reading affects customary law, traditional practice or land tenure, it may within seven days ask the Nitijela to reconsider. The Nitijela may then drop, amend or reaffirm the bill.",
+      "refs": [
+        [
+          "constitution",
+          "Article III, Section 1(2)"
+        ],
+        [
+          "constitution",
+          "Article III, Section 2(b)"
+        ],
+        [
+          "constitution",
+          "Article III, Section 3(1)–(9)"
+        ]
+      ],
+      "days": 7,
+      "when": [
+        "拨款法案不走这一步。议会修改或维持之后，不再送回酋长委员会。",
+        "Appropriation bills are exempt. A bill amended or reaffirmed after reconsideration is not sent back to the Council."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-18",
+      "s": "speaker",
+      "v": "certifiesPassageOf",
+      "o": "bill",
+      "mode": "fact",
+      "path": "role",
+      "zh": "议会通过后，议长确认合乎宪法和议事规则，签署证书，议会秘书副署，法案就成为法律。总统没有签署或否决这一步。",
+      "en": "Once the Nitijela has passed a bill, the Speaker certifies that it complies with the Constitution and the Rules, the Clerk countersigns, and the bill becomes law. There is no step for the President to sign or veto it.",
+      "refs": [
+        [
+          "constitution",
+          "Article IV, Section 21(1)–(4)"
+        ]
+      ],
+      "when": [
+        "法律自签证之日生效，法律自己另有规定的除外。",
+        "An Act comes into force on the date of certification unless it provides otherwise."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-19",
+      "s": "supremeCourt",
+      "v": "determines",
+      "o": "constitutionalReview",
+      "mode": "power",
+      "path": "role",
+      "zh": "和宪法抵触的法律，抵触的部分无效。法院在审案时判断，没有单设宪法法院。高等法院可以把宪法问题移交最高法院，最高法院有最终裁判权。",
+      "en": "A law inconsistent with the Constitution is void to the extent of the inconsistency. Courts decide this in the cases before them; there is no separate constitutional court. The High Court may refer constitutional questions to the Supreme Court, which has final authority.",
+      "refs": [
+        [
+          "constitution",
+          "Article I, Section 2(1)"
+        ],
+        [
+          "constitution",
+          "Article I, Section 4(b)"
+        ],
+        [
+          "constitution",
+          "Article VI, Section 2(1)–(4)"
+        ],
+        [
+          "constitution",
+          "Article IV, Section 16(1)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-20",
+      "s": "cabinet",
+      "v": "appoints",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "zh": "最高法院和高等法院的法官，由司法事务委员会推荐，内阁任命，再经议会决议批准，任到 72 岁。非本国公民可以按年限任命。",
+      "en": "Judges of the Supreme Court and the High Court are appointed by the Cabinet on the recommendation of the Judicial Service Commission, with the approval of the Nitijela by resolution, and serve until age 72. Judges who are not citizens may be appointed for a term of years.",
+      "refs": [
+        [
+          "constitution",
+          "Article VI, Section 1(4)"
+        ],
+        [
+          "constitution",
+          "Article VI, Section 5(3)(a)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-21",
+      "s": "nitijela",
+      "v": "removesFromOffice",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "zh": "免去这些法官，要全体议员至少三分之二通过决议，理由限于明显没有或不能忠实履职，叛国、受贿，或其他严重罪行和滥权。",
+      "en": "These judges may be removed only by a resolution of at least two thirds of the total membership of the Nitijela, on grounds of clear failure or inability to perform the duties, treason, bribery, or other high crimes or abuses.",
+      "refs": [
+        [
+          "constitution",
+          "Article VI, Section 1(8)"
+        ]
+      ],
+      "threshold": "twoThirdsOfAllMembers",
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-22",
+      "s": "localGovernments",
+      "v": "exercises",
+      "o": "localAffairs",
+      "mode": "power",
+      "path": "role",
+      "zh": "每个有人居住的环礁或独立岛屿，居民都有权设地方政府。地方政府可以制定条例，也可以征地方税、安排地方经费，但不能和议会法律抵触。",
+      "en": "The people of every populated atoll or separate island have the right to a system of local government. Local governments may make ordinances, including to levy taxes and appropriate funds for local purposes, provided these are not inconsistent with any Act.",
+      "refs": [
+        [
+          "constitution",
+          "Article IX, Section 1(1)–(3)"
+        ],
+        [
+          "constitution",
+          "Article IX, Section 2(1)–(2)"
+        ]
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-23",
+      "s": "nitijela",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "role",
+      "zh": "一般条文由议会提出修改：二读和三读都要全体议员至少三分之二赞成，两次至少隔 60 天，再经公投有效票过半数通过。",
+      "en": "Ordinary provisions may be amended by the Nitijela: at least two thirds of the total membership on both second and third reading, at least 60 days apart, followed by a majority of the votes validly cast in a referendum.",
+      "refs": [
+        [
+          "constitution",
+          "Article XII, Section 3"
+        ],
+        [
+          "constitution",
+          "Article XII, Section 2(3)"
+        ]
+      ],
+      "threshold": "twoThirdsOfAllMembers",
+      "days": 60,
+      "branch": "nitijela",
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MH-24",
+      "s": "voters",
+      "v": "approvesByReferendum",
+      "o": "amendment",
+      "mode": "power",
+      "path": "role",
+      "zh": "修改宪法至上、权利法案、传统权利、修宪条文和议席分配原则，或者从根本上改动总统、议会、内阁、法院等机构，要由专门选出的制宪会议提出，再经公投有效票三分之二通过。",
+      "en": "Changes to the articles on constitutional supremacy, the Bill of Rights, traditional rights or amendment, to the principles for apportioning seats, or fundamental changes to institutions such as the President, the Nitijela, the Cabinet or the courts, must be proposed by a specially elected Constitutional Convention and approved by two thirds of the votes validly cast in a referendum.",
+      "refs": [
+        [
+          "constitution",
+          "Article XII, Section 2(1)–(2)"
+        ],
+        [
+          "constitution",
+          "Article XII, Section 4(1)–(9)"
+        ]
+      ],
+      "threshold": "twoThirdsOfValidVotes",
+      "branch": "convention",
+      "when": [
+        "召开制宪会议有两条路：议会立法，二读和三读都要全体议员三分之二赞成；或者先公投，有效票过半数赞成。这种公投由议会立法举行，25% 的合格选民联署也可以要求举行。",
+        "A convention may be called in two ways: by an Act approved by two thirds of the total membership of the Nitijela on both second and third reading, or after a referendum in which a majority of valid votes favour it. The Nitijela may provide for that referendum by Act, and a petition signed by 25 percent of qualified voters can require it."
+      ],
+      "from": "1979-05-01",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

@@ -1,0 +1,1853 @@
+{
+ "country": "GR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "希腊",
+   "en": "Greece"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "希腊议会",
+   "en": "Hellenic Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "名单席位，含第一名的奖励席",
+   "en": "List seats, including the leading list’s bonus"
+  },
+  {
+   "id": "deputiesSingleSeat",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "单席选区席位",
+   "en": "Single-seat districts"
+  },
+  {
+   "id": "deputiesStateList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "Nationwide list seats"
+  },
+  {
+   "id": "deputiesOverseas",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "海外选区席位",
+   "en": "Overseas district seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "passedBill",
+   "zh": "法案的退回和公布",
+   "en": "Return and promulgation of bills"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "最高特别法院",
+   "en": "Supreme Special Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localAuthorities",
+   "zh": "两级地方自治单位",
+   "en": "Local authorities of the first and second tier"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 101 παρ. 1",
+    "quote": "H διοίκηση του Kράτους οργανώνεται σύμφωνα με το αποκεντρωτικό σύστημα.",
+    "source": "syntagma"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，总则（第1至3条）没有写单一制、联邦制或地方分权。第101条写国家行政按分权制度组织，在行政一章里，不是总则。",
+    "en": "A search of the full text finds no such wording in the opening Articles 1 to 3. Article 101 organises state administration on a deconcentrated basis, but in the chapter on administration."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 1 παρ. 1",
+    "quote": "Το πολίτευμα της Ελλάδας είναι Προεδρευόμενη Kοινοβουλευτική Δημοκρατία.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "GR-24"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GR-22"
+   ],
+   "note": {
+    "zh": "政党的组织和活动须服务于宪法所定政体的自由运作。",
+    "en": "Party organisation and activity must serve the free functioning of the constitutional order."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "GR-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "各级法院不得适用违宪的法律。最高法院的一个庭认为违宪的，须移送本院全体会议。",
+    "en": "No court may apply an unconstitutional law. A chamber of a top court must refer the point to its full bench."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 1 ε΄",
+    "quote": "H άρση της αμφισβήτησης για την ουσιαστική αντισυνταγματικότητα ή την έννοια διατάξεων τυπικού νόμου",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高特别法院只在几个最高法院判法相反时才裁决，不是常设的宪法法院。",
+    "en": "The Supreme Special Court rules only when the top courts have reached opposite decisions; it is not a standing constitutional court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 20 παρ. 1",
+    "quote": "Kαθένας έχει δικαίωμα στην παροχή έννομης προστασίας από τα δικαστήρια",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 98 παρ. 1",
+    "quote": "Ο έλεγχος των δαπανών του Κράτους, καθώς και των οργανισμών τοπικής αυτοδιοίκησης",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Audit."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 15 παρ. 2",
+    "quote": "Ο έλεγχος και η επιβολή των διοικητικών κυρώσεων υπάγονται στην αποκλειστική αρμοδιότητα του Εθνικού Συμβουλίου Ραδιοτηλεόρασης που είναι ανεξάρτητη αρχή, όπως νόμος ορίζει.",
+    "source": "syntagma"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "GR-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 103 παρ. 9",
+    "quote": "Νόμος ορίζει τα σχετικά με τη συγκρότηση και τις αρμοδιότητες του «Συνηγόρου του Πολίτη» που λειτουργεί ως ανεξάρτητη αρχή.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公民申诉专员是独立机关，宪法把职权留给法律，没有写受理申诉。另有独立机关保护个人数据（第9A条）、通信秘密（第19条第2款）和监督公职录用（第103条第7款）。",
+    "en": "The Citizen’s Ombudsman is an independent authority whose powers the Constitution leaves to statute. Separate independent authorities cover personal data (Article 9A), secrecy of communications (Article 19(2)) and public recruitment (Article 103(7))."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GR-24"
+   ],
+   "cite": {
+    "article": "άρθρο 30 παρ. 1",
+    "quote": "O Πρόεδρος της Δημοκρατίας είναι ρυθμιστής του Πολιτεύματος.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "检索全文没有“国家元首”。第30条称总统为“政体的调节者”，总理由他任命，法律由他公布。",
+    "en": "The words head of state do not appear. Article 30 calls the President the regulator of the system of government; the President appoints the Prime Minister and promulgates laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ],
+   "note": {
+    "zh": "前两轮要三分之二，第三轮五分之三，第四轮全体过半数，第五轮得票最多者当选。",
+    "en": "Two thirds in the first two ballots, three fifths in the third, a majority of all members in the fourth, and most votes in the fifth."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ],
+   "note": {
+    "zh": "每轮相隔五天。",
+    "en": "Ballots are five days apart."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GR-01"
+   ],
+   "note": {
+    "zh": "战争时延长到战争结束。",
+    "en": "Extended until the end of a war."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 30 παρ. 5",
+    "quote": "Επανεκλογή του ίδιου προσώπου επιτρέπεται μία φορά μόνο.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 30 παρ. 5",
+    "quote": "Επανεκλογή του ίδιου προσώπου επιτρέπεται μία φορά μόνο.",
+    "source": "syntagma"
+   },
+   "note": {
+    "zh": "同一个人只能再当选一次，不分连续与否。",
+    "en": "The same person may be re-elected only once, whether or not in succession."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 30 παρ. 5",
+    "quote": "Επανεκλογή του ίδιου προσώπου επιτρέπεται μία φορά μόνο.",
+    "source": "syntagma"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第30条只限届数，没有写年数。",
+    "en": "Article 30 limits terms, not years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "由议会选举，没有任命手续。",
+    "en": "Elected by Parliament; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第30至34条和第49条没有写谁能以决定免去总统。",
+    "en": "Articles 30 to 34 and 49 let nobody dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "GR-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限叛国罪或故意违反宪法，由第86条的特别法院审理。",
+    "en": "Only for high treason or intentional breach of the Constitution, before the special court of Article 86."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 34 παρ. 2",
+    "quote": "για να αποφασίσει με την πλειοψηφία των τριών πέμπτων του συνόλου των μελών της, αν συντρέχει περίπτωση εκλογής νέου Προέδρου",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限不能履职超过三十天，议会以全体五分之三决定要不要另选。",
+    "en": "Only where incapacity lasts more than thirty days: Parliament decides by three fifths of all members whether to elect a new President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GR-02"
+   ],
+   "note": {
+    "zh": "只用于特别法院一路，要全体三分之二赞成。",
+    "en": "For the special-court route only: two thirds of all members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GR-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GR-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GR-03",
+    "GR-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GR-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第37、38、84条没有写年数。",
+    "en": "Articles 37, 38 and 84 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "GR-03",
+    "GR-04"
+   ],
+   "note": {
+    "zh": "须任命过半政党的党首。没有政党过半时，按席位次序委托各党党首试着组阁。",
+    "en": "The leader of a party with an absolute majority must be appointed. Otherwise party leaders are given exploratory mandates in order of seats."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "GR-08"
+   ],
+   "note": {
+    "zh": "政府辞职或议会撤回信任后，由总统解除职务。第38条第1款没有写别的情形。",
+    "en": "The President relieves the Government after it resigns or Parliament withdraws confidence. Article 38(1) gives no other case."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GR-07",
+    "GR-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "GR-06",
+    "GR-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "GR-06"
+   ],
+   "note": {
+    "zh": "总理宣誓后十五天内请求信任。",
+    "en": "A confidence vote is requested within fifteen days of the Prime Minister’s oath."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "GR-07",
+    "GR-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "也可以只对某个部长撤回信任，第84条没有写那名部长的去留。",
+    "en": "Confidence may also be withdrawn from a single member; Article 84 does not state the consequence for that member."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第84条没有要求同时提出接任人。",
+    "en": "Article 84 does not require a successor to be named."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GR-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 6,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 26 παρ. 1",
+    "quote": "H νομοθετική λειτουργία ασκείται από τη Bουλή και τον Πρόεδρο της Δημοκρατίας.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 300,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "note": {
+    "zh": "宪法定二百至三百名，法律定三百名。",
+    "en": "The Constitution allows 200 to 300; statute sets 300."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GR-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两届政府辞职或被否决，而议会组成保证不了政府稳定时，由总统决定。",
+    "en": "Where two governments have resigned or been voted down and the composition of Parliament does not secure stability, the President decides."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "GR-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "得到过信任的政府为特别重大的国家问题提议。",
+    "en": "Proposed by a government that has won confidence, for a national issue of exceptional importance."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GR-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "三次委托和各党协商都组不成政府时，必须解散。",
+    "en": "Dissolution is mandatory when the exploratory mandates and the all-party talks fail."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GR-16",
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 19
+   },
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListBonus",
+   "basis": "law",
+   "claims": [
+    "GR-E03",
+    "GR-E04",
+    "GR-E05"
+   ],
+   "note": {
+    "zh": "第一大党达到25%时有20至50席奖励，从选区席位里给，没有另一次投票。",
+    "en": "The leading party gets a bonus of 20 to 50 seats at 25 per cent or more, taken from these seats without another vote."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "GR-E03",
+    "GR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GR-E02",
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "π.δ. 26/2012, άρθρο 99 παρ. 1",
+    "quote": "οι συνδυασμοί ανεξαρτήτων, καθώς και οι μεμονωμένοι υποψήφιοι που συγκεντρώνουν στην επι− κράτεια ποσοστό εγκύρων ψηφοδελτίων τουλάχιστον ίσο με το τρία τοις εκατό (3%)",
+    "source": "pd26"
+   },
+   "note": {
+    "zh": "无党派名单和独立候选人也要过线。",
+    "en": "Lists of independents and independent candidates must also reach it."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 276,
+   "basis": "law",
+   "claims": [
+    "GR-16",
+    "GR-E01",
+    "GR-E04"
+   ],
+   "note": {
+    "zh": "第一大党达到25%时有20至50席奖励，从选区席位里给，没有另一次投票。",
+    "en": "The leading party gets a bonus of 20 to 50 seats at 25 per cent or more, taken from these seats without another vote."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "GR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 53 παρ. 1",
+    "quote": "Oι βουλευτές εκλέγονται για τέσσερα συνεχή έτη που αρχίζουν από την ημέρα των γενικών εκλογών.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 60 παρ. 1",
+    "quote": "Oι βουλευτές έχουν απεριόριστο το δικαίωμα της γνώμης και ψήφου κατά συνείδηση.",
+    "source": "syntagma"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第60条写议员依良心表决。",
+    "en": "Nothing lets anyone dismiss a member. Article 60 lets members vote according to conscience."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 1 γ΄",
+    "quote": "H κρίση για τα ασυμβίβαστα ή την έκπτωση βουλευτή, κατά τα άρθρα 55 παράγραφος 2 και 57.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由最高特别法院裁定职务不相容和丧失议席。",
+    "en": "The Supreme Special Court rules on incompatible offices and loss of the seat."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "GR-E03",
+    "GR-E05"
+   ],
+   "note": {
+    "zh": "按本选区得票定，计入该党全国应得的席数。",
+    "en": "Settled by the votes in the constituency, and counted towards the party’s national entitlement."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "GR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "GR-17"
+   ]
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 53 παρ. 1",
+    "quote": "Oι βουλευτές εκλέγονται για τέσσερα συνεχή έτη που αρχίζουν από την ημέρα των γενικών εκλογών.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 60 παρ. 1",
+    "quote": "Oι βουλευτές έχουν απεριόριστο το δικαίωμα της γνώμης και ψήφου κατά συνείδηση.",
+    "source": "syntagma"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第60条写议员依良心表决。",
+    "en": "Nothing lets anyone dismiss a member. Article 60 lets members vote according to conscience."
+   }
+  },
+  {
+   "obj": "deputiesSingleSeat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 1 γ΄",
+    "quote": "H κρίση για τα ασυμβίβαστα ή την έκπτωση βουλευτή, κατά τα άρθρα 55 παράγραφος 2 και 57.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由最高特别法院裁定职务不相容和丧失议席。",
+    "en": "The Supreme Special Court rules on incompatible offices and loss of the seat."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "GR-E03",
+    "GR-E05"
+   ],
+   "note": {
+    "zh": "全国名单按全国得票单独分席。",
+    "en": "The national list is allocated separately on the national vote."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ],
+   "note": {
+    "zh": "用选区里投给该党的票。",
+    "en": "Uses the votes cast for the party in the constituencies."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GR-E02",
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "π.δ. 26/2012, άρθρο 99 παρ. 1",
+    "quote": "οι συνδυασμοί ανεξαρτήτων, καθώς και οι μεμονωμένοι υποψήφιοι που συγκεντρώνουν στην επι− κράτεια ποσοστό εγκύρων ψηφοδελτίων τουλάχιστον ίσο με το τρία τοις εκατό (3%)",
+    "source": "pd26"
+   },
+   "note": {
+    "zh": "无党派名单和独立候选人也要过线。",
+    "en": "Lists of independents and independent candidates must also reach it."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "GR-17"
+   ]
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 53 παρ. 1",
+    "quote": "Oι βουλευτές εκλέγονται για τέσσερα συνεχή έτη που αρχίζουν από την ημέρα των γενικών εκλογών.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 60 παρ. 1",
+    "quote": "Oι βουλευτές έχουν απεριόριστο το δικαίωμα της γνώμης και ψήφου κατά συνείδηση.",
+    "source": "syntagma"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第60条写议员依良心表决。",
+    "en": "Nothing lets anyone dismiss a member. Article 60 lets members vote according to conscience."
+   }
+  },
+  {
+   "obj": "deputiesStateList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 1 γ΄",
+    "quote": "H κρίση για τα ασυμβίβαστα ή την έκπτωση βουλευτή, κατά τα άρθρα 55 παράγραφος 2 και 57.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由最高特别法院裁定职务不相容和丧失议席。",
+    "en": "The Supreme Special Court rules on incompatible offices and loss of the seat."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "GR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "GR-E03",
+    "GR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "π.δ. 26/2012, άρθρο 99 παρ. 1",
+    "quote": "οι συνδυασμοί ανεξαρτήτων, καθώς και οι μεμονωμένοι υποψήφιοι που συγκεντρώνουν στην επι− κράτεια ποσοστό εγκύρων ψηφοδελτίων τουλάχιστον ίσο με το τρία τοις εκατό (3%)",
+    "source": "pd26"
+   },
+   "note": {
+    "zh": "无党派名单和独立候选人也要过线。",
+    "en": "Lists of independents and independent candidates must also reach it."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "GR-E06"
+   ],
+   "note": {
+    "zh": "2026年的法律设了3席，是否已经适用还没有核实；没有适用时是0席。",
+    "en": "A 2026 law creates 3 seats; whether it applies yet is unconfirmed, and if not there are none."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "GR-17"
+   ]
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 53 παρ. 1",
+    "quote": "Oι βουλευτές εκλέγονται για τέσσερα συνεχή έτη που αρχίζουν από την ημέρα των γενικών εκλογών.",
+    "source": "syntagma"
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第51至63条，没有写议员最多连任几届。",
+    "en": "Articles 51 to 63 set no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 60 παρ. 1",
+    "quote": "Oι βουλευτές έχουν απεριόριστο το δικαίωμα της γνώμης και ψήφου κατά συνείδηση.",
+    "source": "syntagma"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第60条写议员依良心表决。",
+    "en": "Nothing lets anyone dismiss a member. Article 60 lets members vote according to conscience."
+   }
+  },
+  {
+   "obj": "deputiesOverseas",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 1 γ΄",
+    "quote": "H κρίση για τα ασυμβίβαστα ή την έκπτωση βουλευτή, κατά τα άρθρα 55 παράγραφος 2 και 57.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由最高特别法院裁定职务不相容和丧失议席。",
+    "en": "The Supreme Special Court rules on incompatible offices and loss of the seat."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GR-13"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GR-14"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "GR-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "άρθρο 100 παρ. 4",
+    "quote": "Διάταξη νόμου, που κηρύσσεται αντισυνταγματική, είναι ανίσχυρη από τη δημοσίευση της σχετικής απόφασης ή από το χρόνο που ορίζεται με την απόφαση.",
+    "source": "syntagma"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限最高特别法院的裁判。",
+    "en": "Only for rulings of the Supreme Special Court."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GR-23"
+   ],
+   "note": {
+    "zh": "跨两届议会。一届达到五分之三，另一届全体过半数即可，先后可以对调。这里填较高的一步。",
+    "en": "Two successive Parliaments take part: three fifths in one and a majority of all members in the other, in either order. The higher step is recorded."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GR-23"
+   ],
+   "note": {
+    "zh": "第110条列完全部步骤，没有公投。",
+    "en": "Article 110 lists every step and includes no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "GR-21"
+   ],
+   "note": {
+    "zh": "第102条只写管理地方事务。第43条第2款允许法律授权其他行政机关就地方事项定规章，没有点名地方自治单位。",
+    "en": "Article 102 speaks only of managing local affairs. Article 43(2) lets statute authorise other administrative bodies to make rules on local matters, without naming local authorities."
+   }
+  }
+ ]
+}

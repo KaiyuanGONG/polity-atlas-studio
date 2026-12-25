@@ -1,0 +1,1282 @@
+{
+ "country": "FJ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "斐济",
+   "en": "Fiji"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "nationalSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审理宪法问题",
+   "en": "Constitutional questions before the courts",
+   "entity": "highCourt"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "城市、镇和区议会",
+   "en": "City, town and district councils",
+   "entity": "councils"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1",
+    "quote": "The Republic of Fiji is a sovereign democratic State",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称联邦或单一制国家，也没有写地方分权。",
+    "en": "The full text was searched. The country is not called federal or unitary, and decentralisation is not mentioned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1",
+    "quote": "The Republic of Fiji is a sovereign democratic State",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "FJ-06"
+   ],
+   "note": {
+    "zh": "总统只能按内阁、部长或宪法指定的其他机关的建议行事（第82条）。",
+    "en": "The President acts only on the advice of Cabinet, a Minister or another body named by the Constitution (s 82)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "FJ-22"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 100(7)",
+    "quote": "the Magistrates Court or a subordinate court may decide the matter, and its decision may be appealed as of right to the High Court",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "高等法院对宪法案件有一审权（第100条第4款），可以逐级上诉到最高法院。内阁也可以请最高法院出具意见（第91条第5款）。",
+    "en": "The High Court has original jurisdiction in constitutional matters (s 100(4)), with appeals up to the Supreme Court. Cabinet may also ask the Supreme Court for an opinion (s 91(5))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 44(1)",
+    "quote": "may apply to the High Court for redress",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 45(5)",
+    "quote": "any person has the right to lodge a complaint with the Commission",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权与反歧视委员会。",
+    "en": "The Human Rights and Anti-Discrimination Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 152(1)",
+    "quote": "the Auditor-General shall inspect, audit and report to Parliament",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 45(4)(c)",
+    "quote": "monitoring, investigating and reporting on the observance of human rights in all spheres of life",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 75(2)",
+    "quote": "The Commission has the responsibility for the registration of voters and the conduct of free and fair elections",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 115(6)",
+    "quote": "the Commission shall be independent and shall not be subject to the direction or control of any person or authority",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "反腐败独立委员会。第121条另设问责和透明委员会，受理对常务秘书和公职人员的投诉。",
+    "en": "The Independent Commission Against Corruption. Section 121 also establishes an Accountability and Transparency Commission for complaints against permanent secretaries and public officers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 104(1)",
+    "quote": "The Judicial Services Commission established under the Administration of Justice Decree 2009 continues in existence",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "推荐法官人选，也可以调查对司法人员的投诉。",
+    "en": "It recommends judges and may investigate complaints about judicial officers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 153(2)",
+    "quote": "the Reserve Bank of Fiji must perform its functions independently",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 82",
+    "quote": "the President acts only on the advice of Cabinet or a Minister",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法条文。宪法指定由别的机关提建议的事，照那个机关的建议办。",
+    "en": "Written in the Constitution. Where it names another body to advise, the President acts on that body's advice."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 81(2)",
+    "quote": "The President is the Head of State",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ],
+   "note": {
+    "zh": "总理和反对党领袖各提一人，两人提名相同时不投票。",
+    "en": "The Prime Minister and the Leader of the Opposition each nominate one person; no vote is held if they name the same one."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ],
+   "note": {
+    "zh": "按到会议员计算。",
+    "en": "Counted on the members present."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ],
+   "note": {
+    "zh": "三轮仍无人过半的，由总理提名的人就任。",
+    "en": "If nobody has a majority after three rounds, the person nominated by the Prime Minister is appointed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "FJ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第85条限制的是总数：只能再任一届。",
+    "en": "Section 85 limits the total: only one further term is allowed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FJ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第85条，只限届数，没有另写累计年数。",
+    "en": "Section 85 was read. It limits terms, not total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-01"
+   ],
+   "note": {
+    "zh": "由议会选出，议长宣布，没有另外的任命手续。",
+    "en": "Chosen by Parliament and announced by the Speaker, with no separate appointment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 89(1)",
+    "quote": "and may not otherwise be removed",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只能按第89条的程序免职，没有人能单凭决定免去总统。",
+    "en": "Removal is possible only through the section 89 procedure; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理提起，首席大法官设审查庭或医务小组。议会必须照它的意见决定。",
+    "en": "The Prime Minister starts it and the Chief Justice sets up a tribunal or medical board. Parliament must follow its advice."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "FJ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 84(3)",
+    "quote": "The person who receives the support of the majority of the members of Parliament present shall be appointed as the President",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第3款按到会议员算；第4款讲重投时写“议员过半数”，没有写“到会”。",
+    "en": "Subsection (3) counts members present; subsection (4), on repeat rounds, says a majority of the members without the word \"present\"."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "FJ-03"
+   ],
+   "note": {
+    "zh": "只有总理能提请启动调查。",
+    "en": "Only the Prime Minister can start the inquiry."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "FJ-03"
+   ],
+   "note": {
+    "zh": "行为不当由审查庭查，不能履职由医务小组查。议会必须照它的意见决定。",
+    "en": "A tribunal inquires into misbehaviour, a medical board into inability. Parliament must follow its advice."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 92(1)",
+    "quote": "The Prime Minister is the head of the Government.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-04",
+    "FJ-05"
+   ],
+   "note": {
+    "zh": "大选后一个政党单独得到过半议席的，党的领袖直接就任，议会不投票。没有这样的政党，或任期中出缺，由议会选。",
+    "en": "If one party alone wins more than half the seats at a general election, its leader takes office without a vote. Parliament chooses if no party does so, or if the office falls vacant mid-term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ],
+   "note": {
+    "zh": "按全体议员计算。只有一人获提名并附议的，不投票。",
+    "en": "Counted on all members. No vote is held if only one person is nominated and seconded."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ],
+   "note": {
+    "zh": "三轮都没有人过半的，总统须在24小时内解散议会，重新大选。",
+    "en": "If all three votes fail, the President must dissolve Parliament within 24 hours for a new general election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 93(6)",
+    "quote": "The Prime Minister shall serve for the full term of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有另写年数，随议会一届，议会每届四年。",
+    "en": "No separate number of years. The term follows Parliament’s, which is four years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-04",
+    "FJ-05"
+   ],
+   "note": {
+    "zh": "宣誓后就任，总统必须主持宣誓，没有另外的任命。",
+    "en": "The Prime Minister takes office by oath, which the President must administer. There is no separate appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 93(6)",
+    "quote": "unless dismissed in a motion of no confidence under section 94, and shall not be otherwise dismissed",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "FJ-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是议员或失去议员资格的，职位空出。",
+    "en": "The office falls vacant if the Prime Minister ceases to be, or to qualify to be, a member of Parliament."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 93(3)(a)",
+    "quote": "has the support of more than 50% of the members of Parliament",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ],
+   "note": {
+    "zh": "一个政党单独得到过半议席的，党的领袖不经表决就任。",
+    "en": "If one party alone holds more than half the seats, its leader takes office without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "FJ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 46(1)",
+    "quote": "is vested in Parliament consisting of the members of Parliament and the President",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 55,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ],
+   "note": {
+    "zh": "选举委员会可在大选前按人口增减。",
+    "en": "The Electoral Commission may change the number before a general election to keep pace with population."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "FJ-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统按总理的建议解散，只能照建议行事（第82条）。",
+    "en": "The President dissolves on the Prime Minister’s advice and acts only on advice (s 82)."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "FJ-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "三轮都选不出总理的，总统必须在24小时内解散。",
+    "en": "If three votes fail to produce a Prime Minister, the President must dissolve within 24 hours."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "FJ-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "FJ-10",
+    "FJ-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "按总理建议解散，须在议会首次开会满三年六个月以后。议会自己决议解散，须先否决过不信任动议，而且不在前18个月和最后6个月内。",
+    "en": "Dissolution on the Prime Minister’s advice needs three years and six months since the first meeting. A resolution by Parliament needs a no-confidence motion to have failed first, and is barred in the first 18 and last six months."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 55,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ],
+   "note": {
+    "zh": "全国是一个选区。",
+    "en": "The whole country is one constituency."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act 2014 s 104(4)–(5), (7)",
+    "quote": "divide each of the remaining totals of each political party (and not the total under the name of any independent candidate) successively by a series of numbers beginning with 2, 3, 4, 5",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "各党票数依次除以1、2、3等，商数最高的得席。商数四舍五入为整数，相同的抽签。",
+    "en": "Party totals are divided by 1, 2, 3 and so on, and the highest quotients win seats. Quotients are rounded to whole numbers and ties are settled by lot."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act 2014 s 104(3)",
+    "quote": "at least 5% of the total number of votes received by all the political parties and independent candidates and the total number of invalid votes",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "分母连无效票也算。独立候选人也要过这条线。",
+    "en": "Invalid votes are counted in the total. Independent candidates must meet it too."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 53(2)(a)",
+    "quote": "determined by totalling the number of votes cast for each candidate of that political party",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选民只投一名候选人，这一票同时计入所属政党。党内按个人得票排先后。独立候选人单独计票，最多得一席。",
+    "en": "Each voter votes for one candidate, and the vote also counts for that candidate’s party. Candidates in a party rank by their own votes. An independent is counted separately and can win only one seat."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 53(1)",
+    "quote": "under which each voter has one vote",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 55,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FJ-13",
+    "FJ-14"
+   ],
+   "note": {
+    "zh": "候选人必须已登记为选民。",
+    "en": "Candidates must be on the Register of Voters."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FJ-13"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-12",
+    "FJ-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至58、63条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 58 and 63 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-12",
+    "FJ-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至58、63条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 58 and 63 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-12",
+    "FJ-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至58、63条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 58 and 63 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-12"
+   ]
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 63(1)",
+    "quote": "The seat of a member of Parliament becomes vacant if the member—",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第63、66条，没有写任命人或某个官员可以免去议员。",
+    "en": "Sections 63 and 66 do not let any officer dismiss a member."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 63(1)",
+    "quote": "The seat of a member of Parliament becomes vacant if the member—",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "担任公职、失去选民或参选资格、破产的，席位空出。",
+    "en": "The seat falls vacant if the member takes public office, loses the right to vote or stand, or is bankrupt."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 63(1)(h)",
+    "quote": "votes or abstains from voting in Parliament contrary to any direction issued by the political party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "未经许可违反本党的投票指示，或被本党开除的，党的领袖和秘书书面通知议长后席位空出。",
+    "en": "The seat falls vacant once the party leader and secretary notify the Speaker that the member voted against a party direction without permission, or was expelled."
+   }
+  },
+  {
+   "obj": "nationalSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 66(1)(b)",
+    "quote": "an application for a declaration on whether the seat of a member of Parliament has become vacant",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由高等法院兼任的选举争议法院裁定。",
+    "en": "Decided by the High Court sitting as the Court of Disputed Returns."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-17"
+   ],
+   "note": {
+    "zh": "总统必须在七天内同意；到期没有同意的，视为已同意。",
+    "en": "The President must assent within seven days. If not, assent is taken to have been given."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FJ-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 2(2)",
+    "quote": "any law inconsistent with this Constitution is invalid to the extent of the inconsistency",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在抵触的范围内无效。第158条和第173条第4款另列了法院不得审查的例外。",
+    "en": "Invalid to the extent of the inconsistency. Sections 158 and 173(4) list matters the courts may not review."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "judgment",
+   "claims": [
+    "FJ-23"
+   ],
+   "note": {
+    "zh": "第160条原文写四分之三。最高法院2025年8月29日的意见把它读作三分之二。二读和三读都要达到。",
+    "en": "Section 160 says three-quarters. The Supreme Court’s opinion of 29 August 2025 reads this as two-thirds. It applies at both the second and third readings."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "FJ-24"
+   ],
+   "note": {
+    "zh": "第160条原文写全部登记选民的四分之三赞成。最高法院2025年的意见读作参加投票的登记选民过半数。",
+    "en": "Section 160 says three-quarters of all registered voters. The Supreme Court’s 2025 opinion reads this as a majority of those who vote."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Local Government Act 1972 s 122(1)–(2)",
+    "quote": "shall be of no effect until such by-laws have been approved by the Minister",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法没有写地方政府，议会依《地方政府法》设立。",
+    "en": "The Constitution does not mention local government; councils exist under the Local Government Act."
+   }
+  }
+ ]
+}

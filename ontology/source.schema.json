@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:polity-atlas:schema:source:0.1",
+  "type": "object",
+  "properties": {
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "entities": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "enum": [
+              "State",
+              "Body",
+              "Chamber",
+              "Office",
+              "Group",
+              "Function",
+              "Procedure",
+              "Person",
+              "Category"
+            ]
+          },
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        ],
+        "minItems": 4,
+        "items": false
+      }
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "version": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^(https://[^/\\s]+/|http://(ips\\.pravo\\.gov\\.ru|www\\.sgg\\.gov\\.ma)/)\\S*"
+          },
+          "lang": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+          },
+          "grade": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ]
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "title",
+          "version",
+          "url",
+          "lang",
+          "grade",
+          "accessed"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/claim"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "country",
+    "entities",
+    "sources",
+    "claims"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "claim": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}-[A-Z]?[0-9]+$"
+        },
+        "s": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+        },
+        "v": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+        },
+        "o": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+        },
+        "zh": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "en": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+              },
+              {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            ],
+            "minItems": 2,
+            "items": false
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "mode": {
+          "enum": [
+            "fact",
+            "bar",
+            "power",
+            "option",
+            "duty",
+            "unknown"
+          ]
+        },
+        "path": {
+          "enum": [
+            "entry",
+            "exit",
+            "term",
+            "context",
+            "role"
+          ]
+        },
+        "layer": {
+          "enum": [
+            "law",
+            "practice",
+            "event",
+            "classification"
+          ]
+        },
+        "when": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          ],
+          "minItems": 2,
+          "items": false
+        },
+        "from": {
+          "type": "string",
+          "format": "date"
+        },
+        "to": {
+          "type": "string",
+          "format": "date"
+        },
+        "days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "years": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "branch": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+        },
+        "threshold": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9]*$"
+        },
+        "after": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}-[A-Z]?[0-9]+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "scheme": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "positionGroup": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "conflictsWith": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}-[A-Z]?[0-9]+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "observedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+        },
+        "review": {
+          "enum": [
+            "single-pass",
+            "pending",
+            "independent-review"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "s",
+        "v",
+        "o",
+        "zh",
+        "en",
+        "refs",
+        "mode",
+        "path",
+        "observedOn",
+        "revision",
+        "review"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

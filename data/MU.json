@@ -1,0 +1,751 @@
+{
+  "country": "MU",
+  "entities": {
+    "president": [
+      "Office",
+      "总统",
+      "President",
+      "President"
+    ],
+    "pm": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Prime Minister"
+    ],
+    "deputy": [
+      "Office",
+      "副总理",
+      "Deputy Prime Minister",
+      "Deputy Prime Minister"
+    ],
+    "minister": [
+      "Office",
+      "部长",
+      "Minister",
+      "Minister"
+    ],
+    "cabinet": [
+      "Body",
+      "内阁",
+      "Cabinet",
+      "Cabinet"
+    ],
+    "executive": [
+      "Function",
+      "行政权",
+      "Executive authority",
+      "Executive authority"
+    ],
+    "parliament": [
+      "Body",
+      "议会",
+      "Parliament",
+      "Parliament"
+    ],
+    "assembly": [
+      "Chamber",
+      "国民议会",
+      "National Assembly",
+      "National Assembly"
+    ],
+    "members": [
+      "Group",
+      "国民议员",
+      "Members of the Assembly",
+      "Members of the Assembly"
+    ],
+    "voters": [
+      "Group",
+      "选民",
+      "Electors",
+      "Electors"
+    ],
+    "election": [
+      "Procedure",
+      "国民议会选举",
+      "National Assembly election",
+      "National Assembly election"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Political parties"
+    ],
+    "bills": [
+      "Procedure",
+      "法案",
+      "Bills",
+      "Bills"
+    ],
+    "court": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Supreme Court"
+    ],
+    "review": [
+      "Function",
+      "宪法审查",
+      "Constitutional review",
+      "Constitutional review"
+    ],
+    "chiefJustice": [
+      "Office",
+      "首席大法官",
+      "Chief Justice",
+      "Chief Justice"
+    ],
+    "regional": [
+      "Body",
+      "罗德里格斯地区议会",
+      "Rodrigues Regional Assembly",
+      "Rodrigues Regional Assembly"
+    ],
+    "regionalLaw": [
+      "Function",
+      "地区立法",
+      "Regional legislation",
+      "Regional legislation"
+    ],
+    "amendment": [
+      "Procedure",
+      "修宪法案",
+      "Constitutional amendment bill",
+      "Constitutional amendment bill"
+    ],
+    "vp": [
+      "Office",
+      "副总统",
+      "Vice-President",
+      "Vice-President"
+    ],
+    "presidentialFunctions": [
+      "Function",
+      "总统职权",
+      "Presidential functions",
+      "Functions of the office of President"
+    ],
+    "judges": [
+      "Group",
+      "最高法院法官",
+      "Judges of the Supreme Court",
+      "Judges of the Supreme Court"
+    ]
+  },
+  "sources": {
+    "constitution": {
+      "title": "The Constitution of the Republic of Mauritius",
+      "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/constitution.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "GN 54/1968 · Mauritius National Assembly, May 2018 · cited provisions checked against subsequent amendment records",
+      "accessed": "2026-12-23"
+    },
+    "bill2026": {
+      "title": "National Assembly of Mauritius · The Constitution (Amendment) Bill (No. XVI of 2026)",
+      "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2026/10/The-Constitution-Amendment-Bill-No.-XVI-of-2026.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "Bill dated 16 October 2026; not listed among the Acts of 2026 on 23 December 2026",
+      "accessed": "2026-12-23"
+    },
+    "orders": {
+      "title": "Standing Orders and Rules of the National Assembly 1995",
+      "url": "https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2025/07/StandingOrderJune2025.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "National Assembly · June 2025",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "MU-01",
+      "s": "assembly",
+      "v": "elects",
+      "o": "president",
+      "mode": "power",
+      "path": "term",
+      "layer": "law",
+      "zh": "总统是国家元首。总理提出动议，国民议会不经辩论，以全体议员过半数选出总统。候选人须为年满40岁、选前在本国连续居住至少五年的公民。任期五年，可连任，届满留任至继任者就职。",
+      "en": "On a motion by the Prime Minister without debate, a majority of all Assembly members elects the President as head of state. Candidates must be citizens aged at least 40 with five years of residence immediately before election. The five-year term is renewable and the incumbent continues until a successor takes office.",
+      "refs": [
+        [
+          "constitution",
+          "s. 28(1)(a), (2)–(3), (5)"
+        ]
+      ],
+      "years": 5,
+      "threshold": "majorityOfMembers",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-02",
+      "s": "assembly",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可向国民议会书面辞职，交议长收。违宪、其他严重失当或不能履职的，总理可提议由调查庭调查，须全体议员至少三分之二支持，议会可同时停止其职务。调查庭建议免职后，再由总理提出免职动议，全体议员过半数通过即免职。这项动议须在议长收到报告后20天内提出，议会当时不在开会的，在复会后20天内提出。总统没有遵守第46条第2款的，总理可直接提出动议，由全体议员过半数免职。",
+      "en": "The President may resign in writing to the Assembly through the Speaker. For violation of the Constitution, other serious misconduct or incapacity, the Prime Minister may move for a tribunal investigation, which needs at least two thirds of all members. The Assembly may then suspend the President. If the tribunal recommends removal, a further motion by the Prime Minister needs a majority of all members. That motion is made within 20 days of the Speaker receiving the report, or of the Assembly resuming if it was not sitting. If the President fails to comply with section 46(2), the Prime Minister may move directly for removal by a majority of all members.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 28(6)(b)–(c), 30(1)–(3), (5), (7)–(8)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-03",
+      "s": "president",
+      "v": "appoints",
+      "o": "pm",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统自行判断哪位国民议员最能获得议会多数支持，并须任命该人为总理。议会解散期间可任命解散前的议员。",
+      "en": "The President uses personal judgment to identify and appoint the Assembly member best able to command majority support. During dissolution a member immediately before dissolution may be appointed.",
+      "refs": [
+        [
+          "constitution",
+          "s. 59(1), (3) and proviso (a)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-04",
+      "s": "president",
+      "v": "formallyAppoints",
+      "o": "deputy",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统须依总理建议从议员中任命副总理、总检察长和其他部长。总检察长可由非议员担任，解散期间可任命原议员。除总理外部长职位不超过24个。",
+      "en": "On the Prime Minister’s advice the President must appoint the Deputy Prime Minister, Attorney-General and other ministers from the Assembly. The Attorney-General need not be a member. Former members qualify during dissolution. There are at most 24 ministerial offices besides the Prime Minister.",
+      "refs": [
+        [
+          "constitution",
+          "s. 59(2)–(3) and provisos (a)–(b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-05",
+      "s": "president",
+      "v": "exercises",
+      "o": "executive",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "行政权归总统，可直接或通过下属行使。除宪法另作安排外，总统须依内阁或获内阁一般授权的部长的建议行事。总统可要求内阁重新考虑，之后须按复议后的建议办理。",
+      "en": "Executive authority vests in the President, acting directly or through subordinate officers. Unless the Constitution provides otherwise the President follows Cabinet advice or that of a minister acting under its general authority. Cabinet may be asked to reconsider, but its resulting advice binds.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 58(1)–(3), 64(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-06",
+      "s": "cabinet",
+      "v": "accountableTo",
+      "o": "assembly",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "总理和其他部长组成内阁，就内阁向总统提出的建议以及部长履职所做或授权的事项向国民议会集体负责。部长任免、解散议会等事项除外。",
+      "en": "The Prime Minister and other ministers form the Cabinet. It answers collectively to the Assembly for advice to the President and ministerial acts. Exceptions include ministerial appointments and removals and dissolution.",
+      "refs": [
+        [
+          "constitution",
+          "s. 61(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-07",
+      "s": "assembly",
+      "v": "declaresNoConfidenceIn",
+      "o": "cabinet",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "国民议会可通过不信任政府的决议。适用出席并投票议员过半数的通常表决规则，票数相等时由议长或其他主持人投决定票。",
+      "en": "The Assembly may resolve that it has no confidence in the Government. The ordinary majority of members present and voting applies, with a casting vote by the Speaker or other presiding person if tied.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 53(1)–(2), 57(1)(a), 60(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-08",
+      "s": "pm",
+      "v": "requestsDissolutionFrom",
+      "o": "president",
+      "mode": "option",
+      "path": "exit",
+      "layer": "law",
+      "zh": "不信任决议通过后三天内，总理可辞职或建议总统在七天内或总统认为合理的更晚时间解散议会。两者都不做，总统可自行决定解散。总理辞职前建议解散而另有人能获多数信任时，总统可拒绝并邀其组阁。",
+      "en": "Within three days of no confidence the Prime Minister may resign or advise dissolution within seven days or later if the President finds it reasonable. In default the President may dissolve independently. If advice precedes resignation and another can command confidence, the President may refuse and invite that person to form a government.",
+      "refs": [
+        [
+          "constitution",
+          "s. 57(1) proviso (a)(i)–(ii)"
+        ]
+      ],
+      "days": 3,
+      "after": [
+        "MU-07"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-09",
+      "s": "president",
+      "v": "dismisses",
+      "o": "pm",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "不信任决议通过后三天内总理未辞职，除非议会已因此解散或将因此解散，总统必须免去总理职务。",
+      "en": "If the Prime Minister does not resign within three days after no confidence, the President must remove the Prime Minister unless Parliament has been or is to be dissolved as a result.",
+      "refs": [
+        [
+          "constitution",
+          "s. 60(1)"
+        ]
+      ],
+      "days": 3,
+      "after": [
+        "MU-07"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-10",
+      "s": "pm",
+      "v": "endsTenureOf",
+      "o": "minister",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总理在不信任决议后三天内辞职、依第60条第1或第2款被免职，或有人获任总理时，其他部长职位均出缺。总统也依总理建议单独终止部长职务。总理或部长不是因议会解散而失去议员身份的，或者大选后议会首次开会时不是议员的，职位也出缺。后一种情形不适用于议会解散时就不是议员的总检察长。",
+      "en": "Other ministerial posts fall vacant if the Prime Minister resigns within three days of no confidence, is removed under section 60(1) or (2), or anyone is appointed Prime Minister. The President also ends a minister’s tenure on the Prime Minister’s advice. A Prime Minister or minister who leaves the Assembly other than through a dissolution, or who is not a member when the Assembly first sits after a general election, loses office. The second rule does not apply to an Attorney-General who was not a member when Parliament was dissolved.",
+      "refs": [
+        [
+          "constitution",
+          "s. 60(3)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-11",
+      "s": "president",
+      "v": "dissolvesParliament",
+      "o": "parliament",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统通常按总理建议解散议会。除不信任决议后的情形外，总理职位空缺且总统认为合理时间内无望任命获多数支持者时，也可自行解散。普通解散是否依建议，总理可请最高法院审查。",
+      "en": "The President normally dissolves on prime ministerial advice. Besides the no-confidence cases the President may act independently if the premiership is vacant and no majority appointment appears possible within a reasonable time. The Prime Minister may seek judicial review of compliance with advice in an ordinary dissolution.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 57(1), 64(5)(b)–(c)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-12",
+      "s": "assembly",
+      "v": "chamberOf",
+      "o": "parliament",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "议会由总统和一个议院即国民议会组成。附表规定62个选区席位和8个尽可能分配的附加席位。",
+      "en": "Parliament comprises the President and one chamber, the National Assembly. The Schedule provides 62 constituency seats and eight additional seats to be allocated so far as possible.",
+      "refs": [
+        [
+          "constitution",
+          "s. 31(1)–(2), First Schedule paras. 1(1), 5(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-13",
+      "s": "members",
+      "v": "serveIn",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "议员在议会解散时失去议席。议会通常自大选后首次开会起五年届满，可以提前解散。战时议会可延长届期，每次不超过12个月，累计不超过五年。宣告公共紧急状态期间每次不超过六个月，累计不超过一年。",
+      "en": "Members vacate seats at dissolution. Parliament normally expires five years from its first post-election sitting and may be dissolved earlier. In war Parliament may extend its life by up to twelve months at a time and five years in all. During a proclaimed public emergency the limits are six months at a time and one year in all.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 35(1)(a), 57(2)–(4)"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-14",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "members",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "选区直选62席。大选时每区须有效投选三人，罗德里格斯投选两人。选举监督委员会尽可能把8个附加席分给未当选的政党候选人，前4席按社群代表性和得票表现分配，后4席还考虑政党席位。",
+      "en": "Constituencies directly elect 62 members. General election voters must cast valid votes for three candidates, or two in Rodrigues. The Electoral Supervisory Commission allocates up to eight extra seats to unsuccessful party candidates, considering community representation and performance for the first four, then also party representation.",
+      "refs": [
+        [
+          "constitution",
+          "First Schedule paras. 1(1)–(3), 5(1)–(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-15",
+      "s": "voters",
+      "v": "useBallot",
+      "o": "election",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "年满18岁的英联邦公民，在指定日前连续居住至少两年，或以毛里求斯为住所且当日在当地居住，可在居住选区登记。只能登记一处，须无登记和投票的法定障碍。",
+      "en": "Commonwealth citizens aged 18 or over need two years’ immediately preceding residence or Mauritian domicile and residence on the prescribed date. Registration is in one constituency of residence, subject to registration and voting disqualifications.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 42(1)–(2), 43, 44(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-16",
+      "s": "members",
+      "v": "serveIn",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "候选人须为年满18岁的英联邦公民，提名前累计居住至少两年，紧接提名前住满六个月，具备议事英语能力且未失格。大选须申报社群。选举主任裁定提名效力，无效决定可请最高法院法官终裁，当选效力争议由最高法院审理。",
+      "en": "Candidates must be Commonwealth citizens aged at least 18 with two years’ aggregate and six months’ immediate prior residence, sufficient English and no disqualification. A community declaration is required at general elections. The returning officer rules on nominations. A Supreme Court judge finally reviews invalidation, and the Court hears election challenges.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 33(a)–(d), 34(1), 37(1)(a)–(2), First Schedule paras. 3(1), 4(2)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-17",
+      "s": "parties",
+      "v": "contributesTo",
+      "o": "election",
+      "mode": "option",
+      "path": "context",
+      "layer": "law",
+      "zh": "合法政党可在大选提名日前14天内向选举监督委员会申请登记。两个以上政党可登记为联盟并按一党处理。候选人可在提名时声明党籍。",
+      "en": "Lawful parties may apply to the Electoral Supervisory Commission for registration in the 14 days before nomination day. Two or more may register as an alliance treated as one party. Candidates may declare affiliation at nomination.",
+      "refs": [
+        [
+          "constitution",
+          "First Schedule para. 2(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-18",
+      "s": "members",
+      "v": "initiates",
+      "o": "bills",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员可预告后请求许可提出法案。政府法案预告后无需议会许可。两类法案通常须在一读至少15天前登公报。增税和增加公共支出等须部长推荐。",
+      "en": "Any member may give notice and seek leave to introduce a bill. Government bills need notice but no leave. Both normally appear in the Gazette at least 15 days before first reading. Tax increases and specified public charges require ministerial recommendation.",
+      "refs": [
+        [
+          "orders",
+          "Standing Order 52(1)(a), (2)–(4)"
+        ],
+        [
+          "constitution",
+          "s. 54(a)–(c)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-19",
+      "s": "president",
+      "v": "vetoes",
+      "o": "bills",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统不得拒绝第54条所列财政法案和议长证明符合第47条的修宪案。对其他法案，总统认为应复议时须在呈请批准后21天内退回。议会再通过并呈请，无论是否修改均须批准。",
+      "en": "The President cannot withhold assent to section 54 financial bills or certified constitutional amendments. Other bills may be returned for reconsideration within 21 days of submission. On renewed passage and submission, amended or not, assent is compulsory.",
+      "refs": [
+        [
+          "constitution",
+          "s. 46(2)(a)–(d)"
+        ]
+      ],
+      "days": 21,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-20",
+      "s": "president",
+      "v": "promulgates",
+      "o": "bills",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "法案经国民议会通过、总统批准即成法律。总统随即安排登政府公报，刊登前不得生效。",
+      "en": "A bill passed by the Assembly becomes law on presidential assent. The President must then arrange gazettal. No Act takes effect before publication.",
+      "refs": [
+        [
+          "constitution",
+          "s. 46(1), (3)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-21",
+      "s": "court",
+      "v": "exercises",
+      "o": "review",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "最高法院审理基本权利救济、其他违宪申请及法院移送的重大释宪问题。释宪及第17条案件的终局裁判可依第81条上诉至枢密院司法委员会，依法可先上诉至上诉法院的除外。",
+      "en": "The Supreme Court hears rights claims, other constitutional applications and referred substantial interpretation questions. Final interpretation and section 17 decisions carry an appeal to the Judicial Committee of the Privy Council under section 81, subject to prior appeal as of right to the Court of Appeal.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 17(1)–(2), 81(1)(a), (c) and proviso, 83(1)–(2), 84(1)–(2), 111(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-22",
+      "s": "president",
+      "v": "appoints",
+      "o": "chiefJustice",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统任命首席大法官前须征询总理意见，无须照办。任命资深副法官须依首席大法官建议，任命其他副法官须依司法及法律服务委员会建议。人选须取得在最高法院执业的大律师资格至少五年。",
+      "en": "The President must consult the Prime Minister before appointing the Chief Justice but need not follow the advice. Appointment of the Senior Puisne Judge requires the Chief Justice’s advice, and other Puisne Judges require the Judicial and Legal Service Commission’s advice. Appointees must be barristers entitled to practise before the Supreme Court for at least five years.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 64(4), 77(1)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-23",
+      "s": "regional",
+      "v": "exercises",
+      "o": "regionalLaw",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "罗德里格斯地区议会可就职责内事项提出并通过法案，经国家议会通过后成为地区法律。地区议会还可制定规章，两者只在当地适用。有关罗德里格斯地区议会的法律，未经该议会同意不得修改，除非国民议会末次表决时有全体议员至少三分之二支持。",
+      "en": "The Rodrigues Regional Assembly may propose and adopt bills on matters within its responsibility. Parliamentary adoption makes them Regional Assembly Laws. It may also make regulations. Both apply only in Rodrigues. Laws giving effect to the constitutional chapter on the Regional Assembly may not be altered without its concurrence, unless at least two thirds of all National Assembly members support the change at the final vote.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 75A(1), 75B(1)–(2), 75E"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-24",
+      "s": "assembly",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "修宪法案可由议员经许可提出，也可由政府提出。修宪末次表决一般须全体议员至少三分之二支持，第47条第2款列举事项须至少四分之三。修改第1条或第57条第2款，提出前须公投获全体选民至少四分之三赞成，末次表决须全体议员赞成。议长证明符合第47条的，总统不得拒绝批准。2026年第16号修宪法案涉及国家犯罪调查局局长的任命和任期保障，到核对日没有列入已公布的法律，这里不按已施行写。",
+      "en": "A member may introduce an amendment bill with leave, and the Government may do so after notice. Final passage generally requires at least two thirds of all members and listed provisions require at least three quarters. Sections 1 and 57(2) require approval by at least three quarters of the entire electorate in a pre-introduction referendum and unanimous final approval by all Assembly members. The President may not withhold assent once the Speaker certifies compliance with section 47. Constitution (Amendment) Bill No. XVI of 2026, on the appointment and tenure of the head of a National Crime Agency, was not among the published Acts when checked and is not treated as in force.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 46(2)(b)(ii), 47(2)–(4)"
+        ],
+        [
+          "orders",
+          "Standing Order 52(1)(a)"
+        ],
+        [
+          "bill2026",
+          "Explanatory Memorandum"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-25",
+      "s": "president",
+      "v": "dismisses",
+      "o": "pm",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "大选后、国民议会首次开会前，总统自行判断总理因议席变化不能再得到多数议员支持的，可以免去总理。投票日后十天内不得这样做，除非总统确认一个已登记的反对党或反对派联盟在大选中取得过半议席。",
+      "en": "Between a general election and the Assembly’s first sitting, the President may remove the Prime Minister if, in the President’s own judgment, the election has left the Prime Minister unable to command majority support. This may not be done within ten days after polling day unless the President is satisfied that a registered opposition party or alliance has won a majority of all seats.",
+      "refs": [
+        [
+          "constitution",
+          "s. 60(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-26",
+      "s": "assembly",
+      "v": "elects",
+      "o": "vp",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "副总统的选举办法和参选条件与总统相同。任期五年，可连任，届满留任至继任者就职。因违宪、严重失当或不能履职，也可经调查庭和议会表决免职。",
+      "en": "The Vice-President is elected in the same way as the President and must meet the same conditions. The five-year term is renewable and the incumbent continues until a successor takes office. The Vice-President may also be removed for violation of the Constitution, serious misconduct or incapacity through a tribunal and Assembly votes.",
+      "refs": [
+        [
+          "constitution",
+          "ss. 28(2)(a)(i), (3), 29(1)–(3), (5), 30(1), (3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "years": 5,
+      "threshold": "majorityOfMembers"
+    },
+    {
+      "id": "MU-27",
+      "s": "vp",
+      "v": "temporarilyPerforms",
+      "o": "presidentialFunctions",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统职位空缺、总统不在国内或不能履职时，由副总统代行职权。没有能够代行的副总统时，由首席大法官代行。新总统当选或总统恢复履职，代行即停止。",
+      "en": "If the presidency is vacant or the President is absent from Mauritius or unable to act, the Vice-President performs the President’s functions. If there is no Vice-President able to do so, the Chief Justice does. This ends when a new President is elected or the President resumes office.",
+      "refs": [
+        [
+          "constitution",
+          "s. 28(7)–(8)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "MU-28",
+      "s": "president",
+      "v": "dismisses",
+      "o": "judges",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "最高法院法官到退休年龄离任，宪法定为62岁，议会可用法律另定。法官只能因不能履职或行为不当被免职。首席大法官认为须调查的，总统任命审查庭；涉及首席大法官本人的，由总统认定。审查庭建议移送的，总统须提请枢密院司法委员会。委员会建议免职的，总统须免去该法官。",
+      "en": "Supreme Court judges leave office at the retiring age, which the Constitution sets at 62 unless Parliament prescribes another age. They may be removed only for inability or misbehaviour. The President appoints a tribunal when the Chief Justice, or the President in the Chief Justice’s own case, considers an inquiry necessary. If the tribunal so recommends, the President must refer the question to the Judicial Committee of the Privy Council, and must remove the judge if the Committee advises removal.",
+      "refs": [
+        [
+          "constitution",
+          "s. 78(1)–(4), (7)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

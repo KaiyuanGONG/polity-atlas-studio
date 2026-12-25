@@ -1,0 +1,1696 @@
+{
+ "country": "UY",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "乌拉圭",
+   "en": "Uruguay"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "行政权（总统和部长会议）",
+   "en": "Executive (President and Council of Ministers)",
+   "entity": "councilOfMinisters"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "General Assembly (legislature)",
+   "entity": "generalAssembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "houseOfRepresentatives",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "representatives",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "House of Representatives seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "senateVicePresident",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "副总统",
+   "en": "Vice President"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation",
+   "entity": "legislation"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court of Justice"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Changing the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVoters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "选民提案（第331条A）",
+   "en": "Proposal by voters (Article 331 A)"
+  },
+  {
+   "id": "amendmentByAssemblyMinority",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会大会五分之二成员提案（第331条B）",
+   "en": "Proposal by two fifths of the General Assembly (Article 331 B)"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "制宪会议（第331条C）",
+   "en": "Constituent convention (Article 331 C)"
+  },
+  {
+   "id": "amendmentByConstitutionalLaw",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "宪法性法律（第331条D）",
+   "en": "Constitutional law (Article 331 D)"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Departments",
+   "entity": "departmentalGovernments"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La República Oriental del Uruguay es la asociación política de todos los habitantes comprendidos dentro de su territorio.",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“unitari”“federal”“indivisible”，全文没有说明国家结构。",
+    "en": "A search for “unitari”, “federal” and “indivisible” finds no statement on the structure of the state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 82",
+    "quote": "La Nación adopta para su Gobierno la forma democrática republicana.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "UY-04"
+   ],
+   "cite": {
+    "article": "Art. 149",
+    "quote": "El Poder Ejecutivo será ejercido por el Presidente de la República actuando con el Ministro o Ministros respectivos, o con el Consejo de Ministros",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "UY-23"
+   ],
+   "cite": {
+    "article": "Art. 77, num. 11",
+    "quote": "El Estado velará por asegurar a los Partidos políticos la más amplia libertad.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "UY-20"
+   ],
+   "cite": {
+    "article": "Art. 257",
+    "quote": "A la Suprema Corte de Justicia le compete el conocimiento y la resolución originaria y exclusiva en la materia",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 17",
+    "quote": "podrá interponer ante el Juez competente el recurso de \"habeas corpus\"",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法只写了不当关押时的人身保护令，全文没有“amparo”一词的保护诉讼。",
+    "en": "The constitution only provides habeas corpus for unlawful detention; it has no amparo action."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "UY-20"
+   ],
+   "cite": {
+    "article": "Art. 258",
+    "quote": "Por vía de excepción, que podrá oponer en cualquier procedimiento judicial.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在案件里提出法律违宪，案卷送最高法院裁定；审案法官也可以自己提出。",
+    "en": "A claim that a law is unconstitutional can be raised in any case; the file then goes to the Supreme Court. The judge may also raise it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "UY-20"
+   ],
+   "cite": {
+    "article": "Art. 258",
+    "quote": "podrán solicitarse por todo aquel que se considere lesionado en su interés directo, personal y legítimo",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只针对法律违宪。直接、个人的正当利益受损的人可以直接向最高法院起诉。",
+    "en": "Only against unconstitutional laws. Anyone harmed in a direct, personal and legitimate interest may sue directly in the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 211",
+    "quote": "Intervenir preventivamente en los gastos y los pagos",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Accounts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "UY-19"
+   ],
+   "cite": {
+    "article": "Art. 322",
+    "quote": "Conocer en todo lo relacionado con los actos y procedimientos electorales.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 196",
+    "quote": "Habrá un Banco Central de la República, que estará organizado como ente Autónomo",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "UY-04",
+    "UY-17"
+   ],
+   "cite": {
+    "article": "Art. 159",
+    "quote": "El Presidente de la República tendrá la representación del Estado en el interior y en el exterior.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。总统代表国家，公布法律，任命部长。",
+    "en": "The words head of state do not appear. The President represents the state, promulgates laws and appoints ministers."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "UY-04"
+   ],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Actuará bajo la presidencia del Presidente de la República",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有总理，部长会议由总统主持。",
+    "en": "There is no prime minister; the President chairs the Council of Ministers."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "UY-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UY-01"
+   ],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "serán elegidos conjunta y directamente por el Cuerpo Electoral por mayoría absoluta de votantes",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-01"
+   ],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "considerándose a la República como una sola circunscripción electoral",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "副总统同一组当选。",
+    "en": "The Vice-President is elected on the same ticket."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "UY-01",
+    "UY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UY-02"
+   ],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "una segunda elección entre las dos candidaturas más votadas",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UY-01"
+   ],
+   "note": {
+    "zh": "原文写“投票人的绝对多数”，没有写空白票和废票怎样算。",
+    "en": "The text says an absolute majority of those voting and does not say how blank and spoiled votes count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "UY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "UY-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UY-18"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "durarán cinco años en sus funciones, y para volver a desempeñarlas se requerirá que hayan transcurrido cinco años desde la fecha de su cese",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "durarán cinco años en sus funciones, y para volver a desempeñarlas se requerirá que hayan transcurrido cinco años desde la fecha de su cese",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "卸任满五年才能再次担任。",
+    "en": "Five years must pass before holding the office again."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "durarán cinco años en sus funciones, y para volver a desempeñarlas se requerirá que hayan transcurrido cinco años desde la fecha de su cese",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第152条只要求隔五年，没有写一生的上限。",
+    "en": "Article 152 only requires a five-year gap and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "durarán cinco años en sus funciones, y para volver a desempeñarlas se requerirá que hayan transcurrido cinco años desde la fecha de su cese",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第152条只要求隔五年，没有写一生的上限。",
+    "en": "Article 152 only requires a five-year gap and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-09",
+    "UY-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第93、102、149至172条，没有人能以决定免去总统。",
+    "en": "Articles 93, 102 and 149 to 172 were read; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "UY-10"
+   ],
+   "cite": {
+    "article": "Art. 102",
+    "quote": "pronunciar sentencia al solo efecto de separarlos de sus cargos, por dos tercios de votos del total de sus componentes",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "UY-09"
+   ],
+   "cite": {
+    "article": "Art. 93",
+    "quote": "Compete a la Cámara de Representantes el derecho exclusivo de acusar ante la Cámara de Senadores",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-05",
+    "UY-06"
+   ],
+   "note": {
+    "zh": "总统自己领导政府并任命部长，不必先经国会表决。总统可以自愿请国会大会对部长会议投信任票（第174条）。",
+    "en": "The President leads the government and appoints ministers without a prior vote. The President may choose to ask the General Assembly for a vote of confidence in the Council of Ministers (Article 174)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "UY-07"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "determinará la renuncia del Ministro, de los Ministros o del Consejo de Ministros, según los casos",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "针对一名或几名部长时，被谴责的须辞职。总统可以把票数不到全体三分之二的谴责退回国会大会复议；维持票不到全体五分之三的，总统可以在48小时内留用部长，同时解散两院。",
+    "en": "When the vote targets one or several ministers, those censured must resign. The President may send back a censure passed by less than two thirds of all members. If it is upheld by less than three fifths, the President may within 48 hours keep the ministers and, in the same decree, dissolve both chambers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "allMinistersLeave",
+   "basis": "law",
+   "claims": [
+    "UY-07"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "determinará la renuncia del Ministro, de los Ministros o del Consejo de Ministros, según los casos",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "针对部长会议的多数时，部长会议须辞职，总统不因此离任。复议和留用的规则同上。总统留用部长并解散两院的，新国会在十五天内以全体过半数决定维持或撤销谴责，维持的，部长会议离任。",
+    "en": "When the vote targets a majority of the Council of Ministers, the Council must resign; the President does not leave. The same rules on reconsideration apply. If the President keeps the ministers and dissolves the chambers, the new General Assembly decides within fifteen days, by a majority of all members, to uphold or revoke the censure; if it upholds it, the Council of Ministers falls."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UY-07"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "por la mayoría absoluta de votos del total de componentes de la Asamblea General",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "两院合开的国会大会表决。总统要求复议以后，维持票达到全体五分之三的，部长必须离任；不到的，总统可以留用部长并解散两院。总统任期最后十二个月里，谴责本身就要全体三分之二。",
+    "en": "Voted by the General Assembly, both chambers sitting together. After the President asks for reconsideration, ministers must leave if three fifths of all members uphold the vote; below that, the President may keep them and dissolve both chambers. In the last twelve months of the President’s term the censure itself needs two thirds of all members."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "UY-05"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UY-12",
+    "UY-13"
+   ],
+   "cite": {
+    "article": "Art. 84",
+    "quote": "Esta se compondrá de dos Cámaras: una de Representantes y otra de Senadores",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 99,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UY-08"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "disolver las Cámaras",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两院一起解散，由总统决定，须同时满足：国会大会谴责了部长，总统退回复议，维持票不到全体五分之三。留用部长、解散两院、召集改选写在同一道法令里，第八个星期日改选。总统任期最后十二个月不能用。谴责没有涉及部长会议多数的，一个任期只能用一次。",
+    "en": "Both chambers go together, by decision of the President, only when the General Assembly has censured ministers, the President has sent the vote back and it is upheld by less than three fifths of all members. One decree keeps the ministers, dissolves the chambers and calls elections for the eighth Sunday after. It cannot be used in the last twelve months of the President’s term, and only once per term when the censure does not concern a majority of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "UY-08"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Si la Asamblea General mantuviera su voto por un número inferior a los tres quintos del total de sus componentes, el Presidente de la República, dentro de las cuarenta y ocho horas siguientes podrá mantener por decisión expresa, al Ministro",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 38
+   },
+   "basis": "law",
+   "claims": [
+    "UY-E01"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "UY-E03"
+   ],
+   "note": {
+    "zh": "先在各省按商数给整席，余席按全国得票的最高平均数补。",
+    "en": "Full quotas in each department first; the rest go by highest averages on the national vote."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-E03"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "representatives",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "UY-E02"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "UY-E02"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 99,
+   "basis": "law",
+   "claims": [
+    "UY-13",
+    "UY-E01"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UY-18"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Los Representantes durarán cinco años en sus funciones",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Los Representantes durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Los Representantes durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Los Representantes durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-13"
+   ]
+  },
+  {
+   "obj": "representatives",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115",
+    "quote": "Cada Cámara puede corregir a cualquiera de sus miembros",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第83至129条，没有人能以决定免去议员。",
+    "en": "Articles 83 to 129 were read; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115",
+    "quote": "Por igual número de votos podrá removerlo por imposibilidad física o incapacidad mental superviniente a su incorporación, o por actos de conducta que le hicieren indigno de su cargo",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院以全体三分之二免去。",
+    "en": "The member’s own house, by two thirds of all its members."
+   }
+  },
+  {
+   "obj": "representatives",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 93",
+    "quote": "derecho exclusivo de acusar ante la Cámara de Senadores a los miembros de ambas Cámaras",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "众议院控告，参议院以全体三分之二判决（第102条）。",
+    "en": "The House accuses and the Senate decides by two thirds of all its members (Article 102)."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 31,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "note": {
+    "zh": "30名直选议员，加上有表决权的副总统。",
+    "en": "Thirty elected senators plus the Vice-President, who votes."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UY-08"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "disolver las Cámaras",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两院一起解散，由总统决定，须同时满足：国会大会谴责了部长，总统退回复议，维持票不到全体五分之三。留用部长、解散两院、召集改选写在同一道法令里，第八个星期日改选。总统任期最后十二个月不能用。谴责没有涉及部长会议多数的，一个任期只能用一次。",
+    "en": "Both chambers go together, by decision of the President, only when the General Assembly has censured ministers, the President has sent the vote back and it is upheld by less than three fifths of all members. One decree keeps the ministers, dissolves the chambers and calls elections for the eighth Sunday after. It cannot be used in the last twelve months of the President’s term, and only once per term when the censure does not concern a majority of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "UY-08"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Si la Asamblea General mantuviera su voto por un número inferior a los tres quintos del total de sus componentes, el Presidente de la República, dentro de las cuarenta y ocho horas siguientes podrá mantener por decisión expresa, al Ministro",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "UY-E04"
+   ],
+   "note": {
+    "zh": "先按商数给整席，余席逐席给平均得票最高的党。",
+    "en": "Full quotas first, then highest averages for the rest."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "UY-E02"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "UY-E02"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UY-18"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Los Senadores durarán cinco años en sus funciones.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Los Senadores durarán cinco años en sus funciones.",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Los Senadores durarán cinco años en sus funciones.",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Los Senadores durarán cinco años en sus funciones.",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelect”，全文没有写到国会议员。",
+    "en": "A search for “reelec” and “reelect” finds nothing about members of the General Assembly."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115",
+    "quote": "Cada Cámara puede corregir a cualquiera de sus miembros",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第83至129条，没有人能以决定免去议员。",
+    "en": "Articles 83 to 129 were read; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115",
+    "quote": "Por igual número de votos podrá removerlo por imposibilidad física o incapacidad mental superviniente a su incorporación, o por actos de conducta que le hicieren indigno de su cargo",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两条路：本院以全体三分之二免去；或由众议院控告，本院以同样票数判决（第93、102条）。",
+    "en": "Two ways: the Senate removes a member by two thirds of all its members, or decides by the same majority on an accusation by the House (Articles 93 and 102)."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ]
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "El Presidente y el Vicepresidente durarán cinco años en sus funciones",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "El Presidente y el Vicepresidente durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "卸任满五年才能再任副总统。",
+    "en": "Five years must pass before serving again as Vice-President."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "El Presidente y el Vicepresidente durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第152条只要求隔五年，没有写一生的上限。",
+    "en": "Article 152 only requires a five-year gap and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-03"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "El Presidente y el Vicepresidente durarán cinco años en sus funciones",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第152条只要求隔五年，没有写一生的上限。",
+    "en": "Article 152 only requires a five-year gap and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-12"
+   ],
+   "note": {
+    "zh": "因担任副总统而取得席位。",
+    "en": "The seat comes with the office of Vice-President."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第93、102、149至172条，没有人能以决定免去副总统。",
+    "en": "Articles 93, 102 and 149 to 172 were read; nobody can dismiss the Vice-President by decision."
+   }
+  },
+  {
+   "obj": "senateVicePresident",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 93",
+    "quote": "al Presidente y el Vicepresidente de la República",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "众议院控告，参议院以全体三分之二判决（第102条）。",
+    "en": "The House accuses and the Senate decides by two thirds of all its members (Article 102)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "UY-16"
+   ],
+   "cite": {
+    "article": "Art. 137",
+    "quote": "lo devolverá con ellas a la Asamblea General, dentro del plazo perentorio de diez días",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "UY-16"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "se estará a lo que decidan los tres quintos de los miembros presentes de cada una de las Cámaras",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "三十天内没有明确否决异议的，视为接受（第139条）。",
+    "en": "If the objections are not expressly rejected within thirty days, they count as accepted (Article 139)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UY-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "UY-20"
+   ],
+   "cite": {
+    "article": "Art. 259",
+    "quote": "se referirá exclusivamente al caso concreto y sólo tendrá efecto en los procedimientos en que se haya pronunciado",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVoters",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ],
+   "note": {
+    "zh": "一成登记选民提出，直接交选民表决，不用国会通过。",
+    "en": "Proposed by 10% of registered voters and put straight to the vote without passage by the General Assembly."
+   }
+  },
+  {
+   "obj": "amendmentByVoters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. A",
+    "quote": "debiendo ser sometido a la decisión popular, en la elección más inmediata",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "要投票者过半数赞成，赞成票还要达到登记选民的35%。",
+    "en": "It needs a majority of those voting, equal to at least 35% of registered voters."
+   }
+  },
+  {
+   "obj": "amendmentByVoters",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ]
+  },
+  {
+   "obj": "amendmentByAssemblyMinority",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. B",
+    "quote": "Por proyectos de reforma que reúnan dos quintos del total de componentes de la Asamblea General",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "这是提出草案所需的支持，之后直接交选民表决。",
+    "en": "This is the support needed to submit the draft, which then goes straight to the vote."
+   }
+  },
+  {
+   "obj": "amendmentByAssemblyMinority",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. B",
+    "quote": "serán sometidos al plebiscito en la primera elección que se realice",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "要投票者过半数赞成，赞成票还要达到登记选民的35%。",
+    "en": "It needs a majority of those voting, equal to at least 35% of registered voters."
+   }
+  },
+  {
+   "obj": "amendmentByAssemblyMinority",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "UY-24"
+   ]
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UY-34"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. C",
+    "quote": "deberán ser aprobados por mayoría absoluta del total de los componentes de la Asamblea General",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "国会大会通过提案后选出制宪会议，会议也以全体过半数定稿。",
+    "en": "After the General Assembly approves the proposal, a convention is elected and adopts the text by an absolute majority of its members."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UY-34"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. C",
+    "quote": "deberán ser ratificados por el Cuerpo Electoral",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UY-34"
+   ]
+  },
+  {
+   "obj": "amendmentByConstitutionalLaw",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UY-35"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. D",
+    "quote": "los dos tercios del total de componentes de cada una de las Cámaras dentro de una misma Legislatura",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentByConstitutionalLaw",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UY-35"
+   ],
+   "cite": {
+    "article": "Art. 331, lit. D",
+    "quote": "entrarán en vigencia luego que el electorado convocado especialmente en la fecha que la misma ley determine",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentByConstitutionalLaw",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "UY-35"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "UY-22"
+   ],
+   "cite": {
+    "article": "Art. 273",
+    "quote": "La Junta Departamental ejercerá las funciones legislativas y de contralor en el Gobierno Departamental.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "省议会制定法令，第260条称其中有的在本省“有法律效力”。法令不得违反宪法和法律（第303条），省的事务范围由法律划定（第262条），所以按规章记。",
+    "en": "Departmental boards issue decrees, some of which Article 260 describes as having the force of law in the department. Decrees may not conflict with the constitution or the laws (Article 303) and a law defines departmental matters (Article 262), so they are recorded as rules below statute."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1862 @@
+{
+ "country": "JP",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "日本",
+   "en": "Japan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "天皇",
+   "en": "Emperor",
+   "entity": "emperor"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "内阁总理大臣（首相）",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "National Diet",
+   "entity": "diet"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "houseOfRepresentatives",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "representativesConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院小选举区席位",
+   "en": "House of Representatives single-member seats"
+  },
+  {
+   "id": "representativesList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院比例代表席位",
+   "en": "House of Representatives proportional seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "houseOfCouncillors",
+   "zh": "参议院",
+   "en": "House of Councillors",
+   "partOf": "parliament"
+  },
+  {
+   "id": "councillorsConstituency",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院选区席位",
+   "en": "House of Councillors constituency seats"
+  },
+  {
+   "id": "councillorsList",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院比例代表席位",
+   "en": "House of Councillors proportional seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bills"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court",
+   "entity": "supremeCourt"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionalAmendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会发议，国民投票承认",
+   "en": "Initiated by the Diet, approved by the people"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "都道府县和市町村",
+   "en": "Prefectures and municipalities",
+   "entity": "localGovernments"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第92条",
+    "quote": "地方公共団体の組織及び運営に関する事項は、地方自治の本旨に基いて、法律でこれを定める。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写单一制或联邦。第92条在地方自治一章，写依地方自治的本旨由法律规定。",
+    "en": "A search of the whole Constitution finds neither unitary nor federal. Art. 92, in the chapter on local self-government, refers to the principle of local autonomy."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "天皇は、日本国の象徴であり日本国民統合の象徴であつて",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，国名是“日本国”，没有自称王国、君主国或共和国。",
+    "en": "A search of the whole Constitution finds the name Japan only, with no reference to a kingdom, monarchy or republic."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "JP-10"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-56"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有出现政党。第21条只保障结社自由。",
+    "en": "A search of the whole Constitution finds no mention of parties. Art. 21 only guarantees freedom of association."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第109条之二第1款",
+    "quote": "衆議院の比例代表選出議員が、議員となつた日以後において",
+    "source": "dietLawText"
+   },
+   "note": {
+    "zh": "只限比例代表选出的议员，转入当次选举里另行提出名单的政党。",
+    "en": "Only for members elected by proportional representation who join another party that filed a list in the same election."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "law",
+   "claims": [
+    "JP-48"
+   ],
+   "note": {
+    "zh": "第81条写最高法院是有权判断的“终审法院”。下级法院能不能自己判断，宪法没有直接写，判例的原文手上没有。",
+    "en": "Art. 81 calls the Supreme Court the court of last resort for this. The Constitution does not say directly whether lower courts may decide; the case law is not at hand."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第32条",
+    "quote": "何人も、裁判所において裁判を受ける権利を奪はれない。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第16条另有和平请愿的权利，没有写机关必须处理。",
+    "en": "Art. 16 also gives a right of peaceful petition, without saying it must be acted on."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条",
+    "quote": "国の収入支出の決算は、すべて毎年会計検査院がこれを検査し",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "JP-30",
+    "JP-32",
+    "JP-02"
+   ],
+   "note": {
+    "zh": "宪法没有写谁是国家元首，称天皇为象征。天皇任命首相、公布法律、接受使节、授予荣典，都要内阁建议和批准。政府答辩说，按其中一种定义可以称元首。",
+    "en": "The Constitution names no head of state and calls the Emperor a symbol. The Emperor appoints the Prime Minister, promulgates laws, receives ambassadors and awards honours, always on the Cabinet's advice and approval. The Government has said the term could apply under one definition."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "读了第2条和皇室典范第1至4条，没有写年数。",
+    "en": "Art. 2 and arts. 1 to 4 of the Imperial House Law give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "世袭，任职没有年限。",
+    "en": "Hereditary, with no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "世袭，任职没有年限。",
+    "en": "Hereditary, with no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有写谁能让天皇离任。皇室典范写皇位只因去世而转移。",
+    "en": "A search of the whole Constitution finds no one able to end the reign. Under the Imperial House Law the throne passes on death."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有写谁能让天皇离任。皇室典范写皇位只因去世而转移。",
+    "en": "A search of the whole Constitution finds no one able to end the reign. Under the Imperial House Law the throne passes on death."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "JP-31"
+   ],
+   "note": {
+    "zh": "世袭。2019年的退位由只适用一次的特例法规定。",
+    "en": "Hereditary. The 2019 abdication rested on a one-time special law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "councilStandsIn",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第5条",
+    "quote": "皇室典範の定めるところにより摂政を置くときは、摂政は、天皇の名でその国事に関する行為を行ふ",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "设摄政时，由摄政以天皇名义办国事行为。皇位出缺时，皇嗣立即即位。",
+    "en": "Where a regency is set up, the regent performs acts of state in the Emperor's name. When the throne falls vacant, the heir accedes at once."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "JP-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "JP-01",
+    "JP-04",
+    "JP-05"
+   ],
+   "note": {
+    "zh": "两院各自指名；不一致而协商不成，或参议院十日内不表决的，以众议院为准。",
+    "en": "Each house designates; if they differ and no agreement is reached, or the House of Councillors does not vote within ten days, the House of Representatives prevails."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-01"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "JP-16"
+   ],
+   "note": {
+    "zh": "按众议院规则。",
+    "en": "Under the rules of the House of Representatives."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "JP-16"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "JP-16"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "JP-16"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-08",
+    "JP-19"
+   ],
+   "note": {
+    "zh": "读了第66至71条，没有写年数。众议院总选举后国会首次召集时，内阁总辞职。",
+    "en": "Arts. 66 to 71 give no number of years. The Cabinet resigns when the Diet first meets after a general election of the House of Representatives."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "JP-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "JP-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-06",
+    "JP-13"
+   ],
+   "note": {
+    "zh": "读了第66至71条，没有人能以一纸决定免去首相。",
+    "en": "Arts. 66 to 71 give no one the power to dismiss the Prime Minister by decision alone."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "JP-03",
+    "JP-06",
+    "JP-60"
+   ],
+   "note": {
+    "zh": "不信任通过后十日内没有解散众议院的，内阁总辞职。",
+    "en": "If the House of Representatives is not dissolved within ten days of the vote, the Cabinet resigns."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "JP-03",
+    "JP-06",
+    "JP-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "JP-01"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "JP-03",
+    "JP-06",
+    "JP-07"
+   ],
+   "note": {
+    "zh": "十日内解散众议院，或者内阁总辞职。解散后，总选举后国会首次召集时内阁仍要总辞职。",
+    "en": "Either the House of Representatives is dissolved within ten days or the Cabinet resigns. After a dissolution the Cabinet still resigns when the new Diet first meets."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "不信任条款没有写要先选出接任人。",
+    "en": "The no-confidence clause does not say that a successor must be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "JP-03"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "JP-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "JP-27",
+    "JP-28",
+    "JP-39"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "practice",
+   "claims": [
+    "JP-33",
+    "JP-34",
+    "JP-35"
+   ],
+   "note": {
+    "zh": "惯例：解散由内阁决定，不限于不信任通过以后。条文写天皇依内阁的建议和批准解散，没有写明由谁实际决定。",
+    "en": "Convention: the Cabinet decides, and not only after a vote of no confidence. The text has the Emperor dissolve on the Cabinet's advice and approval without saying who decides in substance."
+   },
+   "complete": true
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JP-45"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "JP-45"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JP-45"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JP-E02"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 289,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "JP-62"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JP-19"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "本院以出席议员至少三分之二，可以因资格争议或惩罚使议员失去席位。",
+    "en": "The member's own house, by at least two-thirds of those present, in a dispute over qualifications or as a penalty."
+   },
+   "complete": true
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第109条",
+    "quote": "各議院の議員が、法律に定めた被選の資格を失つたときは、退職者となる。",
+    "source": "dietLawText"
+   },
+   "note": {
+    "zh": "失去法律规定的被选资格的，当然离职。",
+    "en": "A member who loses the legal qualifications to be elected leaves automatically."
+   },
+   "complete": true
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "representativesConstituency",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "JP-19"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 6,
+    "max": 28
+   },
+   "basis": "law",
+   "claims": [
+    "JP-E01"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "representativesList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JP-E02"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "JP-46",
+    "JP-E01"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JP-46"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 176,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "JP-62"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JP-19"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-43"
+   ]
+  },
+  {
+   "obj": "representativesList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "representativesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "本院以出席议员至少三分之二，可以因资格争议或惩罚使议员失去席位。",
+    "en": "The member's own house, by at least two-thirds of those present, in a dispute over qualifications or as a penalty."
+   },
+   "complete": true
+  },
+  {
+   "obj": "representativesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第109条",
+    "quote": "各議院の議員が、法律に定めた被選の資格を失つたときは、退職者となる。",
+    "source": "dietLawText"
+   },
+   "note": {
+    "zh": "失去法律规定的被选资格的，当然离职。",
+    "en": "A member who loses the legal qualifications to be elected leaves automatically."
+   },
+   "complete": true
+  },
+  {
+   "obj": "representativesList",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "representativesList",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "JP-19"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-37"
+   ],
+   "note": {
+    "zh": "检索宪法全文，只写解散众议院。众议院解散时，参议院同时闭会。",
+    "en": "The Constitution provides only for dissolving the House of Representatives; the House of Councillors then closes its session."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JP-44",
+    "JP-E03"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "JP-E03"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "JP-E03"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JP-E03"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "JP-E03"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 148,
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "JP-62"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "JP-42"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "本院以出席议员至少三分之二，可以因资格争议或惩罚使议员失去席位。",
+    "en": "The member's own house, by at least two-thirds of those present, in a dispute over qualifications or as a penalty."
+   },
+   "complete": true
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第109条",
+    "quote": "各議院の議員が、法律に定めた被選の資格を失つたときは、退職者となる。",
+    "source": "dietLawText"
+   },
+   "note": {
+    "zh": "失去法律规定的被选资格的，当然离职。",
+    "en": "A member who loses the legal qualifications to be elected leaves automatically."
+   },
+   "complete": true
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "councillorsConstituency",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "JP-42"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JP-44",
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "JP-44",
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "JP-44",
+    "JP-E04"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "JP-62"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "JP-42"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-44"
+   ]
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "本院以出席议员至少三分之二，可以因资格争议或惩罚使议员失去席位。",
+    "en": "The member's own house, by at least two-thirds of those present, in a dispute over qualifications or as a penalty."
+   },
+   "complete": true
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第109条",
+    "quote": "各議院の議員が、法律に定めた被選の資格を失つたときは、退職者となる。",
+    "source": "dietLawText"
+   },
+   "note": {
+    "zh": "失去法律规定的被选资格的，当然离职。",
+    "en": "A member who loses the legal qualifications to be elected leaves automatically."
+   },
+   "complete": true
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第45、46、55、58条",
+    "quote": "両議院は、各々その議員の資格に関する争訟を裁判する。",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "councillorsList",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "JP-42"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-64"
+   ],
+   "note": {
+    "zh": "两院通过或再次通过即成为法律，天皇依内阁建议和批准公布，不能否决或退回。",
+    "en": "A bill becomes law when passed; the Emperor promulgates it on the Cabinet's advice and approval and cannot veto or return it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JP-64"
+   ],
+   "note": {
+    "zh": "元首没有退回权。参议院作不同议决时，众议院可以由出席议员至少三分之二再次通过（第59条）。",
+    "en": "The head of state has no power of return. If the House of Councillors decides differently, the House of Representatives may pass the bill again by at least two-thirds of those present (art. 59)."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第98条第1款",
+    "quote": "この憲法は、国の最高法規であつて、その条規に反する法律、命令、詔勅及び国務に関するその他の行為の全部又は一部は、その効力を有しない。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第81、98条写违反宪法的法律没有效力，没有写判决以后法律本身怎么办。判例没有读。",
+    "en": "Arts. 81 and 98 deny effect to unconstitutional laws but do not say what a ruling does to the law itself. Case law has not been read."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "JP-58"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each house."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "JP-59"
+   ],
+   "note": {
+    "zh": "赞成票超过赞成与反对票总和的一半。",
+    "en": "Votes in favour must exceed half of the votes for and against."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "JP-54"
+   ],
+   "note": {
+    "zh": "在法律范围内制定条例。",
+    "en": "They may enact ordinances within the law."
+   }
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "emergencyRegime",
+   "claims": [
+    "JP-37"
+   ],
+   "cite": {
+    "article": "第54条第2款",
+    "quote": "内閣は、国に緊急の必要があるときは、参議院の緊急集会を求めることができる",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有紧急状态条款。第54条只写众议院解散期间，内阁可以在国家有紧急需要时请求参议院紧急集会。普通法律没有查。",
+    "en": "A search of the whole Constitution finds no emergency clause. Art. 54 only lets the Cabinet call an emergency session of the House of Councillors while the other house is dissolved. Ordinary laws were not checked."
+   }
+  }
+ ]
+}

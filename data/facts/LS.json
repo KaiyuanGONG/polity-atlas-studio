@@ -1,0 +1,1812 @@
+{
+ "country": "LS",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "莱索托",
+   "en": "Lesotho"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国王",
+   "en": "King",
+   "entity": "king"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "首相",
+   "en": "Prime Minister",
+   "entity": "pm"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "advisoryBody",
+   "class": "advisoryBody",
+   "entity": "council",
+   "zh": "国务委员会",
+   "en": "Council of State"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "莱索托议会",
+   "en": "Parliament of Lesotho",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblyConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "assemblyCompensatory",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "比例（补偿）席位",
+   "en": "Proportional (compensatory) seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senatePrincipalChiefs",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "首席酋长席位",
+   "en": "Principal Chiefs"
+  },
+  {
+   "id": "senateNominated",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "提名席位",
+   "en": "Nominated senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "议会立法程序",
+   "en": "Law-making by Parliament",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "高等法院解释宪法",
+   "en": "Constitutional interpretation by the High Court",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "zh": "上诉法院",
+   "en": "Court of Appeal"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "没有列明的条款",
+   "en": "Provisions not listed in section 85(3)"
+  },
+  {
+   "id": "amendmentByVoteListed",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第85条第3款(b)项的条款，两院各三分之二",
+   "en": "Provisions in section 85(3)(b), by two thirds of each House"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第85条第3款列明的条款，经公投",
+   "en": "Provisions listed in section 85(3), with a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各地方机关",
+   "en": "Local authorities",
+   "entity": "local"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "Lesotho shall be a sovereign democratic kingdom.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和2025年修正法全文“unitary”“federal”“decentrali”，都没有。",
+    "en": "A search of the Constitution and the 2025 amendment for unitary, federal and decentralised finds nothing."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "Lesotho shall be a sovereign democratic kingdom.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第44条称国王为立宪君主。",
+    "en": "Section 44 calls the King a constitutional monarch."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "LS-06"
+   ],
+   "cite": {
+    "article": "s. 86",
+    "quote": "The executive authority of Lesotho is vested in the King and, subject to the provisions of this Constitution, shall be exercised by him through officers or authorities of the Government of Lesotho.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由国王通过政府官员或机关行使，一般照内阁或大臣的建议办。",
+    "en": "Exercised by the King through officers or authorities of the Government, generally on the advice of the Cabinet or a minister."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 87(2)",
+    "quote": "to be the leader of the political party or coalition of political parties that will command the support of a majority of the members of the National Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第16条写结社自由，包括为政治目的结社，没有提政党。政党登记写在选举法里（LS-23）。",
+    "en": "Section 16 protects association for political purposes but does not mention parties. Party registration is in the electoral act (LS-23)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "LS-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "下级法院可以把重大的宪法解释问题移送高等法院，当事人要求时必须移送。可上诉至上诉法院。",
+    "en": "A subordinate court may refer a substantial question of interpretation to the High Court, and must do so if a party asks. Appeal lies to the Court of Appeal."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 22(1)",
+    "quote": "may apply to the High Court for redress.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "2025年第十修正法另加第22A条，团体和为公共利益行事的人也可以到有管辖权的法院起诉（LS-28）。该法的效力有诉讼，没有查到最后判决。",
+    "en": "The Tenth Amendment Act of 2025 added section 22A, under which associations and persons acting in the public interest may also go to a competent court (LS-28). Its validity is being litigated, and no final ruling was found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 116(1)–(2)",
+    "quote": "be independent and autonomous; and",
+    "source": "tenth"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高审计机关。依据2025年第十修正法，已登公报施行。该法的效力有诉讼，没有查到最后判决。",
+    "en": "The Supreme Audit Institution. Based on the Tenth Amendment Act of 2025, gazetted and in force. Its validity is being litigated, and no final ruling was found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 135(1)",
+    "quote": "investigate action taken by any officer or authority referred to in subsection (2) in the exercise of the administrative functions of that officer or authority",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员。",
+    "en": "The Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 135F(1)",
+    "quote": "which shall be known as the Lesotho Independent Anti-Corruption and Ethics Commission",
+    "source": "tenth"
+   },
+   "complete": true,
+   "note": {
+    "zh": "依据2025年第十修正法，已登公报施行。该法的效力有诉讼，没有查到最后判决。",
+    "en": "Based on the Tenth Amendment Act of 2025, gazetted and in force. Its validity is being litigated, and no final ruling was found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 133A(1)",
+    "quote": "There is established a Human Rights Commission, which shall be a body corporate",
+    "source": "tenth"
+   },
+   "complete": true,
+   "note": {
+    "zh": "依据2025年第十修正法，已登公报施行。该法的效力有诉讼，没有查到最后判决。",
+    "en": "Based on the Tenth Amendment Act of 2025, gazetted and in force. Its validity is being litigated, and no final ruling was found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act 2011 s. 2",
+    "quote": "\"Commission\" means the Independent Electoral Commission established under the Constitution;",
+    "source": "elections"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法现行第66条的官方文本没有找到，这里引用选举法。",
+    "en": "No official text of the current section 66 of the Constitution was found, so the electoral act is cited."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 132(1)",
+    "quote": "There shall be a Judicial Service Commission which shall consist of -",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 149Q(1)",
+    "quote": "which shall be an independent body that regulates the media industry.",
+    "source": "tenth"
+   },
+   "complete": true,
+   "note": {
+    "zh": "依据2025年第十修正法，已登公报施行。该法的效力有诉讼，没有查到最后判决。",
+    "en": "Based on the Tenth Amendment Act of 2025, gazetted and in force. Its validity is being litigated, and no final ruling was found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByCouncil",
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ],
+   "note": {
+    "zh": "酋长会议按习惯法预先指定继承人和次序。没有人已被指定时，出缺后再指定。",
+    "en": "The College of Chiefs designates heirs in order under customary law. If nobody has been designated, it does so after the vacancy."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 45(1)",
+    "quote": "who are entitled to succeed to the office of King upon the death of the holder of, or the occurrence of any vacancy in, that office",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第44至53条没有写任期。国王可以退位（第52条）。",
+    "en": "Sections 44 to 53 state no term. The King may abdicate (section 52)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 53(2)",
+    "quote": "that person shall vacate the office of King with effect from such date as may be specified in the resolution",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "没有人能单独以决定免去国王，只有两院按第53条决议。",
+    "en": "Nobody can dismiss the King alone. Only the two Houses may act, by resolution under section 53."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LS-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相报告国王拒绝宣誓、违背誓言或不能履职后，两院各自决议。结果不同时以国民议会为准。",
+    "en": "After the Prime Minister reports refusal or breach of the oath or incapacity, each House votes. The National Assembly prevails if they differ."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LS-02"
+   ],
+   "note": {
+    "zh": "首相先提出报告。",
+    "en": "The Prime Minister must first report."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "LS-01",
+    "LS-02"
+   ],
+   "note": {
+    "zh": "没有写年数。退位或议会决定离位的除外。",
+    "en": "No number of years is stated. The exceptions are abdication and a decision by Parliament."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 88(1)",
+    "quote": "There shall be a Cabinet of Ministers, consisting of the Prime Minister and the other Ministers.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有写“政府首脑”。其他大臣照首相的建议任免。",
+    "en": "The text does not use the words head of government. Other ministers are appointed and removed on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "LS-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LS-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LS-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 87(6)",
+    "quote": "if, when the National Assembly first meets after a dissolution of Parliament, he is not then a member thereof.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第87条没有写年数，只写什么情况下离任。",
+    "en": "Section 87 gives no number of years, only the events that end the office."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-10"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-10"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "LS-03",
+    "LS-04"
+   ],
+   "note": {
+    "zh": "须是将得到国民议会多数支持的政党或联盟的领袖，由国务委员会判断，国王照建议任命。国王不办的，委员会通知期满后可以自己任命。",
+    "en": "Must lead the party or coalition that will command a majority of the Assembly. The Council of State makes that judgement and the King follows its advice. If he does not act, the Council may do so after notice."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "LS-25"
+   ],
+   "note": {
+    "zh": "不信任决议通过后三天内既不辞职也不请求解散的；或大选后、新议会开会前，已不会得到多数支持的。都须照国务委员会的建议办。",
+    "en": "If the Prime Minister neither resigns nor advises dissolution within three days of a no-confidence resolution, or, between a general election and the first sitting, will no longer have majority support. Both need the advice of the Council of State."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "LS-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国务委员会：国王照它的建议免去首相。第一种情形须先有国民议会的不信任决议。",
+    "en": "The Council of State: the King removes the Prime Minister on its advice. The first ground requires a no-confidence resolution by the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "LS-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不因解散而失去国民议会席位，或解散后新议会首次开会时已不是议员。",
+    "en": "On losing the Assembly seat other than by dissolution, or not being a member when the Assembly first meets after a dissolution."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 87(2)",
+    "quote": "The King shall appoint as Prime Minister the member of the National Assembly who appears to the Council of State to be the leader",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第87、88条没有要求议会在任命前后表决。",
+    "en": "Sections 87 and 88 require no vote in Parliament before or after appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "LS-08",
+    "LS-13",
+    "LS-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "针对莱索托政府。首相须在三天内辞职或请求解散，否则国王照国务委员会的建议，可以免去首相或解散议会。2024年6月上诉法院判决恢复了这一写法，依据是政府通讯社的报道。",
+    "en": "It targets the Government of Lesotho. The Prime Minister has three days to resign or advise dissolution. Otherwise the King, on the advice of the Council of State, may remove the Prime Minister or dissolve Parliament. A Court of Appeal ruling of June 2024, as reported by the government news agency, restored this wording."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LS-08"
+   ],
+   "note": {
+    "zh": "决议须提出一名国民议会议员接任首相，否则不发生免职或解散的效果。",
+    "en": "The resolution must name an Assembly member to become Prime Minister. Without a name it cannot lead to removal or dissolution."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LS-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "LS-05"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王按首相的建议解散。",
+    "en": "The King dissolves on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国务委员会：国王照它的建议，可以拒绝首相的请求，也可以在不信任决议后或选不出首相时解散。",
+    "en": "The Council of State: on its advice the King may refuse the Prime Minister’s request, or may dissolve after a no-confidence resolution or when no Prime Minister can be found."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LS-17",
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "LS-E04"
+   ],
+   "note": {
+    "zh": "选区席位先定，不看名单。",
+    "en": "Constituency seats are settled first."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LS-E01",
+    "LS-E02"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 80,
+   "basis": "law",
+   "claims": [
+    "LS-17",
+    "LS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LS-18"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LS-12"
+   ],
+   "note": {
+    "zh": "自解散后两院首次开会起算。战时可延长，每次不超过12个月，累计不超过五年。",
+    "en": "Counted from the first meeting of both Houses. In wartime it may be extended by up to 12 months at a time and five years in all."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-17"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条列出席位出缺的情形，没有人能以决定免去议员。",
+    "en": "Section 60 lists when a seat falls vacant. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去公民身份、选民登记或参选资格的，席位出缺。",
+    "en": "The seat falls vacant on loss of citizenship, voter registration or eligibility."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LS-17",
+    "LS-E02"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "LS-E02",
+    "LS-E03"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "LS-E03"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LS-E02"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "LS-17",
+    "LS-E04"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "LS-E02",
+    "LS-E05"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "LS-E02"
+   ],
+   "note": {
+    "zh": "用选区席位的同一票，折算成政党票。",
+    "en": "The same vote as for the constituency seat, counted as a party vote."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LS-E01",
+    "LS-E02"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "LS-17",
+    "LS-E04"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LS-18"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LS-12"
+   ],
+   "note": {
+    "zh": "自解散后两院首次开会起算。战时可延长，每次不超过12个月，累计不超过五年。",
+    "en": "Counted from the first meeting of both Houses. In wartime it may be extended by up to 12 months at a time and five years in all."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LS-17"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条列出席位出缺的情形，没有人能以决定免去议员。",
+    "en": "Section 60 lists when a seat falls vacant. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去公民身份、选民登记或参选资格的，席位出缺。",
+    "en": "The seat falls vacant on loss of citizenship, voter registration or eligibility."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王按首相的建议解散。首席酋长的席位不受解散影响。",
+    "en": "The King dissolves on the Prime Minister’s advice. Principal Chiefs keep their seats on dissolution."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国务委员会：国王照它的建议，可以拒绝首相的请求，也可以在不信任决议后或选不出首相时解散。",
+    "en": "The Council of State: on its advice the King may refuse the Prime Minister’s request, or may dissolve after a no-confidence resolution or when no Prime Minister can be found."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "LS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 22,
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "席位随首席酋长的职位，解散时也不出缺（第60条）。酋长可以指定别人代任。",
+    "en": "The seat follows the office of Principal Chief and does not fall vacant on dissolution (section 60). A chief may designate a substitute."
+   }
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "席位随职位，第60条的出缺情形不适用于首席酋长。",
+    "en": "The seat follows the office, and the grounds in section 60 do not apply to Principal Chiefs."
+   }
+  },
+  {
+   "obj": "senatePrincipalChiefs",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 55",
+    "quote": "The Senate shall consist of the twenty-two Principal Chiefs and eleven other Senators nominated in that behalf by the King",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不再是首席酋长，就不再有席位。",
+    "en": "The seat ends when the holder is no longer a Principal Chief."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 11,
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ]
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LS-12"
+   ],
+   "note": {
+    "zh": "议会解散时席位出缺。议会一届通常五年。",
+    "en": "The seat falls vacant on dissolution. Parliament normally lasts five years."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第54至60条和选举法没有议员届数或累计年数限制。",
+    "en": "Sections 54 to 60 and the electoral act set no limit on members’ terms or total years."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "LS-11"
+   ],
+   "note": {
+    "zh": "须照国务委员会的建议提名。国王不办的，委员会通知期满后可以自己办（第91条第2款）。",
+    "en": "The King must follow the advice of the Council of State. If the King does not act, the Council may do so after notice (section 91(2))."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条列出席位出缺的情形，没有人能以决定免去议员。",
+    "en": "Section 60 lists when a seat falls vacant. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "senateNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "shall vacate his seat as such -",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去公民身份或任职资格的，席位出缺。",
+    "en": "The seat falls vacant on loss of citizenship or eligibility."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "LS-15"
+   ],
+   "note": {
+    "zh": "国王照内阁或大臣的建议批准或不批准。",
+    "en": "The King assents or withholds assent on the advice of the Cabinet or a minister."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 78(4)",
+    "quote": "he shall signify that he assents or that he withholds assent.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第78至80条没有写议会怎样推翻不批准。",
+    "en": "Sections 78 to 80 give Parliament no way to override a refusal."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 2",
+    "quote": "if any other law is inconsistent with this Constitution, that other law shall, to the extent of the inconsistency, be void.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ],
+   "note": {
+    "zh": "国民议会最后表决须达到这个多数，再送参议院。参议院三十天内不通过的，仍可送签。",
+    "en": "The final vote in the National Assembly needs this majority. The bill then goes to the Senate, and may still go for assent if the Senate does not pass it within 30 days."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVoteListed",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ],
+   "note": {
+    "zh": "两院各自都要达到。达不到的，改走公投。第85条第3款(a)项的条款不能走这条路。",
+    "en": "Needed in each House. Otherwise a referendum is held. Provisions in section 85(3)(a) cannot take this route."
+   }
+  },
+  {
+   "obj": "amendmentByVoteListed",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ],
+   "note": {
+    "zh": "国民议会最后表决须达到这个多数，再送参议院。参议院三十天内不通过的，仍可送签。",
+    "en": "The final vote in the National Assembly needs this majority. The bill then goes to the Senate, and may still go for assent if the Senate does not pass it within 30 days."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LS-24"
+   ],
+   "note": {
+    "zh": "议会通过后二至六个月内举行，投票者过半赞成。(b)项条款在两院各得三分之二时可以不办。",
+    "en": "Held two to six months after passage, and needs a majority of those voting. For paragraph (b) provisions it is not needed if two thirds of each House approve."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "LS-22"
+   ],
+   "note": {
+    "zh": "宪法只写决定本地事务和发展自身，职能由议会法律给，没有写制定规章。地方政府法不在手上，其中有没有规章权还没核实。",
+    "en": "The Constitution speaks only of determining local affairs and development, with functions given by Act of Parliament, and does not mention making rules. The local government act is not at hand, so whether it gives such a power is not verified."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 23(1)",
+    "quote": "the Prime Minister may, acting in accordance with the advice of the Council of State, by proclamation which shall be published in the Gazette, declare that a state of emergency exists",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "首相须照国务委员会的建议宣布。",
+    "en": "The Prime Minister declares it, acting on the advice of the Council of State."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 23(2)",
+    "quote": "unless it has in the meantime been approved by a resolution of each House of Parliament.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "十四天内须经两院决议批准。两院不同时以国民议会为准。",
+    "en": "Both Houses must approve within fourteen days. The National Assembly prevails if they differ."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 6,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 23(5)",
+    "quote": "shall remain in force for six months or such shorter period as may be specified therein",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "议会批准后的期限。未经批准的，十四天后失效。可以再延长，每次不超过六个月。",
+    "en": "The period after approval by Parliament. Without approval it lapses after fourteen days. It may be extended by up to six months at a time."
+   }
+  }
+ ]
+}

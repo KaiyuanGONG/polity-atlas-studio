@@ -1,0 +1,1390 @@
+{
+ "country": "ID",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "印度尼西亚",
+   "en": "Indonesia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府（总统和各部部长）",
+   "en": "Government (the president and ministers)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "dpr",
+   "partOf": "parliament",
+   "zh": "国会（人民代表会议）",
+   "en": "House of Representatives (DPR)"
+  },
+  {
+   "id": "dprList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "entity": "dprMembers",
+   "zh": "国会选区名单席位",
+   "en": "House constituency list seats"
+  },
+  {
+   "id": "advisoryBody",
+   "class": "advisoryBody",
+   "entity": "dpd",
+   "zh": "地方代表理事会",
+   "en": "Regional Representative Council (DPD)"
+  },
+  {
+   "id": "dpdProvince",
+   "class": "seatGroup",
+   "partOf": "advisoryBody",
+   "entity": "dpdMembers",
+   "zh": "各省地方代表席位",
+   "en": "Provincial seats in the Regional Representative Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "regionalGovernments",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "mpr",
+   "class": "supremeAssembly",
+   "entity": "mpr",
+   "zh": "人民协商会议",
+   "en": "People’s Consultative Assembly"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "unitsYogyakarta",
+   "class": "territorialUnit",
+   "zh": "日惹特区",
+   "en": "Special Region of Yogyakarta"
+  },
+  {
+   "id": "emergencyDanger",
+   "class": "emergencyRegime",
+   "zh": "危险状态（宪法第12条）",
+   "en": "State of danger (Article 12)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [
+    "ID-28"
+   ],
+   "cite": {
+    "article": "Pasal 1 ayat (1)",
+    "quote": "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+    "source": "uudSatu"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [
+    "ID-28"
+   ],
+   "cite": {
+    "article": "Pasal 1 ayat (1)",
+    "quote": "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+    "source": "uudSatu"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "ID-06"
+   ],
+   "note": {
+    "zh": "条文写总统掌握政府权力，由一位副总统协助。",
+    "en": "The text says the president holds the power of government, assisted by one vice-president."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "ID-01",
+    "ID-15"
+   ],
+   "cite": {
+    "article": "Pasal 22E ayat (3)",
+    "quote": "anggota Dewan Perwakilan Rakyat Daerah adalah partai politik.",
+    "source": "uudSatu"
+   },
+   "note": {
+    "zh": "写了政党提名总统候选人、参加国会选举，以及由宪法法院裁判解散政党。第28E条的结社自由没有点名政党。",
+    "en": "It covers parties nominating presidential candidates, contesting seats in the House, and dissolution of parties by the Constitutional Court. Freedom of association in Article 28E does not name parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 239 ayat (2) huruf g, h",
+    "quote": "menjadi anggota partai politik lain.",
+    "source": "md3"
+   },
+   "note": {
+    "zh": "被本党开除或加入别的政党，都会丢掉国会席位。对开除不服的，要等法院判决生效。",
+    "en": "A House member expelled by the party or joining another party loses the seat. If the expulsion is challenged, a final court ruling is awaited."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "ID-22",
+    "ID-36"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院只审查法律以下的法规是否违反法律，不审查法律本身。",
+    "en": "The Supreme Court reviews only regulations below the level of statute, not statutes themselves."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "ID-22"
+   ],
+   "cite": {
+    "article": "UU 24/2003 Pasal 51 ayat (1)",
+    "quote": "Pemohon adalah pihak yang menganggap hak dan/ atau kewenangan konstitusionalnya dirugikan oleh berlakunya undang-undang",
+    "source": "uumk"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能针对法律本身提出，不能针对具体的行政决定或判决。宪法没有写由谁提请，《宪法法院法》写公民个人可以。",
+    "en": "Only against a statute itself, not against a single decision or judgment. The constitution does not say who may apply; the law on the court lets individual citizens do so."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Pasal 23E ayat (1)",
+    "quote": "diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri",
+    "source": "uudSatu"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "ID-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "ID-24"
+   ],
+   "cite": {
+    "article": "Pasal 24B ayat (1)",
+    "quote": "Komisi Yudisial bersifat mandiri yang berwenang mengusulkan pengangkatan hakim agung",
+    "source": "uudSatu"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Pasal 23D",
+    "quote": "Negara memiliki suatu bank sentral yang susunan, kedudukan, kewenangan, tanggung jawab, dan independensinya diatur dengan",
+    "source": "uudSatu"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文写它的组成、职权和独立地位由法律规定。",
+    "en": "The text leaves its make-up, powers and independence to law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "ID-30",
+    "ID-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文，没有用“国家元首”一词。按职能判断：签署法律，任命部长和驻外使节，统率军队。",
+    "en": "A search of the whole constitution finds no use of the term head of state. Judged by function: signs laws, appoints ministers and envoys, commands the forces."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "ID-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "掌握政府权力，宪法没有设总理。",
+    "en": "Holds the power of government; the constitution has no prime minister."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ],
+   "note": {
+    "zh": "只有两组候选人时不用这道门槛，票多的当选。",
+    "en": "With only two pairs of candidates this threshold is not used and the larger vote wins."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "spreadCondition",
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ],
+   "note": {
+    "zh": "还要在超过半数的省份各得到至少 20% 的票。",
+    "en": "Also at least 20% of the vote in each of more than half of the provinces."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ID-02",
+    "ID-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "ID-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ID-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "ID-32"
+   ],
+   "note": {
+    "zh": "不满 17 岁但已婚或结过婚的也有选举权。",
+    "en": "Those under 17 who are or have been married may also vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "ID-33"
+   ],
+   "note": {
+    "zh": "不满 40 岁的，当过或正担任选举产生的职务也可以。",
+    "en": "Someone younger may stand if they hold or have held elected office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ID-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ID-05"
+   ],
+   "note": {
+    "zh": "宪法写只能再当选一次，《选举法》写当过两届的不能再选，连着或隔开都算。",
+    "en": "The constitution allows one re-election; the election law bars anyone who has served two terms, consecutive or not."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-10",
+    "ID-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第3条第3款、第7A、7B条，没有人能以一纸决定免去总统，只有罢免程序。",
+    "en": "Read Articles 3(3), 7A and 7B: nobody can remove the president by a single decision; there is only the removal procedure."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "ID-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "人民协商会议，由国会议员和地方代表组成。",
+    "en": "The People’s Consultative Assembly, made up of the members of both national bodies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "ID-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "ID-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "ID-10"
+   ],
+   "note": {
+    "zh": "还要有全体成员至少四分之三出席。",
+    "en": "At least three quarters of all members must attend."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "ID-12"
+   ],
+   "note": {
+    "zh": "副总统接任到任期满。正副总统同时出缺时，外交、内政、国防三位部长共同代行。",
+    "en": "The vice-president serves out the term. If both posts fall vacant, the ministers of foreign affairs, home affairs and defence act jointly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-06",
+    "ID-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-31"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有不信任投票的条文。罢免总统另有程序。",
+    "en": "A search of the whole constitution finds no vote of no confidence. Removal of the president follows its own procedure."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "ID-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ID-15",
+    "ID-16",
+    "ID-19"
+   ],
+   "note": {
+    "zh": "宪法没有一句写议会由哪几院组成。第20条把立法权交给国会。第22D条写地方代表理事会可以提出部分法案、参加讨论、提意见，没有写它参加表决，所以不算第二院，记为咨询机关。人民协商会议由这两个机关的成员组成，有修宪、罢免总统等自己的职权，不表决普通法案，另外记。",
+    "en": "No single provision lists the houses. Article 20 gives law-making power to the House. Under Article 22D the Regional Representative Council may propose some bills, join their discussion and give views, but no vote is mentioned, so it is recorded as an advisory body and not as a second chamber. The People’s Consultative Assembly, made up of the members of both, has powers of its own such as amendment and removal of the president, does not vote on ordinary bills, and is recorded separately."
+   },
+   "cite": {
+    "article": "Pasal 20 ayat (1)",
+    "quote": "Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.",
+    "source": "uudSatu"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 580,
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3,
+    "max": 10
+   },
+   "basis": "law",
+   "claims": [
+    "ID-E01"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "sainteLague",
+   "basis": "law",
+   "claims": [
+    "ID-E03"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ID-E03"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "ID-E03",
+    "ID-21"
+   ],
+   "note": {
+    "zh": "只用在2024年的选举。2029年起要先改过规则和比例才能再用。",
+    "en": "Applied to the 2024 election only; from 2029 the rule and percentage must first be changed."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "ID-E03",
+    "ID-21"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "dprList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "ID-E02",
+    "ID-E04"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ID-E02"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 580,
+   "basis": "law",
+   "claims": [
+    "ID-15",
+    "ID-E01"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "ID-32"
+   ],
+   "note": {
+    "zh": "不满 17 岁但已婚或结过婚的也有选举权。",
+    "en": "Those under 17 who are or have been married may also vote."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "ID-34"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ]
+  },
+  {
+   "obj": "dprList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 76 ayat (2)",
+    "quote": "Keanggotaan DPR diresmikan dengan keputusan Presiden.",
+    "source": "md3"
+   },
+   "note": {
+    "zh": "由选民选出，总统只发决定确认名单。",
+    "en": "Chosen by voters; the president only issues a decision confirming the membership."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 240 ayat (3)",
+    "quote": "Presiden meresmikan pemberhentian sebagaimana dimaksud pada ayat (2) paling lama 14 (empat belas) Hari sejak diterimanya usul pemberhentian anggota DPR dari pimpinan DPR.",
+    "source": "md3"
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 240 ayat (1)",
+    "quote": "diusulkan oleh pimpinan partai politik kepada pimpinan DPR dengan tembusan kepada Presiden.",
+    "source": "md3"
+   },
+   "complete": true,
+   "note": {
+    "zh": "用于被定罪、本党提请、被本党开除、加入别的党。国会领导人必须转交，总统必须在十四天内确认。宪法第22B条把条件和程序交给法律。",
+    "en": "For conviction, a request by the party, expulsion or joining another party. The House leadership must pass it on and the president must confirm within fourteen days. Article 22B of the constitution leaves grounds and procedure to law."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 241 ayat (2)",
+    "quote": "Mahkamah Kehormatan Dewan menyampaikan laporan dalam rapat paripurna DPR untuk mendapatkan persetujuan.",
+    "source": "md3"
+   },
+   "complete": true,
+   "note": {
+    "zh": "用于缺席、违反誓词或操守等情形，由国会荣誉法庭报全体会议同意。",
+    "en": "For absence, breach of oath or ethics and the like: the House ethics tribunal reports to the plenary for approval."
+   }
+  },
+  {
+   "obj": "dprList",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "ID-15",
+    "ID-20"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ID-16"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ID-16",
+    "ID-E05"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ID-E05"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ID-E05"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "ID-E02"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ID-E02",
+    "ID-E05"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 152,
+   "basis": "law",
+   "claims": [
+    "ID-16",
+    "ID-E05"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "ID-32"
+   ],
+   "note": {
+    "zh": "不满 17 岁但已婚或结过婚的也有选举权。",
+    "en": "Those under 17 who are or have been married may also vote."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "ID-34"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ID-16"
+   ]
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了《选举法》第181至183、240条的参选条件，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read the candidacy conditions in Articles 181–183 and 240 of the election law: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 252 ayat (3)",
+    "quote": "Keanggotaan DPD diresmikan dengan keputusan Presiden.",
+    "source": "md3"
+   },
+   "note": {
+    "zh": "由选民选出，总统只发决定确认名单。",
+    "en": "Chosen by voters; the president only issues a decision confirming the membership."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 308 ayat (3)",
+    "quote": "paling lama 14 (empat belas) Hari sejak diterimanya usul pemberhentian anggota DPD dari pimpinan DPD.",
+    "source": "md3"
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 17/2014 Pasal 309 ayat (2)",
+    "quote": "dilaporkan oleh Badan Kehormatan DPD kepada sidang paripurna.",
+    "source": "md3"
+   },
+   "complete": true,
+   "note": {
+    "zh": "地方代表理事会自己决定：由它的荣誉委员会决定并报告全体会议。被定罪的由本会领导人提出。总统只办确认手续。",
+    "en": "Decided within the Regional Representative Council: its ethics council decides and reports to the plenary; after a conviction the Council’s leadership makes the proposal. The president only confirms."
+   }
+  },
+  {
+   "obj": "dpdProvince",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "ID-16",
+    "ID-20"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-30",
+    "ID-18"
+   ],
+   "note": {
+    "zh": "共同同意以后，总统不能再挡，三十天没签照样成为法律。但在这以前，每部法案都要国会和总统共同同意，总统不同意就通不过，同一会期内不能再提。",
+    "en": "Once jointly approved, the president cannot block it; unsigned after thirty days, it still becomes law. Before that, every bill needs the joint approval of the House and the president, so without the president’s agreement it fails and may not be resubmitted in the same session."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ID-30"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "ID-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统自己是政府首脑。",
+    "en": "The president also heads the government."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "ID-29"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "otherSponsor",
+   "basis": "law",
+   "claims": [
+    "ID-19",
+    "ID-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "地方代表理事会，只限地方事务方面的法案。",
+    "en": "The Regional Representative Council, for bills on regional matters only."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "ID-29"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "ID-30"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "ID-30"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "becomesLaw",
+   "basis": "law",
+   "claims": [
+    "ID-30"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 24/2003 Pasal 57 ayat (1)",
+    "quote": "atau bagian undang-undang tersebut tidak mempunyai kekuatan hukum mengikat.",
+    "source": "uumk"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedStructure",
+   "basis": "law",
+   "claims": [
+    "ID-28"
+   ],
+   "note": {
+    "zh": "单一制共和国的国家形式不能改。",
+    "en": "The form of the unitary state cannot be changed."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ID-27"
+   ],
+   "note": {
+    "zh": "由人民协商会议表决，成员是国会议员和地方代表。条文写全体成员的一半加一人。须有三分之二成员出席。",
+    "en": "Voted by the People’s Consultative Assembly, made up of members of both national bodies. The text says fifty per cent plus one of all members, with two thirds attending."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "ID-27"
+   ],
+   "note": {
+    "zh": "第37条写全了步骤，由人民协商会议表决通过即成，没有公投。",
+    "en": "Article 37 sets out the steps in full: a vote of the Assembly completes the change, with no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "ID-25"
+   ],
+   "cite": {
+    "article": "Pasal 18 ayat (6)",
+    "quote": "Pemerintahan daerah berhak menetapkan peraturan daerah",
+    "source": "uudSatu"
+   }
+  },
+  {
+   "obj": "unitsYogyakarta",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "UU 13/2012 Pasal 1 angka 13",
+    "quote": "adalah Peraturan Daerah DIY yang dibentuk oleh DPRD DIY bersama Gubernur untuk mengatur penyelenggaraan Kewenangan Istimewa.",
+    "source": "diy"
+   },
+   "note": {
+    "zh": "另有一类专管特殊事务的地方法规。",
+    "en": "It also has a special kind of regional regulation for its special powers."
+   }
+  },
+  {
+   "obj": "unitsYogyakarta",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "ID-26"
+   ]
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Pasal 12",
+    "quote": "Presiden menyatakan keadaan bahaya.",
+    "source": "uudSatu"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyDuration",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Pasal 12",
+    "quote": "Syarat-syarat dan akibatnya keadaan bahaya ditetapkan dengan undang-undang.",
+    "source": "uudSatu"
+   },
+   "note": {
+    "zh": "条件和后果由法律规定，那部法律没有收进来。",
+    "en": "Conditions and effects are set by law; that law has not been collected."
+   }
+  }
+ ]
+}

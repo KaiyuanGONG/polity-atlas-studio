@@ -1,0 +1,1253 @@
+{
+ "country": "CU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "古巴",
+   "en": "Cuba"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "共和国主席",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "部长会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "全国人民政权代表大会及国务委员会",
+   "en": "National Assembly of People’s Power and Council of State"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "partOf": "parliament",
+   "zh": "全国人民政权代表大会",
+   "en": "National Assembly of People’s Power"
+  },
+  {
+   "id": "deputiesDistrict",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "全国人大代表（各市和选举区选出）",
+   "en": "Deputies of the National Assembly (elected by municipality or district)"
+  },
+  {
+   "id": "standingOrgan",
+   "class": "standingOrgan",
+   "entity": "stateCouncil",
+   "partOf": "parliament",
+   "zh": "国务委员会",
+   "en": "Council of State"
+  },
+  {
+   "id": "councilMembers",
+   "class": "seatGroup",
+   "partOf": "standingOrgan",
+   "zh": "国务委员会委员",
+   "en": "Members of the Council of State"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "draft",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "reform",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条文：全国人大通过",
+   "en": "Ordinary provisions: passed by the Assembly"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "列明事项：全国人大通过后公投",
+   "en": "Listed subjects: Assembly vote, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipal",
+   "zh": "市",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "organizado con todos y para el bien de todos como república unitaria e indivisible",
+    "source": "cr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "organizado con todos y para el bien de todos como república unitaria e indivisible",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "CU-07"
+   ],
+   "cite": {
+    "article": "Art. 133",
+    "quote": "El Consejo de Ministros es el máximo órgano ejecutivo y administrativo y constituye el Gobierno de la República.",
+    "source": "cr"
+   },
+   "note": {
+    "zh": "主席另有领导国家总政策和对外政策的职权（第128条）。",
+    "en": "The President separately directs the State’s general and foreign policy (Article 128)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partyNamed",
+   "basis": "law",
+   "claims": [
+    "CU-23"
+   ],
+   "note": {
+    "zh": "宪法指明的政党。第5条写它是唯一的。",
+    "en": "The party named in the constitution. Article 5 calls it the only one."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "legislatureReviews",
+   "basis": "law",
+   "claims": [
+    "CU-20"
+   ],
+   "cite": {
+    "article": "Art. 108 e)",
+    "quote": "ejercer el control de constitucionalidad sobre las leyes, decretos-leyes, decretos presidenciales, decretos y demás disposiciones generales, de conformidad con el procedimiento previsto en la ley",
+    "source": "cr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "休会期间，国务委员会可以暂停主席令、法令等的效力，不能暂停法律（第122条 h 项）。",
+    "en": "Between sessions the Council of State may suspend presidential decrees, decrees and similar acts, but not laws (Article 122(h))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99",
+    "quote": "tiene derecho a reclamar ante los tribunales la restitución de los derechos y obtener, de conformidad con la ley, la correspondiente reparación o indemnización",
+    "source": "cr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "哪些权利适用这个程序，由法律规定。",
+    "en": "Which rights are covered is set by law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "Las personas tienen derecho a dirigir quejas y peticiones a las autoridades, las que están obligadas a tramitarlas y dar las respuestas oportunas, pertinentes y fundamentadas",
+    "source": "cr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 160",
+    "quote": "La Contraloría General de la República es el órgano del Estado que tiene como misión fundamental velar por la correcta y transparente administración de los fondos públicos y el control superior sobre la gestión administrativa.",
+    "source": "cr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第161条写它职能独立，同时隶属共和国主席。",
+    "en": "Article 161 gives it functional independence and also makes it subordinate to the President of the Republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 211",
+    "quote": "El Consejo Electoral Nacional es el órgano del Estado que tiene como misión fundamental organizar, dirigir y supervisar las elecciones, consultas populares, plebiscitos y referendos que se convoquen.",
+    "source": "cr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 125",
+    "quote": "El Presidente de la República es el Jefe del Estado.",
+    "source": "cr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ],
+   "note": {
+    "zh": "分母是全国人大全体代表。",
+    "en": "Counted on all deputies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ],
+   "cite": {
+    "article": "Ley 127, art. 224.2",
+    "quote": "se procede a presentar otra propuesta por la Comisión de Candidaturas Nacional y se realiza una nueva elección",
+    "source": "elec"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有得到规定票数的，另提人选再选一次，条文没有写最多几次。",
+    "en": "If a candidate falls short, another is proposed and a new election held; no maximum number is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CU-02"
+   ],
+   "cite": {
+    "article": "Art. 126",
+    "quote": "El Presidente de la República puede ejercer su cargo hasta dos períodos consecutivos, luego de lo cual no puede desempeñarlo nuevamente.",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CU-02"
+   ],
+   "cite": {
+    "article": "Art. 126",
+    "quote": "El Presidente de la República puede ejercer su cargo hasta dos períodos consecutivos, luego de lo cual no puede desempeñarlo nuevamente.",
+    "source": "cr"
+   },
+   "note": {
+    "zh": "连任两届以后不能再任。只任过一届、隔开以后再任的，条文没有另写。",
+    "en": "After two consecutive terms the office cannot be held again. The text does not deal separately with someone who served one term and returns later."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第109、122、125至132条，只有全国人大能罢免，没有写谁可以自行免去主席。",
+    "en": "Articles 109, 122 and 125 to 132 were read: only the National Assembly can remove the President; nobody may simply dismiss."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "CU-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "CU-03"
+   ],
+   "cite": {
+    "article": "Ley 135, art. 59",
+    "quote": "se promueve por un tercio de los diputados a la Asamblea Nacional del Poder Popular",
+    "source": "cm"
+   },
+   "note": {
+    "zh": "全国人大代表的三分之一。",
+    "en": "One third of the deputies."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 140",
+    "quote": "El Primer Ministro es el Jefe de Gobierno de la República.",
+    "source": "cr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "note": {
+    "zh": "人选由共和国主席提出，由全国人大表决任命。",
+    "en": "The President of the Republic proposes; the National Assembly votes to designate."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "cite": {
+    "article": "Ley 131, art. 29",
+    "quote": "la Asamblea Nacional del Poder Popular concede un plazo para que el presidente de la República presente una nueva propuesta",
+    "source": "anpp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有通过的，主席在限期内另提人选，条文没有写最多几次。",
+    "en": "If the proposal fails, the President makes a new one within a set time; no maximum number is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第140至144条和第134/2020号法第59至66条只写任期五年，没有写连任限制。",
+    "en": "Articles 140 to 144 and Articles 59 to 66 of Law 134/2020 give a five-year term and no limit on further terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第140至144条和第134/2020号法第59至66条只写任期五年，没有写连任限制。",
+    "en": "Articles 140 to 144 and Articles 59 to 66 of Law 134/2020 give a five-year term and no limit on further terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第140至144条和第134/2020号法第59至66条只写任期五年，没有写连任限制。",
+    "en": "Articles 140 to 144 and Articles 59 to 66 of Law 134/2020 give a five-year term and no limit on further terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-06"
+   ],
+   "note": {
+    "zh": "由全国人大自己投票任命，不另由谁签发任命。",
+    "en": "The National Assembly itself designates by vote; no one else issues the appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-11"
+   ],
+   "cite": {
+    "article": "Ley 134, art. 65",
+    "quote": "El Primer Ministro se revoca por la Asamblea Nacional del Poder Popular, a propuesta del Presidente de la República.",
+    "source": "cm"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "主席只能提议，由全国人大决定。",
+    "en": "The President may only propose; the National Assembly decides."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "CU-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "CU-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "CU-06",
+    "CU-25"
+   ],
+   "note": {
+    "zh": "总理须全体代表过半数，其他成员以普通表决任命。人选都由主席提出。",
+    "en": "The Prime Minister needs a majority of all deputies; other members are designated by ordinary vote. The President proposes them all."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-08",
+    "CU-11"
+   ],
+   "cite": {
+    "article": "Art. 136",
+    "quote": "El Consejo de Ministros es responsable y periódicamente rinde cuenta de sus actividades ante la Asamblea Nacional del Poder Popular.",
+    "source": "cr"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有不信任或谴责表决。全国人大可以依主席提议罢免总理和其他成员，记在 removalDecider。",
+    "en": "The full text has no vote of no confidence or censure. The National Assembly may remove the Prime Minister and other members on the President’s proposal, which is recorded under removal."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CU-16"
+   ],
+   "note": {
+    "zh": "国务委员会是常设机关，不算一院。",
+    "en": "The Council of State is a standing organ, not a chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "La Asamblea Nacional del Poder Popular es elegida por un período de cinco años. Este período solo podrá extenderse por la propia Asamblea",
+    "source": "cr"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，“解散”只用于婚姻。第105条只写可以延长，没有写可以提前结束。",
+    "en": "The full text was searched; dissolution is used only of marriage. Article 105 allows extension, not an early end."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CU-14"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CU-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CU-14",
+    "CU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CU-E04"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "CU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CU-E02",
+    "CU-E03"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 470,
+   "basis": "law",
+   "claims": [
+    "CU-E05"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "CU-15"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CU-14"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "La Asamblea Nacional del Poder Popular es elegida por un período de cinco años.",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第102至119条和第209、210条，没有写连任限制。",
+    "en": "Articles 102 to 119, 209 and 210 were read; they set no limit on re-election."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第102至119条和第209、210条，没有写连任限制。",
+    "en": "Articles 102 to 119, 209 and 210 were read; they set no limit on re-election."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第102至119条和第209、210条，没有写连任限制。",
+    "en": "Articles 102 to 119, 209 and 210 were read; they set no limit on re-election."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-14"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 116",
+    "quote": "A los diputados les puede ser revocado su mandato en cualquier momento, en la forma, por las causas y según los procedimientos establecidos en la ley.",
+    "source": "cr"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只能由选出地的市人大投票罢免，没有写谁可以自行免去代表。",
+    "en": "Only the municipal assembly where the deputy was elected may recall by vote; nobody may simply dismiss."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byLocalUnits",
+   "basis": "law",
+   "claims": [
+    "CU-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由选出地的市人大表决。担任国家或政府最高领导职务的，要先经全国人大同意。",
+    "en": "By vote of the municipal assembly where elected. For holders of top posts the National Assembly must first agree."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 109 c)",
+    "quote": "elige a los integrantes del Consejo de Estado",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 127, art. 219.2",
+    "quote": "declara elegidos a los que hayan obtenido más del cincuenta (50) por ciento de los votos válidos emitidos",
+    "source": "elec"
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 127, art. 219.3",
+    "quote": "se procede a presentar una nueva propuesta por la Comisión de Candidaturas Nacional y se realiza una nueva elección",
+    "source": "elec"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有得到规定票数的，另提人选再选一次，条文没有写最多几次。",
+    "en": "If a candidate falls short, another is proposed and a new election held; no maximum number is given."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 127, art. 217.1",
+    "quote": "El Consejo de Estado está integrado por veintiún miembros (21), incluida su dirección.",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "含兼任的全国人大主席、副主席和秘书。",
+    "en": "Including the Assembly’s President, Vice-President and Secretary, who sit by office."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "expira al tomar posesión el nuevo Consejo de Estado elegido en virtud de las renovaciones periódicas de aquella",
+    "source": "cr"
+   },
+   "note": {
+    "zh": "随每届全国人大改选，全国人大每届五年（第105条）。",
+    "en": "Renewed with each National Assembly, whose term is five years (Article 105)."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第120至124条和选举法第217至219条，没有写委员的连任限制。",
+    "en": "Articles 120 to 124 of the constitution and 217 to 219 of the Electoral Law were read; they set no limit on further terms for members."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第120至124条和选举法第217至219条，没有写委员的连任限制。",
+    "en": "Articles 120 to 124 of the constitution and 217 to 219 of the Electoral Law were read; they set no limit on further terms for members."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第120至124条和选举法第217至219条，没有写委员的连任限制。",
+    "en": "Articles 120 to 124 of the constitution and 217 to 219 of the Electoral Law were read; they set no limit on further terms for members."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 109 j)",
+    "quote": "revoca o sustituye a las personas elegidas o designadas por ella",
+    "source": "cr"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只有全国人大能罢免或更换，没有写谁可以自行免去委员。",
+    "en": "Only the National Assembly may recall or replace; nobody may simply dismiss."
+   }
+  },
+  {
+   "obj": "councilMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 135, art. 10.5",
+    "quote": "a los miembros del Consejo de Estado, en esa condición",
+    "source": "cm"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CU-19"
+   ],
+   "cite": {
+    "article": "Art. 128 d)",
+    "quote": "refrendar las leyes que emita la Asamblea Nacional del Poder Popular y disponer su publicación en la Gaceta Oficial de la República",
+    "source": "cr"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写主席签署并安排公布，没有写能不能退回或拒绝。国务委员会可以在表决前退回草案（主张 CU-18），那不是元首的权力。",
+    "en": "The President only countersigns and orders publication; nothing is said about returning or refusing. The Council of State may return a draft before the vote (claim CU-18), which is not a power of the head of state."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "CU-20"
+   ],
+   "cite": {
+    "article": "Ley 131, art. 165",
+    "quote": "Las disposiciones normativas declaradas inconstitucionales, dejarán de surtir efectos a partir de la publicación del acuerdo de la Asamblea Nacional en la Gaceta Oficial de la República",
+    "source": "anpp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CU-24"
+   ],
+   "cite": {
+    "article": "Art. 226",
+    "quote": "por una mayoría no inferior a las dos terceras partes del número total de sus integrantes",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CU-24"
+   ],
+   "note": {
+    "zh": "第228条列明事项以外的修改，第226条只要求全国人大表决。社会主义制度等内容不能修改（第229条）。",
+    "en": "Outside the subjects listed in Article 228, Article 226 requires only a vote of the Assembly. The socialist system and one other rule cannot be amended (Article 229)."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CU-24"
+   ],
+   "cite": {
+    "article": "Art. 226",
+    "quote": "por una mayoría no inferior a las dos terceras partes del número total de sus integrantes",
+    "source": "cr"
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CU-24"
+   ],
+   "cite": {
+    "article": "Art. 228",
+    "quote": "se requiere, además, la ratificación por el voto favorable de la mayoría de los electores en referendo convocado a tales efectos",
+    "source": "cr"
+   },
+   "note": {
+    "zh": "列明事项是全国人大和国务委员会的组成和职能、主席的职权和任期、宪法规定的权利义务和保障。",
+    "en": "The subjects are the composition and functions of the Assembly and Council of State, the President’s powers and term, and constitutional rights, duties and guarantees."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CU-26"
+   ],
+   "cite": {
+    "article": "Art. 179 c)",
+    "quote": "en el marco de su competencia, dictar disposiciones normativas y adoptar las decisiones que correspondan",
+    "source": "cr"
+   },
+   "note": {
+    "zh": "省长在职权范围内制定规范，省委员会在宪法和法律框架内通过决议（第184条）。",
+    "en": "The Governor issues rules within that office’s powers and the Provincial Council adopts resolutions within the constitution and laws (Article 184)."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CU-22"
+   ],
+   "cite": {
+    "article": "Art. 191 g)",
+    "quote": "adoptar acuerdos y dictar disposiciones normativas en el marco de su competencia, sobre asuntos de interés municipal y controlar su cumplimiento",
+    "source": "cr"
+   }
+  }
+ ]
+}

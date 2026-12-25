@@ -1,0 +1,1234 @@
+{
+ "country": "IL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "以色列",
+   "en": "Israel"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of the State"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "The Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "knesset",
+   "zh": "议会",
+   "en": "The Knesset",
+   "partOf": "parliament"
+  },
+  {
+   "id": "knessetNational",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "Nationwide list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "passedLaw",
+   "zh": "议会立法",
+   "en": "Law-making in the Knesset"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院对法律的审查",
+   "en": "Judicial review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "basicLawChange",
+   "zh": "修改基本法",
+   "en": "Changing a Basic Law"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "地方当局",
+   "en": "Local authorities"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByOrdinaryVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "没有写特别多数的基本法条文",
+   "en": "Basic Law provisions with no special majority"
+  },
+  {
+   "id": "amendmentByMembersMajority",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "写明须全体议员过半数的条文",
+   "en": "Provisions that need a majority of all members"
+  },
+  {
+   "id": "amendmentByEighty",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "写明须 80 名议员的条文",
+   "en": "Provisions that need 80 members"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读现行各部基本法，没有写国家是联邦、单一、不可分或实行地方分权。",
+    "en": "All Basic Laws in force were read; none calls the state federal, unitary, indivisible or decentralised."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: ישראל – מדינת הלאום של העם היהודי, סעיף 2(א)",
+    "quote": "שם המדינה הוא \"ישראל\"",
+    "source": "shfita",
+    "url": "https://main.knesset.gov.il/activity/legislation/documents/yesod18.pdf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "通读现行各部基本法。国名写作以色列，其他自称用语也没有写共和国或君主国。",
+    "en": "All Basic Laws in force were read. The state is named Israel, and none of its other self-descriptions uses republic or monarchy."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "IL-11"
+   ],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 1",
+    "quote": "הממשלה היא הרשות המבצעת של המדינה",
+    "source": "memshala"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "IL-16"
+   ],
+   "note": {
+    "zh": "写只有政党可以提交候选名单，组织和登记办法由法律规定，没有写可以自由成立。",
+    "en": "Only a party may submit a candidate list, and law governs how parties are formed and registered. Freedom to found parties is not stated."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "judgment",
+   "claims": [
+    "IL-22"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "基本法没有写由谁审查法律，也没有专设审查机关。最高法院在判决里宣布过条文无效。下级法院能不能自己认定，手上的资料没有查到，所以填上一级。",
+    "en": "The Basic Laws do not say who reviews laws and set up no separate review body. The Supreme Court has struck down provisions in its judgments. Whether lower courts may also do so is not shown in the material at hand, so the broader value is used."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "IL-21"
+   ],
+   "cite": {
+    "article": "חוק-יסוד: השפיטה, סעיף 15(ד)(1)–(2)",
+    "quote": "לתת צווים לרשויות המדינה",
+    "source": "shfita"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高法院以高等法院身份受理，可以命令国家机关作为或不作为，也可以命令释放被违法关押的人。",
+    "en": "The Supreme Court sitting as the High Court of Justice may order state authorities to act or refrain, and order the release of people unlawfully held."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: מבקר המדינה, סעיף 4",
+    "quote": "מבקר המדינה יברר תלונות מאת הציבור על גופים ואנשים כפי שייקבע בחוק או לפיו",
+    "source": "shfita",
+    "url": "https://main.knesset.gov.il/activity/legislation/documents/yesod5.pdf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家审计长兼任公众申诉专员，受理公众对机关和人员的投诉，不限于权利受侵害。",
+    "en": "The State Comptroller also serves as Ombudsman and looks into public complaints about bodies and persons, not only rights violations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: מבקר המדינה, סעיף 1",
+    "quote": "ביקורת המדינה נתונה בידי מבקר המדינה",
+    "source": "shfita",
+    "url": "https://main.knesset.gov.il/activity/legislation/documents/yesod5.pdf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家审计长，只对议会负责。",
+    "en": "The State Comptroller, answerable only to the Knesset."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: מבקר המדינה, סעיף 4",
+    "quote": "בתפקידו זה יכהן מבקר המדינה בתואר \"נציב תלונות הציבור\"",
+    "source": "shfita",
+    "url": "https://main.knesset.gov.il/activity/legislation/documents/yesod5.pdf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "IL-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法官遴选委员会，九人。中央选举委员会只在《议会》基本法里提到，没有专条设立，不计入。",
+    "en": "The nine-member Judicial Selection Committee. The Central Elections Committee is only mentioned in Basic Law: The Knesset, not set up by a provision of its own, so it is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: נשיא המדינה, סעיף 1",
+    "quote": "בראש המדינה עומד נשיא",
+    "source": "nasi"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "由议会整体投票选出，没有选区。",
+    "en": "Elected by the Knesset as a whole; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "只有一名候选人的，赞成票多过反对票就当选。",
+    "en": "A sole candidate wins if votes in favour outnumber those against."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "第二次只在前两名之间投。两人票数相同的再投一次。只有一名候选人又没有选上的，三十天内重新选举。",
+    "en": "The second vote is between the top two; if they tie, the vote is repeated. If a sole candidate is not elected, a new election is held within 30 days."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "按投给两名候选人的票计算。",
+    "en": "Counted on votes cast for one of the two candidates."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "按希伯来历计算。",
+    "en": "Counted by the Hebrew calendar."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ],
+   "note": {
+    "zh": "原文写只任一届。",
+    "en": "The text says one term only."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《总统》基本法第19至22条，没有人能以一纸决定免去总统，只有议会可以表决免职。",
+    "en": "Sections 19 to 22 of Basic Law: The President were read. Nobody can dismiss the President by decision; only the Knesset may do so by vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "IL-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "行为不相称的，要全体议员四分之三；因健康长期不能履职的，由全体议员过半数认定。",
+    "en": "Three quarters of all members for conduct unbecoming the office; a majority of all members declares permanent incapacity on health grounds."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "IL-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "IL-05"
+   ],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 13(ג)",
+    "quote": "חבר הכנסת שהרכיב ממשלה יעמוד בראשה",
+    "source": "memshala"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "IL-03",
+    "IL-05",
+    "IL-06"
+   ],
+   "note": {
+    "zh": "总统把组阁任务交给一名议员，他组成的政府得到议会信任就上任，他任总理。没有另外的任命手续。前面都没成时，全体议员过半数可以书面点名，总统必须照办。",
+    "en": "The President gives a member the task of forming a government; once it wins the confidence of the Knesset it takes office with that member as Prime Minister. There is no separate act of appointment. If earlier attempts fail, a majority of all members may name someone in writing and the President must comply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "IL-03",
+    "IL-06"
+   ],
+   "note": {
+    "zh": "总统指派一名议员组阁。没有另外的任命手续，政府得到议会信任就上任。",
+    "en": "The President assigns a member to form the government. There is no separate act of appointment; the government takes office once the Knesset gives its confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《政府》基本法第3、7至13、18至21、28至30条，没有写年数。靠议会信任任职，新议会选出后要重新组成政府。",
+    "en": "Sections 3, 7 to 13, 18 to 21 and 28 to 30 of Basic Law: The Government give no number of years. Office rests on the confidence of the Knesset, and a new government is formed after each election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "IL-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "IL-03",
+    "IL-06"
+   ],
+   "note": {
+    "zh": "总统商议后自己选人；政府要得到议会信任才成立。",
+    "en": "The President chooses after consultations; the government needs the confidence of the Knesset to be formed."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-08",
+    "IL-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《政府》基本法第18至21、28、29条，没有人能以一纸决定免去总理。",
+    "en": "Sections 18 to 21, 28 and 29 of Basic Law: The Government let nobody dismiss the Prime Minister by decision."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "IL-08",
+    "IL-09"
+   ],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 18(א)",
+    "quote": "להעביר מכהונתו את ראש הממשלה שהורשע בעבירה ובית המשפט קבע בפסק דינו שיש עימה משום קלון",
+    "source": "memshala"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两条路：对另一个政府表示信任；或在总理被判犯有失品行的罪以后，以全体议员过半数免职。",
+    "en": "Two routes: a vote of confidence in another government, or removal by a majority of all members after a conviction for an offence involving moral turpitude."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "IL-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "有罪判决生效、不再是议员、连续一百天不能履职的，视为辞职。",
+    "en": "A final conviction, ceasing to be a member, or 100 days of incapacity counts as resignation."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "IL-05",
+    "IL-06"
+   ],
+   "note": {
+    "zh": "议会表示信任，政府才成立，部长才上任。",
+    "en": "The Government is formed, and ministers take office, only once the Knesset expresses confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "IL-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "IL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "IL-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "IL-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由议会立法解散自己，要全体议员过半数。",
+    "en": "The Knesset dissolves itself by a law backed by a majority of all members."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "IL-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理下令，须经总统同意；二十一天内全体议员过半数可以要求另行组阁。",
+    "en": "By order of the Prime Minister with the President’s consent; within 21 days a majority of all members may ask for another member to form a government."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "IL-04",
+    "IL-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "几次组阁都不成，或财政年度开始后三个月内没有通过预算法的，视为议会决定解散。",
+    "en": "The Knesset is deemed to have dissolved itself if all attempts to form a government fail, or if the budget law is not passed within three months of the start of the financial year."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 120,
+   "basis": "law",
+   "claims": [
+    "IL-E01"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "IL-E01"
+   ],
+   "note": {
+    "zh": "条文先按基数给整席，剩下的席位逐席给“票数÷（已得席数＋1）”最大的名单。结果和洪德法相同，这里按条文的写法归类。",
+    "en": "The statute first gives whole seats by quota, then each remaining seat to the list with the highest votes ÷ (seats + 1). The result equals D’Hondt; it is classed here by the wording of the statute."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "IL-E01"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3.25,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "IL-E03"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "IL-E03"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "IL-E02",
+    "IL-E04"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "IL-E02"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 120,
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "IL-14"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "IL-15"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-13",
+    "IL-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读《议会》基本法，参选资格写在第6、7、7a条，没有届数或累计年数限制。",
+    "en": "Basic Law: The Knesset was read in full. Eligibility is in sections 6, 7 and 7A; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-13",
+    "IL-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读《议会》基本法，参选资格写在第6、7、7a条，没有届数或累计年数限制。",
+    "en": "Basic Law: The Knesset was read in full. Eligibility is in sections 6, 7 and 7A; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-13",
+    "IL-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读《议会》基本法，参选资格写在第6、7、7a条，没有届数或累计年数限制。",
+    "en": "Basic Law: The Knesset was read in full. Eligibility is in sections 6, 7 and 7A; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ]
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《议会》基本法第40至43条，没有人能以一纸决定免去议员。",
+    "en": "Sections 40 to 43 of Basic Law: The Knesset let nobody dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: הכנסת, סעיף 42א(א)",
+    "quote": "תיפסק חברותו בכנסת ביום שפסק הדין נעשה סופי",
+    "source": "knesset"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审判定犯罪、法院认定有失品行的，判决生效当天丧失席位。",
+    "en": "A member finally convicted of an offence the court finds to involve moral turpitude loses the seat the day the judgment becomes final."
+   }
+  },
+  {
+   "obj": "knessetNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: הכנסת, סעיף 42א(ג)(1)",
+    "quote": "הכנסת רשאית ,ברוב של  90חברי הכנסת ,להחליט להפסיק את חברותו של חבר הכנסת",
+    "source": "knesset"
+   },
+   "complete": true,
+   "note": {
+    "zh": "要 90 名议员赞成，理由限于第7a条第一款第二、三项。本人可以向最高法院上诉。",
+    "en": "Needs 90 members and is limited to the grounds in section 7A(a)(2) and (3). The member may appeal to the Supreme Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《总统》基本法第11、12条。只写总统签署每一部法律，关于总统自己权力的除外，没有写能不能拒绝或退回。",
+    "en": "Sections 11 and 12 of Basic Law: The President only say the President signs every law except those on presidential powers; nothing is said about refusing or returning a law."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IL-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "judgment",
+   "claims": [
+    "IL-22"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "2024年1月1日的判决宣布一项条文无效。",
+    "en": "The judgment of 1 January 2024 declared a provision void."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读现行各部基本法。只在审计、高等法院令状等条文里提到地方当局，没有写它能制定什么规则。普通法律没有查。",
+    "en": "All Basic Laws in force were read. Local authorities appear only in provisions such as state audit and High Court orders; nothing says what rules they may make. Ordinary statutes were not checked."
+   }
+  },
+  {
+   "obj": "amendmentByOrdinaryVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "cite": {
+    "article": "חוק-יסוד: הכנסת, סעיף 25",
+    "quote": "הכנסת תחליט ברוב דעות של המשתתפים בהצבעה, כשהנמנעים אינם באים במנין המשתתפים בהצבעה",
+    "source": "knesset"
+   },
+   "note": {
+    "zh": "基本法没有另写多数的，适用这条一般规则，弃权不算。",
+    "en": "The general rule applies where a Basic Law sets no other majority; abstentions are not counted."
+   }
+  },
+  {
+   "obj": "amendmentByOrdinaryVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "note": {
+    "zh": "议会三读通过即成，步骤里没有公投。",
+    "en": "Three readings in the Knesset complete the change; no referendum is among the steps."
+   }
+  },
+  {
+   "obj": "amendmentByMembersMajority",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "note": {
+    "zh": "例如《政府》《职业自由》两部基本法和《议会》第4条。",
+    "en": "For example Basic Law: The Government, Basic Law: Freedom of Occupation and section 4 of Basic Law: The Knesset."
+   }
+  },
+  {
+   "obj": "amendmentByMembersMajority",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "note": {
+    "zh": "议会三读通过即成，步骤里没有公投。",
+    "en": "Three readings in the Knesset complete the change; no referendum is among the steps."
+   }
+  },
+  {
+   "obj": "amendmentByEighty",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 80,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "note": {
+    "zh": "《议会》第44、45条和延长任期的第9a条第一款。议会共 120 人。",
+    "en": "Sections 44 and 45 and section 9A(a) of Basic Law: The Knesset. The Knesset has 120 members."
+   }
+  },
+  {
+   "obj": "amendmentByEighty",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "IL-24"
+   ],
+   "note": {
+    "zh": "议会三读通过即成，步骤里没有公投。",
+    "en": "Three readings in the Knesset complete the change; no referendum is among the steps."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 38(א)",
+    "quote": "ראתה הכנסת שקיים במדינה מצב של חירום רשאית היא ,ביוזמתה או על פי",
+    "source": "memshala"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 38(ג)",
+    "quote": "רשאית היא להכריז על מצב חירום; תוקפה של ההכרזה יפקע כעבור שבעה ימים מיום נתינתה",
+    "source": "memshala"
+   },
+   "complete": true,
+   "note": {
+    "zh": "来不及召集议会时由政府宣布，七天内没有得到议会批准就失效。",
+    "en": "The Government may declare it when the Knesset cannot be convened in time; it lapses after seven days unless the Knesset approves."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 1,
+    "unit": "year"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "חוק-יסוד: הממשלה, סעיף 38(ב)",
+    "quote": "תקופת תוקפה של ההכרזה תהא כפי שנקבע בה ,אך לא תעלה על שנה",
+    "source": "memshala"
+   },
+   "note": {
+    "zh": "议会宣布的最长一年，可以再次宣布。",
+    "en": "A declaration by the Knesset lasts at most one year and may be renewed."
+   }
+  }
+ ]
+}

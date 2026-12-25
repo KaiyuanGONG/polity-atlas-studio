@@ -1,0 +1,1924 @@
+{
+ "country": "AT",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "奥地利",
+   "en": "Austria"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "联邦总统",
+   "en": "Federal President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "chancellor",
+   "zh": "联邦总理",
+   "en": "Federal Chancellor"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "联邦政府",
+   "en": "Federal Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "联邦议会两院",
+   "en": "The two chambers of the federal legislature"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalCouncil",
+   "zh": "国民议会",
+   "en": "National Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "nationalCouncillors",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会席位",
+   "en": "National Council seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "federalCouncil",
+   "zh": "联邦议会",
+   "en": "Federal Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "federalCouncillors",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "联邦议会席位",
+   "en": "Federal Council seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改联邦宪法",
+   "en": "Amending the federal constitution"
+  },
+  {
+   "id": "amendmentPartial",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "部分修宪",
+   "en": "Partial amendment"
+  },
+  {
+   "id": "amendmentLaenderPowers",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "削减各州权限的修宪",
+   "en": "Amendment that cuts the powers of the states"
+  },
+  {
+   "id": "amendmentTotal",
+   "class": "amendmentRoute",
+   "entity": "totalRevision",
+   "partOf": "amendment",
+   "zh": "全面修宪",
+   "en": "Total revision"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各州",
+   "en": "States (Länder)"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "国民议会不能集会时的紧急命令",
+   "en": "Emergency decrees when the National Council cannot meet"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2 Abs. 1",
+    "quote": "Österreich ist ein Bundesstaat.",
+    "source": "bvg"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Österreich ist eine demokratische Republik.",
+    "source": "bvg"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-35"
+   ],
+   "cite": {
+    "article": "Art. 19 Abs. 1",
+    "quote": "Die obersten Organe der Vollziehung sind der Bundespräsident, die Bundesminister und Staatssekretäre sowie die Mitglieder der Landesregierungen.",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有“行政权属于……”这样总的一句。第19条第1款把总统、部长、国务秘书和州政府成员都称为最高执行机关，第69条第1款把联邦最高行政事务交给总理、副总理和部长，但交给总统的除外。",
+    "en": "There is no single clause vesting executive power. Article 19(1) names the President, ministers, state secretaries and members of state governments as the highest executive organs; Article 69(1) gives the highest federal administration to the Chancellor, Vice-Chancellor and ministers, except what is assigned to the President."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "AT-27"
+   ],
+   "note": {
+    "zh": "这一句写在《政党法》第1条，是宪法性条款。《联邦宪法法》本身多处提到政党，没有写组党自由。",
+    "en": "The sentence is a constitutional provision in section 1 of the Parties Act. The Federal Constitutional Law itself mentions parties several times without stating the freedom to found them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ],
+   "cite": {
+    "article": "Art. 89 Abs. 1–2",
+    "quote": "Die Prüfung der Gültigkeit gehörig kundgemachter Verordnungen, Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), Gesetze und Staatsverträge steht, soweit in den folgenden Absätzen nicht anderes bestimmt ist, den ordentlichen Gerichten nicht zu.",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院不能自己认定，有疑问时须申请宪法法院撤销。",
+    "en": "Ordinary courts may not decide this themselves; if in doubt they must apply to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ],
+   "cite": {
+    "article": "Art. 144 Abs. 1",
+    "quote": "Der Verfassungsgerichtshof erkennt über Beschwerden gegen das Erkenntnis eines Verwaltungsgerichtes, soweit der Beschwerdeführer durch das Erkenntnis in einem verfassungsgesetzlich gewährleisteten Recht",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "行政法院裁判侵害宪法权利的，可以向宪法法院申诉；法律不经裁判或决定就直接侵害权利的，也可以直接申请。",
+    "en": "Rulings of administrative courts that infringe constitutional rights may be challenged in the Constitutional Court, and so may a law that infringes rights directly without a ruling or decision."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 132 Abs. 1",
+    "quote": "wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet;",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "向行政法院起诉行政决定。",
+    "en": "Administrative decisions are challenged in the administrative courts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148a Abs. 1",
+    "quote": "insbesondere wegen einer behaupteten Verletzung in Menschenrechten, beschweren",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "向监察专员署申诉行政失当。",
+    "en": "Complaints about maladministration go to the Ombudsman Board."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 121 Abs. 1",
+    "quote": "ist der Rechnungshof berufen",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计院，直属国民议会，不受联邦政府和州政府指挥（第122条）。",
+    "en": "The Court of Audit, directly under the National Council and independent of federal and state governments (Article 122)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148a Abs. 1",
+    "quote": "Jedermann kann sich bei der Volksanwaltschaft wegen behaupteter Missstände in der Verwaltung des Bundes",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员署。",
+    "en": "The Ombudsman Board."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148a Abs. 3",
+    "quote": "Zum Schutz und zur Förderung der Menschenrechte obliegt es der Volksanwaltschaft",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "同一个监察专员署另有保护和促进人权的任务。",
+    "en": "The same Ombudsman Board also protects and promotes human rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 26a Abs. 1",
+    "quote": "obliegt Wahlbehörden, die vor jeder Wahl zum Nationalrat neu gebildet werden",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举机关由参选政党代表组成，联邦一级还有法官。",
+    "en": "Electoral authorities include representatives of the competing parties, with judges at federal level."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "AT-02",
+    "AT-32"
+   ],
+   "cite": {
+    "article": "Art. 65 Abs. 1",
+    "quote": "Der Bundespräsident vertritt die Republik nach außen, empfängt und beglaubigt die Gesandten",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词，按职能判断：对外代表共和国、接受使节、任命总理、认证法律。",
+    "en": "The text never uses the words head of state. Judged by function: represents the Republic abroad, receives envoys, appoints the Chancellor and certifies laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ],
+   "note": {
+    "zh": "只有一人参选时改为赞成或反对的表决。",
+    "en": "With a single candidate the election is held as a yes-or-no vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ],
+   "note": {
+    "zh": "第二轮如果得票相同，要再投一次。",
+    "en": "If the second round is tied, it is held again."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "AT-01",
+    "AT-15"
+   ],
+   "note": {
+    "zh": "有国民议会选举权的人都可以投票。",
+    "en": "Everyone entitled to vote for the National Council may vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ],
+   "cite": {
+    "article": "Art. 60 Abs. 5",
+    "quote": "Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条第5款只限制紧接着的下一任，没有写隔开以后能不能再当。",
+    "en": "Article 60(5) limits only the immediately following term and does not say whether a later return is possible."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-21"
+   ],
+   "cite": {
+    "article": "Art. 60 Abs. 6",
+    "quote": "Auch in diesem Fall darf die gesamte Funktionsperiode des Bundespräsidenten nicht mehr als zwölf Jahre dauern.",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第60条。第6款写罢免公投被否决、视为重新当选时，全部任期“在这种情况下也”不得超过十二年；没有另写适用于一切情形的累计年数。",
+    "en": "Read Article 60. Paragraph 6 says that when a removal vote fails and counts as re-election, the whole period may not exceed twelve years “in this case either”; no separate cap for all cases is written."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-21",
+    "AT-34"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第60、68、141、142条。总统只能由公投或宪法法院使其离任，没有人能以一纸决定免去他。",
+    "en": "Read Articles 60, 68, 141 and 142. Only a popular vote or the Constitutional Court can remove the President; nobody can dismiss him or her by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "AT-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "罢免公投，须由联邦大会要求。",
+    "en": "A removal referendum, which the Federal Assembly must demand."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "AT-34"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "AT-21",
+    "AT-34"
+   ],
+   "note": {
+    "zh": "两条路都先要联邦大会表决，公投那条还要国民议会先以三分之二通过动议。",
+    "en": "Both routes first need a vote of the Federal Assembly; the referendum route also needs a two-thirds motion of the National Council."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "AT-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "AT-13"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-02",
+    "AT-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第69至74条，没有写任期年数。按惯例，国民议会选举后政府请辞。",
+    "en": "Read Articles 69 to 74; no term is stated. By practice the government offers its resignation after a National Council election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ],
+   "note": {
+    "zh": "不需要提名。按惯例会考虑国民议会的席次。",
+    "en": "No nomination is needed. By practice the seats in the National Council are taken into account."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "AT-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AT-04"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "AT-05",
+    "AT-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "通过不信任后总统必须免职。",
+    "en": "After a vote of no confidence the President must dismiss."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "AT-30"
+   ],
+   "cite": {
+    "article": "Art. 142 Abs. 2 lit. b",
+    "quote": "gegen die Mitglieder der Bundesregierung, die ihnen hinsichtlich der Verantwortlichkeit gleichgestellten Organe und die Staatssekretäre wegen Gesetzesverletzung: durch Beschluss des Nationalrates;",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民议会起诉，由宪法法院裁判。",
+    "en": "The National Council brings the charge and the Constitutional Court rules."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "AT-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "AT-05",
+    "AT-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-02"
+   ],
+   "cite": {
+    "article": "Art. 70 Abs. 3",
+    "quote": "so hat er den Nationalrat zum Zweck der Vorstellung der neuen Bundesregierung zu einer außerordentlichen Tagung (Art. 28 Abs. 2) einzuberufen",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第70条。总统任命后，政府只须到国民议会作介绍，没有要求表决。",
+    "en": "Read Article 70. After appointment the government only has to present itself to the National Council; no vote is required."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "AT-05",
+    "AT-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "AT-05",
+    "AT-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-05"
+   ],
+   "cite": {
+    "article": "Art. 74 Abs. 1",
+    "quote": "Versagt der Nationalrat der Bundesregierung oder einzelnen ihrer Mitglieder durch ausdrückliche Entschließung das Vertrauen, so ist die Bundesregierung oder der betreffende Bundesminister des Amtes zu entheben.",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74条，没有要求先选出接任人。",
+    "en": "Read Article 74; no successor has to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AT-05"
+   ],
+   "note": {
+    "zh": "至少半数议员到场。",
+    "en": "At least half of the members must be present."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "AT-30"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AT-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AT-29"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 183,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AT-09",
+    "AT-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须有联邦政府提议并由总理副署，总统可以不照办。同一事由只能一次。",
+    "en": "Needs a proposal of the Federal Government and the Chancellor’s countersignature; the President may decline. Only once for the same reason."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "AT-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "以普通法律自行解散。",
+    "en": "It may dissolve itself by an ordinary law."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "AT-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "罢免总统的公投被否决时，国民议会随之解散。",
+    "en": "If voters reject the removal of the President, the National Council is dissolved."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "AT-09"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 100,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-09"
+   ],
+   "note": {
+    "zh": "改选须安排得让新议会最迟在解散后第一百天集会。",
+    "en": "The election must allow the new chamber to meet by the hundredth day after dissolution."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 9
+   },
+   "basis": "law",
+   "claims": [
+    "AT-E01"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "AT-E03",
+    "AT-E04"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-16"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "AT-16"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "全院只有一组选举席位。",
+    "en": "The chamber has a single group of elected seats."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "AT-E02"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "AT-E02"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AT-16"
+   ],
+   "note": {
+    "zh": "在任一地区选区得到席位的政党，不受4%限制。",
+    "en": "A party that wins a seat in any regional constituency is exempt from the 4% mark."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 183,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AT-33"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ],
+   "note": {
+    "zh": "可以因提前解散而缩短。",
+    "en": "Early dissolution can shorten it."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索连任、再次当选，没有对议员的限制。",
+    "en": "A search of the Federal Constitutional Law for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索连任、再次当选，没有对议员的限制。",
+    "en": "A search of the Federal Constitutional Law for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索，没有写议员累计年数。",
+    "en": "A search of the Federal Constitutional Law finds no cap on years served by members."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-15"
+   ]
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 141 Abs. 1 lit. c",
+    "quote": "auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。读了第56、57、141条。",
+    "en": "Nobody can dismiss a member by decision. Read Articles 56, 57 and 141."
+   }
+  },
+  {
+   "obj": "nationalCouncillors",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 141 Abs. 1 lit. c",
+    "quote": "auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由本院申请，宪法法院裁判丧失席位。",
+    "en": "The chamber applies and the Constitutional Court rules on loss of the seat."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "AT-E05"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "cite": {
+    "article": "Art. 35 Abs. 3",
+    "quote": "Nach Ablauf der Gesetzgebungsperiode eines Landtages oder nach seiner Auflösung bleiben die von ihm entsendeten Mitglieder des Bundesrates so lange in Funktion",
+    "source": "bvg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“解散”，只有国民议会和州议会可以解散。联邦议会成员的任期随派出他们的州议会。",
+    "en": "A search of the full text for dissolution finds only the National Council and state parliaments. Members of the Federal Council serve with the state parliament that chose them."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "note": {
+    "zh": "由九个州议会选出。",
+    "en": "Elected by the nine state parliaments."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "AT-E05"
+   ]
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "cite": {
+    "article": "Art. 35 Abs. 1",
+    "quote": "nach dem Grundsatz der Verhältniswahl gewählt, jedoch muss wenigstens ein Mandat der Partei zufallen, die die zweithöchste Anzahl von Sitzen im Landtag",
+    "source": "bvg"
+   },
+   "note": {
+    "zh": "联邦宪法只写按比例，没有写算法；第二大党至少一席。",
+    "en": "The federal constitution says only that it is proportional; the second-largest party gets at least one seat."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第35条，没有写投几轮。",
+    "en": "Read Article 35; no number of rounds is written."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第35条，没有写门槛。",
+    "en": "Read Article 35; no threshold is written."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "联邦宪法没有写选票怎么填，要看各州议会的议事规则，手上没有条文。",
+    "en": "The federal constitution does not describe the ballot; it depends on the rules of each state parliament, which are not at hand."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "AT-E05"
+   ]
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "populationWithFloor",
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ]
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "写的是随派出他的州议会的任期，没有写年数。各州议会任期由州宪法定。",
+    "en": "They serve for the legislative period of the state parliament that chose them; no number of years is written. State constitutions set those periods."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索连任、再次当选，没有对议员的限制。",
+    "en": "A search of the Federal Constitutional Law for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索连任、再次当选，没有对议员的限制。",
+    "en": "A search of the Federal Constitutional Law for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "在《联邦宪法法》全文检索，没有写议员累计年数。",
+    "en": "A search of the Federal Constitutional Law finds no cap on years served by members."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ]
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 141 Abs. 1 lit. c",
+    "quote": "auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。读了第56、57、141条。",
+    "en": "Nobody can dismiss a member by decision. Read Articles 56, 57 and 141."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 141 Abs. 1 lit. c",
+    "quote": "auf Antrag eines allgemeinen Vertretungskörpers auf Mandatsverlust eines seiner Mitglieder",
+    "source": "bvg"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由本院申请，宪法法院裁判丧失席位。",
+    "en": "The chamber applies and the Constitutional Court rules on loss of the seat."
+   }
+  },
+  {
+   "obj": "federalCouncillors",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "AT-17"
+   ],
+   "note": {
+    "zh": "随派出他的州议会的任期，解散或届满后做到新州议会选出成员。",
+    "en": "Tied to the period of the state parliament that chose them, until the new one elects members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AT-32"
+   ],
+   "cite": {
+    "article": "Art. 47 Abs. 1",
+    "quote": "Das verfassungsmäßige Zustandekommen der Bundesgesetze wird durch den Bundespräsidenten beurkundet.",
+    "source": "bvg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第47、49条。总统认证法律的制定程序合宪，条文没有说能否拒绝。",
+    "en": "Read Articles 47 and 49. The President certifies that a law was passed constitutionally; the text does not say whether this may be refused."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "AT-31"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "AT-31"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "AT-31"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "AT-31"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfGovernment",
+   "basis": "law",
+   "claims": [
+    "AT-32"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [
+    "AT-18"
+   ],
+   "note": {
+    "zh": "国民议会可以重作原决议。限制各州权限的修宪须联邦议会同意。",
+    "en": "The National Council may repeat its decision. Amendments that cut state powers need the Federal Council’s consent."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "AT-22"
+   ],
+   "cite": {
+    "article": "Art. 140 Abs. 5",
+    "quote": "Die Aufhebung tritt mit Ablauf des Tages der Kundmachung in Kraft, wenn nicht der Verfassungsgerichtshof für das Außerkrafttreten eine Frist bestimmt. Diese Frist darf 18 Monate nicht überschreiten.",
+    "source": "bvg"
+   },
+   "note": {
+    "zh": "撤销，可以定最长18个月的失效期限。",
+    "en": "The law is annulled; the court may set a period of up to 18 months."
+   }
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-19"
+   ],
+   "note": {
+    "zh": "国民议会，至少半数议员到场。联邦议会一般只能提出可被克服的异议。",
+    "en": "In the National Council with at least half of the members present. The Federal Council can normally only raise an objection that can be overridden."
+   }
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "AT-20"
+   ],
+   "note": {
+    "zh": "任一院三分之一成员要求时才公投。",
+    "en": "Only if one third of the members of either chamber ask for it."
+   }
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "不属于全面修改、也不削减各州权限的宪法修改",
+    "en": "Amendments that are neither a total revision nor a cut in state powers"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-19",
+    "AT-20"
+   ]
+  },
+  {
+   "obj": "amendmentLaenderPowers",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-19"
+   ],
+   "note": {
+    "zh": "两院各自达到，都要有半数成员到场。改第34、35条的，另要至少四个州的多数代表赞成。",
+    "en": "Needed in each chamber with half of its members present. Changing Articles 34 or 35 also needs a majority of the delegates of at least four states."
+   }
+  },
+  {
+   "obj": "amendmentLaenderPowers",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "AT-20"
+   ],
+   "note": {
+    "zh": "任一院三分之一成员要求时才公投。",
+    "en": "Only if one third of the members of either chamber ask for it."
+   }
+  },
+  {
+   "obj": "amendmentLaenderPowers",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "削减各州立法或执行权限的修改",
+    "en": "Amendments that cut the legislative or executive powers of the states"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-19"
+   ]
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-19",
+    "AT-20"
+   ],
+   "note": {
+    "zh": "至少半数议员到场。",
+    "en": "At least half of the members must be present."
+   }
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AT-20"
+   ]
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "全面修改",
+    "en": "Total revision"
+   },
+   "basis": "law",
+   "claims": [
+    "AT-20"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "AT-25"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "AT-19"
+   ],
+   "note": {
+    "zh": "削减各州权限的修宪须联邦议会以三分之二同意。",
+    "en": "An amendment that cuts state powers needs a two-thirds vote of the Federal Council."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "basis": "law",
+   "claims": [
+    "AT-25"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AT-25"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "AT-25"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2 Abs. 2",
+    "quote": "Der Bundesstaat wird gebildet aus den selbständigen Ländern: Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg, Wien.",
+    "source": "bvg"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2 Abs. 2",
+    "quote": "Der Bundesstaat wird gebildet aus den selbständigen Ländern: Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg, Wien.",
+    "source": "bvg"
+   },
+   "note": {
+    "zh": "九州同列。维也纳同时是市镇，机关另有规定（第108至112条）。",
+    "en": "The nine states are listed together. Vienna is also a municipality, with separate rules on its organs (Articles 108 to 112)."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "AT-26"
+   ],
+   "cite": {
+    "article": "Art. 118 Abs. 6",
+    "quote": "Solche Verordnungen dürfen nicht gegen bestehende Gesetze und Verordnungen des Bundes und des Landes verstoßen.",
+    "source": "bvg"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 18 Abs. 3",
+    "quote": "kann der Bundespräsident auf Vorschlag der Bundesregierung unter seiner und deren Verantwortlichkeit diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen",
+    "source": "bvg"
+   },
+   "note": {
+    "zh": "须由联邦政府提议并副署，政府还须先同国民议会的常设小组委员会取得一致。",
+    "en": "Needs a proposal and countersignature of the Federal Government, which must agree it with a standing subcommittee of the National Council."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 18 Abs. 4",
+    "quote": "Binnen vier Wochen nach der Vorlage hat der Nationalrat entweder an Stelle der Verordnung ein entsprechendes Bundesgesetz zu beschließen oder durch Beschluss das Verlangen zu stellen, dass die Verordnung von der Bundesregierung sofort außer Kraft gesetzt wird.",
+    "source": "bvg"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 18 Abs. 3",
+    "quote": "kann der Bundespräsident auf Vorschlag der Bundesregierung unter seiner und deren Verantwortlichkeit diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen",
+    "source": "bvg"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3102 @@
+{
+ "country": "DE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "德国",
+   "en": "Germany"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "联邦总统",
+   "en": "Federal President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "chancellor",
+   "zh": "联邦总理",
+   "en": "Federal Chancellor"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "联邦政府",
+   "en": "Federal Government"
+  },
+  {
+   "id": "formation",
+   "class": "formationProcedure",
+   "zh": "选出总理的程序",
+   "en": "Choosing the Chancellor"
+  },
+  {
+   "id": "formationRoute",
+   "class": "route",
+   "partOf": "formation",
+   "zh": "第六十三条的路径",
+   "en": "Route under Article 63"
+  },
+  {
+   "id": "formationStep1",
+   "class": "step",
+   "partOf": "formationRoute",
+   "zh": "总统提名，首轮表决",
+   "en": "Presidential proposal and first ballot"
+  },
+  {
+   "id": "formationStep2",
+   "class": "step",
+   "partOf": "formationRoute",
+   "zh": "十四天内议院自行选举",
+   "en": "Bundestag’s own ballots within 14 days"
+  },
+  {
+   "id": "formationStep3",
+   "class": "step",
+   "partOf": "formationRoute",
+   "zh": "末轮表决",
+   "en": "Final ballot"
+  },
+  {
+   "id": "formationStep4",
+   "class": "step",
+   "partOf": "formationRoute",
+   "zh": "末轮未过半时总统二选一",
+   "en": "President’s choice if there is no majority"
+  },
+  {
+   "id": "noConfidence",
+   "class": "confidenceProcedure",
+   "entity": "noConfidence",
+   "zh": "建设性不信任案",
+   "en": "Constructive vote of no confidence"
+  },
+  {
+   "id": "noConfidenceRoute",
+   "class": "route",
+   "partOf": "noConfidence",
+   "zh": "第六十七条的路径",
+   "en": "Route under Article 67"
+  },
+  {
+   "id": "noConfidenceStep1",
+   "class": "step",
+   "partOf": "noConfidenceRoute",
+   "zh": "提出动议并点名继任人",
+   "en": "Motion naming a successor"
+  },
+  {
+   "id": "noConfidenceStep2",
+   "class": "step",
+   "partOf": "noConfidenceRoute",
+   "zh": "选出继任人",
+   "en": "Electing the successor"
+  },
+  {
+   "id": "noConfidenceStep3",
+   "class": "step",
+   "partOf": "noConfidenceRoute",
+   "zh": "免去现任并任命继任人",
+   "en": "Dismissal and appointment"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "联邦立法机关",
+   "en": "Federal legislature"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "bundestag",
+   "partOf": "parliament",
+   "zh": "联邦议院",
+   "en": "Bundestag"
+  },
+  {
+   "id": "districtSeats",
+   "class": "seatGroup",
+   "entity": "constituencyCandidates",
+   "partOf": "firstChamber",
+   "zh": "联邦议院：选区当选者",
+   "en": "Bundestag seats won in constituencies"
+  },
+  {
+   "id": "listSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "联邦议院：州名单席位",
+   "en": "Bundestag seats from Land lists"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "bundesrat",
+   "partOf": "parliament",
+   "zh": "联邦参议院",
+   "en": "Bundesrat"
+  },
+  {
+   "id": "bundesratSeats",
+   "class": "seatGroup",
+   "entity": "bundesratMembers",
+   "partOf": "secondChamber",
+   "zh": "联邦参议院成员",
+   "en": "Members of the Bundesrat"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "federalLegislation",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "联邦宪法法院",
+   "en": "Federal Constitutional Court"
+  },
+  {
+   "id": "judgesByBundestag",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "联邦宪法法院：联邦议院选出的法官",
+   "en": "Judges elected by the Bundestag"
+  },
+  {
+   "id": "judgesByBundesrat",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "联邦宪法法院：联邦参议院选出的法官",
+   "en": "Judges elected by the Bundesrat"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "normReview",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "basicLawAmendment",
+   "zh": "修改基本法",
+   "en": "Amending the Basic Law"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院表决",
+   "en": "Vote of both organs"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "laender",
+   "zh": "各州",
+   "en": "Länder"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyDefence",
+   "class": "emergencyRegime",
+   "zh": "防御状态",
+   "en": "State of defence"
+  },
+  {
+   "id": "emergencyTension",
+   "class": "emergencyRegime",
+   "zh": "紧张状态",
+   "en": "State of tension"
+  },
+  {
+   "id": "emergencyLegislative",
+   "class": "emergencyRegime",
+   "zh": "立法紧急状态",
+   "en": "State of legislative emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "claims": [
+    "DE-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20 Abs. 1",
+    "quote": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "国名含“共和国”。",
+    "en": "The official name contains the word republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20 Abs. 2, Art. 62, Art. 65",
+    "quote": "Sie wird vom Volke in Wahlen und Abstimmungen und durch besondere Organe der Gesetzgebung, der vollziehenden Gewalt und der Rechtsprechung ausgeübt.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有“行政权属于”这样一句。第65条把方针交给总理，把各部交给部长，把部长之间的分歧交给联邦政府，不能归给其中一方。",
+    "en": "No sentence vests executive power. Article 65 gives guidelines to the Chancellor, departments to ministers and disputes between ministers to the Government, so it cannot be assigned to one of them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "claims": [
+    "DE-44"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "partyDissolver",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "DE-61"
+   ],
+   "note": {
+    "zh": "第21条写由联邦宪法法院裁判政党是否违宪。",
+    "en": "Article 21 has the Federal Constitutional Court rule on whether a party is unconstitutional."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "DE-38"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只说联邦法律是否违反基本法。其他法院认为违宪的，须中止诉讼请联邦宪法法院裁判（第100条第1款）。",
+    "en": "This concerns federal laws and the Basic Law. Other courts must stay the case and refer the question to the Federal Constitutional Court (Article 100(1))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94 Abs. 1 Nr. 4a",
+    "quote": "über Verfassungsbeschwerden, die von jedermann mit der Behauptung erhoben werden können, durch die öffentliche Gewalt in einem seiner Grundrechte oder in einem seiner in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte verletzt zu sein",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "第93条第5款允许法律要求先用完其他途径。",
+    "en": "Article 93(5) lets a law require that other remedies be exhausted first."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 19 Abs. 4",
+    "quote": "Wird jemand durch die öffentliche Gewalt in seinen Rechten verletzt, so steht ihm der Rechtsweg offen. Soweit eine andere Zuständigkeit nicht begründet ist, ist der ordentliche Rechtsweg gegeben.",
+    "source": "gg"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 114 Abs. 2",
+    "quote": "Der Bundesrechnungshof, dessen Mitglieder richterliche Unabhängigkeit besitzen, prüft die Rechnung sowie die Wirtschaftlichkeit und Ordnungsmäßigkeit der Haushalts- und Wirtschaftsführung des Bundes.",
+    "source": "gg"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 95 Abs. 2",
+    "quote": "Über die Berufung der Richter dieser Gerichte entscheidet der für das jeweilige Sachgebiet zuständige Bundesminister gemeinsam mit einem Richterwahlausschuß, der aus den für das jeweilige Sachgebiet zuständigen Ministern der Länder und einer gleichen Anzahl von Mitgliedern besteht, die vom Bundestage gewählt werden.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "法官选任委员会，只管联邦最高各法院的法官，同主管部长一起决定。",
+    "en": "A committee for the selection of judges decides together with the responsible minister, for the supreme federal courts only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 88",
+    "quote": "Der Bund errichtet eine Währungs- und Notenbank als Bundesbank.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "德国联邦银行。基本法只对欧洲中央银行写了“独立”，联邦银行不受联邦政府指示写在《联邦银行法》第12条。",
+    "en": "The Deutsche Bundesbank. The Basic Law uses the word independent only for the European Central Bank; section 12 of the Bundesbank Act frees the Bundesbank from instructions of the Federal Government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "claims": [
+    "DE-04",
+    "DE-58"
+   ],
+   "note": {
+    "zh": "条文没有用“国家元首”一词。按职能判断：任命总理、签署法律。",
+    "en": "The text does not use the words head of state. Judged by function: appoints the Chancellor and signs laws."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "DE-01"
+   ],
+   "note": {
+    "zh": "第三轮得票最多者当选。第二轮仍须过半。",
+    "en": "Most votes win in the third round; the second still needs a majority."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "DE-01"
+   ],
+   "note": {
+    "zh": "条文写只可紧接着连任一次，没有写隔开以后能不能再当。",
+    "en": "The text allows one immediate re-election and does not say whether a later return is possible."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 54 Abs. 2",
+    "quote": "Das Amt des Bundespräsidenten dauert fünf Jahre. Anschließende Wiederwahl ist nur einmal zulässig.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只限制连任，没有写累计年数。",
+    "en": "The text only limits re-election and gives no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61 Abs. 1",
+    "quote": "Der Bundestag oder der Bundesrat können den Bundespräsidenten wegen vorsätzlicher Verletzung des Grundgesetzes oder eines anderen Bundesgesetzes vor dem Bundesverfassungsgericht anklagen.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只能由联邦宪法法院裁判。",
+    "en": "Nobody can dismiss the President by decision; only the Federal Constitutional Court can rule on removal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "DE-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "DE-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "claims": [
+    "DE-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "故意违反基本法或其他联邦法律",
+    "en": "Wilful violation of the Basic Law or another federal law"
+   },
+   "claims": [
+    "DE-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "claims": [
+    "DE-13",
+    "DE-55"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "DE-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "DE-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "DE-03",
+    "DE-06",
+    "DE-07"
+   ],
+   "note": {
+    "zh": "分三个阶段：首轮、十四天内另选、最后一轮。中间十四天内投几次，基本法没有写上限。",
+    "en": "Three stages: a first vote, further votes within fourteen days and a final vote. The Basic Law sets no limit on votes within the fourteen days."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "DE-07"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "claims": [
+    "DE-02",
+    "DE-20"
+   ],
+   "note": {
+    "zh": "首轮由总统提名，之后由四分之一议员提名。",
+    "en": "The President nominates first; later a quarter of members do."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "DE-02",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "DE-14"
+   ],
+   "note": {
+    "zh": "任期随新一届联邦议院集会结束，没有写年数。",
+    "en": "Ends when a new Bundestag convenes; no number of years."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "claims": [
+    "DE-04",
+    "DE-08",
+    "DE-18"
+   ],
+   "note": {
+    "zh": "末轮胜者没有过半时，总统可以在任命和解散之间选。",
+    "en": "If the final winner lacks a majority, the President may choose between appointment and dissolution."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "claims": [
+    "DE-11"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "claims": [
+    "DE-05",
+    "DE-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "continuesUntilSuccessor",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-15"
+   ],
+   "note": {
+    "zh": "须由总统请求。",
+    "en": "At the President’s request."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "claims": [
+    "DE-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "claims": [
+    "DE-05",
+    "DE-14"
+   ],
+   "note": {
+    "zh": "总理离任，部长任期随之结束。",
+    "en": "When the Chancellor leaves, ministers’ terms end too."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-05",
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 48,
+    "unit": "hour"
+   },
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 65",
+    "quote": "Der Bundeskanzler bestimmt die Richtlinien der Politik und trägt dafür die Verantwortung.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索“负责”一类用词。第65条写总理承担责任，没有写向谁。联邦议院可以依第67条撤换总理。",
+    "en": "The text was searched for words of responsibility. Article 65 makes the Chancellor responsible but does not say to whom. The Bundestag can replace the Chancellor under Article 67."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-15"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep1",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-02",
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep1",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "DE-02",
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep1",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-02",
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep1",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "过半即须任命，否则进入第二步",
+    "en": "A majority binds the President; otherwise step two"
+   },
+   "claims": [
+    "DE-02",
+    "DE-03",
+    "DE-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep2",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "DE-06",
+    "DE-18",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep2",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "DE-06",
+    "DE-18",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep2",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-06",
+    "DE-18",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep2",
+   "attr": "stepDeadline",
+   "state": "stated",
+   "value": {
+    "n": 14,
+    "unit": "day"
+   },
+   "claims": [
+    "DE-06",
+    "DE-18",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep2",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "过半即须任命，期满没有选出则进入第三步",
+    "en": "A majority binds the President; otherwise step three"
+   },
+   "claims": [
+    "DE-06",
+    "DE-18",
+    "DE-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep3",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "DE-07",
+    "DE-08"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep3",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "DE-07",
+    "DE-08"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep3",
+   "attr": "stepVote",
+   "state": "excluded",
+   "value": null,
+   "claims": [
+    "DE-07",
+    "DE-08"
+   ],
+   "note": {
+    "zh": "得票最多即可。",
+    "en": "A plurality is enough."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep3",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "得票最多者当选。过半的七天内任命，没有过半的进入第四步",
+    "en": "Most votes win. With a majority, appointment within seven days; without one, step four"
+   },
+   "claims": [
+    "DE-07",
+    "DE-08"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep4",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "DE-09",
+    "DE-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep4",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-09",
+    "DE-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep4",
+   "attr": "stepDeadline",
+   "state": "stated",
+   "value": {
+    "n": 7,
+    "unit": "day"
+   },
+   "claims": [
+    "DE-09",
+    "DE-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "formationStep4",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "任命末轮得票最多者，或解散联邦议院",
+    "en": "Appoint the final winner or dissolve the Bundestag"
+   },
+   "claims": [
+    "DE-09",
+    "DE-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep1",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep1",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep1",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep1",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "满四十八小时后表决",
+    "en": "Vote after 48 hours"
+   },
+   "claims": [
+    "DE-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep2",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep2",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep2",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep2",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "选出继任人才算通过",
+    "en": "Passes only by electing a successor"
+   },
+   "claims": [
+    "DE-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep3",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "DE-11",
+    "DE-12"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep3",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-11",
+    "DE-12"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "noConfidenceStep3",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "总统必须免去现任并任命继任人",
+    "en": "The President must dismiss the incumbent and appoint the successor"
+   },
+   "claims": [
+    "DE-11",
+    "DE-12"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "DE-33",
+    "DE-34"
+   ],
+   "note": {
+    "zh": "基本法没有把联邦参议院叫作议院，按它参与联邦立法计入。第50条写各州通过它参与联邦的立法和行政。",
+    "en": "The Basic Law does not call the Bundesrat a chamber; it is counted because it takes part in federal legislation. Article 50 has the states take part in federal legislation and administration through it."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 630,
+   "claims": [
+    "DE-25"
+   ],
+   "note": {
+    "zh": "法定基数，特定情形可以增加。",
+    "en": "Statutory base; it can grow in one case."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "claims": [
+    "DE-10",
+    "DE-22"
+   ],
+   "note": {
+    "zh": "信任案失败后须先有总理提议，总统仍可不解散。",
+    "en": "After a lost confidence vote the Chancellor must propose it, but the President may decline."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "claims": [
+    "DE-22"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "claims": [
+    "DE-10",
+    "DE-22"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "claims": [
+    "DE-10",
+    "DE-22"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "claims": [
+    "DE-19"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "claims": [
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "DE-24",
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-26",
+    "DE-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "DE-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-26",
+    "DE-29"
+   ],
+   "note": {
+    "zh": "条文没有写第二轮，得票相同时抽签。",
+    "en": "No second round is described; ties are decided by lot."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "claims": [
+    "DE-27",
+    "DE-29"
+   ],
+   "note": {
+    "zh": "总席位按第二票定，选区当选者计入本党席位。按2023年以后的法律，选区第一名还要有第二票支撑才当选，所以两组互相影响。",
+    "en": "Seats are shared by second votes and district winners count towards their party’s total. Since 2023 a district winner also needs second-vote cover, so each group affects the other."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "claims": [
+    "DE-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "claims": [
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "claims": [
+    "DE-26"
+   ],
+   "note": {
+    "zh": "每人两票，各投一组。",
+    "en": "Two votes, one for each group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "entitlementCondition",
+   "claims": [
+    "DE-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 299,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BWahlG § 1 Abs. 3",
+    "quote": "in 299 Wahlkreisen",
+    "source": "bwahlg"
+   },
+   "note": {
+    "zh": "299个选区，是上限。第二票不够支撑的选区，第一名不当选。",
+    "en": "There are 299 districts, which is the maximum. Where second votes give no cover, the leading candidate is not elected."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "claims": [
+    "DE-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "DE-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "DE-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 2, Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 2, Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-24",
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 1",
+    "quote": "Sie sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden und nur ihrem Gewissen unterworfen.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去议员。",
+    "en": "Nobody can remove a member by decision."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 41 Abs. 1; BWahlG §§ 46, 47",
+    "quote": "Er entscheidet auch, ob ein Abgeordneter des Bundestages die Mitgliedschaft verloren hat.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "只限法律列明的失去资格情形，由全院、元老委员会或议长处理（《联邦选举法》第46、47条），对联邦议院的决定可以向联邦宪法法院申诉。所属政党被裁定违宪的，席位随之失去。",
+    "en": "Only in the cases of loss listed by law, handled by the plenary, the Council of Elders or the President of the Bundestag (Federal Elections Act, ss. 46 and 47). A decision of the Bundestag can be challenged in the Federal Constitutional Court. Members lose their seats if their party is held unconstitutional."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "claims": [
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "DE-24",
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "seatsPerDistrict",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BWahlG § 4 Abs. 3",
+    "quote": "Für jede Partei werden die auf sie nach Absatz 2 entfallenden Sitze auf ihre Landeslisten im Verhältnis der Zahl der Zweitstimmen der Landeslisten nach § 5 verteilt (Unterverteilung).",
+    "source": "bwahlg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "各州名单分到几席要看第二票，法律没有预先给数目。",
+    "en": "Each state list’s seats depend on second votes; the law sets no number in advance."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "sainteLague",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BWahlG § 5 Abs. 3",
+    "quote": "indem Zahlenbruchteile unter 0,5 zur darunterliegenden ganzen Zahl abgerundet und solche über 0,5 zur darüber liegenden ganzen Zahl aufgerundet werden",
+    "source": "bwahlg"
+   },
+   "note": {
+    "zh": "条文没有点名。它写用除数去除、按0.5舍入，并调整除数直到席位分完，这就是圣拉古法。",
+    "en": "The law does not name the method. It divides, rounds at 0.5 and adjusts the divisor until all seats are filled, which is the Sainte-Laguë method."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "claims": [
+    "DE-28"
+   ],
+   "note": {
+    "zh": "全国有效第二票。",
+    "en": "Of valid second votes nationwide."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "DE-28"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "claims": [
+    "DE-27",
+    "DE-29"
+   ],
+   "note": {
+    "zh": "总席位按第二票定，选区当选者计入本党席位。按2023年以后的法律，选区第一名还要有第二票支撑才当选，所以两组互相影响。",
+    "en": "Seats are shared by second votes and district winners count towards their party’s total. Since 2023 a district winner also needs second-vote cover, so each group affects the other."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "claims": [
+    "DE-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "claims": [
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "claims": [
+    "DE-26"
+   ],
+   "note": {
+    "zh": "每人两票，各投一组。",
+    "en": "Two votes, one for each group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "allocationLevel",
+   "state": "stated",
+   "value": "nationLevel",
+   "claims": [
+    "DE-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "allocationLevel",
+   "state": "stated",
+   "value": "regionLevel",
+   "claims": [
+    "DE-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-28"
+   ],
+   "note": {
+    "zh": "在三个以上选区得票最多，或属于民族少数群体政党。",
+    "en": "Leading in three districts, or a national minority party."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 331,
+    "max": 630
+   },
+   "basis": "law",
+   "claims": [
+    "DE-25"
+   ],
+   "note": {
+    "zh": "全院630席减去299个选区，至少331席。选区没有产生当选者时，名单席位相应增加。",
+    "en": "At least 331: 630 seats less 299 districts. If a district elects nobody, the list seats grow accordingly."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "claims": [
+    "DE-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "DE-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "DE-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 2, Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 2, Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 39 Abs. 1",
+    "quote": "Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "基本法和《联邦选举法》通读后没有届数限制。",
+    "en": "The Basic Law and the Federal Elections Act were read through; neither limits terms."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-24",
+    "DE-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "listSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38 Abs. 1",
+    "quote": "Sie sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden und nur ihrem Gewissen unterworfen.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去议员。",
+    "en": "Nobody can remove a member by decision."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 41 Abs. 1; BWahlG §§ 46, 47",
+    "quote": "Er entscheidet auch, ob ein Abgeordneter des Bundestages die Mitgliedschaft verloren hat.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "只限法律列明的失去资格情形，由全院、元老委员会或议长处理（《联邦选举法》第46、47条），对联邦议院的决定可以向联邦宪法法院申诉。所属政党被裁定违宪的，席位随之失去。",
+    "en": "Only in the cases of loss listed by law, handled by the plenary, the Council of Elders or the President of the Bundestag (Federal Elections Act, ss. 46 and 47). A decision of the Bundestag can be challenged in the Federal Constitutional Court. Members lose their seats if their party is held unconstitutional."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "claims": [
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 69,
+   "claims": [
+    "DE-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 51 Abs. 1",
+    "quote": "Der Bundesrat besteht aus Mitgliedern der Regierungen der Länder, die sie bestellen und abberufen.",
+    "source": "gg"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "通读后没有解散联邦参议院的条文。",
+    "en": "The text was read through; nothing provides for dissolving the Bundesrat."
+   }
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "delegatedByUnits",
+   "claims": [
+    "DE-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 69,
+   "claims": [
+    "DE-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "weightedPerUnit",
+   "claims": [
+    "DE-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 51 Abs. 1",
+    "quote": "Der Bundesrat besteht aus Mitgliedern der Regierungen der Länder, die sie bestellen und abberufen.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有年数，靠州政府任命和召回维持。",
+    "en": "No number of years; members serve while their state government keeps them."
+   }
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "claims": [
+    "DE-30"
+   ],
+   "note": {
+    "zh": "人选须是本州政府成员。",
+    "en": "Members must belong to the Land government."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "claims": [
+    "DE-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "bundesratSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byLocalUnits",
+   "claims": [
+    "DE-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 82 Abs. 1",
+    "quote": "Die nach den Vorschriften dieses Grundgesetzes zustande gekommenen Gesetze werden vom Bundespräsidenten nach Gegenzeichnung ausgefertigt und im Bundesgesetzblatt verkündet.",
+    "source": "gg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第82条只写总统签署，没有退回或拒绝的条款。总统能不能因违宪不签，基本法没有写。",
+    "en": "Article 82 only has the President sign; there is no power to return or refuse. The Basic Law does not say whether the President may decline a law held unconstitutional."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "claims": [
+    "DE-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "DE-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "claims": [
+    "DE-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-58"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "bothMustAgree",
+   "claims": [
+    "DE-34"
+   ],
+   "note": {
+    "zh": "须经同意的法律两院都要同意，其他法律联邦议院可以推翻异议。",
+    "en": "Consent bills need both; for others the Bundestag may override an objection."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "claims": [
+    "DE-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "jointCommittee",
+   "claims": [
+    "DE-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "GG Art. 93 Abs. 2; BVerfGG § 7a Abs. 5",
+    "quote": "Hat das zuständige Wahlorgan innerhalb von drei Monaten, nachdem ihm das Bundesverfassungsgericht einen Wahlvorschlag gemacht hat, keinen Nachfolger gewählt, kann sein Wahlrecht auch vom anderen Wahlorgan ausgeübt werden.",
+    "source": "bverfgg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写投几轮。三个月内选不出时，另一院可以代选，见 fallbackRoute。",
+    "en": "The number of rounds is not stated. If no one is elected within three months, the other house may elect; see fallbackRoute."
+   }
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "claims": [
+    "DE-35"
+   ],
+   "note": {
+    "zh": "至少还须达到法定成员过半。",
+    "en": "Also at least a majority of all members."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 7a Abs. 5",
+    "quote": "kann sein Wahlrecht auch vom anderen Wahlorgan ausgeübt werden",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "由另一院选出。收到法院提名后三个月内没有选出的，才适用。",
+    "en": "Elected by the other house, if no one is chosen within three months of the Court’s own nominations."
+   }
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-60"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 12,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "claims": [
+    "DE-60"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 105 Abs. 1",
+    "quote": "Das Bundesverfassungsgericht kann den Bundespräsidenten ermächtigen",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "由总统免职，须先得到联邦宪法法院授权。只限永久不能履职、被判刑或严重违反职责。",
+    "en": "The President dismisses only with the Court’s authorisation, for permanent incapacity, a criminal sentence or a gross breach of duty."
+   }
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 105 Abs. 1, 4",
+    "quote": "Die Ermächtigung nach Absatz 1 bedarf der Zustimmung von zwei Dritteln der Mitglieder des Gerichts.",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "联邦宪法法院以全体法官三分之二授权，再由总统办理。",
+    "en": "The Court authorises it by two thirds of its members and the President carries it out."
+   }
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "ageLimit",
+   "state": "stated",
+   "value": 68,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundestag",
+   "attr": "continuesUntilSuccessor",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 7a Abs. 5",
+    "quote": "Hat das zuständige Wahlorgan innerhalb von drei Monaten, nachdem ihm das Bundesverfassungsgericht einen Wahlvorschlag gemacht hat, keinen Nachfolger gewählt, kann sein Wahlrecht auch vom anderen Wahlorgan ausgeübt werden.",
+    "source": "bverfgg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写投几轮。三个月内选不出时，另一院可以代选，见 fallbackRoute。",
+    "en": "The number of rounds is not stated. If no one is elected within three months, the other house may elect; see fallbackRoute."
+   }
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 7a Abs. 5",
+    "quote": "kann sein Wahlrecht auch vom anderen Wahlorgan ausgeübt werden",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "由另一院选出。收到法院提名后三个月内没有选出的，才适用。",
+    "en": "Elected by the other house, if no one is chosen within three months of the Court’s own nominations."
+   }
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "DE-60"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 12,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "claims": [
+    "DE-60"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 105 Abs. 1",
+    "quote": "Das Bundesverfassungsgericht kann den Bundespräsidenten ermächtigen",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "由总统免职，须先得到联邦宪法法院授权。只限永久不能履职、被判刑或严重违反职责。",
+    "en": "The President dismisses only with the Court’s authorisation, for permanent incapacity, a criminal sentence or a gross breach of duty."
+   }
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "BVerfGG § 105 Abs. 1, 4",
+    "quote": "Die Ermächtigung nach Absatz 1 bedarf der Zustimmung von zwei Dritteln der Mitglieder des Gerichts.",
+    "source": "bverfgg"
+   },
+   "note": {
+    "zh": "联邦宪法法院以全体法官三分之二授权，再由总统办理。",
+    "en": "The Court authorises it by two thirds of its members and the President carries it out."
+   }
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "ageLimit",
+   "state": "stated",
+   "value": 68,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "judgesByBundesrat",
+   "attr": "continuesUntilSuccessor",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "claims": [
+    "DE-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100 Abs. 1",
+    "quote": "Hält ein Gericht ein Gesetz, auf dessen Gültigkeit es bei der Entscheidung ankommt, für verfassungswidrig, so ist das Verfahren auszusetzen",
+    "source": "gg"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "claims": [
+    "DE-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "claims": [
+    "DE-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "claims": [
+    "DE-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100 Abs. 1",
+    "quote": "Hält ein Gericht ein Gesetz, auf dessen Gültigkeit es bei der Entscheidung ankommt, für verfassungswidrig, so ist das Verfahren auszusetzen",
+    "source": "gg"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94 Abs. 1 Nr. 4a",
+    "quote": "über Verfassungsbeschwerden, die von jedermann",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "宪法申诉。针对公权力侵害基本权利的行为，包括法律。",
+    "en": "Constitutional complaint against acts of public authority, laws included, that infringe basic rights."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "claims": [
+    "DE-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedStructure",
+   "claims": [
+    "DE-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "claims": [
+    "DE-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "claims": [
+    "DE-46",
+    "DE-47"
+   ],
+   "note": {
+    "zh": "联邦参议院另须全部票数的三分之二。",
+    "en": "The Bundesrat must also reach two thirds of its votes."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "claims": [
+    "DE-46",
+    "DE-47"
+   ],
+   "note": {
+    "zh": "第79条只写两院表决，没有公民投票。",
+    "en": "Article 79 only provides for votes in the two bodies, with no popular vote."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "claims": [
+    "DE-46",
+    "DE-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "claims": [
+    "DE-41"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "claims": [
+    "DE-41",
+    "DE-47"
+   ],
+   "note": {
+    "zh": "权限写在基本法里，修改须经联邦参议院三分之二同意。",
+    "en": "Powers are in the Basic Law, and changing them needs two thirds of the Bundesrat."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "claims": [
+    "DE-41"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "DE-43"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 16,
+   "claims": [
+    "DE-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "executesCentralLaw",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "DE-41"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70 Abs. 1",
+    "quote": "Die Länder haben das Recht der Gesetzgebung, soweit dieses Grundgesetz nicht dem Bunde Gesetzgebungsbefugnisse verleiht.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "各州权限相同，没有给某一州另定立法权。",
+    "en": "All states have the same powers; none is given separate law-making powers."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "DE-42"
+   ],
+   "cite": {
+    "article": "Art. 28 Abs. 2",
+    "quote": "alle Angelegenheiten der örtlichen Gemeinschaft im Rahmen der Gesetze in eigener Verantwortung zu regeln",
+    "source": "gg"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "DE-43"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115a Abs. 1",
+    "quote": "Die Feststellung, daß das Bundesgebiet mit Waffengewalt angegriffen wird oder ein solcher Angriff unmittelbar droht (Verteidigungsfall), trifft der Bundestag mit Zustimmung des Bundesrates. Die Feststellung erfolgt auf Antrag der Bundesregierung und bedarf einer Mehrheit von zwei Dritteln der abgegebenen Stimmen, mindestens der Mehrheit der Mitglieder des Bundestages.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "联邦议院以所投票三分之二、并至少全体过半认定，须经联邦参议院同意。没有写最长期限，联邦议院经联邦参议院同意可以随时宣告结束。",
+    "en": "The Bundestag decides by two thirds of votes cast and at least a majority of members, with the Bundesrat’s consent. No maximum length is given; the Bundestag, with the Bundesrat’s consent, may end it at any time."
+   }
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115a Abs. 2",
+    "quote": "so trifft der Gemeinsame Ausschuß diese Feststellung mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen, mindestens der Mehrheit seiner Mitglieder.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "联合委员会。只在联邦议院来不及开会或不足法定人数、又必须立即行动时。",
+    "en": "The Joint Committee, only if the Bundestag cannot meet in time or lacks a quorum and action cannot wait."
+   }
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115a Abs. 4",
+    "quote": "so gilt diese Feststellung als getroffen und als zu dem Zeitpunkt verkündet, in dem der Angriff begonnen hat.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "已遭武力攻击而有权机关不能立即作出认定时，视为已经认定。",
+    "en": "If the country is under armed attack and the bodies cannot act at once, the state of defence is deemed declared."
+   }
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentBefore",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115a Abs. 1",
+    "quote": "trifft der Bundestag mit Zustimmung des Bundesrates",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "联邦议院自己认定，联邦参议院同意。",
+    "en": "The Bundestag itself decides and the Bundesrat consents."
+   }
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "claims": [
+    "DE-19",
+    "DE-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "emergencyTension",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 80a Abs. 1",
+    "quote": "Die Feststellung des Spannungsfalles und die besondere Zustimmung in den Fällen des Artikels 12a Abs. 5 Satz 1 und Abs. 6 Satz 2 bedürfen einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "联邦议院以所投票三分之二认定。没有写最长期限。",
+    "en": "The Bundestag decides by two thirds of votes cast. No maximum length is given."
+   }
+  },
+  {
+   "obj": "emergencyLegislative",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 81 Abs. 1",
+    "quote": "so kann der Bundespräsident auf Antrag der Bundesregierung mit Zustimmung des Bundesrates für eine Gesetzesvorlage den Gesetzgebungsnotstand erklären",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "须由联邦政府申请，联邦参议院同意。只在信任案失败而联邦议院没有解散时。",
+    "en": "On the Federal Government’s request and with the Bundesrat’s consent, only when a confidence motion has failed and the Bundestag was not dissolved."
+   }
+  },
+  {
+   "obj": "emergencyLegislative",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentBefore",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 81 Abs. 1",
+    "quote": "so kann der Bundespräsident auf Antrag der Bundesregierung mit Zustimmung des Bundesrates für eine Gesetzesvorlage den Gesetzgebungsnotstand erklären",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "同意的是联邦参议院，不是联邦议院。",
+    "en": "The consent is the Bundesrat’s, not the Bundestag’s."
+   }
+  },
+  {
+   "obj": "emergencyLegislative",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 6,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 81 Abs. 3",
+    "quote": "Nach Ablauf der Frist ist während der Amtszeit des gleichen Bundeskanzlers eine weitere Erklärung des Gesetzgebungsnotstandes unzulässig.",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "期满后，同一总理任内不能再次宣布。",
+    "en": "Once it expires, it cannot be declared again under the same Chancellor."
+   }
+  },
+  {
+   "obj": "emergencyLegislative",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 81 Abs. 2",
+    "quote": "so gilt das Gesetz als zustande gekommen, soweit der Bundesrat ihm zustimmt",
+    "source": "gg"
+   },
+   "note": {
+    "zh": "联邦议院否决的法案，经联邦参议院同意也能成为法律。",
+    "en": "A bill rejected by the Bundestag may become law with the Bundesrat’s consent."
+   }
+  }
+ ]
+}

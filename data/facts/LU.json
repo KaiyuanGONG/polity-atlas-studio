@@ -1,0 +1,1110 @@
+{
+ "country": "LU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "卢森堡",
+   "en": "Luxembourg"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "grandDuke",
+   "zh": "大公",
+   "en": "Grand Duke"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "entity": "deputies",
+   "zh": "众议院席位",
+   "en": "Seats in the Chamber"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "法律的公布",
+   "en": "Promulgation of laws"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of statutes"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Revision of the Constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "communes",
+   "zh": "市镇",
+   "en": "Communes"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1er",
+    "quote": "Le Grand-Duché de Luxembourg est un État démocratique, libre, indépendant et indivisible.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文用词是“不可分割”。",
+    "en": "The word used is “indivisible”."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 2",
+    "quote": "Il a la forme d’une monarchie constitutionnelle.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "同条还写了另一句政体用语，原文见第2条第1句。",
+    "en": "The same article adds a further phrase on the form of government in its first sentence."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "LU-08"
+   ],
+   "cite": {
+    "article": "art. 44, par. 2",
+    "quote": "Il exerce conjointement avec le Gouvernement le pouvoir exécutif.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [
+    "LU-08"
+   ],
+   "cite": {
+    "article": "art. 44, par. 3",
+    "quote": "Les dispositions du Grand-Duc doivent être contresignées par un membre du Gouvernement, qui en assume la responsabilité.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "大公的决定要政府成员副署，由副署的人负责；国家总政策由政府主持（第87条）。",
+    "en": "Acts of the Grand Duke need the countersignature of a government member, who takes responsibility; the Government directs general policy (Article 87)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "LU-23"
+   ],
+   "cite": {
+    "article": "art. 27",
+    "quote": "Les partis politiques concourent à la formation de la volonté populaire et à l’expression du suffrage universel.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "LU-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "其他法院遇到法律是否违宪的问题，须提请宪法法院。第102条另写各级法院不适用违反上位规范的法律和规章。",
+    "en": "Other courts refer questions on the constitutionality of statutes to the Constitutional Court. Article 102 separately tells courts not to apply statutes and regulations that conflict with higher norms."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18",
+    "quote": "Toute personne a droit à ce que sa cause soit portée devant la juridiction prévue par la loi.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "LU-20"
+   ],
+   "cite": {
+    "article": "art. 112, par. 2",
+    "quote": "La Cour Constitutionnelle est saisie, à titre préjudiciel, suivant les modalités à déterminer par la loi, par toute juridiction",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 119",
+    "quote": "Une Cour des comptes est chargée du contrôle de la gestion financière des organes, administrations et services de l’État.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 107",
+    "quote": "Le Conseil national de la justice veille au bon fonctionnement de la justice dans le respect de son indépendance.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 83",
+    "quote": "L’Ombudsman est nommé par le Grand-Duc sur proposition de la Chambre des Députés",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员（Ombudsman）。宪法只写怎样任命，职责交给法律规定，没有写受理申诉。",
+    "en": "The Ombudsman. The Constitution covers only the appointment and leaves the duties to statute; it does not mention complaints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 44, par. 1",
+    "quote": "Le Grand-Duc est le Chef de l’État.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "LU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "LU-01"
+   ],
+   "cite": {
+    "article": "art. 56, par. 1",
+    "quote": "par ordre de primogéniture et par représentation",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写长幼顺序，没有分性别。",
+    "en": "The text says order of birth and makes no distinction by sex."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "LU-01"
+   ],
+   "note": {
+    "zh": "没有继承人时，由众议院以特别多数选定（第56条第3款）。",
+    "en": "If there is no heir, the Chamber designates one by qualified majority (Article 56(3))."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第56至61条没有写任期。",
+    "en": "Articles 56 to 61 give no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第44至61条没有写谁能单方免去大公。",
+    "en": "Articles 44 to 61 let nobody dismiss the Grand Duke by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LU-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "大公不履行宪法职责的，众议院以特别多数决定视为他已退位。",
+    "en": "If the Grand Duke does not perform the constitutional duties, the Chamber decides by qualified majority to treat this as abdication."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "LU-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须由政府提出请求，并先听取国务委员会意见。",
+    "en": "The Government must request it, and the Council of State is heard first."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "LU-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "LU-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第91条写首相协调政府行动。",
+    "en": "Article 91 has the Prime Minister coordinate the Government."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "LU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LU-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-06",
+    "LU-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第87至94条没有写年数。按惯例，众议院选举第二天政府就辞职。",
+    "en": "Articles 87 to 94 give no number of years. By custom the Government resigns the day after a general election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "LU-05",
+    "LU-04"
+   ],
+   "note": {
+    "zh": "惯例：大公只选能组成政府、又能得到众议院多数支持的人。第88条只写由大公任命，没有写标准。",
+    "en": "By custom the Grand Duke chooses only someone able to form a government that the Chamber’s majority will support. Article 88 says only that the Grand Duke appoints and sets no criterion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "LU-06"
+   ],
+   "cite": {
+    "article": "art. 88",
+    "quote": "Le Grand-Duc nomme le Premier ministre et les autres membres du Gouvernement et met fin à leurs fonctions.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "这是第88条的写法，没有列理由。大公的决定须有政府成员副署（第44条第3款）；众议院不给信任的，首相须提出政府辞职（第93条第4款）。",
+    "en": "This follows Article 88, which lists no grounds. The act needs a countersignature (Article 44(3)); if the Chamber refuses confidence, the Prime Minister must tender the Government’s resignation (Article 93(4))."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LU-10",
+    "LU-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "LU-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第88条写大公终止政府成员职务，须有政府成员副署。",
+    "en": "Article 88 lets the Grand Duke end the functions of government members, with a countersignature."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "LU-07",
+    "LU-10",
+    "LU-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "LU-07"
+   ],
+   "note": {
+    "zh": "先任命，再在提出施政纲领时表决信任。",
+    "en": "Appointed first; the confidence vote comes when the programme is presented."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "LU-07",
+    "LU-10",
+    "LU-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "Gouvernement",
+    "quote": "la sanction de la responsabilité politique des ministres consiste en l'obligation de cesser leurs fonctions lorsque la Chambre leur refuse sa confiance",
+    "source": "gouv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "众议院议事规则准许对个别大臣提出不信任动议（第87条之五）。大臣因此离职是政府网站说明的惯例，宪法没有写。",
+    "en": "The Chamber’s rules allow a motion of no confidence in individual ministers (rule 87quinquies). That the minister then leaves is the custom described on the Government’s website; the Constitution does not say so."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第93条没有要求先选出接任人。",
+    "en": "Article 93 does not require a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LU-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LU-15"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "LU-13"
+   ],
+   "cite": {
+    "article": "art. 73",
+    "quote": "En cas de démission du Gouvernement, le Grand-Duc, après avoir reçu l’assentiment de la Chambre des Députés exprimé à la majorité absolue des députés, fixe des élections anticipées.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第73条写由大公定提前选举，命令须有政府成员副署并由其负责（第44条第3款），所以记在政府名下。只有两种情形：众议院过半数议员否决信任或通过谴责动议；政府辞职，并经众议院过半数议员同意。",
+    "en": "Article 73 names the Grand Duke, but the act needs the countersignature of a government member who takes responsibility (Article 44(3)), so it is recorded under the Government. Only two cases: a majority of deputies refuses confidence or passes a censure motion; or the Government resigns and a majority of deputies agrees."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 7,
+    "max": 23
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 117",
+    "quote": "circonscription Sud: 23 députés",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "南部23席，中部21席，北部9席，东部7席。",
+    "en": "South 23, Centre 21, North 9, East 7."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 159, 160",
+    "quote": "Le nombre total des suffrages valables des listes est divisé par le nombre des députés à élire augmenté de un.",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "除以应选席数加一，取较大的整数作基数；余席逐个给平均数最高的名单。",
+    "en": "Votes are divided by seats plus one and rounded up to give the quota; remaining seats go one by one to the list with the highest average."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 160",
+    "quote": "le siège est attribué à la liste qui obtient le quotient le plus élevé",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "一次投票后全部席位都分完。",
+    "en": "All seats are filled after a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第63条和选举法第159至162条，没有写最低得票比例。",
+    "en": "Article 63 of the Constitution and Articles 159 to 162 of the electoral law set no minimum share."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "crossListMarks",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 143, 145",
+    "quote": "Les suffrages donnés à une liste en totalité (suffrages de liste) ou aux candidats individuellement (suffrages nominatifs) comptent tant à la liste",
+    "source": "elec"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "stackableVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 143",
+    "quote": "Il peut attribuer deux suffrages à chacun des candidats jusqu’à concurrence du total des suffrages dont il dispose.",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "票数与选区席数相等，每名候选人最多得两票。",
+    "en": "As many votes as seats in the district, with at most two for any one candidate."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 63",
+    "quote": "Les députés sont élus pour cinq ans.",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the electoral law finds no limit on deputies’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 63",
+    "quote": "Les députés sont élus pour cinq ans.",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the electoral law finds no limit on deputies’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 63",
+    "quote": "Les députés sont élus pour cinq ans.",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the electoral law finds no limit on deputies’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 62",
+    "quote": "Les députés votent sans en référer à leurs commettants et ne peuvent avoir en vue que l’intérêt général.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第62条写议员表决不受委托人指示。",
+    "en": "Nothing lets anyone dismiss a deputy. Article 62 says deputies vote without referring to those who elected them."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67, par. 2",
+    "quote": "Il appartient à la Chambre des Députés de constater que l’un de ses membres a perdu la qualité de député",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限不再符合资格或兼任不相容职务。可以向宪法法院起诉。",
+    "en": "Only for loss of eligibility or an incompatible office. The decision can be challenged before the Constitutional Court."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 66",
+    "quote": "Le député, nommé par le Gouvernement à un emploi rémunéré qu’il accepte, cesse immédiatement de siéger",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "当上政府成员的议员也失去议席。",
+    "en": "A deputy who joins the Government also loses the seat."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LU-19"
+   ],
+   "cite": {
+    "article": "art. 49",
+    "quote": "Le Grand-Duc promulgue les lois dans les trois mois de leur adoption par la Chambre des Députés.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第49条写大公在三个月内公布，没有给他批准、退回或拒绝的权力。",
+    "en": "Article 49 has the Grand Duke promulgate within three months; no power to assent, return or refuse is given."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有退回权。",
+    "en": "There is no power to return a law."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "LU-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "LU-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "判决公布第二天起失效，法院可以另定期限。",
+    "en": "From the day after publication, unless the Court sets another date."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "LU-24"
+   ],
+   "cite": {
+    "article": "art. 46 du Règlement",
+    "quote": "Les abstentions n'entrent pas en ligne de compte pour le calcul de la majorité, de la majorité absolue et de la majorité qualifiée.",
+    "source": "regl"
+   },
+   "note": {
+    "zh": "第131条写“众议院议员所投票数的三分之二”，不准委托投票；议事规则写弃权不计。两次表决都要达到。也有把它理解为全体60名议员三分之二的可能，条文没有直接说。",
+    "en": "Article 131 says two thirds of the votes of the members of the Chamber, with no proxies; the rules of procedure leave out abstentions. Needed at both votes. It could also be read as two thirds of all 60 members; the text does not say so directly."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "LU-24"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "LU-24"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LU-24"
+   ],
+   "note": {
+    "zh": "两次表决至少隔三个月；公投可以代替第二次表决。",
+    "en": "At least three months apart; a referendum can replace the second vote."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "LU-22"
+   ],
+   "cite": {
+    "article": "art. 124",
+    "quote": "Les règlements communaux doivent être conformes aux lois et aux règlements pris en application de l’article 45.",
+    "source": "const"
+   }
+  }
+ ]
+}

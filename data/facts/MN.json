@@ -1,0 +1,1434 @@
+{
+ "country": "MN",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "蒙古",
+   "en": "Mongolia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government of Mongolia",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国家大呼拉尔（议会）",
+   "en": "State Great Khural (parliament)",
+   "entity": "khural"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "khural",
+   "zh": "国家大呼拉尔（议会）",
+   "en": "State Great Khural (parliament)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "membersConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "membersList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "Nationwide list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "laws"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "宪法法院",
+   "en": "Constitutional Court (Tsets)",
+   "entity": "court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "zh": "议会四分之三通过",
+   "en": "By three-quarters of parliament",
+   "partOf": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "zh": "交公投",
+   "en": "By referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省和首都",
+   "en": "Provinces and the capital",
+   "entity": "localGovernments"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态和战时状态",
+   "en": "State of emergency and state of war"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第2条第1款",
+    "quote": "Монгол Улс төрийн байгууламжийн хувьд нэгдмэл байна.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第1款",
+    "quote": "Монгол Улс бол тусгаар тогтносон, бүрэн эрхт, Бүгд найрамдах улс мөн.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "MN-04"
+   ],
+   "note": {
+    "zh": "条文写政府是国家最高执行机关。",
+    "en": "The text calls the Government the highest executive body of the state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "MN-23"
+   ],
+   "cite": {
+    "article": "第16条第10款",
+    "quote": "нам, олон нийтийн бусад байгууллага байгуулах, сайн дураараа эвлэлдэн нэгдэх эрхтэй",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MN-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第50条第3款",
+    "quote": "Улсын дээд шүүх, бусад шүүх нь Үндсэн хуульд нийцээгүй, албан ёсоор нийтлээгүй хуулийг хэрэглэх эрхгүй.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写最高法院和其他法院无权适用同宪法不符的法律，没有写由谁先认定，也没有写移送。",
+    "en": "The text says the Supreme Court and other courts may not apply laws inconsistent with the Constitution; it does not say who decides this first, nor provide for referral."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "MN-17"
+   ],
+   "note": {
+    "zh": "公民可以申诉或提供情况，不限于自己的权利受侵害。",
+    "en": "Citizens may petition or give information; it is not limited to breaches of their own rights."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第16条第14款",
+    "quote": "эрх, эрх чөлөө нь зөрчигдсөн гэж үзвэл уул эрхээ хамгаалуулахаар шүүхэд гомдол гаргах",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第16条第12款",
+    "quote": "ТӨРИЙН БАЙГУУЛЛАГА, АЛБАН ТУШААЛТАНД ӨРГӨДӨЛ, ГОМДЛОО ГАРГАЖ ШИЙДВЭРЛҮҮЛЭХ ЭРХТЭЙ",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条第3款",
+    "quote": "Шүүгчийн хараат бус, шүүхийн бие даасан байдлыг хангах зорилгоор Шүүхийн ерөнхий зөвлөл ажиллана.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有审计、中央银行、监察专员或人权委员会的专条。",
+    "en": "A search of the whole Constitution finds no article on audit, a central bank, an ombudsman or a human rights commission."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第30条第1款",
+    "quote": "Монгол Улсын Ерөнхийлөгч бол төрийн тэргүүн",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ],
+   "note": {
+    "zh": "第二次仍没人过半的，重新选举。",
+    "en": "If no one has a majority in the second ballot, a new election is held."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选民。",
+    "en": "The base is voters taking part."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MN-20"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ],
+   "note": {
+    "zh": "条文只写当选的总次数：只能当选一次。",
+    "en": "The text limits only the total: a person may be elected once."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-13"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MN-13"
+   ],
+   "note": {
+    "zh": "要到会议员绝大多数赞成，条文没有写明是多少。",
+    "en": "It needs the overwhelming majority of members present; the text gives no figure."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "MN-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "MN-13"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MN-04"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "MN-01",
+    "MN-02"
+   ],
+   "note": {
+    "zh": "得到多数席位的政党或联盟提名，总统照提，由议会任命。",
+    "en": "The majority party or coalition nominates, the President passes the name on, and the Khural appoints."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MN-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-02",
+    "MN-09"
+   ],
+   "note": {
+    "zh": "读了第39条，没有通过的重新提名，没有写最多几次；四十五天内没任命的，总统解散议会。",
+    "en": "Art. 39: a failed vote leads to a new nomination, with no maximum number; if none is appointed within 45 days, the President dissolves parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MN-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MN-04"
+   ],
+   "note": {
+    "zh": "政府任期四年，从议会任命总理起算。",
+    "en": "The Government's term is four years, from the Khural's appointment of the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第39、40条",
+    "quote": "Засгийн газар Ерөнхий сайд, гишүүдээс бүрдэнэ.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了第39至43条，没有写总理能做几届。",
+    "en": "Arts. 39 to 43 say nothing on how many terms a Prime Minister may serve."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第39、40条",
+    "quote": "Засгийн газар Ерөнхий сайд, гишүүдээс бүрдэнэ.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了第39至43条，没有写总理能做几届。",
+    "en": "Arts. 39 to 43 say nothing on how many terms a Prime Minister may serve."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第39、40条",
+    "quote": "Засгийн газар Ерөнхий сайд, гишүүдээс бүрдэнэ.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了第39至43条，没有写总理能做几届。",
+    "en": "Arts. 39 to 43 say nothing on how many terms a Prime Minister may serve."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-06"
+   ],
+   "note": {
+    "zh": "读了第39至44条，没有人能以一纸决定免去总理。",
+    "en": "Arts. 39 to 44 give no one the power to dismiss the Prime Minister by decision alone."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MN-06",
+    "MN-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "MN-04"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MN-06",
+    "MN-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "MN-01",
+    "MN-02"
+   ],
+   "note": {
+    "zh": "其他成员由总理任免，事先向议会介绍。",
+    "en": "The Prime Minister appoints and dismisses the other members after presenting them to the Khural."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MN-06",
+    "MN-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-06"
+   ],
+   "note": {
+    "zh": "不信任条款没有写要先选出接任人。三十天内另行任命新总理。",
+    "en": "The no-confidence clause does not say that a successor must be chosen first. A new Prime Minister is appointed within 30 days."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MN-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MN-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MN-07",
+    "MN-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "MN-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "MN-09"
+   ],
+   "note": {
+    "zh": "两种情形下总统必须解散：首次提名总理后四十五天内没任命，或总理被罢免后三十天内没任命新总理。",
+    "en": "The President must dissolve in two cases: no Prime Minister within 45 days of the first nomination, or no new one within 30 days of removal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MN-10"
+   ],
+   "note": {
+    "zh": "自行解散，要全体议员至少三分之二。总统也可以提议。",
+    "en": "Self-dissolution by at least two-thirds of all members. The President may also propose it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 10
+   },
+   "basis": "law",
+   "claims": [
+    "MN-E02"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MN-E03"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "MN-E01"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "MN-E01"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 78,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MN-21"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MN-20"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "背弃誓言违反宪法的，宪法法院先就有没有理由作结论；法院认定犯罪的，议会召回。",
+    "en": "For breach of oath and the Constitution, the Constitutional Court first rules whether there are grounds; if a court finds a crime, the Khural recalls the member."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 48,
+   "basis": "law",
+   "claims": [
+    "MN-E03"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "MN-E04"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MN-E03"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MN-E01",
+    "MN-E03"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MN-E01"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ],
+   "note": {
+    "zh": "两党联盟要百分之五，三党以上联盟要百分之七；还要在至少一半选区席位上提名。",
+    "en": "Two-party coalitions need 5 per cent and larger ones 7 per cent; candidates must also stand for at least half of the constituency seats."
+   }
+  },
+  {
+   "obj": "membersList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 48,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MN-21"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MN-20"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MN-11"
+   ]
+  },
+  {
+   "obj": "membersList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第21、22、29条",
+    "quote": "Уул гишүүн гэмт хэрэг үйлдсэн гэж шүүх тогтоовол Улсын Их Хурал түүнийг гишүүнээс нь эгүүлэн татна.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "背弃誓言违反宪法的，宪法法院先就有没有理由作结论；法院认定犯罪的，议会召回。",
+    "en": "For breach of oath and the Constitution, the Constitutional Court first rules whether there are grounds; if a court finds a crime, the Khural recalls the member."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MN-16"
+   ],
+   "note": {
+    "zh": "可以否决全部或一部分。",
+    "en": "The veto may cover all or part of a law."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "MN-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "MN-17"
+   ],
+   "note": {
+    "zh": "先向议会提出结论，议会不接受的，重新审查后作最后决定，违宪的失效。",
+    "en": "It first sends a conclusion to the Khural; if rejected, it reviews again and its final decision makes the act void."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MN-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MN-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MN-24"
+   ],
+   "note": {
+    "zh": "议会表决的是要不要把修宪问题交公投。原文是“议员三分之二以上”，没有写明是全体还是到会。",
+    "en": "The Khural votes on putting the question to a referendum. The text says at least two-thirds of the members without saying whether all or those present."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MN-24"
+   ],
+   "note": {
+    "zh": "有选举权的公民过半数参加，公投才有效；问题由多数赞成票决定（第25条第1款第16项）。",
+    "en": "The referendum is valid only if a majority of citizens entitled to vote take part; the question is decided by majority vote (Article 25(1)(16))."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MN-22"
+   ],
+   "cite": {
+    "article": "第63条第1、2款",
+    "quote": "Хурал эрх хэмжээнийхээ дотор тогтоол, Засаг дарга захирамж гаргана.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "代表会议的决议在本地有约束力。行政长官由本级会议提名、总理任命。",
+    "en": "Resolutions of the local assembly bind within its area. The governor is nominated by that assembly and appointed by the Prime Minister."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第25条第1款第18项、第33条第1款第12项",
+    "quote": "Онц байдал, дайны байдал зарласан Ерөнхийлөгчийн зарлигийг Улсын Их Хурал уул зарлиг гарснаас хойш долоо хоногийн дотор хэлэлцэж батлах буюу хүчингүй болгоно.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第25条第1款第18项、第33条第1款第12项",
+    "quote": "Онц байдал, дайны байдал зарласан Ерөнхийлөгчийн зарлигийг Улсын Их Хурал уул зарлиг гарснаас хойш долоо хоногийн дотор хэлэлцэж батлах буюу хүчингүй болгоно.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只限议会不在会期而又不能拖延时。",
+    "en": "Only when the Khural is not in session and the matter cannot wait."
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第25条第1款第18项、第33条第1款第12项",
+    "quote": "Онц байдал, дайны байдал зарласан Ерөнхийлөгчийн зарлигийг Улсын Их Хурал уул зарлиг гарснаас хойш долоо хоногийн дотор хэлэлцэж батлах буюу хүчингүй болгоно.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总统宣布的，议会七天内批准或撤销；没有决定的，自动失效。",
+    "en": "The Khural must approve or annul the President's declaration within seven days, or it lapses."
+   }
+  }
+ ],
+ "noObjects": []
+}

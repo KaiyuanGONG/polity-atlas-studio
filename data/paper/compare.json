@@ -1,0 +1,155 @@
+{
+  "name": ["法德对比", "France and Germany"],
+  "countries": ["FR", "DE"],
+  "route": {"FR": ["FR.exit", "censure"], "DE": ["DE.exit", "constructive"]},
+  "story": ["fr49", "fr50", "fr8", "deGO97", "de67"],
+  "labels": {
+    "lever": ["不信任案", "No confidence"],
+    "pull": ["不信任案，往下拉", "No confidence. Pull down"],
+    "wallNow": ["总理", "In office"],
+    "wallNext": ["下一位", "Next"],
+    "draft": ["研究草稿", "Research draft"],
+    "scope": ["只演不信任案这一条路，人数按满员算。", "No-confidence only. Assumes every seat is filled."],
+    "appoint": ["请法国总统任命总理", "Let France’s President appoint"],
+    "appointS": ["请法国总统任命", "Let the President appoint"],
+    "remove": ["拿走德国的下一位，再拉一次", "Take out the German successor, pull again"],
+    "removeS": ["拿走德国的下一位", "Take out the German successor"],
+    "putback": ["放回下一位，再拉一次", "Put the successor back, pull again"],
+    "articles": ["看条文", "Articles"]
+  },
+  "steps": [
+    {
+      "id": "sign",
+      "title": ["签名", "Sign"],
+      "FR": {
+        "main": ["{n} 人签名", "{n} signatures", "FR-03 FR-31 fr49"],
+        "n": "signTo",
+        "note": ["至少十分之一的议员", "At least a tenth of members", "FR-03"]
+      },
+      "DE": {
+        "main": ["写明下一位，{n} 人签名", "Successor named, {n} signatures", "DE-21 DE-25 deGO97"],
+        "n": "signTo",
+        "note": ["四分之一的议员，或至少这么大的党团", "A quarter, or a party group as large", "DE-21"]
+      }
+    },
+    {
+      "id": "wait",
+      "title": ["等候", "Wait"],
+      "FR": {"main": ["等 48 小时", "48 hours", "FR-03 fr49"], "note": ["之后才能表决", "No vote before then", "FR-03"]},
+      "DE": {"main": ["等 48 小时", "48 hours", "DE-05 de67"], "note": ["之后才能表决", "No vote before then", "DE-05"]}
+    },
+    {
+      "id": "vote",
+      "title": ["表决", "Vote"],
+      "counting": ["{n} 票，还没过半", "{n} votes, no majority yet"],
+      "FR": {
+        "main": ["{n} 票，不信任案通过", "{n} votes, motion passes", "FR-03 FR-31 fr49"],
+        "n": "goal",
+        "note": ["国民议会投票，要全体议员过半", "National Assembly, majority of all members", "FR-03 FR-10"]
+      },
+      "DE": {
+        "main": ["{n} 票，选出下一位", "{n} votes, successor elected", "DE-05 DE-25 de67"],
+        "n": "goal",
+        "note": ["全体议员过半，不信任和选人是同一次投票", "Majority of all members, both in one vote", "DE-05"]
+      }
+    },
+    {
+      "id": "appoint",
+      "title": ["任命", "Appoint"],
+      "FR": {
+        "main": ["政府辞职，总统再任命总理", "Government resigns, President appoints", "FR-04 FR-05 FR-02 fr8"],
+        "note": ["条文没写人选要先由议会选出", "No parliamentary vote first", "FR-02"]
+      },
+      "DE": {
+        "main": ["总统免去现任，任命选出的那位", "President dismisses, then appoints", "DE-11 DE-12 de67"],
+        "note": ["都必须照做", "Both are mandatory", "DE-11 DE-12"]
+      }
+    }
+  ],
+  "leaves": {
+    "FR": ["政府在这里辞职", "The Government resigns here", "FR-04"],
+    "DE": ["总理换人，部长任期也结束", "The Chancellor goes, ministers’ terms end", "DE-11 DE-12 DE-14"]
+  },
+  "stuck": {
+    "art": "deGO97",
+    "sign": [["没写下一位", "No successor named", "DE-21"], ["不能列入议程", "Not allowed on the agenda", "DE-21"]],
+    "wait": [["没有开始", "Not started", "DE-21"]],
+    "vote": [["没有投票", "No vote", "DE-21"]],
+    "appoint": [["总理留任", "The Chancellor stays", "DE-05 DE-21"]]
+  },
+  "seat": {
+    "FR": ["还没定", "Not chosen yet", "FR-02"],
+    "FRdone": ["总统任命的", "Appointed by the President", "FR-02"],
+    "FRstuck": ["提案不用写下一位", "No successor needed", "FR-03"],
+    "DE": ["先选好了", "Already elected", "DE-05"],
+    "DEstuck": ["空着，动不了", "Empty, so it stops", "DE-21"]
+  },
+  "script": {
+    "ready": {
+      "t": ["不信任案通过，会怎样？", "What happens after a no-confidence vote?", "FR-03 FR-04 DE-05"],
+      "s": ["都有总统，也都有总理。一根拉杆同时带动两边，往下拉，看哪里不一样。", "Both have a president and a head of government. One lever moves both sides. Pull it down.", "FR-02 DE-04 2"]
+    },
+    "sign": {
+      "t": ["先要有人签名。", "First, signatures.", "FR-03 DE-21"],
+      "s": ["德国的提案，还要写明下一位是谁。", "A German motion must also name the successor.", "DE-21"]
+    },
+    "wait": {
+      "t": ["都要等 48 小时。", "Both wait 48 hours.", "FR-03 DE-05"],
+      "s": ["法国从提交算到表决，德国从提案算到选举。", "France: from tabling to vote. Germany: from motion to election.", "FR-03 DE-05"]
+    },
+    "vote": {
+      "t": ["再表决，全体议员要过半。", "It takes a majority of all members.", "FR-03 DE-05"],
+      "s": ["法国国民议会投的是不信任案。德国联邦议院投的是下一位。", "The National Assembly votes on the motion. The Bundestag votes on a successor.", "FR-03 DE-05"]
+    },
+    "fail": {
+      "t": ["没拉到底，不算数。", "Not all the way. Nothing changes.", "ui"],
+      "s": ["松手会停在走完的地方，接着往下拉。", "It rests where the last step ended. Keep pulling.", "ui"]
+    },
+    "fall": {
+      "t": ["都通过了。", "Both motions pass.", "FR-03 DE-05"],
+      "s": ["法国总理必须递交政府辞呈。德国联邦议院请总统免去现任总理。", "The PM must tender the Government’s resignation. The Bundestag asks for a dismissal.", "FR-04 DE-05"]
+    },
+    "letter": {
+      "t": ["法国政府辞职，德国总理换人。", "One government resigns. One chancellor is replaced.", "FR-04 DE-11 DE-12"],
+      "s": ["法国总统据此终止总理的职务。德国总统必须免去现任，任命选出的人。", "France’s President ends the PM’s tenure. Germany’s must dismiss one, appoint one.", "FR-05 DE-11 DE-12"]
+    },
+    "done": {
+      "t": ["区别在「下一位」。", "The difference is the successor.", "FR-02 DE-05 DE-21"],
+      "s": ["法国国民议会能让政府辞职，总理再由总统任命。德国联邦议院要换总理，得先选出下一位。", "The Assembly can make the Government resign. The Bundestag must elect a successor first.", "FR-03 FR-04 FR-02 DE-05"]
+    },
+    "appointed": {
+      "t": ["法国的总理，由总统任命。", "France’s President appoints the Prime Minister.", "FR-02"],
+      "s": ["条文没写人选要先由议会选出。德国的那位，是联邦议院先选好的。", "Article 8 requires no prior election by parliament. The Bundestag elects a successor first.", "FR-02 fr8 DE-05"]
+    }
+  },
+  "scriptStuck": {
+    "ready": {
+      "t": ["把德国的下一位拿走了。", "Germany’s motion names no successor.", "ui"],
+      "s": ["再往下拉，看看哪边还能动。", "Pull again and see which side still moves.", "ui"]
+    },
+    "sign": {
+      "t": ["德国第一步就停住了。", "Germany stops at the first step.", "DE-21"],
+      "s": ["提案没写下一位，不能列入议程。法国照常签名。", "Without a named successor, the motion may not go on the agenda. France carries on.", "DE-21 FR-03"]
+    },
+    "wait": {
+      "t": ["法国要等 48 小时。", "France waits 48 hours.", "FR-03"],
+      "s": ["德国还停在第一步。", "Germany is still at the first step.", "DE-21"]
+    },
+    "vote": {
+      "t": ["法国照常表决。", "The National Assembly votes.", "FR-03"],
+      "s": ["德国的提案上不了议程。", "Germany’s motion is not on the agenda.", "DE-21"]
+    },
+    "fall": {
+      "t": ["法国通过了。", "France’s motion passes.", "FR-03"],
+      "s": ["总理必须向总统递交政府辞呈。", "The PM must submit the Government’s resignation.", "FR-04"]
+    },
+    "letter": {
+      "t": ["法国政府辞职了。", "France’s Government resigns.", "FR-04"],
+      "s": ["德国总理还在原位。", "The German Chancellor stays in place.", "DE-21"]
+    },
+    "done": {
+      "t": ["德国这边没有动。", "The German side did not move.", "DE-21"],
+      "s": ["提案没写下一位，就没有投票。法国的下一位，还要等总统任命。", "With no successor named, there is no vote. France’s next PM is still to be appointed.", "DE-21 FR-02"]
+    }
+  }
+}

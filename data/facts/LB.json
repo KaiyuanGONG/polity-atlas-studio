@@ -1,0 +1,1585 @@
+{
+ "country": "LB",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "黎巴嫩",
+   "en": "Lebanon"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "Chamber of Deputies"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "Chamber of Deputies"
+  },
+  {
+   "id": "districtSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "entity": "deputies",
+   "zh": "国内选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "overseasSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "entity": "deputies",
+   "zh": "国外席位（还没有选过）",
+   "en": "Overseas seats (never yet filled)"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "行政区",
+   "en": "Administrative areas"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCouncil",
+   "zh": "宪法委员会",
+   "en": "Constitutional Council"
+  },
+  {
+   "id": "amendmentByHead",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统提议（第76条）",
+   "en": "Proposed by the president (Article 76)"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "众议院提议（第77条）",
+   "en": "Proposed by the Chamber (Article 77)"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态（第65条第五款）",
+   "en": "State of emergency (Article 65, item 5)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "لبنان دولة مستقلة ذات وحدة لا تتجزأ وسيادة تامة",
+    "source": "dustour2"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文写不可分割的统一，没有用单一制一词。",
+    "en": "The text says an indivisible unity; it does not use the word unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 4",
+    "quote": "لبنان الكبير جمهورية عاصمته بيروت",
+    "source": "dustour2"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "LB-12"
+   ],
+   "cite": {
+    "article": "المادة 17",
+    "quote": "تناط السلطة الإجرائية بمجلس الوزراء",
+    "source": "dustour2"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 13",
+    "quote": "وحرية تأليف الجمعيات كلها مكفولة ضمن دائرة القانون",
+    "source": "dustour2"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有提到政党，只在第13条保障依法结社。",
+    "en": "A search of the whole constitution finds no mention of parties, only freedom of association under law in Article 13."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "LB-22"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "النظام الداخلي لمجلس النواب، المادة 45",
+    "quote": "تحال العرائض والشكاوى إلى هيئة مكتب المجلس",
+    "source": "nizam"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法第47条只写请愿须书面提出。众议院议事规则写由主席团决定存档、交委员会或交部长。检索宪法全文，没有写别的途径。",
+    "en": "Article 47 of the constitution only says petitions must be in writing. The Chamber’s rules have its bureau file them or pass them to a committee or minister. A search of the constitution finds no other path."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 87",
+    "quote": "وسيوضع قانون خاص لتشكيل ديوان المحاسبات",
+    "source": "dustour2"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法要求另立法律设审计法院。选举监督委员会由普通法律设立，不算在内。",
+    "en": "The constitution calls for a law to set up an audit court. The election supervisory commission exists only by ordinary law and is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "رئيس الجمهورية هو رئيس الدولة ورمز وحدة الوطن",
+    "source": "dustour2"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "LB-01",
+    "LB-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "LB-02"
+   ],
+   "note": {
+    "zh": "第一轮没有选出的继续投，没有写最多几轮。",
+    "en": "Voting continues if the first round fails; no maximum is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LB-02"
+   ],
+   "note": {
+    "zh": "众议院的绝对多数，没有写要淘汰候选人。",
+    "en": "An absolute majority of the Chamber; nothing says candidates drop out."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "LB-03",
+    "LB-17"
+   ],
+   "note": {
+    "zh": "宪法只写要符合当议员的条件，年龄出自选举法。",
+    "en": "The constitution only requires the conditions for being a deputy; the age comes from the election law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LB-03"
+   ],
+   "note": {
+    "zh": "卸任满六年后才能再当选。",
+    "en": "Re-election is possible only six years after leaving office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条，只写卸任满六年后才能再当选，没有限制总届数。",
+    "en": "Read Article 49: it only requires a six-year gap and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条，没有写一共最多当几年。",
+    "en": "Read Article 49: it sets no limit on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "returnAfterBreak",
+   "state": "stated",
+   "value": {
+    "n": 6,
+    "unit": "year"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49至63条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 49–63: nobody can remove the president by a single decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "LB-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高委员会，由七名议员和八名高级法官组成。",
+    "en": "The Supreme Council, made up of seven deputies and eight senior judges."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LB-05"
+   ],
+   "note": {
+    "zh": "全体议员三分之二才能起诉，起诉后总统停职。",
+    "en": "Two thirds of all deputies are needed; the president is then suspended."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "governmentStandsIn",
+   "basis": "law",
+   "claims": [
+    "LB-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "earlyElection",
+   "basis": "law",
+   "claims": [
+    "LB-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "LB-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ],
+   "note": {
+    "zh": "由总统指定，依据是对议员的征询。征询有约束力，但不是一次投票。",
+    "en": "Designated by the president after consulting deputies. The consultation is binding but is not a vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "LB-06"
+   ],
+   "note": {
+    "zh": "原文写依据“有约束力的议员征询”，并和议长商议。没有写票数怎么算，也没有写能不能不照办。",
+    "en": "The text says on the basis of binding consultations with deputies, in consultation with the speaker. It does not say how they are counted or whether the president may depart from them."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53、64、69条，没有写总理任期几年。总统或众议院新一届开始时，政府视为辞职。",
+    "en": "Read Articles 53, 64 and 69: no number of years is given. The government counts as having resigned when a new president or Chamber takes office."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "LB-09",
+    "LB-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-10",
+    "LB-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53、64、69条，没有写总统能免去总理。罢免部长的办法只针对部长。",
+    "en": "Read Articles 53, 64 and 69: nothing lets the president dismiss the Prime Minister. The dismissal procedure covers ministers only."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LB-05",
+    "LB-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两条路：撤回信任；或者以全体议员三分之二起诉，起诉后即停职，由最高委员会审理。",
+    "en": "Two ways: withdrawing confidence, or impeachment by two thirds of all deputies, after which the Prime Minister leaves office and the Supreme Council tries the case."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "LB-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府失去超过三分之一成员，或总统、众议院新一届开始时，视为辞职。",
+    "en": "The government counts as having resigned if it loses over a third of its members, or when a new president or Chamber takes office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "LB-08"
+   ],
+   "note": {
+    "zh": "组阁令发布后三十天内提交施政声明，争取信任。之前只能处理日常事务。",
+    "en": "Within thirty days of its appointment the government presents its programme and seeks confidence. Until then it only handles daily business."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "LB-09",
+    "LB-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "LB-09"
+   ],
+   "cite": {
+    "article": "المادة 68",
+    "quote": "وجب على هذا الوزير أن يستقيل",
+    "source": "dustour2"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LB-09"
+   ],
+   "note": {
+    "zh": "第34条的一般规则：过半数议员到会，多数票通过。第37条没有另定门槛。",
+    "en": "The general rule in Article 34: a majority of deputies present and a majority vote. Article 37 sets no separate threshold."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第37、68、69条，没有要求同时选出继任人。",
+    "en": "Read Articles 37, 68 and 69: they do not require naming a successor."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ],
+   "note": {
+    "zh": "第22条写要在首个不分教派的众议院选出时设立参议院，条件还没有满足。",
+    "en": "Article 22 provides for a Senate once the first Chamber is elected on a non-confessional basis; that has not happened."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "LB-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由总统提出要求，政府成员三分之二同意才算数。只限三种情况。",
+    "en": "The president must ask and two thirds of the government must agree. Only three situations allow it."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 128,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ],
+   "note": {
+    "zh": "选举法另写6个国外席位，还没有选过，没有算在内。",
+    "en": "The election law also provides six overseas seats, which have never been filled and are not counted."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-E01"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "LB-E04"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "otherVoteBase"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-E04"
+   ],
+   "note": {
+    "zh": "分母是一席所需票数，也就是本选区投票人数除以席数。得票不到这个数的名单出局。",
+    "en": "The base is the votes needed for one seat: voters who took part divided by the seats in the district. Lists below it are excluded."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "LB-E04"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "LB-E04"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "LB-E02"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "LB-E02"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 128,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-E01"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-E01"
+   ],
+   "note": {
+    "zh": "选举附表的原文没有读到。总安全局杂志登的表写每区5到13席，来源等级不够。",
+    "en": "The schedule to the election law has not been read. A table in the General Security magazine gives 5 to 13 seats per district, but that source is not strong enough."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "LB-16"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "LB-17"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-15"
+   ],
+   "note": {
+    "zh": "2026年第41号法律把本届任期例外延长到2028年5月31日。",
+    "en": "Law No. 41 of 2026 exceptionally extended the current term to 31 May 2028."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第27至30、39至41条，没有人能以一纸决定免去议员。",
+    "en": "Read Articles 27–30 and 39–41 of the constitution: nobody can remove a deputy by a single decision."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "LB-22"
+   ],
+   "cite": {
+    "article": "النظام الداخلي لمجلس النواب، المادتان 14 و15",
+    "quote": "وإذا تضمن القرار إبطال نيابة أحد المنتخبين ونجاح سواه يعلن الرئيس ذلك",
+    "source": "nizam"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法委员会裁决选举争议时可以宣布当选无效。宪法和众议院议事规则没有写其他免去议员的办法。",
+    "en": "The Constitutional Council can annul an election when it rules on a dispute. The constitution and the Chamber’s rules give no other way to remove a deputy."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forOtherGroup",
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-E01"
+   ],
+   "note": {
+    "zh": "按教派分配。每席都写明属于哪个教派，基督徒和穆斯林各半；同一选区的选民不分教派一起投票。",
+    "en": "Allotted by religious community. Every seat is assigned to one, split evenly between Christians and Muslims; all voters in a district vote together."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-E06"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "法律写了这6席，但还没有选过；下次选举算哪一步，条文没有写明。",
+    "en": "The law provides for these 6 seats, but they have never been elected; which step applies next is not stated."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "第112、118、122条没有写清选票样式，也没有写怎样和每洲一席配起来。这6席还没有选过。",
+    "en": "Articles 112, 118 and 122 do not make clear the form of the ballot, or how it fits with one seat per continent. These six seats have never been filled."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "第112、118、122条没有写清每人几票，也没有写怎样和每洲一席配起来。这6席还没有选过。",
+    "en": "Articles 112, 118 and 122 do not make clear how many votes each voter has, or how it fits with one seat per continent. These six seats have never been filled."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "第118条写国外投票用比例代表制，算一个选区。没有写国外席位具体用哪种公式，也没有写怎样和每洲一席配起来，所以只填到“按比例”。这6席还没有选过。",
+    "en": "Article 118 says voting abroad uses proportional representation in a single constituency. It does not say which formula applies to the overseas seats or how it fits with one seat per continent, so only the general concept is recorded. These six seats have never been filled."
+   },
+   "cite": {
+    "article": "قانون الانتخاب رقم 44/2017، المادة 118",
+    "quote": "يجري الاقتراع في الخارج على أساس النظام النسبي ودائرة انتخابية واحدة",
+    "source": "intikhab"
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "第112、118、122条没有写清名单门槛，也没有写怎样和每洲一席配起来。这6席还没有选过。",
+    "en": "Articles 112, 118 and 122 do not make clear a threshold for lists, or how it fits with one seat per continent. These six seats have never been filled."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "LB-16"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "LB-17"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-15"
+   ],
+   "note": {
+    "zh": "2026年第41号法律把本届任期例外延长到2028年5月31日。",
+    "en": "Law No. 41 of 2026 exceptionally extended the current term to 31 May 2028."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14",
+    "LB-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，议员部分没有写届数或累计年数限制。选举法第7、8条的参选条件里也没有。",
+    "en": "A search of the whole constitution finds no limit on terms or years for deputies, nor do the candidacy rules in Articles 7 and 8 of the election law."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第27至30、39至41条，没有人能以一纸决定免去议员。",
+    "en": "Read Articles 27–30 and 39–41 of the constitution: nobody can remove a deputy by a single decision."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "LB-22"
+   ],
+   "cite": {
+    "article": "النظام الداخلي لمجلس النواب، المادتان 14 و15",
+    "quote": "وإذا تضمن القرار إبطال نيابة أحد المنتخبين ونجاح سواه يعلن الرئيس ذلك",
+    "source": "nizam"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法委员会裁决选举争议时可以宣布当选无效。宪法和众议院议事规则没有写其他免去议员的办法。",
+    "en": "The Constitutional Council can annul an election when it rules on a dispute. The constitution and the Chamber’s rules give no other way to remove a deputy."
+   }
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "LB-14"
+   ]
+  },
+  {
+   "obj": "overseasSeats",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forOverseas",
+   "basis": "law",
+   "claims": [
+    "LB-E06"
+   ],
+   "note": {
+    "zh": "同时按教派分，基督徒和穆斯林各3席。",
+    "en": "Also allotted by community, three Christian and three Muslim."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "LB-21"
+   ],
+   "note": {
+    "zh": "要先告知内阁，并由总理副署。只能要求一次，众议院不能拒绝重议。",
+    "en": "The cabinet must be told first and the Prime Minister countersigns. It can be used once, and the Chamber may not refuse to reconsider."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LB-21"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LB-20"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 1,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-20"
+   ],
+   "note": {
+    "zh": "议院认定紧急的，五天。",
+    "en": "Five days if the Chamber declares the law urgent."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "becomesLaw",
+   "basis": "law",
+   "claims": [
+    "LB-20"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "LB-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "LB-19"
+   ],
+   "cite": {
+    "article": "النظام الداخلي لمجلس النواب، المادة 101",
+    "quote": "لا يجوز أن يوقع إقتراح القانون أكثر من عشرة نواب",
+    "source": "nizam"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法写众议院有提案权，议事规则写由议员签名提出，最多十人。",
+    "en": "The constitution gives the right to the Chamber; its rules have deputies sign proposals, ten at most."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "LB-22"
+   ],
+   "cite": {
+    "article": "القانون رقم 250، المادة 22",
+    "quote": "إن النص الذي تقرر بطلانه يعتبر",
+    "source": "qanun250"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判无效的条文视为从未颁布，任何人不得援引。",
+    "en": "A provision held void is treated as never issued, and nobody may rely on it."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 3",
+    "quote": "لا يجوز تعديل حدود المناطق الإدارية إلا بموجب قانون",
+    "source": "dustour2"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写地方机关或它们的权限。第3条只写行政区界线要用法律修改。",
+    "en": "A search of the whole constitution finds nothing on local bodies or their powers. Article 3 only says administrative boundaries are changed by law."
+   }
+  },
+  {
+   "obj": "amendmentByHead",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-24"
+   ],
+   "note": {
+    "zh": "要三分之二的议员到会，并以同样的多数通过。",
+    "en": "Two thirds of deputies must be present, and the vote needs the same majority."
+   }
+  },
+  {
+   "obj": "amendmentByHead",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LB-24"
+   ],
+   "note": {
+    "zh": "第76至79条把步骤列全，没有公投。",
+    "en": "Articles 76–79 set out every step and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LB-24"
+   ],
+   "note": {
+    "zh": "提议时也要全体议员三分之二。政府不同意的，要四分之三才能坚持。",
+    "en": "The proposal itself also needs two thirds of all deputies. If the government disagrees, insisting takes three quarters."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LB-24"
+   ],
+   "note": {
+    "zh": "第76至79条把步骤列全，没有公投。",
+    "en": "Articles 76–79 set out every step and include no referendum."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 65، البند 5",
+    "quote": "إعلان حالة الطوارئ وإلغاؤها",
+    "source": "dustour2"
+   },
+   "complete": true,
+   "note": {
+    "zh": "属于基本事项，要政府成员三分之二同意。",
+    "en": "A basic issue that needs two thirds of the government’s members."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 65، البند 5",
+    "quote": "إعلان حالة الطوارئ وإلغاؤها",
+    "source": "dustour2"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第65条，没有写要不要议会同意。规定细节的法律没有收进来。",
+    "en": "Read Article 65: it does not say whether parliament must agree. The law with the details has not been collected."
+   }
+  }
+ ]
+}

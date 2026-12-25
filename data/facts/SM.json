@@ -1,0 +1,1195 @@
+{
+ "country": "SM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "圣马力诺",
+   "en": "San Marino"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "captains",
+   "zh": "两位执政官",
+   "en": "Captains Regent"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "congress",
+   "zh": "国务会议",
+   "en": "Congress of State"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "council",
+   "zh": "大议会",
+   "en": "Great and General Council"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "council",
+   "zh": "大议会",
+   "en": "Great and General Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "councilSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "大议会席位",
+   "en": "Seats in the Great and General Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "合宪性保障委员会",
+   "en": "Guarantors’ Panel on the Constitutionality of Rules"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改《宣言》和制定宪法性法律",
+   "en": "Amending the Declaration and passing constitutional laws"
+  },
+  {
+   "id": "amendmentTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "三分之二通过",
+   "en": "Passed by two thirds"
+  },
+  {
+   "id": "amendmentAbsolute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "绝对多数通过，再交公投",
+   "en": "Passed by an absolute majority, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "堡区",
+   "en": "Castelli (townships)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-24"
+   ],
+   "cite": {
+    "article": "art. 2",
+    "quote": "La sovranità della Repubblica risiede nel popolo, che la esercita nelle forme statutarie della democrazia rappresentativa.",
+    "source": "dd"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《宣言》全文“单一”“不可分”“联邦”“分权”，都没有。圣马力诺没有单一的宪法典，这里以《宣言》为准。",
+    "en": "A search of the Declaration for unitary, indivisible, federal and decentralised finds nothing. San Marino has no single constitutional code; the Declaration is used here."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1",
+    "quote": "La Repubblica di San Marino riconosce, come parte integrante del proprio ordinamento",
+    "source": "dd"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "SM-06"
+   ],
+   "cite": {
+    "article": "art. 3",
+    "quote": "Al Congresso di Stato spetta il potere di governo secondo i principi di collegialità e di responsabilità.",
+    "source": "dd"
+   },
+   "note": {
+    "zh": "原文写“治理权”属于国务会议。",
+    "en": "The text gives the power of government to the Congress of State."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "governmentHeadExists",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "SM-06"
+   ],
+   "note": {
+    "zh": "没有写首脑。会议由两位执政官召集和协调，执政官不是会议成员。",
+    "en": "No head is named. The Captains Regent convene and coordinate its meetings without being members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "SM-23"
+   ],
+   "cite": {
+    "article": "art. 8",
+    "quote": "Tutti i cittadini hanno diritto di associarsi con metodo democratico in partiti politici ed in sindacati.",
+    "source": "dd"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ],
+   "cite": {
+    "article": "LQ 55/2003, art. 11",
+    "quote": "può avvenire in via diretta ovvero incidentale nell’ambito dei giudizi pendenti avanti agli organi giudiziari",
+    "source": "gd"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院只能提请，不能自己认定。",
+    "en": "Ordinary courts may only refer; they cannot decide the question."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 15",
+    "quote": "E' garantita la tutela giurisdizionale dei diritti soggettivi e degli interessi legittimi davanti agli organi della giurisdizione ordinaria, amministrativa e d'innanzi al Collegio Garante della costituzionalità delle norme.",
+    "source": "dd"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ],
+   "cite": {
+    "article": "art. 15",
+    "quote": "E' garantita la tutela giurisdizionale dei diritti soggettivi e degli interessi legittimi davanti agli organi della giurisdizione ordinaria, amministrativa e d'innanzi al Collegio Garante della costituzionalità delle norme.",
+    "source": "dd"
+   },
+   "complete": true,
+   "note": {
+    "zh": "个人只能在诉讼中由法官或当事人提出合宪性问题，单个公民不能直接提请。",
+    "en": "An individual can raise constitutionality only within a pending case; a single citizen cannot apply directly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "LC 185/2005, art. 6",
+    "quote": "Ai Capitani Reggenti possono rivolgersi i cittadini per la presentazione di esposti relativi all’attività posta in essere da organi dello Stato",
+    "source": "rg"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "SM-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法委员会，写在宪法性法律里。《宣言》和手上的宪法性法律没有审计、监察专员或选举委员会的专条。",
+    "en": "The Judicial Council, set up by a constitutional law. The Declaration and the constitutional laws at hand have no article on audit, an ombudsman or an election commission."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SM-02"
+   ],
+   "cite": {
+    "article": "art. 3",
+    "quote": "L'Ufficio di Capo dello Stato è esercitato da due Capitani Reggenti in base al principio di collegialità.",
+    "source": "dd"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "jointHolders",
+   "basis": "law",
+   "claims": [
+    "SM-01",
+    "SM-02"
+   ],
+   "note": {
+    "zh": "两人并列，地位相同，共同决定。",
+    "en": "Two holders of equal rank who decide together."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ],
+   "note": {
+    "zh": "由大议会投票选出，不分选区。每张选票写两个名字。",
+    "en": "Elected by the Council, with no constituencies. Each ballot names two candidates."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ],
+   "note": {
+    "zh": "1945年的法律写选票上两个名字一起计票。",
+    "en": "Under the 1945 law the two names on a ballot are counted as a pair."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ],
+   "cite": {
+    "article": "LQ 186/2005, art. 1",
+    "quote": "a maggioranza dei consiglieri votanti",
+    "source": "rg"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ],
+   "cite": {
+    "article": "L. 15/1945",
+    "quote": "venga esperito il ballottaggio valido qualunque sia il numero dei voti ottenuti",
+    "source": "rg"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateConditions",
+   "state": "stated",
+   "value": "bornCitizen",
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 0.5,
+   "basis": "law",
+   "claims": [
+    "SM-02"
+   ],
+   "note": {
+    "zh": "任期六个月，4月1日和10月1日就职。",
+    "en": "The term is six months, starting on 1 April and 1 October."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SM-02"
+   ],
+   "note": {
+    "zh": "卸任满三年才能再次当选。",
+    "en": "Re-election is possible only three years after leaving office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-02"
+   ],
+   "cite": {
+    "article": "LQ 186/2005, art. 2",
+    "quote": "I Capitani Reggenti cessati di carica non sono rieleggibili prima che siano trascorsi tre anni dalla fine del precedente mandato.",
+    "source": "rg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186号特别法律第2条，只要求隔三年，没有写一生最多几届。",
+    "en": "Read Article 2 of Qualified Law 186/2005: it requires a three-year gap and states no lifetime cap."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186号特别法律第2、5条，没有累计年数的限制。",
+    "en": "Read Articles 2 and 5 of Qualified Law 186/2005; no cap on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-03"
+   ],
+   "cite": {
+    "article": "LC 185/2005, art. 7",
+    "quote": "I Capitani Reggenti non sono perseguibili sotto qualsiasi forma e per qualsiasi titolo durante il periodo di durata del loro mandato.",
+    "source": "rg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了关于执政官的第185号宪法性法律和第186号特别法律，没有中途免职的规定，责任在卸任后追究。",
+    "en": "Read Constitutional Law 185/2005 and Qualified Law 186/2005 on the Captains Regent; neither provides for removal in office, and accountability follows after the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-03"
+   ],
+   "cite": {
+    "article": "LC 185/2005, art. 7",
+    "quote": "I Capitani Reggenti non sono perseguibili sotto qualsiasi forma e per qualsiasi titolo durante il periodo di durata del loro mandato.",
+    "source": "rg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了关于执政官的第185号宪法性法律和第186号特别法律，没有中途免职的规定，责任在卸任后追究。",
+    "en": "Read Constitutional Law 185/2005 and Qualified Law 186/2005 on the Captains Regent; neither provides for removal in office, and accountability follows after the term."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "SM-05"
+   ],
+   "note": {
+    "zh": "先以绝对多数通过施政纲领，再一次选出全部国务秘书。",
+    "en": "The Council first approves the programme by an absolute majority, then elects all the Secretaries of State in one vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SM-05"
+   ],
+   "note": {
+    "zh": "有非议员入选的，这部分人要全体议员三分之二赞成。两位执政官不投票，多数按58人计算。",
+    "en": "Persons who are not councillors need two thirds. The two Captains Regent do not vote, so majorities are counted on 58 members."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "SM-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "SM-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-07",
+    "SM-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第183号宪法性法律第3、9条只写通过后国务会议必须辞职，留任处理日常事务到新的国务会议产生，没有要求同时定出接任人。",
+    "en": "Articles 3 and 9 of Constitutional Law 183 say only that the Congress must resign and stay on for daily business until a new one is formed. They do not require naming a successor at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SM-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SM-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "SM-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SM-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SM-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SM-14"
+   ],
+   "cite": {
+    "article": "L. 6/1996, art. 9",
+    "quote": "Nei casi previsti dal comma secondo, i Capitani Reggenti sciolgono il Consiglio Grande e Generale",
+    "source": "el"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在法律列明的情形出现时解散：失去30名成员、没有通过施政纲领、没有选出国务秘书等。执政官发布命令，条文没有给选择余地。",
+    "en": "Dissolution follows only when listed conditions occur, such as the loss of 30 members or failure to approve the programme or elect the Secretaries. The Captains Regent issue the decree and are given no choice."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ],
+   "cite": {
+    "article": "L. 6/1996, art. 10",
+    "quote": "il corpo elettorale costituisce un collegio unico",
+    "source": "el"
+   },
+   "note": {
+    "zh": "全国一个选区。",
+    "en": "The whole country is one constituency."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListBonus",
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ],
+   "cite": {
+    "article": "L. 6/1996, art. 40",
+    "quote": "ad essa vengono assegnati, a titolo di premio di stabilità, tanti seggi aggiuntivi rispetto a quelli spettanti quanti ne mancano al raggiungimento del numero di 35",
+    "source": "el"
+   },
+   "note": {
+    "zh": "先依次除以1、2、3……按商数大小分60席，胜选方不足35席时补到35席。",
+    "en": "Seats are first shared by the highest quotients on dividing by 1, 2, 3 and so on; a winner with fewer than 35 seats is raised to 35."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ],
+   "note": {
+    "zh": "首轮没有胜选者、两次组阁谈判又都不成时，才有第二轮。",
+    "en": "A second round is held only if the first produces no winner and two rounds of negotiation fail."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "L. 6/1996, art. 36",
+    "quote": "L’elettore residente in territorio può manifestare la preferenza per tre candidati appartenenti alla lista prescelta.",
+    "source": "el"
+   },
+   "note": {
+    "zh": "住在国外的选民只能圈一人。",
+    "en": "Voters living abroad may mark only one candidate."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SM-11"
+   ],
+   "cite": {
+    "article": "L. 6/1996, art. 40",
+    "quote": "Verifica quale delle due liste o coalizioni di liste ha ottenuto più voti validi",
+    "source": "el"
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SM-13"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SM-12"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《宣言》、选举法汇编和《大议会规则》“连任”“再次当选”，没有对议员的限制。",
+    "en": "A search of the Declaration, the consolidated election law and the Council’s rules for re-election finds no limit for councillors."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《宣言》、选举法汇编和《大议会规则》“连任”“再次当选”，没有对议员的限制。",
+    "en": "A search of the Declaration, the consolidated election law and the Council’s rules for re-election finds no limit for councillors."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《宣言》、选举法汇编和《大议会规则》“连任”“再次当选”，没有对议员的限制。",
+    "en": "A search of the Declaration, the consolidated election law and the Council’s rules for re-election finds no limit for councillors."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-10"
+   ]
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Regolamento del CGG, art. 5",
+    "quote": "dichiara la decadenza del Consigliere e con presa d’atto procede contestualmente alla sua sostituzione",
+    "source": "rc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《宣言》第3条和《大议会规则》第5条，没有人能以一纸决定免去议员。",
+    "en": "Read Article 3 of the Declaration and Article 5 of the Council’s rules; nobody can dismiss a councillor by order."
+   }
+  },
+  {
+   "obj": "councilSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Regolamento del CGG, art. 5",
+    "quote": "dichiara la decadenza del Consigliere e con presa d’atto procede contestualmente alla sua sostituzione",
+    "source": "rc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去参选资格，或无故连续六个月以上不出席的，由大议会宣布失去席位。",
+    "en": "The Council declares the seat lost when a member loses eligibility or is absent without leave for more than six consecutive months."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "constitutionalReturnOnly",
+   "basis": "law",
+   "claims": [
+    "SM-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SM-17"
+   ],
+   "cite": {
+    "article": "LC 185/2005, art. 4",
+    "quote": "Se il Consiglio approva nuovamente la legge questa deve essere promulgata.",
+    "source": "rg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第185号宪法性法律第4条和第186号特别法律第7条，只写再次通过后必须颁布，没有另写票数。",
+    "en": "Read Article 4 of Constitutional Law 185/2005 and Article 7 of Qualified Law 186/2005; a law passed again must be promulgated, and no special majority is stated."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "SM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "SM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "SM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "localPropose",
+   "basis": "law",
+   "claims": [
+    "SM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "SM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SM-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 15,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "SM-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "SM-19"
+   ],
+   "note": {
+    "zh": "六个月后失效，对案件当事人立即有效。",
+    "en": "The law lapses after six months; for the parties to the case the ruling applies at once."
+   }
+  },
+  {
+   "obj": "amendmentTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SM-24"
+   ],
+   "cite": {
+    "article": "art. 3 bis",
+    "quote": "Sono approvate nel loro complesso con la maggioranza dei due terzi dei componenti il Consiglio Grande e Generale. Se approvate con la maggioranza assoluta sono sottoposte a referendum confermativo entro novanta giorni dalla loro approvazione.",
+    "source": "dd"
+   },
+   "note": {
+    "zh": "两位执政官不投票，多数按58人计算。",
+    "en": "The two Captains Regent do not vote, so majorities are counted on 58 members."
+   }
+  },
+  {
+   "obj": "amendmentTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SM-24"
+   ],
+   "cite": {
+    "article": "art. 3 bis",
+    "quote": "Sono approvate nel loro complesso con la maggioranza dei due terzi dei componenti il Consiglio Grande e Generale. Se approvate con la maggioranza assoluta sono sottoposte a referendum confermativo entro novanta giorni dalla loro approvazione.",
+    "source": "dd"
+   }
+  },
+  {
+   "obj": "amendmentAbsolute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SM-24"
+   ],
+   "cite": {
+    "article": "art. 3 bis",
+    "quote": "Sono approvate nel loro complesso con la maggioranza dei due terzi dei componenti il Consiglio Grande e Generale. Se approvate con la maggioranza assoluta sono sottoposte a referendum confermativo entro novanta giorni dalla loro approvazione.",
+    "source": "dd"
+   },
+   "note": {
+    "zh": "两位执政官不投票，多数按58人计算。",
+    "en": "The two Captains Regent do not vote, so majorities are counted on 58 members."
+   }
+  },
+  {
+   "obj": "amendmentAbsolute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "SM-24"
+   ],
+   "cite": {
+    "article": "art. 3 bis",
+    "quote": "Sono approvate nel loro complesso con la maggioranza dei due terzi dei componenti il Consiglio Grande e Generale. Se approvate con la maggioranza assoluta sono sottoposte a referendum confermativo entro novanta giorni dalla loro approvazione.",
+    "source": "dd"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "SM-22"
+   ],
+   "note": {
+    "zh": "读了第158号法律：堡区委员会管理预算、财产和服务，规章只有委员会内部的议事规则，另可提出法案。",
+    "en": "Read Law 158/2020: the township councils manage a budget, property and services; the only rules they make are their own standing orders. They may also propose bills."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "SM-22"
+   ]
+  }
+ ]
+}

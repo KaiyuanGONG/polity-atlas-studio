@@ -1,0 +1,1891 @@
+{
+ "country": "TT",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "特立尼达和多巴哥",
+   "en": "Trinidad and Tobago"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cab",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parl",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "mps",
+   "partOf": "firstChamber",
+   "zh": "选区议员",
+   "en": "Constituency members"
+  },
+  {
+   "id": "firstChamberSeatsExOfficio",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "因职议员（院外议长）",
+   "en": "Ex officio seat (outside Speaker)"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeatsPm",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "总理建议任命的参议员",
+   "en": "Senators appointed on the Prime Minister’s advice"
+  },
+  {
+   "id": "secondChamberSeatsOpposition",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "反对党领袖建议任命的参议员",
+   "en": "Senators appointed on the Opposition Leader’s advice"
+  },
+  {
+   "id": "secondChamberSeatsPersonalChoice",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "总统自行选定的参议员",
+   "en": "Senators chosen by the President personally"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第54条第2、3款没有列出的条款",
+   "en": "Route for provisions not listed in section 54(2) or (3)"
+  },
+  {
+   "id": "amendmentByTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第54条第2款所列条款的路径",
+   "en": "Route for provisions listed in section 54(2)"
+  },
+  {
+   "id": "amendmentByThreeQuarters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第54条第3款所列条款的路径",
+   "en": "Route for provisions listed in section 54(3)"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipal",
+   "zh": "市政机关（特立尼达岛）",
+   "en": "Municipal Corporations (Trinidad)"
+  },
+  {
+   "id": "unitsTobago",
+   "class": "territorialUnit",
+   "entity": "assembly",
+   "zh": "多巴哥岛（多巴哥议会）",
+   "en": "Tobago (Tobago House of Assembly)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(2)",
+    "quote": "Trinidad and Tobago shall comprise the Island of Trinidad, the Island of Tobago",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写单一制、联邦或不可分。第1条只写主权国家，领土包括特立尼达岛和多巴哥岛。",
+    "en": "A search of the full Constitution finds no wording such as unitary, federal or indivisible. Section 1 only calls the country a sovereign State made up of the islands of Trinidad and Tobago."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "The Republic of Trinidad and Tobago shall be a",
+    "source": "con"
+   },
+   "note": {
+    "zh": "国名和第1条都写共和国。",
+    "en": "The name and section 1 both use the word Republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "TT-11"
+   ],
+   "note": {
+    "zh": "写在总统名下，一般须照内阁的建议行使。",
+    "en": "Vested in the President, who as a rule must act on the advice of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 4(e)",
+    "quote": "the right to join political parties and to express political views",
+    "source": "con"
+   },
+   "note": {
+    "zh": "写有加入政党和表达政治见解的权利，没有写可以组建政党。第49条另写退党或被开除党籍的众议员失去席位。",
+    "en": "The text protects the right to join political parties and to express political views. It does not mention forming one. Section 49 adds that a member who leaves or is expelled from the party loses the seat."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "TT-22"
+   ],
+   "cite": {
+    "article": "s. 14(4)",
+    "quote": "the person presiding in that Court may, and shall if any party to the proceedings so requests, refer the question to the High Court",
+    "source": "con"
+   },
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院和枢密院司法委员会。下级法院遇到基本权利问题，可以移送高等法院，当事人要求时须移送，除非明显无理。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and the Judicial Committee of the Privy Council. Lower courts may refer rights questions to it and must do so if a party asks, unless the question is frivolous."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "TT-22"
+   ],
+   "cite": {
+    "article": "s. 14(1)",
+    "quote": "that person may apply to the High Court for redress by way of originating motion",
+    "source": "con"
+   },
+   "note": {
+    "zh": "向高等法院申请。",
+    "en": "By application to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 116(1)–(2)",
+    "quote": "There shall be an Auditor General for Trinidad",
+    "source": "con"
+   },
+   "note": {
+    "zh": "审计长每年审计公共账目。",
+    "en": "The Auditor General audits the public accounts every year."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 91(1), 93(1)",
+    "quote": "There shall be an Ombudsman for Trinidad",
+    "source": "con"
+   },
+   "note": {
+    "zh": "监察专员，调查政府部门的行政行为。",
+    "en": "The Ombudsman investigates administrative action by government departments."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 71(1), (11)–(12)",
+    "quote": "The registration of voters and the conduct of elections in every constituency shall be subject to the direction and supervision of the Commission.",
+    "source": "con"
+   },
+   "note": {
+    "zh": "选举和选区划界委员会，管选民登记、选举和选区。",
+    "en": "The Elections and Boundaries Commission handles registration, elections and constituency boundaries."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "TT-37"
+   ],
+   "cite": {
+    "article": "s. 110(1)",
+    "quote": "There shall be a Judicial and Legal Service",
+    "source": "con"
+   },
+   "note": {
+    "zh": "司法和法律服务委员会，对首席大法官以外的法官任命提出建议，也可以要求启动法官免职调查。",
+    "en": "The Judicial and Legal Service Commission advises on judges other than the Chief Justice and may ask for an inquiry into removing a judge."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 138(1)–(2)",
+    "quote": "There shall be an Integrity Commission",
+    "source": "con"
+   },
+   "note": {
+    "zh": "廉政委员会，收取议员、部长等人的财产申报。宪法另设薪酬审查委员会（第140条），只审查薪酬，没有填。",
+    "en": "The Integrity Commission receives declarations of assets from members of Parliament, ministers and others. The Constitution also creates a Salaries Review Commission (section 140), which only reviews pay and is not entered."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ],
+   "cite": {
+    "article": "s. 22",
+    "quote": "Head of State and Commander-in-Chief of the armed forces",
+    "source": "con"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ],
+   "note": {
+    "zh": "选举团就是两院全体议员，开联合会议秘密投票。",
+    "en": "The Electoral College is made up of all members of both Houses, who meet together and vote by secret ballot."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ],
+   "note": {
+    "zh": "得票最多者当选，票数相同时由众议院议长投决定票。只有一名候选人时不投票。",
+    "en": "The candidate with the most votes wins, and the Speaker breaks a tie. A sole candidate is declared elected without a vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TT-25"
+   ],
+   "note": {
+    "zh": "补选的总统只做完前任剩下的任期。议会可以延长最多四个月，以避开解散期间。没有选出继任者的，任期延续到选出后三十天。",
+    "en": "A replacement serves only the rest of the term. Parliament may extend a term by up to four months to avoid a dissolution. If no successor has been elected, the term runs until thirty days after one is."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 33(1)",
+    "quote": "hold office for a term of five years",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第22至36条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 22 to 36."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 33(1)",
+    "quote": "hold office for a term of five years",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第22至36条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 22 to 36."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 33(1)",
+    "quote": "hold office for a term of five years",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第22至36条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 22 to 36."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-02"
+   ],
+   "note": {
+    "zh": "没有人能以决定免去总统，只能走第35、36条的程序。",
+    "en": "Nobody can dismiss the President by decision; only the procedure in sections 35 and 36 applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "TT-02"
+   ],
+   "note": {
+    "zh": "众议院提出动议，三分之一以上众议员签名。两院联合开会以全体三分之二通过后交专门法庭调查，最后再由联合会议以全体三分之二决议。",
+    "en": "A motion starts in the House, signed by at least one third of its members. Both Houses sitting together must adopt it by two thirds of their total membership, a tribunal investigates, and removal needs the same joint majority."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "TT-02"
+   ],
+   "cite": {
+    "article": "s. 36(1)(d)",
+    "quote": "investigate the complaint and report on the facts to the House of Representatives",
+    "source": "con"
+   },
+   "note": {
+    "zh": "首席大法官和四名法官组成的专门法庭先调查并报告。",
+    "en": "A tribunal of the Chief Justice and four other judges first investigates and reports."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TT-05",
+    "TT-12"
+   ],
+   "note": {
+    "zh": "内阁统一指挥和控制政府，由总理和其他部长组成，其他部长照总理的建议任命。",
+    "en": "The Cabinet has general direction and control of the government. It is made up of the Prime Minister and other ministers, who are appointed on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TT-03",
+    "TT-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-27"
+   ],
+   "note": {
+    "zh": "第76、77条没有写年数。",
+    "en": "Sections 76 and 77 give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-09",
+    "TT-27"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-09",
+    "TT-27"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TT-03",
+    "TT-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "TT-03",
+    "TT-04"
+   ],
+   "note": {
+    "zh": "有得到公认的多数党院内领袖时必须任命此人，否则由总统判断谁最可能得到多数支持。",
+    "en": "An undisputed House leader of the majority party must be appointed. Otherwise the President judges who is most likely to command a majority."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "TT-09"
+   ],
+   "note": {
+    "zh": "众议院通过不信任决议后七天内，总理没有辞职也没有建议解散的，总统必须撤销任命。没有写别的免职权。",
+    "en": "If the Prime Minister neither resigns nor advises dissolution within seven days of a no-confidence resolution, the President must revoke the appointment. No other power of dismissal is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-08",
+    "TT-09"
+   ],
+   "note": {
+    "zh": "决议须全体众议员过半数。总理可以在七天内改为建议解散议会。",
+    "en": "The resolution needs a majority of all members of the House. Within seven days the Prime Minister may advise dissolution instead."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TT-27"
+   ],
+   "note": {
+    "zh": "议会解散以后，总统通知将重新任命或另行任命总理时，原任期结束。人选仍看谁能得到多数议员支持。",
+    "en": "After a dissolution, the term ends when the President gives notice of a reappointment or of someone else’s appointment. The choice still depends on majority support."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-27"
+   ],
+   "note": {
+    "zh": "不因解散而失去众议院席位的，总理职位随之空缺。",
+    "en": "The office falls vacant if the Prime Minister loses the House seat for a reason other than dissolution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-09",
+    "TT-27"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-03",
+    "TT-05",
+    "TT-12"
+   ],
+   "note": {
+    "zh": "第75、76条没有要求议会表决。",
+    "en": "Sections 75 and 76 require no vote in Parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-07",
+    "TT-08",
+    "TT-09",
+    "TT-26"
+   ],
+   "note": {
+    "zh": "决议针对总理。总理七天内可以辞职，也可以建议解散；都不做的，总统必须撤销任命。其他部长在新总理任命时离任。",
+    "en": "The resolution is directed at the Prime Minister, who may resign or advise dissolution within seven days. Failing both, the President must revoke the appointment. Other ministers leave when a new Prime Minister is appointed."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-06",
+    "TT-09"
+   ],
+   "note": {
+    "zh": "第77条第1款没有要求先选定接任人。",
+    "en": "Section 77(1) does not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TT-29"
+   ],
+   "note": {
+    "zh": "议会由总统、参议院和众议院组成。",
+    "en": "Parliament consists of the President, the Senate and the House of Representatives."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "TT-10"
+   ],
+   "note": {
+    "zh": "总统照总理的建议解散整个议会，两院同时解散。",
+    "en": "The President dissolves Parliament, both Houses together, on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TT-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TT-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TT-16"
+   ],
+   "cite": {
+    "article": "s. 73(1)",
+    "quote": "in accordance with the first-past-the-post system",
+    "source": "con"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TT-16"
+   ],
+   "cite": {
+    "article": "s. 73(1)",
+    "quote": "in accordance with the first-past-the-post system",
+    "source": "con"
+   },
+   "note": {
+    "zh": "一轮。重新计票后得票仍相同的，选举作废，另行选举（选举规则第101条）。",
+    "en": "One round. If a recount still shows a tie, the election is void and a new one is held (Election Rules, rule 101)."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Representation of the People Act s. 37(b)",
+    "quote": "vote for more than one candidate",
+    "source": "rop"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Representation of the People Act s. 37(b)",
+    "quote": "vote for more than one candidate",
+    "source": "rop"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "宪法写36席，或总统命令所定的别的选区数（第46、70条）。现行的划界命令手上没有。",
+    "en": "The Constitution sets 36 seats, or another number of constituencies fixed by presidential order (sections 46 and 70). The current order is not on hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TT-33"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TT-15"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 49(2)(b)",
+    "quote": "he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第46至49A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 46 to 49A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 49(2)(b)",
+    "quote": "he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第46至49A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 46 to 49A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 49(2)(b)",
+    "quote": "he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第46至49A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 46 to 49A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-33"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 49(2)(b)",
+    "quote": "he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "第49条列出失去席位的情形，没有让总统或议会决定免去议员。",
+    "en": "Section 49 lists how a seat is lost and gives neither the President nor Parliament a power to dismiss a member."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "TT-13"
+   ],
+   "note": {
+    "zh": "被所属政党开除，院内领袖通知议长宣布后，十四天内没有起诉的，失去席位；起诉的，等法院定案。",
+    "en": "A member expelled by the party loses the seat if no legal challenge follows within fourteen days of the Speaker’s declaration. If there is one, the seat falls vacant once the courts confirm it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-13",
+    "TT-15"
+   ],
+   "cite": {
+    "article": "s. 49(2)(b)",
+    "quote": "he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "出现第49条列明的情形即失去席位，例如失去公民身份、长期缺席、退出当选时所属政党。有争议时由高等法院裁判（第52条）。",
+    "en": "The seat is lost when a case listed in section 49 arises, such as loss of citizenship, prolonged absence or resignation from the party. Disputes go to the High Court (section 52)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 1
+   },
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "不一定有：众议院从议员以外选出议长时才有这一席。",
+    "en": "It exists only when the House elects a Speaker from outside its membership."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第46条没有写年数。",
+    "en": "The seat goes with the office; section 46 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "第46条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Section 46 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "TT-30"
+   ],
+   "cite": {
+    "article": "s. 46(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "con"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "TT-10"
+   ],
+   "note": {
+    "zh": "总统照总理的建议解散整个议会，两院同时解散。",
+    "en": "The President dissolves Parliament, both Houses together, on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TT-15",
+    "TT-31"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ],
+   "note": {
+    "zh": "总统须照总理的建议任命。",
+    "en": "The President must follow the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "note": {
+    "zh": "总统照总理的建议宣布席位空缺。",
+    "en": "The President declares the seat vacant on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "note": {
+    "zh": "由总理决定，总统宣布。",
+    "en": "The Prime Minister decides and the President makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-31"
+   ],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "出现第43条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 43 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TT-15",
+    "TT-31"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "TT-14"
+   ],
+   "note": {
+    "zh": "总统须照反对党领袖的建议任命。",
+    "en": "The President must follow the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "note": {
+    "zh": "总统照反对党领袖的建议宣布席位空缺。",
+    "en": "The President declares the seat vacant on the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "note": {
+    "zh": "由反对党领袖决定，总统宣布。",
+    "en": "The Leader of the Opposition decides and the President makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-31"
+   ],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "出现第43条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 43 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TT-28"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "TT-28"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TT-15",
+    "TT-31"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第40至43条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 40 to 43."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TT-28"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "TT-28"
+   ],
+   "note": {
+    "zh": "从经济、社会、社区组织和其他重要领域的杰出人士中选定。",
+    "en": "Chosen from outstanding people in economic, social or community organisations and other major fields."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "note": {
+    "zh": "由总统自行决定是否宣布席位空缺。",
+    "en": "The President decides personally whether to declare the seat vacant."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TT-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TT-31"
+   ],
+   "cite": {
+    "article": "s. 43(2)(a)–(d)",
+    "quote": "he is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "con"
+   },
+   "note": {
+    "zh": "出现第43条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 43 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "TT-20"
+   ],
+   "note": {
+    "zh": "条文写总统表示同意或不予同意，一般须照内阁或获授权部长的建议。",
+    "en": "The President signifies assent or withholds it, normally on the advice of the Cabinet or an authorised minister."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TT-20"
+   ],
+   "note": {
+    "zh": "第61条没有写不予同意以后议会怎样再通过。读了第53至65条。",
+    "en": "Section 61 does not say how Parliament may pass a bill again after assent is withheld. Read: sections 53 to 65."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 2",
+    "quote": "Constitution is void to the extent of the inconsistency",
+    "source": "con"
+   },
+   "note": {
+    "zh": "只在抵触的范围内无效。写明可以同第4、5条权利不一致，并经每院全体议员五分之三通过的法律，仍然有效，除非证明在尊重个人权利的社会里没有合理理由（第13条）。",
+    "en": "Void only to the extent of the inconsistency. An Act that says it applies despite the rights in sections 4 and 5, passed by three fifths of all members of each House, stands unless shown not to be reasonably justifiable (section 13)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "两院都用一般表决规则：出席并投票的议员过半数。法律须写明以修改宪法为目的。",
+    "en": "Both Houses use the ordinary rule: a majority of members present and voting. The Act must say that its purpose is to alter the Constitution."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "第54条列出的步骤里没有公民投票。",
+    "en": "The steps in section 54 include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "两院各须全体议员的三分之二。",
+    "en": "Two thirds of all members of each House."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "第54条列出的步骤里没有公民投票。",
+    "en": "The steps in section 54 include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "众议院须全体议员的四分之三，参议院须全体议员的三分之二。",
+    "en": "Three quarters of all members of the House and two thirds of all members of the Senate."
+   }
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TT-17"
+   ],
+   "note": {
+    "zh": "第54条列出的步骤里没有公民投票。",
+    "en": "The steps in section 54 include no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "TT-39",
+    "TT-40"
+   ],
+   "cite": {
+    "article": "Municipal Corporations Act s. 221(1)",
+    "quote": "a Council may make such Bye-laws",
+    "source": "mca"
+   },
+   "note": {
+    "zh": "宪法没有设立市政机关，只顺带提到。制定细则的权力来自普通法律，须经总统确认并刊登公报才生效。",
+    "en": "The Constitution mentions municipal corporations only in passing. The power to make bye-laws comes from an ordinary law. They take effect only once confirmed by the President and published in the Gazette."
+   }
+  },
+  {
+   "obj": "unitsTobago",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "TT-24"
+   ],
+   "cite": {
+    "article": "Tobago House of Assembly Act s. 29(1)",
+    "quote": "the Assembly may propose and adopt Bills in relation to the matters for which it is responsible under section 25",
+    "source": "tha"
+   },
+   "note": {
+    "zh": "宪法设立多巴哥议会，职权留给议会立法规定。它制定并执行列明事项的政策，可以提出法案，但要经内阁同意提交议会通过才成为法律。",
+    "en": "The Constitution creates the Assembly and leaves its powers to Acts of Parliament. It makes and carries out policy on listed matters. It may propose bills, which become law only if the Cabinet agrees to submit them and Parliament passes them."
+   }
+  },
+  {
+   "obj": "unitsTobago",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "TT-24"
+   ],
+   "cite": {
+    "article": "s. 141A(1)",
+    "quote": "There shall be an Assembly for Tobago to be called",
+    "source": "con"
+   },
+   "note": {
+    "zh": "宪法第十一A章专为多巴哥设立。",
+    "en": "Chapter 11A of the Constitution is written for Tobago alone."
+   }
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+  "name": ["德国", "Germany"],
+  "native": "Bundesrepublik Deutschland",
+  "figures": {
+    "seats": {"from": "DE-25", "read": "法定基数为{}席"},
+    "goal": {"from": "DE-25", "read": "过半数至少{}人"},
+    "signTo": {"from": "DE-25", "read": "四分之一至少{}人"}
+  },
+  "nodes": {
+    "president": {
+      "is": ["president"],
+      "name": ["联邦总统", "Federal President"],
+      "native": "Bundespräsident",
+      "line": ["提名总理人选，过半当选的必须任命", "Proposes a candidate for Chancellor, and must appoint whoever wins a majority.", "DE-02 DE-04 DE-01 DE-50 de54 de63 de58"]
+    },
+    "pm": {
+      "is": ["chancellor"],
+      "name": ["联邦总理", "Federal Chancellor"],
+      "native": "Bundeskanzler",
+      "line": ["由联邦议院选出，确定施政方针", "Elected by the Bundestag. Sets the guidelines of policy.", "DE-03 DE-13 DE-49 de63 de65 de64"]
+    },
+    "assembly": {
+      "is": ["bundestag", "bundestagMembers"],
+      "name": ["联邦议院", "Bundestag"],
+      "native": "Deutscher Bundestag",
+      "line": ["选举总理，选出继任者才能撤换", "Elects the Chancellor. To replace the Chancellor, it must elect a successor.", "DE-03 DE-05 DE-24 de38 de67 de121"],
+      "seats": "seats"
+    },
+    "senate": {
+      "is": ["bundesrat", "bundesratMembers"],
+      "name": ["联邦参议院", "Bundesrat"],
+      "native": ["Bundesrat", "Federal Council"],
+      "line": ["由各州政府的成员组成", "Made up of members of the Land governments.", "DE-30 DE-32 DE-33 de50 de51 de77"]
+    },
+    "council": {
+      "is": ["constitutionalCourt", "constitutionalJudges"],
+      "name": ["联邦宪法法院", "Federal Constitutional Court"],
+      "native": "Bundesverfassungsgericht",
+      "tag": ["", "Constitutional Court"],
+      "line": ["审查法律是否合宪", "Reviews whether laws are constitutional.", "DE-35 DE-37 DE-38 DE-39 de93 de94 de92"]
+    },
+    "voters": {"is": ["voters"], "name": ["选民", "Voters"], "native": "Wahlberechtigte", "line": ["直接选举联邦议院", "Directly elect the Bundestag.", "DE-24 de38 deW1"]},
+    "funnel": {
+      "name": ["一人两票", "Two votes each"],
+      "native": "Erststimme und Zweitstimme",
+      "line": ["第二票决定各党的席位比例", "The second vote decides each party’s share of the seats.", "DE-26 DE-27 DE-29 deW1 deW4 deW6"]
+    },
+    "local": {
+      "is": ["laender", "landGovernments"],
+      "name": ["各州", "Länder"],
+      "native": ["Länder", "Federal states"],
+      "line": ["有自己的议会和政府，参与联邦立法", "Have their own parliaments and governments, and take part in federal legislation.", "DE-41 DE-43 DE-30 DE-32 de30 de28 de51 de50"]
+    },
+    "parties": {
+      "is": ["parties"],
+      "name": ["政党", "Political parties"],
+      "native": "Parteien",
+      "line": ["自由成立，内部要符合民主原则", "Founded freely. Their internal order must follow democratic principles.", "DE-44 DE-45 de21"]
+    },
+    "revision": {
+      "is": ["basicLawAmendment"],
+      "name": ["修宪", "Constitutional amendment"],
+      "native": "Änderung des Grundgesetzes",
+      "tag": ["", "Amendment"],
+      "line": ["两院各三分之二同意，有些原则不能改", "Needs two thirds of the Bundestag and of the Bundesrat. Some principles may not be changed.", "DE-46 DE-47 DE-48 de79"]
+    }
+  },
+  "relations": {
+    "elect-assembly": {"from": "voters", "to": "assembly", "verb": ["直接选举", "directly elect", "DE-24 de38"], "say": ["", "Voters directly elect the Bundestag"]},
+    "elect-president": {
+      "from": "assembly",
+      "to": "president",
+      "verb": ["和各州一起选举", "elects, with the Länder", "DE-01 de54"],
+      "say": ["", "The members of the Bundestag, and an equal number elected by the parliaments of the Länder, elect the Federal President"],
+      "apart": "资料里选举总统的是联邦大会，画面上没有它的位置，线从联邦议院画出，整句里写明和各州一起"
+    },
+    "propose-pm": {
+      "from": "president",
+      "to": "assembly",
+      "verb": ["提名总理人选", "proposes a Chancellor", "DE-02 de63"],
+      "say": ["", "The Federal President proposes a candidate for Federal Chancellor to the Bundestag"],
+      "apart": "资料里提名的对象是总理人选，提名交给联邦议院表决，线画到联邦议院"
+    },
+    "elect-pm": {"from": "assembly", "to": "pm", "verb": ["选举", "elects", "DE-03 de63"], "say": ["", "The Bundestag elects the Federal Chancellor"]},
+    "elect-successor": {
+      "from": "assembly",
+      "to": "pm",
+      "verb": ["选出继任者", "elects a successor", "DE-05 de67"],
+      "say": ["", "The Bundestag elects a successor to the Federal Chancellor"]
+    },
+    "appoint-pm": {
+      "from": "president",
+      "to": "pm",
+      "verb": ["必须任命当选者", "must appoint the person elected", "DE-12 de67"],
+      "say": ["", "The Federal President must appoint the person elected as Federal Chancellor"]
+    },
+    "dissolve": {
+      "from": "president",
+      "to": "assembly",
+      "verb": ["信任案未过，可依提议解散", "may dissolve after a lost confidence vote", "DE-22 de68"],
+      "say": ["信任案未过时，联邦总统可依总理提议解散联邦议院", "After a lost confidence vote, the Federal President may dissolve the Bundestag on the Chancellor’s proposal"]
+    },
+    "form-senate": {
+      "from": "local",
+      "to": "senate",
+      "verb": ["派政府成员组成", "send government members", "DE-30 de51"],
+      "say": ["", "The governments of the Länder send their members to form the Bundesrat"]
+    },
+    "elect-judges": {
+      "from": "assembly",
+      "to": "council",
+      "verb": ["通常选一半法官", "normally elects half the judges", "DE-35 de93"],
+      "say": ["", "The Bundestag elects half the judges of the Federal Constitutional Court"]
+    },
+    "elect-judges-senate": {
+      "from": "senate",
+      "to": "council",
+      "verb": ["通常选另一半法官", "normally elects the other half", "DE-36 1/2 de93"],
+      "say": ["", "The Bundesrat elects the other half of the judges of the Federal Constitutional Court"]
+    }
+  },
+  "chapters": {
+    "exec": [
+      ["联邦总统由联邦大会选举，任期五年，只能连任一次。", "The Federal Convention elects the Federal President for five years, with only one consecutive re-election.", "DE-01 de54"],
+      ["联邦总理由总统提名，联邦议院选举。过半当选，总统必须任命。", "The Federal President proposes a Chancellor and the Bundestag votes. Whoever wins a majority must be appointed.", "DE-02 DE-03 DE-04 de63"],
+      ["联邦议院要撤换总理，得先以过半数选出继任者。", "To replace the Chancellor, the Bundestag must first elect a successor by a majority of its members.", "DE-05 de67"]
+    ],
+    "parl": [
+      ["联邦议院法定 {seats} 席，由选民直接选举。", "The Bundestag has {seats} seats by law, elected directly by the voters.", "DE-25 DE-24 deW1"],
+      ["联邦参议院由各州政府的成员组成，每州三到六票。", "The Bundesrat is made up of members of the Land governments. Each Land has three to six votes.", "DE-30 DE-31 de51"],
+      ["联邦法律由联邦议院通过，再送交联邦参议院。", "The Bundestag passes federal laws, which then go to the Bundesrat.", "DE-33 de77"]
+    ],
+    "elec": [
+      ["每名选民有两票：一票投选区候选人，一票投政党名单。", "Each voter has two votes: one for a constituency candidate, one for a party list.", "DE-26 deW1"],
+      ["席位按第二票的比例分给政党，不到 5% 的一般分不到。", "Seats go to parties in proportion to second votes. Parties below 5% generally get none.", "DE-27 DE-28 deW4"],
+      ["选区得票第一的政党候选人，还要本党的席位够分，才能当选。", "A party’s candidate who comes first in a constituency is elected only if the party has enough seats.", "DE-29 deW6"]
+    ],
+    "jud": [
+      ["联邦宪法法院有两个庭，每庭八名法官，两院通常各选一半。", "The Federal Constitutional Court has two Senates of eight judges. The Bundestag and the Bundesrat normally elect half each.", "DE-35 DE-36 de93"],
+      ["联邦政府、州政府或四分之一的联邦议员，可以提请审查法律。", "The Federal Government, a Land government or a quarter of the Bundestag can ask it to review a law.", "DE-37 de94"],
+      ["法官独立，只服从法律。", "Judges are independent and subject only to the law.", "DE-39 de97"]
+    ],
+    "local": [
+      ["德国是民主的、社会的联邦制国家。", "Germany is a democratic and social federal state.", "DE-40 de20"],
+      ["国家权力由各州行使，基本法另有规定的除外。", "The Länder exercise state powers, unless the Basic Law provides otherwise.", "DE-41 de30"],
+      ["市镇在法律范围内，自行负责本地事务。", "Municipalities manage local affairs on their own responsibility, within the limits of the laws.", "DE-42 de28"]
+    ],
+    "party": [
+      ["政党可以自由成立，内部秩序要符合民主原则。", "Parties may be founded freely. Their internal order must conform to democratic principles.", "DE-44 DE-45 de21"],
+      ["修改基本法，要联邦议院和联邦参议院各三分之二同意。", "Amending the Basic Law takes two thirds of the Bundestag and two thirds of the Bundesrat.", "DE-46 DE-47 de79"],
+      ["联邦分为各州、各州参与立法，以及第一条、第二十条的原则，都不能触及。", "Three things may not be touched: the division into Länder, their part in legislation, and the principles in Articles 1 and 20.", "DE-48 3 de79"]
+    ]
+  },
+  "practice": [
+    {
+      "ch": "exec",
+      "t": ["撤换总理的提案，1972 年差两票没过半；1982 年过半，总理换人。", "A motion to replace the Chancellor fell two votes short of a majority in 1972. Another won a majority in 1982, and the Chancellor changed.", "DE-51 DE-52"],
+      "src": ["德国联邦议院网站", "Bundestag website"]
+    },
+    {
+      "ch": "parl",
+      "t": ["2025 年 5 月 6 日选总理，第一轮 310 票，没到 316 票；第二轮 325 票，当选。", "On 6 May 2025 the Bundestag voted on a Chancellor. The first ballot gave 310 votes, short of 316. The second gave 325, enough to be elected.", "DE-16"],
+      "src": ["德国联邦议院网站", "Bundestag website"]
+    },
+    {
+      "ch": "elec",
+      "t": ["新规定出台之前，在至少三个选区得第一的政党，不到 5% 也能分席位。", "Until a new rule is made, a party that comes first in at least three constituencies can share in the seats even below 5%.", "DE-28"],
+      "src": ["联邦宪法法院 2024 年裁判", "Federal Constitutional Court, 2024 ruling"]
+    }
+  ],
+  "lever": {
+    "name": ["不信任案", "Vote of no confidence"],
+    "native": "Konstruktives Misstrauensvotum",
+    "why": {
+      "say": ["这根拉杆演的是离任：联邦议院要换掉总理，得先选出接任的人。选这一段，因为规则里有一个停住的地方：提案没写继任人，就不能往下走。", "This lever shows how a Chancellor leaves office. To replace the Chancellor, the Bundestag must first elect a successor. This part was chosen because the rule has a stopping point: a motion that names no successor goes no further.", "DE-05 DE-21 de67 deGO97"],
+      "up": ["联邦总统提出人选，联邦议院投票选举总理。首轮要得到全体议员过半数的票。", "The Federal President proposes a candidate, and the Bundestag elects the Chancellor. The first ballot takes more than half of all members.", "DE-02 DE-03"],
+      "down": ["联邦议院要换掉总理，须同时选出接任的人，再请联邦总统免去现任总理。总统必须照办。", "To replace the Chancellor, the Bundestag must elect a successor at the same time and ask the Federal President to dismiss the current one. The President must comply.", "DE-05 DE-11"]
+    }
+  },
+  "script": {
+    "ready": {"t": ["把「不信任案」拉到底。", "Pull the vote of\nno confidence\nall the way down.", "ui"], "s": ["拉的时候，看看它会停在哪里。", "As you pull, see where it stops.", "ui"]},
+    "jam": {
+      "t": ["没写继任者，提案不能列入议程。", "No successor\nnamed, so the\nmotion cannot go\non the agenda.", "DE-21"],
+      "s": ["把「下一位」的名牌插进槽口。", "Put the “Next” plate in the slot.", "ui"]
+    },
+    "placed": {
+      "t": ["名牌插好了，再拉。", "The name plate\nis in.\nPull again.", "ui"],
+      "s": ["名字写上了，还要过半数才当选。", "Being named is not enough. It still takes a majority to be elected.", "DE-05"]
+    },
+    "sign": {
+      "t": ["四分之一的议员签名，提案才算数。", "A quarter of\nmembers must sign\nfor it to count.", "DE-21"],
+      "s": ["或者由达到这个人数的党团签名。", "Or a parliamentary group of at least that size.", "DE-21"]
+    },
+    "wait": {"t": ["等满 48 小时，才能投票。", "Then 48 hours\nmust pass.", "DE-05"], "s": ["这是基本法写明的间隔。", "The Basic Law sets this interval.", "DE-05"]},
+    "vote": {
+      "t": ["投票选下一位总理。", "The vote is\nfor the next\nChancellor.", "DE-05"],
+      "s": ["法定 {seats} 席，过半是 {goal} 票。", "With {seats} seats by law, a majority is {goal}.", "DE-05 DE-25"]
+    },
+    "fail": {"t": ["还没过半，总理留任。", "No majority.\nThe Chancellor\nstays.", "DE-05"], "s": ["提案只投一轮。重新提案，再拉到底。", "One ballot per motion. For a new motion, pull all the way down.", "DE-05"]},
+    "fall": {
+      "t": ["过半了，下一位已经选出。", "A majority.\nThe next Chancellor\nis elected.", "DE-05"],
+      "s": ["不信任和选新人，是同一次投票。", "No confidence and the choice of a successor are a single vote.", "DE-05"]
+    },
+    "letter": {
+      "t": ["请求送到联邦总统手里。", "The request\ngoes to the\nFederal President.", "DE-05"],
+      "s": ["请求免去现任总理，总统必须照办。", "It asks for the Chancellor’s dismissal. The President must comply.", "DE-05 DE-11"]
+    },
+    "thread": {
+      "t": ["联邦总统任命当选的人。", "The Federal\nPresident appoints\nthe person elected.", "DE-12"],
+      "s": ["人选由联邦议院选定，总统必须任命。", "The choice is the Bundestag’s. The President must make the appointment.", "DE-05 DE-12"]
+    },
+    "done": {
+      "t": ["先选出下一位，才能换掉这一位。", "Elect the next\none first.\nOnly then can this\none be replaced.", "DE-05"],
+      "s": ["总统必须照办。这就是德国的总理。", "The President must comply. That is Germany’s Chancellor.", "DE-11 DE-12"]
+    }
+  },
+  "motion": {
+    "jamAt": 0.12,
+    "phases": {"sign": [0.14, 0.34], "wait": [0.34, 0.46], "vote": [0.46, 1]},
+    "pullDur": 4.2
+  },
+  "story": ["de67", "deGO97", "de121"],
+  "articles": {
+    "de67": {
+      "title": ["建设性不信任案", "Constructive vote of no confidence"],
+      "gist": ["先选出继任者，才能撤换总理", "A successor must be elected before the Chancellor is dismissed"],
+      "src": "DE",
+      "zh": "联邦议院只有以其议员的过半数选出一名继任者，并请求联邦总统解除联邦总理的职务，才能对联邦总理表示不信任。联邦总统必须依从该请求，并任命当选者。提案与选举之间须相隔四十八小时。",
+      "en": "The Bundestag can express no confidence in the Federal Chancellor only by electing a successor with a majority of its members and asking the Federal President to dismiss the Federal Chancellor. The Federal President must comply with the request and appoint the person elected. Forty-eight hours must pass between the motion and the election."
+    },
+    "de20": {
+      "title": ["国家的基本原则", "Basic principles of the state"],
+      "gist": ["民主的、社会的联邦制国家", "A democratic and social federal state"],
+      "para": "第一、二款",
+      "zh": "德意志联邦共和国是民主的、社会的联邦制国家。一切国家权力来自人民。国家权力由人民通过选举和投票行使，并通过立法、行政和司法的专门机关行使。",
+      "en": "The Federal Republic of Germany is a democratic and social federal state. All state authority comes from the people. The people exercise it in elections and other votes, and through separate legislative, executive and judicial bodies."
+    },
+    "de21": {
+      "title": ["政党", "Political parties"],
+      "gist": ["自由成立，内部要符合民主原则", "Founded freely, with an internal order on democratic principles"],
+      "para": "第一款",
+      "zh": "政党参与形成人民的政治意愿。政党可以自由成立。政党的内部秩序必须符合民主原则。政党必须公开说明其经费的来源和用途，以及自己的财产。",
+      "en": "Parties take part in forming the political will of the people. They may be founded freely. Their internal order must conform to democratic principles. They must account in public for the sources and use of their funds, and for their assets."
+    },
+    "de28": {
+      "title": ["各州和市镇", "Länder and municipalities"],
+      "gist": ["有民选的代表机关，市镇自管本地事务", "Elected bodies at every level, with municipalities running local affairs"],
+      "para": "第一、二款节录",
+      "cut": "[…] In den Ländern, ~ Wahlen hervorgegangen ist. […] Den Gemeinden muß ~ Verantwortung zu regeln.",
+      "zh": "……在各州、县和市镇，人民必须有经普遍、直接、自由、平等和秘密选举产生的代表机关。……必须保障市镇有权在法律范围内，自行负责处理本地的一切事务。",
+      "en": "[…] In each Land, county and municipality the people must have a representative body that results from general, direct, free, equal and secret elections. […] Municipalities must be guaranteed the right to manage all local affairs on their own responsibility, within the limits of the laws."
+    },
+    "de30": {
+      "title": ["各州的权力", "Powers of the Länder"],
+      "gist": ["基本法没有另外规定的，归各州", "Theirs, unless the Basic Law provides otherwise"],
+      "zh": "行使国家权力、完成国家任务，是各州的事务，但本基本法另有规定或者准许另作规定的除外。",
+      "en": "Exercising state powers and carrying out state functions is a matter for the Länder, unless this Basic Law provides or permits otherwise."
+    },
+    "de38": {
+      "title": ["联邦议院的选举", "Election of the Bundestag"],
+      "gist": ["由选民直接选举，满十八岁有选举权", "Elected directly by the voters, who may vote from the age of eighteen"],
+      "para": "第一、二款",
+      "zh": "德国联邦议院议员由普遍、直接、自由、平等和秘密的选举产生。他们是全体人民的代表，不受委托和指示的约束，只服从自己的良心。年满十八岁的人有选举权；达到成年年龄的人有被选举权。",
+      "en": "Members of the German Bundestag are elected in general, direct, free, equal and secret elections. They represent the whole people, are not bound by orders or instructions, and answer only to their conscience. Anyone aged eighteen or over may vote. Anyone who has reached the age of majority may be elected."
+    },
+    "de50": {
+      "title": ["联邦参议院的任务", "Role of the Bundesrat"],
+      "gist": ["各州通过它参与联邦事务", "Through it, the Länder take part in federal affairs"],
+      "zh": "各州通过联邦参议院，参与联邦的立法和行政，并参与欧洲联盟的事务。",
+      "en": "Through the Bundesrat, the Länder take part in the legislation and administration of the Federation and in matters concerning the European Union."
+    },
+    "de51": {
+      "title": ["联邦参议院的组成", "Composition of the Bundesrat"],
+      "gist": ["由各州政府的成员组成，每州三到六票", "Members of the Land governments, with three to six votes per Land"],
+      "para": "第一、二款节录",
+      "cut": "Der Bundesrat besteht ~ bestellen und abberufen. […] Jedes Land hat ~ Einwohnern sechs Stimmen.",
+      "zh": "联邦参议院由各州政府的成员组成，由各州政府任命和召回。……每州至少有三票；居民超过二百万的州有四票，超过六百万的有五票，超过七百万的有六票。",
+      "en": "The Bundesrat consists of members of the Land governments, which appoint and recall them. […] Each Land has at least three votes. Länder with more than two million inhabitants have four, those with more than six million have five, and those with more than seven million have six."
+    },
+    "de54": {
+      "title": ["联邦总统的产生", "Choosing the Federal President"],
+      "gist": ["由联邦大会选举，任期五年", "Elected by the Federal Convention for five years"],
+      "para": "第一至三款节录",
+      "cut": "Der Bundespräsident wird ~ der Bundesversammlung gewählt. […] Das Amt des ~ Verhältniswahl gewählt werden.",
+      "zh": "联邦总统由联邦大会选举产生，不经辩论。……联邦总统任期五年。连选连任只准许一次。联邦大会由联邦议院议员和同等人数的成员组成，后者由各州议会按照比例选举的原则选出。",
+      "en": "The Federal President is elected without debate by the Federal Convention. […] The term of office is five years. Re-election for a consecutive term is permitted only once. The Federal Convention consists of the members of the Bundestag and an equal number of members, whom the parliaments of the Länder elect on the principles of proportional representation."
+    },
+    "de58": {
+      "title": ["副署", "Countersignature"],
+      "gist": ["总统的命令要有副署，少数例外", "The President’s orders need one, with a few exceptions"],
+      "zh": "联邦总统的命令和决定，须经联邦总理或者主管的联邦部长副署，才有效。联邦总理的任命和免职、依第六十三条解散联邦议院，以及依第六十九条第三款提出的请求，不适用这一规定。",
+      "en": "Orders and directions of the Federal President are valid only when countersigned by the Federal Chancellor or by the competent Federal Minister. This does not apply to the appointment and dismissal of the Federal Chancellor, to the dissolution of the Bundestag under Article 63, or to a request under Article 69, paragraph 3."
+    },
+    "de63": {
+      "title": ["联邦总理的产生", "Choosing the Federal Chancellor"],
+      "gist": ["总统提名，议院过半选出，必须任命", "Proposed by the President, elected by a majority of the Bundestag, and then appointed"],
+      "para": "第一、二款",
+      "cut": "Der Bundeskanzler wird ~ Bundespräsidenten zu ernennen.",
+      "zh": "联邦总理经联邦总统提名，由联邦议院选举产生，不经辩论。得到联邦议院议员过半数票的人当选。当选者必须由联邦总统任命。",
+      "en": "On the proposal of the Federal President, the Bundestag elects the Federal Chancellor without debate. Whoever receives the votes of a majority of the members of the Bundestag is elected. The Federal President must appoint the person elected."
+    },
+    "de64": {
+      "title": ["联邦部长的任免", "Federal Ministers"],
+      "gist": ["总理提议，总统任免", "Proposed by the Chancellor, appointed and dismissed by the President"],
+      "para": "第一款",
+      "zh": "联邦部长由联邦总统根据联邦总理的提议任命和免职。",
+      "en": "The Federal President appoints and dismisses Federal Ministers on the proposal of the Federal Chancellor."
+    },
+    "de65": {
+      "title": ["联邦总理的职责", "What the Federal Chancellor does"],
+      "gist": ["总理确定施政方针，并为此负责", "Sets the guidelines of policy and is responsible for them"],
+      "para": "节录",
+      "cut": "Der Bundeskanzler bestimmt ~ unter eigener Verantwortung.",
+      "zh": "联邦总理确定施政方针，并为此承担责任。在这些方针的范围内，每位联邦部长独立主管自己的部门，并自行承担责任。",
+      "en": "The Federal Chancellor sets the general guidelines of policy and is responsible for them. Within these guidelines, each Federal Minister runs their own department independently and on their own responsibility."
+    },
+    "de68": {
+      "title": ["信任案和解散议院", "Vote of confidence and dissolution"],
+      "gist": ["信任案没过，总统可依总理提议解散", "After a lost confidence vote, the President may dissolve the Bundestag on the Chancellor’s proposal"],
+      "para": "第一款",
+      "cut": "Findet ein Antrag ~ anderen Bundeskanzler wählt.",
+      "zh": "联邦总理请求联邦议院表示信任，没有得到联邦议院议员过半数同意的，联邦总统可以根据联邦总理的提议，在二十一天内解散联邦议院。联邦议院一旦以其议员的过半数选出另一位联邦总理，解散权随即消灭。",
+      "en": "If the Federal Chancellor asks for a vote of confidence and a majority of the members of the Bundestag does not support it, the Federal President may, on the proposal of the Federal Chancellor, dissolve the Bundestag within twenty-one days. The right to dissolve it ends as soon as the Bundestag elects another Federal Chancellor with a majority of its members."
+    },
+    "de77": {
+      "title": ["联邦法律的通过", "Passing federal laws"],
+      "gist": ["联邦议院通过，再送联邦参议院", "Passed by the Bundestag, then sent to the Bundesrat"],
+      "para": "第一、三款节录",
+      "cut": "Die Bundesgesetze werden ~ dem Bundesrate zuzuleiten. […] Soweit zu einem ~ Wochen Einspruch einlegen.",
+      "zh": "联邦法律由联邦议院通过。法律通过后，应由联邦议院议长立即送交联邦参议院。……法律不需要联邦参议院同意的，联邦参议院可以在第二款规定的程序结束后，对联邦议院通过的法律在两周内提出异议。",
+      "en": "The Bundestag passes federal laws. Once a law is passed, the President of the Bundestag sends it to the Bundesrat without delay. […] Where a law does not need the consent of the Bundesrat, the Bundesrat may object within two weeks to a law passed by the Bundestag, once the procedure under paragraph 2 has ended."
+    },
+    "de79": {
+      "title": ["修改基本法", "Amending the Basic Law"],
+      "gist": ["两院各三分之二同意，有些原则不能改", "Two thirds of the Bundestag and of the Bundesrat, and some principles may not be touched"],
+      "para": "第一至三款节录",
+      "cut": "Das Grundgesetz kann ~ Gesetz geändert werden […]. Ein solches Gesetz ~ werden, ist unzulässig.",
+      "zh": "基本法只能由法律修改……。这样的法律须经联邦议院议员的三分之二和联邦参议院票数的三分之二同意。修改本基本法，凡触及联邦分为各州、各州在原则上参与立法，或者第一条和第二十条所载原则的，不得进行。",
+      "en": "The Basic Law may be amended only by a law […]. Such a law needs the consent of two thirds of the members of the Bundestag and two thirds of the votes of the Bundesrat. An amendment to this Basic Law is not permitted if it touches the division of the Federation into Länder, the participation in principle of the Länder in legislation, or the principles laid down in Articles 1 and 20."
+    },
+    "de92": {
+      "title": ["司法权", "Judicial power"],
+      "gist": ["司法权托付给法官，由法院行使", "Entrusted to the judges and exercised by the courts"],
+      "zh": "司法权托付给法官；司法权由联邦宪法法院、本基本法规定的各联邦法院和各州的法院行使。",
+      "en": "Judicial power is entrusted to the judges. It is exercised by the Federal Constitutional Court, by the federal courts provided for in this Basic Law and by the courts of the Länder."
+    },
+    "de93": {
+      "title": ["联邦宪法法院", "Federal Constitutional Court"],
+      "gist": ["两个庭，每庭八名法官，两院通常各选一半", "Two Senates of eight judges, normally half elected by the Bundestag and half by the Bundesrat"],
+      "para": "第二、三款节录",
+      "cut": "Das Bundesverfassungsgericht besteht ~ acht Richter gewählt […]. Die Amtszeit der ~ 68. Lebensjahr vollendet.",
+      "zh": "联邦宪法法院由联邦法官和其他成员组成，分为两个审判庭。每个审判庭选入八名法官，由联邦议院和联邦参议院各选一半……。联邦宪法法院成员任期十二年，最长到其年满六十八岁当月的月底。",
+      "en": "The Federal Constitutional Court consists of federal judges and other members and is divided into two Senates. Eight judges are elected to each Senate, half by the Bundestag and half by the Bundesrat […]. Members of the Federal Constitutional Court serve for twelve years, but no longer than the end of the month in which they reach the age of sixty-eight."
+    },
+    "de94": {
+      "title": ["法律的合宪审查", "Constitutional review of laws"],
+      "gist": ["可以提请它审查法律是否合宪", "The Court can be asked whether a law is constitutional"],
+      "para": "第一款节录",
+      "cut": "Das Bundesverfassungsgericht entscheidet: […] 2. bei Meinungsverschiedenheiten ~ mit diesem Grundgesetz […] auf Antrag der ~ Mitglieder des Bundestages; […]",
+      "zh": "联邦宪法法院裁决下列事项：……二、对联邦法律或州法律在形式上和实质上是否符合本基本法……有不同意见或者疑问，由联邦政府、州政府或者联邦议院四分之一的议员申请裁决的；……",
+      "en": "The Federal Constitutional Court decides: […] 2. where there is disagreement or doubt as to whether federal law or Land law is compatible with this Basic Law in form and in substance […], on application by the Federal Government, a Land government or one quarter of the members of the Bundestag; […]"
+    },
+    "de97": {
+      "title": ["法官独立", "Independence of judges"],
+      "gist": ["法官独立，只服从法律", "Judges are independent and subject only to the law"],
+      "para": "第一款",
+      "zh": "法官独立，只服从法律。",
+      "en": "Judges are independent and subject only to the law."
+    },
+    "de121": {
+      "title": ["过半数怎么算", "What counts as a majority"],
+      "gist": ["按法定人数算过半", "More than half of the number of members set by law"],
+      "zh": "本基本法所说的联邦议院议员的过半数和联邦大会成员的过半数，是指其法定成员人数的过半数。",
+      "en": "Where this Basic Law speaks of a majority of the members of the Bundestag or of the Federal Convention, it means a majority of the number of members set by law."
+    },
+    "deW1": {
+      "title": ["议席和选票", "Seats and votes"],
+      "gist": ["六百三十席，每名选民两票", "630 seats, two votes for each voter"],
+      "para": "第一、二款节录",
+      "cut": "Der Deutsche Bundestag ~ wahlberechtigten Deutschen gewählt. […] Jeder Wähler hat ~ Bewerber benennen (Landeslisten).",
+      "zh": "德国联邦议院由六百三十名议员组成。议员由有选举权的德国人通过普遍、直接、自由、平等和秘密的选举选出。……每名选民有两票：第一票按选区提名投给候选人，第二票按各州提名投给名单，名单上是获准参选的政党提出的候选人（州名单）。",
+      "en": "The German Bundestag consists of 630 members. They are elected in general, direct, free, equal and secret elections by the Germans entitled to vote. […] Each voter has two votes: a first vote for a candidate nominated in the constituency, and a second vote for a list nominated in the Land, on which the parties admitted to the election name their candidates (Land lists)."
+    },
+    "deW4": {
+      "title": ["席位怎么分给政党", "How seats go to parties"],
+      "gist": ["按第二票的比例分，门槛百分之五，另有过渡规则", "In proportion to second votes, with a threshold of five per cent and a transitional rule"],
+      "para": "第二款节录",
+      "note": ["，百分之五门槛另有宪法法院 2024 年的过渡规定", ", with a transitional rule on the 5% threshold in the Constitutional Court’s 2024 ruling", "DE-28"],
+      "cut": "Zwischen den Parteien ~ berücksichtigt werden dabei […] 2. Parteien, die ~ nationaler Minderheiten eingereicht wurden.",
+      "zh": "席位在各政党之间，按照选举区域内投给该党各州名单的第二票数的比例，依第五条分配（上层分配）。分配时不计入：……二、所得第二票不到选举区域内有效第二票百分之五的政党。第二句第二项不适用于少数民族政党提出的名单。",
+      "en": "Seats are distributed among the parties under Section 5, in proportion to the number of second votes cast in the electoral area for each party’s Land lists (upper distribution). Not counted are […] 2. parties that received less than 5 per cent of the valid second votes cast in the electoral area. Sentence 2, number 2 does not apply to lists submitted by parties of national minorities."
+    },
+    "deW6": {
+      "title": ["选区候选人怎样当选", "How a constituency candidate wins"],
+      "gist": ["第一票最多，还要分得到席位", "The most first votes, and a seat must be available"],
+      "para": "第一款节录",
+      "cut": "Ein Wahlkreisbewerber einer ~ (Satz 4) einen Sitz erhält. […] Die nach § 4 ~ (Verfahren der Zweitstimmendeckung).",
+      "zh": "政党的选区候选人（第二十条第二款），得到的第一票最多，并且在第二票覆盖程序（第四句）中分得一个席位的，当选为议员。……依第四条第三款为一个政党的州名单算出的席位，按照第二句排成的次序分给选区候选人（第二票覆盖程序）。",
+      "en": "A party’s constituency candidate (Section 20, paragraph 2) is elected as a member if the candidate has the most first votes and receives a seat in the procedure of coverage by second votes (sentence 4). […] The seats worked out for a party’s Land list under Section 4, paragraph 3, are given to the constituency candidates in the order formed under sentence 2 (procedure of coverage by second votes)."
+    },
+    "deGO97": {
+      "title": ["不信任提案", "Motion of no confidence"],
+      "gist": ["签署人数和继任者，一样都不能少", "It needs both the signatures and a successor"],
+      "para": "第一款节录",
+      "cut": "[…] Der Antrag ist ~ die Tagesordnung gesetzt werden.",
+      "zh": "……提案须由联邦议院四分之一的议员签署，或者由至少有联邦议院四分之一议员的一个党团签署，并且提出时必须向联邦议院提名一位写明姓名的候选人作为继任者，供其选举。不符合这些条件的提案，不得列入议程。",
+      "en": "[…] The motion must be signed by one quarter of the members of the Bundestag, or by a parliamentary group that includes at least one quarter of them. It must also put forward a named candidate to the Bundestag for election as successor. Motions that do not meet these conditions may not be placed on the agenda."
+    }
+  }
+}

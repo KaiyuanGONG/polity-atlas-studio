@@ -1,0 +1,2437 @@
+{
+ "country": "EG",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "埃及",
+   "en": "Egypt"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会（只算众议院一院）",
+   "en": "Parliament (House of Representatives only)"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "House of Representatives"
+  },
+  {
+   "id": "houseIndividual",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "众议院个人选区席位",
+   "en": "Individual seats of the House"
+  },
+  {
+   "id": "houseList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "众议院封闭名单席位",
+   "en": "Closed-list seats of the House"
+  },
+  {
+   "id": "houseAppointed",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "众议院总统任命席位",
+   "en": "Seats of the House appointed by the President"
+  },
+  {
+   "id": "advisoryBody",
+   "class": "advisoryBody",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senateIndividual",
+   "class": "seatGroup",
+   "partOf": "advisoryBody",
+   "zh": "参议院个人选区席位",
+   "en": "Individual seats of the Senate"
+  },
+  {
+   "id": "senateList",
+   "class": "seatGroup",
+   "partOf": "advisoryBody",
+   "zh": "参议院封闭名单席位",
+   "en": "Closed-list seats of the Senate"
+  },
+  {
+   "id": "senateAppointed",
+   "class": "seatGroup",
+   "partOf": "advisoryBody",
+   "zh": "参议院总统任命席位",
+   "en": "Seats of the Senate appointed by the President"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "最高宪法法院",
+   "en": "Supreme Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "norms",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Governorates"
+  },
+  {
+   "id": "unitsLocal",
+   "class": "territorialUnit",
+   "zh": "市镇和村",
+   "en": "Cities and villages"
+  },
+  {
+   "id": "emergencyState",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "جمهورية مصر العربية دولة ذات سيادة ،موحدة لا تقبل التجزئة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第176条写国家保障支持行政、财政和经济分权，说的是任务，不是自称。",
+    "en": "Article 176 has the state support administrative, financial and economic decentralisation; that is a task, not a description of the state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "نظامها جمهورى",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "EG-07"
+   ],
+   "note": {
+    "zh": "第139条写总统是行政权首长，第163条写政府是国家最高执行和行政机关，第150条写总统会同部长会议制定国家总政策并监督执行。",
+    "en": "Article 139 calls the President head of the executive, Article 163 calls the government the supreme executive and administrative body, and Article 150 has the President and the Cabinet set general policy together and supervise its execution."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "EG-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "EG-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "وللمضرور إقامة الدعوى الجنائية بالطريق المباشر",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第97条另写诉讼权受保障，行政行为不得排除司法审查。",
+    "en": "Article 97 adds that the right to go to court is guaranteed and no administrative act is immune from review."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "وللمجلس القومى لحقوق الإنسان إبلاغ النيابة العامة عن أى انتهاك لهذه الحقوق",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权委员会可以向检察机关举报，也可以应受害人请求参加民事诉讼。",
+    "en": "The National Council for Human Rights may report violations to the prosecution and join a civil action at the victim’s request."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 85",
+    "quote": "لكل فرد حق مخاطبة السلطات العامة كتابة وبتوقيعه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第138条另写公民可向众议院提出申诉，由主管部长答复。",
+    "en": "Article 138 also lets citizens send complaints to the House, which passes them to the ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 208",
+    "quote": "الهيئة الوطنية للانتخابات هيئة مستقلة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家选举机构。",
+    "en": "The National Elections Authority."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 219",
+    "quote": "يتولى الجهاز المركزى للمحاسبات الرقابة على أموال الدولة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "中央审计署。",
+    "en": "The Accountability State Authority."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 214",
+    "quote": "المجلس القومى لحقوق الإنسان",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权委员会，另有妇女、儿童和残疾人三个国家委员会。",
+    "en": "The National Council for Human Rights, with separate national councils for women, for children and for persons with disabilities."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 215",
+    "quote": "وهيئة الرقابة الإدارية",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "行政监察署。第218条要求主管机构协同反腐败。",
+    "en": "The Administrative Control Authority. Article 218 has the competent bodies coordinate against corruption."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 220",
+    "quote": "يختص البنك المركزى بوضع السياسات النقدية",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 211",
+    "quote": "المجلس الأعلى لتنظيم الإعلام هيئة مستقلة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高媒体管理委员会。",
+    "en": "The Supreme Council for Media Regulation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 185",
+    "quote": "ويقوم على شئونها ال ُمشتركة مجلــس أعلــى للجهــات والهيئــات القضائية",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各司法机关共同事务的最高委员会，由总统主持。",
+    "en": "The supreme council for the common affairs of the judicial bodies, chaired by the President."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 221",
+    "quote": "تختص الهيئة العامة للرقابة المالية بالرقابة والإشراف على الأسواق والأدوات المالية غير المصرفية",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "金融监管总局，监管银行以外的金融市场。",
+    "en": "The Financial Regulatory Authority, which supervises financial markets other than banking."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第139条另称总统是行政权首长；领导政府的是总理（第163条），所以不另填政府首脑。",
+    "en": "Article 139 also calls the President head of the executive; the Prime Minister leads the government (Article 163), so the President is not also entered as head of government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "القانون رقم 22 لسنة 2014، المادة 39",
+    "quote": "أُعيد الانتخاب بعد سبعة أيام على الأقل بين المرشحين اللذين حصلا على أكبر عدد من الأصوات",
+    "source": "presElect2014"
+   },
+   "note": {
+    "zh": "第一轮没有人过半，至少七天后再投一次。只有一名候选人的，得到登记选民5%的票即当选（第36条）。",
+    "en": "If nobody passes half in the first round, a second vote follows at least seven days later. A sole candidate wins with 5 percent of registered voters (Article 36)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "القانون رقم 22 لسنة 2014، المادة 39",
+    "quote": "بين المرشحين اللذين حصلا على أكبر عدد من الأصوات",
+    "source": "presElect2014"
+   },
+   "note": {
+    "zh": "与第二名票数相同的人也参加。",
+    "en": "Anyone tied with the runner-up also takes part."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "القانون رقم 22 لسنة 2014، المادة 39",
+    "quote": "يعلن فوز من يحصل على أكبر عدد من الأصوات الصحيحة",
+    "source": "presElect2014"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EG-18"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ],
+   "note": {
+    "zh": "第241条之二另就2018年当选者写了过渡规定。",
+    "en": "Article 241 bis sets a transitional rule for the person elected in 2018."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第140、241条之二和第226条。第140条只限制连续两届，没有写间隔以后能不能再任。",
+    "en": "Articles 140, 241 bis and 226 were read. Article 140 limits consecutive terms to two and does not speak of a return after a break."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第140、241条之二和第226条。第140条只限制连续两届，没有写间隔以后能不能再任。",
+    "en": "Articles 140, 241 bis and 226 were read. Article 140 limits consecutive terms to two and does not speak of a return after a break."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-02",
+    "EG-25"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文，没有人能以决定免去总统。",
+    "en": "The full text of the constitution was read; nobody may dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EG-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院以全体三分之二提出撤回信任，公投赞成即去职；公投否决的，众议院解散。",
+    "en": "The House proposes withdrawing confidence by two thirds of its members and a referendum decides; if the referendum rejects it, the House is dissolved."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "EG-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院以全体三分之二指控，特别法庭定罪即免职。出缺原因不是辞职、死亡或永久不能履职的，由众议院以三分之二宣布出缺（第160条），条文没有写是哪些原因。",
+    "en": "The House brings the charge by two thirds of its members and conviction by the special court ends the term. A vacancy for any cause other than resignation, death or permanent incapacity is declared by two thirds of the House (Article 160), without saying which causes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "EG-02",
+    "EG-25"
+   ],
+   "note": {
+    "zh": "两条路都须众议院先以全体三分之二通过。",
+    "en": "Both ways first need two thirds of all members of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "EG-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "EG-03",
+    "EG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "EG-03",
+    "EG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-10"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文，没有写年数。",
+    "en": "The full text of the constitution was read; no number of years is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "EG-03",
+    "EG-05"
+   ],
+   "note": {
+    "zh": "填的是首轮：总统自行指定，任命后须在30天内取得众议院信任。首轮不成的，第二轮须按席位最多的党或联盟的提名指定。",
+    "en": "This records the first round: the President chooses, and the government must win the confidence of the House within 30 days. If it fails, the second choice must follow the nomination of the party or coalition with the most seats."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [
+    "EG-10"
+   ],
+   "note": {
+    "zh": "须众议院全体过半数同意。",
+    "en": "A majority of all members of the House must agree."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "EG-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先得众议院全体过半数同意。",
+    "en": "Only with the agreement of a majority of all members of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "EG-04",
+    "EG-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "EG-04",
+    "EG-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "EG-04",
+    "EG-06"
+   ],
+   "note": {
+    "zh": "须在30天内得到全体众议员过半数信任。两轮都不成的，众议院视为解散。",
+    "en": "The government needs the confidence of a majority of all members of the House within 30 days. If two rounds fail, the House is deemed dissolved."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "EG-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府在表决前宣布与被质询者共负责任的，须总辞。",
+    "en": "The whole government must resign if it declared its solidarity with the person before the vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "EG-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第131、146、147条，没有要求先定出接任人。",
+    "en": "Articles 131, 146 and 147 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "EG-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EG-09"
+   ],
+   "note": {
+    "zh": "须先经过质询。",
+    "en": "An interpellation must come first."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EG-11"
+   ],
+   "note": {
+    "zh": "宪法没有一句写议会由哪几院组成。第101条把立法权交给众议院。参议院（第248至254条）研究问题、提意见，对法案不参加表决，所以不算第二院，记为咨询机关。",
+    "en": "No article says which chambers make up parliament. Article 101 gives legislative power to the House of Representatives. The Senate (Articles 248 to 254) studies matters and gives opinions but does not vote on bills, so it is recorded as an advisory body, not a second chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 568,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "note": {
+    "zh": "568席直选；总统可以另外任命不超过5%。",
+    "en": "568 elected seats; the President may appoint up to a further 5%."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EG-14",
+    "EG-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统说明理由提出，公投以有效票过半数决定（第137条）。紧急状态期间不得解散（第154条）。",
+    "en": "The President proposes it with reasons and a referendum decides by a majority of valid votes (article 137). The House may not be dissolved during a state of emergency (article 154)."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "EG-06",
+    "EG-02"
+   ],
+   "cite": {
+    "article": "المادة 146",
+    "quote": "المجلس منحلاً ويدعو رئيس الجمهورية لانتخاب مجلس نواب جديد",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "组阁两轮都没得到信任的，众议院视为解散（第146条）；撤回总统信任的公投被否决的，众议院也视为解散（第161条）。",
+    "en": "If two rounds of forming a government both fail to win confidence, the House counts as dissolved (article 146); it also counts as dissolved if a referendum rejects withdrawing confidence from the President (article 161)."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "القانون رقم 174 لسنة 2020، المادة 3 والجداول",
+    "quote": "يحدد نطاق ومكونات كل دائرة انتخابية وعدد المقاعد المخصصة لها، ولكل محافظة، طبقا للجداول المرافقة",
+    "source": "districts2020"
+   },
+   "note": {
+    "zh": "全国143个个人选区，共284席，附表给每区一至四席。选民要选出与本区席数相同的人数（众议院法第22条）。",
+    "en": "There are 143 individual districts with 284 seats in all; the schedules give each district one to four. Voters mark as many candidates as the district has seats (Article 22 of the House law)."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "يعلن انتخاب المترشح الحاصل على الأغلبية المطلقة للأصوات الصحيحة التي أعطيت في الانتخاب بالدائرة الانتخابية",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "أعيد الانتخاب بين المترشحين الحاصلين على أعلى الأصوات الصحيحة",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "cite": {
+    "article": "المادة 22",
+    "quote": "ويجرى التصويت على القوائم في بطاقة مستقلة في ذات الوقت الذي يجرى فيه التصويت على النظام الفردي",
+    "source": "houseAct"
+   },
+   "note": {
+    "zh": "同一名选民分别投个人席和名单席，两组各算各的。",
+    "en": "The same voter votes for individual seats and for a list on separate ballots, and each group is counted on its own."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 22",
+    "quote": "باختيار عدد من المترشحين مساو لعدد المقاعد المقرر لكل دائرة",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "يعلن انتخاب المترشح الحاصل على الأغلبية المطلقة للأصوات الصحيحة التي أعطيت في الانتخاب بالدائرة الانتخابية",
+    "source": "houseAct"
+   },
+   "note": {
+    "zh": "只有一名候选人时，须得本选区登记选民的5%（众议院法第24条）。",
+    "en": "A sole candidate needs the votes of 5% of the registered voters of the district (House law, Article 24)."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "multipleOfSeatsEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "ويحدد عددهم بضعف عدد المقاعد التي تجرى عليها الإعادة",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "حصلوا على أكبر عدد من الأصوات الصحيحة",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 284,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EG-18"
+   ]
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members."
+   }
+  },
+  {
+   "obj": "houseIndividual",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 40,
+    "max": 102
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 4",
+    "quote": "يخصص لدائرتين منها عدد (40) مقعدا لكل دائرة منهما ، ويخصص للدائرتين الأخريين عدد (102) من المقاعد",
+    "source": "houseAct"
+   },
+   "note": {
+    "zh": "四个名单选区：两个各40席，两个各102席。",
+    "en": "Four list districts: two with 40 seats each and two with 102 each."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "أعيد الانتخاب بين القائمتين اللتين حصلتا على أكبر عدد من الأصوات",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "houseAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了众议院法第22至24条，没有名单门槛，赢的名单得全部席位。只有一份名单参选时，须得登记选民5%的票。",
+    "en": "Articles 22 to 24 of the House law set no threshold for lists; the winning list takes all the seats. A sole list needs the votes of 5% of registered voters."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "cite": {
+    "article": "المادة 22",
+    "quote": "ويجرى التصويت على القوائم في بطاقة مستقلة في ذات الوقت الذي يجرى فيه التصويت على النظام الفردي",
+    "source": "houseAct"
+   },
+   "note": {
+    "zh": "同一名选民分别投个人席和名单席，两组各算各的。",
+    "en": "The same voter votes for individual seats and for a list on separate ballots, and each group is counted on its own."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 22",
+    "quote": "باختيار إحدى القوائم",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 22",
+    "quote": "باختيار إحدى القوائم",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "أعيد الانتخاب بين القائمتين اللتين حصلتا على أكبر عدد من الأصوات",
+    "source": "houseAct"
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 284,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EG-18"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 28,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "note": {
+    "zh": "上限。众议院法第27条写不超过当选议员人数（568）的5%，可以少任命或不任命。",
+    "en": "The most there can be. Article 27 of the House law allows up to 5% of the elected members (568); fewer or none may be appointed."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ]
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第101至114条和众议院法第6至28条，没有届数限制。",
+    "en": "Articles 101 to 114 of the constitution and Articles 6 to 28 of the House law set no limit on terms."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 27",
+    "quote": "في ضوء ترشيحات المجالس القومية ، والمجلس الأعلى للجامعات",
+    "source": "houseAct"
+   },
+   "note": {
+    "zh": "参照各国家委员会、高校等机构的推荐，条文没有写必须照办。至少一半是女性，不得改变议会多数，不得任命总统原属政党的成员或本届落选者。",
+    "en": "In the light of nominations from the national councils, universities and others, which the text does not make binding. At least half must be women; the appointments may not change the majority, and members of the President’s former party and losing candidates are excluded."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members."
+   }
+  },
+  {
+   "obj": "houseAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 10
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "جدول رقم (1)",
+    "quote": "محافظة القاهرة 10 …… محافظة السويس 1",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "27个省各为一个选区，一席至十席不等。",
+    "en": "Each of the 27 governorates is a district, with one to ten seats."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "يعلن انتخاب المترشح الحاصل على الأغلبية المطلقة للأصوات الصحيحة التي أعطيت في الانتخاب بالدائرة الانتخابية",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "أعيد الانتخاب بين المترشحين الحاصلين على أعلى الأصوات الصحيحة",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "ويجرى التصويت على القوائم في بطاقة مستقلة في ذات الوقت الذي يجرى فيه التصويت على النظام الفردي",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "同一名选民分别投个人席和名单席，两组各算各的。",
+    "en": "The same voter votes for individual seats and for a list on separate ballots, and each group is counted on its own."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "باختيار عدد من المترشحين مساو لعدد المقاعد المقرر لكل دائرة",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "يعلن انتخاب المترشح الحاصل على الأغلبية المطلقة للأصوات الصحيحة التي أعطيت في الانتخاب بالدائرة الانتخابية",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "只有一名候选人时，须得本选区登记选民的5%（参议院法第25条）。",
+    "en": "A sole candidate needs the votes of 5% of the registered voters of the district (Senate law, Article 25)."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "multipleOfSeatsEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "ويحدد عددهم بضعف عدد المقاعد التي تجرى عليها الإعادة",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "حصلوا على أكبر عدد من الأصوات الصحيحة",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EG-18"
+   ]
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。第254条让第110条适用于参议院。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "senateIndividual",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。第254条让第110条适用于参议院。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 13,
+    "max": 37
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 3",
+    "quote": "يخصص لدائرتين منها عدد (13) مقعدا لكل دائرة منهما ، ويخصص للدائرتين الأخريين عدد (37) مقعدا",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "四个名单选区：两个各13席，两个各37席。",
+    "en": "Four list districts: two with 13 seats each and two with 37 each."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "أعيد الانتخاب بين القائمتين اللتين حصلتا على أكبر عدد من الأصوات",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "senateAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了参议院法第23至25条，没有名单门槛，赢的名单得全部席位。只有一份名单参选时，须得登记选民5%的票。",
+    "en": "Articles 23 to 25 of the Senate law set no threshold for lists; the winning list takes all the seats. A sole list needs the votes of 5% of registered voters."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "ويجرى التصويت على القوائم في بطاقة مستقلة في ذات الوقت الذي يجرى فيه التصويت على النظام الفردي",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "同一名选民分别投个人席和名单席，两组各算各的。",
+    "en": "The same voter votes for individual seats and for a list on separate ballots, and each group is counted on its own."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "باختيار إحدى القوائم",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 23",
+    "quote": "باختيار إحدى القوائم",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "يعلن انتخاب القائمة التي حصلت على الأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 24",
+    "quote": "أعيد الانتخاب بين القائمتين اللتين حصلتا على أكبر عدد من الأصوات",
+    "source": "senateAct"
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EG-18"
+   ]
+  },
+  {
+   "obj": "senateList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。第254条让第110条适用于参议院。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "senateList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。第254条让第110条适用于参议院。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第248至254条和参议院法有关成员的各条，没有届数限制。",
+    "en": "Articles 248 to 254 of the constitution and the membership articles of the Senate law set no limit on terms."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 28",
+    "quote": "يعين رئيس الجمهورية ثلث أعضاء المجلس بعد إعلان نتيجة الانتخاب",
+    "source": "senateAct"
+   },
+   "note": {
+    "zh": "至少10%留给女性，不得改变议会多数，不得任命总统原属政党的成员或本届落选者。",
+    "en": "At least 10% must be women; the appointments may not change the majority, and members of the President’s former party and losing candidates are excluded."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至114条和第250至254条，没有人能以决定免去议员，总统任命的也一样。第254条让第110条适用于参议院。",
+    "en": "Articles 101 to 114 and 250 to 254 let nobody dismiss a member by decision, including appointed members. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 110",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من مجلس النواب بأغلبية ثلثى أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二，理由是失去信任和名誉、失去当选条件或违反议员义务。当选无效由最高上诉法院裁定（第107条），不算免职。第254条让第110条适用于参议院。",
+    "en": "Two thirds of all members, for loss of trust and standing, loss of a condition of membership or breach of duty. The Court of Cassation rules on the validity of an election (Article 107), which is not a removal. Article 254 applies Article 110 to the Senate."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "EG-16"
+   ],
+   "note": {
+    "zh": "须在30天内退回，过期即成为法律。",
+    "en": "The bill must be returned within 30 days or it becomes law."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EG-16"
+   ],
+   "note": {
+    "zh": "只由众议院表决。",
+    "en": "The House alone votes."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EG-20"
+   ],
+   "cite": {
+    "article": "المادة 195",
+    "quote": "وينظم القانون ما يترتب على الحكم بعدم دستورية نص تشريعى من آثار",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法写判决对所有人和国家机关有约束力，违宪判决的后果交给法律。最高宪法法院法没有读到。",
+    "en": "The constitution makes judgments binding on everyone and all state authorities and leaves the effects of a ruling of unconstitutionality to a law. The Supreme Constitutional Court law was not read."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EG-24"
+   ],
+   "note": {
+    "zh": "众议院先以全体过半数接受请求，隔60天再表决条文。参议院只提意见。",
+    "en": "The House first accepts the request by a majority of all members and votes on the text 60 days later. The Senate only gives an opinion."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "EG-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "EG-22"
+   ],
+   "note": {
+    "zh": "第180、181条写地方议会跟踪发展计划、监督行政，在职权范围内的决定为终局，没有写规章权。第242条让原有的地方行政制度沿用，逐步过渡。",
+    "en": "Articles 180 and 181 have local councils follow the development plan and oversee the administration, with final decisions within their powers, and mention no regulatory power. Article 242 keeps the earlier local system in force during a gradual transition."
+   }
+  },
+  {
+   "obj": "unitsLocal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "EG-22"
+   ],
+   "note": {
+    "zh": "第180、181条写地方议会跟踪发展计划、监督行政，在职权范围内的决定为终局，没有写规章权。第242条让原有的地方行政制度沿用，逐步过渡。",
+    "en": "Articles 180 and 181 have local councils follow the development plan and oversee the administration, with final decisions within their powers, and mention no regulatory power. Article 242 keeps the earlier local system in force during a gradual transition."
+   }
+  },
+  {
+   "obj": "emergencyState",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 154",
+    "quote": "يعلن رئيس الجمهورية ،بعد أخذ رأى مجلس الوزراء حالة الطوارئ",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyState",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 154",
+    "quote": "وفى جميع الأحوال تجب موافقة أغلبية عدد أعضاء المجلس على إعلان حالة الطوارئ",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "须在七天内提交众议院，由全体过半数批准。",
+    "en": "It goes to the House within seven days and needs a majority of all members."
+   }
+  },
+  {
+   "obj": "emergencyState",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 154",
+    "quote": "ويكون إعلانها لمدة محددة لا تجاوز ثلاثة أشهر",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只能再延长一个同样的期限，须众议院全体三分之二同意。",
+    "en": "It may be extended only for one more such period, with two thirds of all members of the House."
+   }
+  }
+ ]
+}

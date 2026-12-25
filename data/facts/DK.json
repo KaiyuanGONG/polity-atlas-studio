@@ -1,0 +1,1939 @@
+{
+ "country": "DK",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "丹麦",
+   "en": "Denmark"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "国王或女王",
+   "en": "King or Queen"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "folketing",
+   "zh": "议会（Folketing）",
+   "en": "Folketing",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeatsDistrict",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "soleChamberSeatsCompensatory",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "补充席位",
+   "en": "Compensatory seats"
+  },
+  {
+   "id": "soleChamberSeatsFaroe",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "法罗群岛席位",
+   "en": "Faroese seats"
+  },
+  {
+   "id": "soleChamberSeatsGreenland",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "格陵兰席位",
+   "en": "Greenland seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "法律的批准",
+   "en": "Royal assent to laws"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "judicialReview",
+   "zh": "法院对法律的审查",
+   "en": "Judicial review of statutes"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Amendment of the Constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalCouncils",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "entity": "selfGovernment",
+   "zh": "格陵兰和法罗群岛自治当局",
+   "en": "Self-government of Greenland and the Faroe Islands"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Denne grundlov gælder for alle dele af Danmarks Rige.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写单一制、联邦制或地方分权。第1条只写宪法适用于王国各部分；市镇自理事务写在第82条。",
+    "en": "A search of the full text finds no such wording. Section 1 says only that the Constitution applies to all parts of the Realm; municipal self-rule is in section 82."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 2",
+    "quote": "Regeringsformen er indskrænket-monarkisk.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "原文是“受限制的君主制”。",
+    "en": "The wording is “limited monarchical”."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "DK-06"
+   ],
+   "cite": {
+    "article": "§ 3",
+    "quote": "Den udøvende magt er hos kongen.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [
+    "DK-05",
+    "DK-06"
+   ],
+   "cite": {
+    "article": "§ 12",
+    "quote": "udøver den gennem ministrene",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "条文写国王通过大臣行使权力，签署要有大臣副署才有效，由大臣负责（第12至14条）。",
+    "en": "The text has the King exercise power through the ministers; the royal signature is valid only with a minister’s countersignature, and ministers bear responsibility (sections 12 to 14)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-24"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有出现“政党”。第78条只写结社自由，其中提到解散“政治性社团”的案件可以上诉到最高法院。",
+    "en": "A search of the full text finds no mention of parties. Section 78 covers freedom of association and mentions only that cases on dissolving “political associations” may go to the highest court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "judgment",
+   "claims": [
+    "DK-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只靠判例：最高法院1999年2月19日判决认定一部法律违宪无效。第63条只写法院裁判行政机关的权限。手上的材料没有写下级法院能不能审查。",
+    "en": "By case law only: on 19 February 1999 the Supreme Court held an Act unconstitutional and invalid. Section 63 covers only the limits of administrative authority. The material on file does not say whether lower courts can do so."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 63, stk. 1",
+    "quote": "Domstolene er berettigede til at påkende ethvert spørgsmål om øvrighedsmyndighedens grænser.",
+    "source": "grl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 47, stk. 2",
+    "quote": "Folketinget vælger et antal revisorer.",
+    "source": "grl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 71, stk. 7",
+    "quote": "undergives et af Folketinget valgt tilsyn, hvortil de pågældende skal have adgang til at rette hen- vendelse",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只管刑事程序以外被剥夺自由的人。",
+    "en": "Only for persons deprived of liberty outside criminal proceedings."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "DK-03",
+    "DK-05",
+    "DK-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文没有“国家元首”一词。国王任免大臣、批准法律、在国际事务中代表国家（第14、19、22条）。",
+    "en": "The words head of state do not appear in the Constitution. The King appoints and dismisses ministers, assents to laws and acts for the Realm in international affairs (sections 14, 19 and 22)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "DK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "DK-01"
+   ],
+   "note": {
+    "zh": "2009年起不分男女，年长者优先。",
+    "en": "Since 2009, the elder comes first regardless of sex."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "DK-01"
+   ],
+   "note": {
+    "zh": "没有继承人时，由议会选出国王，并定下以后的继承顺序（第9条）。",
+    "en": "If there is no heir, the Folketing elects a King and sets the later order of succession (section 9)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第2至11条和王位继承法没有写任期。",
+    "en": "Sections 2 to 11 of the Constitution and the Act of Succession give no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和王位继承法全文，没有写谁能免去国王。第9条只写未成年、患病或不在时怎样执政由法律规定；继承法提到自愿放弃王位。",
+    "en": "A search of the Constitution and the Act of Succession finds nobody who can remove the King. Section 9 leaves rule during minority, illness or absence to statute; the Act mentions voluntary renunciation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和王位继承法全文，没有写谁能免去国王。第9条只写未成年、患病或不在时怎样执政由法律规定；继承法提到自愿放弃王位。",
+    "en": "A search of the Constitution and the Act of Succession finds nobody who can remove the King. Section 9 leaves rule during minority, illness or absence to statute; the Act mentions voluntary renunciation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "DK-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "DK-08",
+    "DK-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会对其表示不信任时，须代表整个政府请辞。宪法没有另写其领导职权。",
+    "en": "Must ask for the whole government’s release after a no-confidence vote. The Constitution does not separately describe powers of leadership."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第13至18条没有写年数。",
+    "en": "Sections 13 to 18 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "DK-04"
+   ],
+   "note": {
+    "zh": "惯例：国王听取各政党代表意见，请议会中获最多席位支持的政党领袖组织政府，组成后任命。第14条只写由国王任命，没有写标准。",
+    "en": "By convention the King hears the parties, invites the party leader with the most seats behind them to form a government, and then appoints. Section 14 says only that the King appoints and sets no criterion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ],
+   "cite": {
+    "article": "§ 14",
+    "quote": "Kongen udnævner og afskediger statsministeren og de øvrige ministre.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "这是第14条的写法，没有列理由。国王的签署须有大臣副署才有效；议会表示不信任的，首相须请辞，除非举行新选举（第15条）。",
+    "en": "This follows section 14, which lists no grounds. The King’s signature needs a minister’s countersignature; after a no-confidence vote the Prime Minister must ask to be released unless an election is called (section 15)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "DK-08",
+    "DK-09"
+   ],
+   "note": {
+    "zh": "也可以改为举行新选举。",
+    "en": "Or a new election is called instead."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "DK-03"
+   ],
+   "note": {
+    "zh": "第14条写国王免去大臣，须有大臣副署。",
+    "en": "Section 14 lets the King dismiss ministers, with a countersignature."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "DK-08",
+    "DK-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-03",
+    "DK-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条和第32条第2款没有要求议会表决。新首相只须到议会亮相。",
+    "en": "Sections 14 and 32(2) require no vote. A new Prime Minister need only appear before the Folketing."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "DK-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会对首相表示不信任的，整个政府请辞，除非举行新选举。",
+    "en": "If the vote targets the Prime Minister, the whole government asks to be released unless an election is called."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "DK-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对个别大臣表示不信任的，该大臣不能留任。",
+    "en": "A minister who loses confidence cannot stay."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第15条没有要求先选出接任人。",
+    "en": "Section 15 does not require a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第15条没有写票数。第50条只写过半数议员到场并参加表决才能作决定。",
+    "en": "Section 15 gives no majority. Section 50 says only that more than half the members must be present and vote."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 179,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "DK-11",
+    "DK-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第32条写国王可以随时决定举行新选举。这种决定须有大臣副署并由其负责（第14条），所以记在政府名下。原议员的席位到选举后才终止。",
+    "en": "Section 32 lets the King call an election at any time. The decision needs the countersignature of a responsible minister (section 14), so it is recorded under the Government. Members keep their seats until the election has been held."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 88",
+    "quote": "Vedtager Folketinget et forslag til en ny grund- lovsbestemmelse og regeringen vil fremme sagen, udskrives nyvalg til Folketinget.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限修宪：议会通过修宪案、政府又愿意推进的，必须举行新选举。这不是议会自己决定解散。",
+    "en": "Only for constitutional change: once the Folketing passes a proposal and the Government wishes to proceed, an election must be called. This is not parliament deciding to dissolve itself."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 10, stk. 4",
+    "quote": "forlods tillægges Bornholms Storkreds 2 kredsmandater",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "共10个大选区，博恩霍尔姆至少2席；其余选区的席数由部长每五年公布，手上没有最新的分配表。",
+    "en": "Ten districts; Bornholm has at least 2 seats. The minister publishes the other numbers every five years, and the latest table is not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 76, stk. 2",
+    "quote": "divideres med 1-2-3 osv.",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 76, stk. 2",
+    "quote": "indtil alle storkredsens kredsmandater er fordelt mellem partierne",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "一次投票分完全部席位。",
+    "en": "All seats are filled from a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 76, stk. 2",
+    "quote": "Det parti eller den kandidat uden for partierne, der har den største af de fremkomne kvotienter, får det første mandat i storkredsen.",
+    "source": "fvl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举法第76条，选区席位没有写最低得票比例。",
+    "en": "Section 76 of the election Act sets no minimum share for constituency seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 76, stk. 1",
+    "quote": "For hvert parti sammentælles de stemmer, der er tilfaldet partiet i samtlige opstillingskredse i storkredsen.",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 48, stk. 1",
+    "quote": "På stemmesedlen sætter vælgeren et kryds ved et partinavn eller et kandidatnavn.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "只画一个叉，可以画给政党，也可以画给一名候选人。",
+    "en": "A single cross, for a party or for one candidate."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 48, stk. 1",
+    "quote": "På stemmesedlen sætter vælgeren et kryds ved et partinavn eller et kandidatnavn.",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 48, stk. 1",
+    "quote": "På stemmesedlen sætter vælgeren et kryds ved et partinavn eller et kandidatnavn.",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 135,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DK-14"
+   ],
+   "note": {
+    "zh": "改投票年龄须先交公投（第29条第2款）。",
+    "en": "A change to the voting age must first survive a referendum (section 29(2))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 56",
+    "quote": "Folketingsmedlemmerne er ene bundet ved deres overbevisning og ikke ved nogen forskrift af deres vælgere.",
+    "source": "grl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第56条写议员只受自己信念约束。",
+    "en": "Nothing lets anyone dismiss a member. Section 56 binds members only by their own conviction."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 6, og § 33",
+    "quote": "Folketinget afgør selv gyldigheden af sine medlem- mers valg samt spørgsmål om, hvorvidt et medlem har mistet sin valgbarhed.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限失去参选资格。",
+    "en": "Only for loss of eligibility."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 77, stk. 2",
+    "quote": "Det samlede stemmetal for disse partier divideres med tallet 175",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "先按全国得票算各党应得席位，再分到三大地区和选区。",
+    "en": "Party totals are worked out nationwide, then placed in the three regions and the districts."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 77, stk. 2",
+    "quote": "forhøjes de største brøker, indtil antallet er nået (den største brøks metode)",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "有资格的政党总票数除以175，余数最大的名单先多得一席。",
+    "en": "Votes of qualifying parties divided by 175, with the largest fractions rounded up."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 76, stk. 2",
+    "quote": "indtil alle storkredsens kredsmandater er fordelt mellem partierne",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "一次投票分完全部席位。",
+    "en": "All seats are filled from a single vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 77, stk. 3",
+    "quote": "beregnes herefter som forskellen mellem partiets samlede mandattal og dets kredsmandater",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 48, stk. 1",
+    "quote": "På stemmesedlen sætter vælgeren et kryds ved et partinavn eller et kandidatnavn.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "只画一个叉，可以画给政党，也可以画给一名候选人。",
+    "en": "A single cross, for a party or for one candidate."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 77, stk. 2",
+    "quote": "Det opgøres, hvor mange stemmer der i hele landet er tilfaldet hvert af de partier",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "用投给选区席位的同一票。",
+    "en": "The same vote as for the constituency seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 48, stk. 1",
+    "quote": "På stemmesedlen sætter vælgeren et kryds ved et partinavn eller et kandidatnavn.",
+    "source": "fvl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ],
+   "note": {
+    "zh": "得到至少一个选区席位，或在三大地区中的两个达到平均每席票数的，不受2%限制。",
+    "en": "A party with at least one constituency seat, or that reaches the average votes per seat in two of the three regions, need not reach 2%."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DK-14"
+   ],
+   "note": {
+    "zh": "改投票年龄须先交公投（第29条第2款）。",
+    "en": "A change to the voting age must first survive a referendum (section 29(2))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 56",
+    "quote": "Folketingsmedlemmerne er ene bundet ved deres overbevisning og ikke ved nogen forskrift af deres vælgere.",
+    "source": "grl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第56条写议员只受自己信念约束。",
+    "en": "Nothing lets anyone dismiss a member. Section 56 binds members only by their own conviction."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsCompensatory",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 6, og § 33",
+    "quote": "Folketinget afgør selv gyldigheden af sine medlem- mers valg samt spørgsmål om, hvorvidt et medlem har mistet sin valgbarhed.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限失去参选资格。",
+    "en": "Only for loss of eligibility."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ],
+   "note": {
+    "zh": "席数由宪法定为2席。是否再分选区，要看专门法律。",
+    "en": "The Constitution sets two seats. Whether they are split further depends on the special Act."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "listThreshold",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "只由当地选民选出。",
+    "en": "Elected only by voters living there."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "votesPerVoter",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DK-14"
+   ],
+   "note": {
+    "zh": "改投票年龄须先交公投（第29条第2款）。",
+    "en": "A change to the voting age must first survive a referendum (section 29(2))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 56",
+    "quote": "Folketingsmedlemmerne er ene bundet ved deres overbevisning og ikke ved nogen forskrift af deres vælgere.",
+    "source": "grl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第56条写议员只受自己信念约束。",
+    "en": "Nothing lets anyone dismiss a member. Section 56 binds members only by their own conviction."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsFaroe",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 6, og § 33",
+    "quote": "Folketinget afgør selv gyldigheden af sine medlem- mers valg samt spørgsmål om, hvorvidt et medlem har mistet sin valgbarhed.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限失去参选资格。",
+    "en": "Only for loss of eligibility."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ],
+   "note": {
+    "zh": "席数由宪法定为2席。是否再分选区，要看专门法律。",
+    "en": "The Constitution sets two seats. Whether they are split further depends on the special Act."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "listThreshold",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "只由当地选民选出。",
+    "en": "Elected only by voters living there."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "votesPerVoter",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 7, stk. 2",
+    "quote": "Regler om valget på Færøerne og i Grønland fastsættes ved særlige love.",
+    "source": "fvl"
+   },
+   "note": {
+    "zh": "选举法写由专门法律规定（第7条第2款），手上没有那两部法律。",
+    "en": "The election Act leaves this to special Acts (section 7(2)), which are not on file."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DK-14"
+   ],
+   "note": {
+    "zh": "改投票年龄须先交公投（第29条第2款）。",
+    "en": "A change to the voting age must first survive a referendum (section 29(2))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "DK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 1",
+    "quote": "Folketingets medlemmer vælges for fire år.",
+    "source": "grl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 56",
+    "quote": "Folketingsmedlemmerne er ene bundet ved deres overbevisning og ikke ved nogen forskrift af deres vælgere.",
+    "source": "grl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第56条写议员只受自己信念约束。",
+    "en": "Nothing lets anyone dismiss a member. Section 56 binds members only by their own conviction."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGreenland",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 32, stk. 6, og § 33",
+    "quote": "Folketinget afgør selv gyldigheden af sine medlem- mers valg samt spørgsmål om, hvorvidt et medlem har mistet sin valgbarhed.",
+    "source": "grl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限失去参选资格。",
+    "en": "Only for loss of eligibility."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第22条只写国王在三十天内批准，法案才有法律效力；没有写能不能拒绝，也没有退回程序。",
+    "en": "Section 22 says only that a bill becomes law if the King assents within thirty days; it does not say whether assent can be refused and has no return procedure."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-21"
+   ],
+   "note": {
+    "zh": "手上只有政府立法指引对1999年一件判决的转述，写该法“无效”，没有写裁判对别的案件有什么效力。缺最高法院判决原文。",
+    "en": "The file has only a government drafting guide’s account of one 1999 ruling, which calls the Act invalid but does not state the effect on other cases. The judgment itself is missing."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DK-19"
+   ],
+   "cite": {
+    "article": "§ 50",
+    "quote": "Folketinget kan kun tage beslutning, når over halv- delen af medlemmerne er til stede og deltager i afstemningen.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "第88条只写议会通过，没有写票数。第50条要求过半数议员到场并参加表决，也没有写赞成要多少。",
+    "en": "Section 88 says only that the Folketing passes the proposal, with no majority. Section 50 requires more than half the members to be present and vote, but gives no share in favour."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "DK-20"
+   ],
+   "note": {
+    "zh": "赞成票须超过投票人数一半，并达到全体选民的40%。",
+    "en": "Needs a majority of those voting and 40% of all electors."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DK-19"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DK-19"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "DK-23"
+   ],
+   "cite": {
+    "article": "§ 82",
+    "quote": "Kommunernes ret til under statens tilsyn selv- stændigt at styre deres anliggender ordnes ved lov.",
+    "source": "grl"
+   },
+   "note": {
+    "zh": "宪法只写到市镇。普通法律另设大区，那部法律不在手上。",
+    "en": "The Constitution mentions only municipalities. Regions exist under ordinary law, which is not on file."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "DK-25"
+   ],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Grønlands Selvstyre har den lovgivende og udøvende magt inden for overtagne sagsområder.",
+    "source": "gsl"
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DK-25"
+   ],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Grønlands Selvstyre har den lovgivende og udøvende magt inden for overtagne sagsområder.",
+    "source": "gsl"
+   },
+   "note": {
+    "zh": "权限写在议会通过的法律里，宪法没有写。格陵兰自治法序言称该法出自双方平等协商。这里只记法律形式。",
+    "en": "The powers rest on Acts of the Folketing, not on the Constitution. The Greenland Act’s preamble describes it as an agreement between equal parties. Only the legal form is recorded here."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DK-25"
+   ]
+  }
+ ]
+}

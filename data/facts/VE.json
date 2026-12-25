@@ -1,0 +1,2084 @@
+{
+ "country": "VE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "委内瑞拉玻利瓦尔共和国",
+   "en": "Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "国家行政机关（总统、执行副总统和部长）",
+   "en": "National Executive (President, Executive Vice President and ministers)",
+   "entity": "nationalExecutive"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国家立法机关",
+   "en": "National legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "deputiesRegionalList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "州级地区名单席位",
+   "en": "State-level list seats"
+  },
+  {
+   "id": "deputiesNationalList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "deputiesIndigenous",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "原住民席位",
+   "en": "Indigenous seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation",
+   "entity": "bill"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "constitutionalChamber",
+   "zh": "最高法院宪法庭",
+   "en": "Constitutional Chamber of the Supreme Tribunal of Justice"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Changing the constitution"
+  },
+  {
+   "id": "amendmentByEnmienda",
+   "class": "amendmentRoute",
+   "entity": "amendment",
+   "partOf": "amendment",
+   "zh": "修正（个别条文）",
+   "en": "Amendment of individual articles"
+  },
+  {
+   "id": "amendmentByReform",
+   "class": "amendmentRoute",
+   "entity": "constitutionalReform",
+   "partOf": "amendment",
+   "zh": "改革（部分修订）",
+   "en": "Constitutional reform (partial revision)"
+  },
+  {
+   "id": "amendmentByConstituentAssembly",
+   "class": "amendmentRoute",
+   "entity": "newConstitution",
+   "partOf": "amendment",
+   "zh": "国民制宪大会制定新宪法",
+   "en": "New constitution by a National Constituent Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各州",
+   "en": "States",
+   "entity": "states"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [
+    "VE-22"
+   ],
+   "cite": {
+    "article": "Art. 4",
+    "quote": "La República Bolivariana de Venezuela es un Estado federal descentralizado en los términos consagrados en esta Constitución",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4",
+    "quote": "La República Bolivariana de Venezuela es un Estado federal descentralizado en los términos consagrados en esta Constitución",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4",
+    "quote": "La República Bolivariana de Venezuela es un Estado federal descentralizado",
+    "source": "c"
+   },
+   "note": {
+    "zh": "国名含“共和国”。",
+    "en": "The official name contains the word republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "VE-06"
+   ],
+   "cite": {
+    "article": "Art. 225",
+    "quote": "El Poder Ejecutivo se ejerce por el Presidente o Presidenta de la República, el Vicepresidente Ejecutivo o Vicepresidenta Ejecutiva, los Ministros o Ministras",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文还列有其他官员。",
+    "en": "The text also lists other officials."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "VE-23"
+   ],
+   "cite": {
+    "article": "Art. 67",
+    "quote": "Todos los ciudadanos y ciudadanas tienen el derecho de asociarse con fines políticos, mediante métodos democráticos de organización, funcionamiento y dirección.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "全文没有“政党”一词，写的是为政治目的结社。这些社团选领导机构、推举候选人，按政党记。",
+    "en": "The word party does not appear; the text speaks of associating for political purposes. These associations choose leaders and nominate candidates, so they are recorded as parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "VE-20"
+   ],
+   "cite": {
+    "article": "Art. 334",
+    "quote": "En caso de incompatibilidad entre esta Constitución y una ley u otra norma jurídica, se aplicarán las disposiciones constitucionales, correspondiendo a los tribunales en cualquier causa, aun de oficio, decidir lo conducente.",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各级法院可以在个案里不适用。宣布法律普遍无效只归最高法院宪法庭，它是最高法院的一个庭，不是专设机关。",
+    "en": "Any court can set a law aside in a case. Only the Constitutional Chamber, a chamber of the Supreme Tribunal and not a separate body, can void it for everyone."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 27",
+    "quote": "Toda persona tiene derecho a ser amparada por los tribunales en el goce y ejercicio de los derechos y garantías constitucionales",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 281, num. 1",
+    "quote": "investigando de oficio o a instancia de parte las denuncias que lleguen a su conocimiento",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官。",
+    "en": "The Ombudsman (Defensor del Pueblo)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 287",
+    "quote": "La Contraloría General de la República es el órgano de control, vigilancia y fiscalización de los ingresos, gastos, bienes públicos y bienes nacionales",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 281, num. 1",
+    "quote": "Velar por el efectivo respeto y garantía de los derechos humanos reconocidos en esta Constitución",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 274",
+    "quote": "prevenir, investigar y sancionar los hechos que atenten contra la ética pública y la moral administrativa",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公民权力机关，由护民官、总检察长和总审计长组成。",
+    "en": "The Citizen Power, made up of the Ombudsman, the Prosecutor General and the Comptroller General."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "VE-19"
+   ],
+   "cite": {
+    "article": "Art. 292",
+    "quote": "El Poder Electoral se ejerce por el Consejo Nacional Electoral como ente rector",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 318",
+    "quote": "Las competencias monetarias del Poder Nacional serán ejercidas de manera exclusiva y obligatoria por el Banco Central de Venezuela.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "VE-21"
+   ],
+   "cite": {
+    "article": "Art. 270",
+    "quote": "El Comité de Postulaciones Judiciales es un órgano asesor del Poder Judicial para la selección de los candidatos o candidatas a magistrados o magistradas del Tribunal Supremo de Justicia.",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只筛选最高法院法官的候选人，人选由国民议会定。",
+    "en": "It only screens candidates for the Supreme Tribunal; the Assembly makes the choice."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "VE-06"
+   ],
+   "cite": {
+    "article": "Art. 226",
+    "quote": "El Presidente o Presidenta de la República es el Jefe o Jefa del Estado y del Ejecutivo Nacional, en cuya condición dirige la acción del Gobierno.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "VE-06"
+   ],
+   "cite": {
+    "article": "Art. 226",
+    "quote": "El Presidente o Presidenta de la República es el Jefe o Jefa del Estado y del Ejecutivo Nacional, en cuya condición dirige la acción del Gobierno.",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有总理。执行副总统由总统任免，协助总统。",
+    "en": "There is no prime minister. The Executive Vice President is appointed and removed by the President and assists the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "VE-06"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "note": {
+    "zh": "全国是一个选区。",
+    "en": "The whole country is one district."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "cite": {
+    "article": "LOPE Art. 7",
+    "quote": "se elegirán en base a la mayoría relativa de votos",
+    "source": "lopeAN"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "VE-02"
+   ],
+   "cite": {
+    "article": "Art. 227",
+    "quote": "ser mayor de treinta años",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文写的是“超过30岁”。",
+    "en": "The text says over thirty."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VE-18"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "cite": {
+    "article": "Art. 230 (Enmienda N° 1)",
+    "quote": "El período presidencial es de seis años. El Presidente o Presidenta de la República puede ser reelegido o reelegida.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "cite": {
+    "article": "Art. 230 (Enmienda N° 1)",
+    "quote": "El Presidente o Presidenta de la República puede ser reelegido o reelegida.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第230条只写可以再次当选，没有写次数或年数。修正以前只能立即连任一次。",
+    "en": "Since the 2009 amendment Article 230 only says the President may be re-elected and gives no number of terms or years. Before it, one immediate re-election was allowed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "cite": {
+    "article": "Art. 230 (Enmienda N° 1)",
+    "quote": "El Presidente o Presidenta de la República puede ser reelegido o reelegida.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第230条只写可以再次当选，没有写次数或年数。修正以前只能立即连任一次。",
+    "en": "Since the 2009 amendment Article 230 only says the President may be re-elected and gives no number of terms or years. Before it, one immediate re-election was allowed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ],
+   "cite": {
+    "article": "Art. 230 (Enmienda N° 1)",
+    "quote": "El Presidente o Presidenta de la República puede ser reelegido o reelegida.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第230条只写可以再次当选，没有写次数或年数。修正以前只能立即连任一次。",
+    "en": "Since the 2009 amendment Article 230 only says the President may be re-elected and gives no number of terms or years. Before it, one immediate re-election was allowed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-03",
+    "VE-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第72、226至235、266条，没有人能以一纸决定免去总统。",
+    "en": "Articles 72, 226 to 235 and 266 were read; nobody can dismiss the President by simple decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "VE-03"
+   ],
+   "cite": {
+    "article": "Art. 72",
+    "quote": "Todos los cargos y magistraturas de elección popular son revocables.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "VE-04"
+   ],
+   "cite": {
+    "article": "Art. 233",
+    "quote": "su destitución decretada por sentencia del Tribunal Supremo de Justicia",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "先由最高法院全体庭认定有理由审判，再经国民议会授权继续审理。",
+    "en": "The full Tribunal first finds grounds for trial and the Assembly then authorises it to continue."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VE-05"
+   ],
+   "cite": {
+    "article": "Art. 233",
+    "quote": "el abandono del cargo, declarado como tal por la Asamblea Nacional",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民议会宣布弃职，或批准最高法院指定的医疗委员会作出的永久不能履职认定。",
+    "en": "The Assembly declares abandonment of office, or approves a finding of permanent incapacity by a medical board named by the Supreme Tribunal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VE-04"
+   ],
+   "note": {
+    "zh": "法院审判要先经国民议会授权。",
+    "en": "A court trial needs prior authorisation by the Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "VE-03"
+   ],
+   "note": {
+    "zh": "罢免公投要至少两成登记选民提出。",
+    "en": "A recall vote needs a request by at least 20% of registered voters."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-06",
+    "VE-07"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，执行副总统和部长由总统任命，不经议会表决。",
+    "en": "The President leads the government and appoints the Executive Vice President and ministers without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "VE-09",
+    "VE-10"
+   ],
+   "cite": {
+    "article": "Art. 240 · Art. 246",
+    "quote": "implica su remoción",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只针对执行副总统或某一名部长，通过后被免职。总统和其他部长不因此离任。",
+    "en": "Only against the Executive Vice President or a particular minister, who is then removed. The President and the other ministers stay."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VE-09",
+    "VE-10"
+   ],
+   "note": {
+    "zh": "这是对执行副总统的票数。对部长，第246条写出席议员五分之三，第187条写议员五分之三。",
+    "en": "This is the vote against the Executive Vice President. For ministers Article 246 says three fifths of members present and Article 187 three fifths of deputies."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "VE-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 186",
+    "quote": "La Asamblea Nacional estará integrada por diputados y diputadas elegidos o elegidas en cada entidad federal",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 285,
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ],
+   "note": {
+    "zh": "2026至2031年这一届的数字。宪法按人口算席位，没有写总数。",
+    "en": "For the 2026–2031 Assembly. The constitution ties seats to population and gives no total."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "VE-11"
+   ],
+   "cite": {
+    "article": "Art. 240",
+    "quote": "La remoción del Vicepresidente Ejecutivo o Vicepresidenta Ejecutiva en tres oportunidades dentro de un mismo período constitucional",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统在部长会议上决定。",
+    "en": "The President decides in the Council of Ministers."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "VE-11"
+   ],
+   "note": {
+    "zh": "同一届任期内，执行副总统三次因不信任案被免职。",
+    "en": "After three removals of the Executive Vice President by censure in one term."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VE-14",
+    "VE-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-E01"
+   ],
+   "note": {
+    "zh": "2025年选举各选区几席没有查到官方文本。一个选区可以不止一席。",
+    "en": "No official text gives the seats per district for 2025. A district may have more than one seat."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "VE-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "VE-E03"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "VE-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "VE-E01"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 24,
+    "max": 208
+   },
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ],
+   "note": {
+    "zh": "只知道范围。285席减去全国名单50席和原住民3席，选区席位和州级地区名单席位合计232席。宪法第186条写每个州级地区都用投给个人和比例代表两种办法选举，2025年有24个州选出州长，所以按每州两种席位各至少一席推算，两组各在24至208席之间。确切怎样分没有查到官方文本。",
+    "en": "Only a range is known. Taking 50 national-list and 3 indigenous seats from 285 leaves 232 for the constituency and state-level list groups together. Article 186 has every federal entity elect both by personal vote and by proportional representation, and 24 states elected governors in 2025, so with at least one seat of each kind per state each group has between 24 and 208 seats. No official text of the exact split was found."
+   },
+   "cite": {
+    "article": "Art. 186",
+    "quote": "La Asamblea Nacional estará integrada por diputados y diputadas elegidos o elegidas en cada entidad federal por votación universal, directa, personalizada y secreta con representación proporcional",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VE-18"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187, num. 20",
+    "quote": "La separación temporal de un diputado o diputada sólo podrá acordarse por el voto de las dos terceras partes de los diputados y las diputadas presentes.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186至201条，没有人能以决定免去议员。",
+    "en": "Articles 186 to 201 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 197",
+    "quote": "estarán sometidos o sometidas al referendo revocatorio del mandato en los términos previstos en esta Constitución y en la ley sobre la materia",
+    "source": "c"
+   },
+   "note": {
+    "zh": "罢免公投。集体机关成员的罢免办法由法律规定（第72条），没有查到那部法律，别的离任途径没有查全。",
+    "en": "By recall vote. For members of collective bodies the law sets the procedure (Article 72); that law was not found, and other ways of losing a seat were not fully checked."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VE-14",
+    "VE-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "2025年选举各州级地区的名单席数没有查到官方文本，选举委员会网站连不上。",
+    "en": "No official text gives the list seats per state-level area for 2025; the electoral council site could not be reached."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "VE-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-E02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "选举法第9、16、20条写了名单怎样分席，没有写门槛。",
+    "en": "Articles 9, 16 and 20 of the elections law set out how list seats are shared and give no threshold."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "VE-E03"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "VE-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "VE-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 24,
+    "max": 208
+   },
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ],
+   "note": {
+    "zh": "只知道范围。285席减去全国名单50席和原住民3席，选区席位和州级地区名单席位合计232席。宪法第186条写每个州级地区都用投给个人和比例代表两种办法选举，2025年有24个州选出州长，所以按每州两种席位各至少一席推算，两组各在24至208席之间。确切怎样分没有查到官方文本。",
+    "en": "Only a range is known. Taking 50 national-list and 3 indigenous seats from 285 leaves 232 for the constituency and state-level list groups together. Article 186 has every federal entity elect both by personal vote and by proportional representation, and 24 states elected governors in 2025, so with at least one seat of each kind per state each group has between 24 and 208 seats. No official text of the exact split was found."
+   },
+   "cite": {
+    "article": "Art. 186",
+    "quote": "La Asamblea Nacional estará integrada por diputados y diputadas elegidos o elegidas en cada entidad federal por votación universal, directa, personalizada y secreta con representación proporcional",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VE-18"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ]
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187, num. 20",
+    "quote": "La separación temporal de un diputado o diputada sólo podrá acordarse por el voto de las dos terceras partes de los diputados y las diputadas presentes.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186至201条，没有人能以决定免去议员。",
+    "en": "Articles 186 to 201 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesRegionalList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 197",
+    "quote": "estarán sometidos o sometidas al referendo revocatorio del mandato en los términos previstos en esta Constitución y en la ley sobre la materia",
+    "source": "c"
+   },
+   "note": {
+    "zh": "罢免公投。集体机关成员的罢免办法由法律规定（第72条），没有查到那部法律，别的离任途径没有查全。",
+    "en": "By recall vote. For members of collective bodies the law sets the procedure (Article 72); that law was not found, and other ways of losing a seat were not fully checked."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VE-14",
+    "VE-E07"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ],
+   "note": {
+    "zh": "选举法第8条写国民议会的名单席位一律用比例代表，宪法第63、186条也写比例代表。第20条的除数法是给各州级地区名单写的，全国名单用不用同一公式，2025年的规则没有查到，所以只填到“按比例”。",
+    "en": "Article 8 of the elections law says all list seats in the National Assembly use proportional representation, and Articles 63 and 186 of the constitution say the same. The divisor method in Article 20 was written before the national list existed; the 2025 rules were not found, so only the general concept is recorded."
+   },
+   "cite": {
+    "article": "LOPE Art. 8",
+    "quote": "de representación proporcional para los cargos de la lista",
+    "source": "lopeAN"
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "全国名单不在选举法里，只见于选举委员会2020年规则的网络存档件，2025年的规则没有查到。",
+    "en": "The national list is not in the elections law. It appears only in an archived copy of the 2020 regulation, and the 2025 rules were not found."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选区选举的结果不影响名单席位。全国名单和各州级地区名单之间怎样算，2025年的规则没有查到。",
+    "en": "Constituency results never affect the list seats. How the national list relates to the state-level lists under the 2025 rules was not found."
+   },
+   "cite": {
+    "article": "LOPE Art. 8",
+    "quote": "En ningún caso, la elección nominal incidirá en la elección proporcional mediante lista.",
+    "source": "lopeAN"
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举法第16条写名单席位投给一份名单，没有写可以圈人。全国名单是另投一票，还是用州级地区名单的票，2025年的规则没有查到（见 votesPerVoter）。",
+    "en": "Article 16 has voters choose one list for list seats and does not let them mark names. Whether the national list has its own vote or uses the state-level list vote under the 2025 rules was not found (see votesPerVoter)."
+   },
+   "cite": {
+    "article": "LOPE Art. 16",
+    "quote": "por una de las listas postuladas por las organizaciones con fines políticos o los grupos de electores y electoras",
+    "source": "lopeAN"
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "全国名单不在选举法里，只见于选举委员会2020年规则的网络存档件，2025年的规则没有查到。",
+    "en": "The national list is not in the elections law. It appears only in an archived copy of the 2020 regulation, and the 2025 rules were not found."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "VE-E07"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VE-18"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ]
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187, num. 20",
+    "quote": "La separación temporal de un diputado o diputada sólo podrá acordarse por el voto de las dos terceras partes de los diputados y las diputadas presentes.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186至201条，没有人能以决定免去议员。",
+    "en": "Articles 186 to 201 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesNationalList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 197",
+    "quote": "estarán sometidos o sometidas al referendo revocatorio del mandato en los términos previstos en esta Constitución y en la ley sobre la materia",
+    "source": "c"
+   },
+   "note": {
+    "zh": "罢免公投。集体机关成员的罢免办法由法律规定（第72条），没有查到那部法律，别的离任途径没有查全。",
+    "en": "By recall vote. For members of collective bodies the law sets the procedure (Article 72); that law was not found, and other ways of losing a seat were not fully checked."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "voteByElectorate",
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "条文写由原住民各族选举产生，没有写是直接投给候选人，还是先推代表再投票，所以只填上一级。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "The text says indigenous peoples elect them, but not whether they vote for candidates directly or through delegates, so the parent concept is used. The method in the elections law was suspended in 2020 and later rules exist only as archived copies."
+   },
+   "cite": {
+    "article": "Art. 186",
+    "quote": "Los pueblos indígenas de la República Bolivariana de Venezuela elegirán tres diputados o diputadas",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "groupLink",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forMinorities",
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 186",
+    "quote": "Los pueblos indígenas de la República Bolivariana de Venezuela elegirán tres diputados o diputadas de acuerdo con lo establecido en la ley electoral, respetando sus tradiciones y costumbres.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "VE-14",
+    "VE-E07"
+   ]
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "votingAge",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "note": {
+    "zh": "第186条只写原住民各族按选举法、依自己的传统和习惯选三名议员。选举法里的办法2020年已停用，后来的规则只有网络存档件。",
+    "en": "Article 186 only says indigenous peoples elect three deputies under the elections law, following their traditions. That law’s method was suspended in 2020 and later rules exist only as archived copies."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ],
+   "cite": {
+    "article": "Art. 192 (Enmienda N° 1)",
+    "quote": "durarán cinco años en el ejercicio de sus funciones, pudiendo ser reelegidos o reelegidas.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "2009年修正以后，第192条只写可以再次当选，没有写次数或年数。修正以前最多连任两届。",
+    "en": "Since the 2009 amendment Article 192 only says deputies may be re-elected and gives no number. Before it, the limit was two consecutive periods."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-14"
+   ]
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187, num. 20",
+    "quote": "La separación temporal de un diputado o diputada sólo podrá acordarse por el voto de las dos terceras partes de los diputados y las diputadas presentes.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第186至201条，没有人能以决定免去议员。",
+    "en": "Articles 186 to 201 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesIndigenous",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 197",
+    "quote": "estarán sometidos o sometidas al referendo revocatorio del mandato en los términos previstos en esta Constitución y en la ley sobre la materia",
+    "source": "c"
+   },
+   "note": {
+    "zh": "罢免公投。集体机关成员的罢免办法由法律规定（第72条），没有查到那部法律，别的离任途径没有查全。",
+    "en": "By recall vote. For members of collective bodies the law sets the procedure (Article 72); that law was not found, and other ways of losing a seat were not fully checked."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "VE-16"
+   ],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "solicitar a la Asamblea Nacional, mediante exposición razonada, que modifique alguna de las disposiciones de la ley o levante la sanción a toda la ley o a parte de ella",
+    "source": "c"
+   },
+   "note": {
+    "zh": "须同部长会议商定，可以只针对一部分。",
+    "en": "In agreement with the Council of Ministers; it may concern only part of the law."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VE-16"
+   ],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "por mayoría absoluta de los diputados o diputadas presentes",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "VE-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "VE-20"
+   ],
+   "cite": {
+    "article": "Art. 336, num. 1",
+    "quote": "Declarar la nulidad total o parcial de las leyes nacionales y demás actos con rango de ley de la Asamblea Nacional, que colidan con esta Constitución.",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由最高法院宪法庭宣布无效。",
+    "en": "Declared by the Constitutional Chamber."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "VE-20"
+   ],
+   "cite": {
+    "article": "Art. 334",
+    "quote": "se aplicarán las disposiciones constitucionales, correspondiendo a los tribunales en cualquier causa, aun de oficio, decidir lo conducente",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各级法院在个案里改用宪法条文。",
+    "en": "Courts apply the constitution in place of the law in the case."
+   }
+  },
+  {
+   "obj": "amendmentByEnmienda",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VE-24"
+   ],
+   "cite": {
+    "article": "Art. 341, num. 2",
+    "quote": "la enmienda requerirá la aprobación de ésta por la mayoría de sus integrantes",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只在由国民议会提出时才要这一步。选民或总统提出的，直接交公投。",
+    "en": "Only when the Assembly proposes. Proposals by voters or the President go straight to the vote."
+   }
+  },
+  {
+   "obj": "amendmentByEnmienda",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "VE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReform",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VE-27"
+   ],
+   "cite": {
+    "article": "Art. 343, num. 5",
+    "quote": "El proyecto de reforma se considerará aprobado con el voto de las dos terceras partes de los o las integrantes de la Asamblea Nacional.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "amendmentByReform",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "VE-27"
+   ],
+   "cite": {
+    "article": "Art. 344",
+    "quote": "El proyecto de reforma constitucional aprobado por la Asamblea Nacional se someterá a referendo dentro de los treinta días siguientes a su sanción.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "amendmentByConstituentAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VE-28"
+   ],
+   "note": {
+    "zh": "这是国民议会提议召集制宪大会的票数。改由总统、市议会或15%登记选民提议时，没有国民议会表决。文本由制宪大会制定，它的票数没有写。",
+    "en": "This is the vote for the National Assembly to propose convening it. If the President, municipal councils or 15% of registered voters propose it, the National Assembly does not vote. The constituent assembly writes the text; its majority is not stated."
+   },
+   "cite": {
+    "article": "Art. 348",
+    "quote": "la Asamblea Nacional, mediante acuerdo de las dos terceras partes de sus integrantes",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "amendmentByConstituentAssembly",
+   "attr": "amendmentReferendum",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VE-28"
+   ],
+   "cite": {
+    "article": "Art. 349",
+    "quote": "El Presidente o Presidenta de la República no podrá objetar la nueva Constitución.",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第347至350条。第347条写人民可以召集制宪大会，第348条只写谁可以提议召集，第349条写总统不能反对新宪法、颁布后刊登公报；召集时和成稿后要不要公投都没有写，步骤没有列全，所以不填“不经公投”。",
+    "en": "Articles 347 to 350 were read. Article 347 says the people may convene the assembly, Article 348 only lists who may propose it, and Article 349 bars a presidential objection and orders publication. None says whether voters decide on convening or on the text, and the steps are not set out in full, so “no referendum” is not recorded."
+   }
+  },
+  {
+   "obj": "amendmentByConstituentAssembly",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "VE-28"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "VE-26"
+   ],
+   "cite": {
+    "article": "Art. 162, num. 1",
+    "quote": "Legislar sobre las materias de la competencia estadal.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "VE-26",
+    "VE-24",
+    "VE-27"
+   ],
+   "note": {
+    "zh": "权限写在宪法里（第164、165条），改动须修宪并经全国公投，不需要各州同意，所以填是。",
+    "en": "The powers are in the constitution (Arts. 164 and 165). Changing them takes an amendment and a national referendum but not the consent of the states, so the answer is yes."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "basis": "law",
+   "claims": [
+    "VE-26"
+   ],
+   "cite": {
+    "article": "Art. 164, num. 11",
+    "quote": "Todo lo que no corresponda, de conformidad con esta Constitución, a la competencia nacional o municipal.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 159",
+    "quote": "Los Estados son entidades autónomas e iguales en lo político",
+    "source": "c"
+   },
+   "note": {
+    "zh": "各州地位平等。",
+    "en": "All states are equal."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 175",
+    "quote": "La función legislativa del Municipio corresponde al Concejo",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文称市议会行使“立法职能”，制定的是市条例（第336条）。市的事务受宪法和全国法律约束（第168、178条）。",
+    "en": "The text gives the council a legislative function, but what it makes are municipal ordinances (Article 336). Municipal matters are bounded by the constitution and national laws (Articles 168 and 178)."
+   }
+  }
+ ]
+}

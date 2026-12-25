@@ -1,0 +1,676 @@
+{
+  "country": "GH",
+  "entities": {
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Voters"
+    ],
+    "president": [
+      "Office",
+      "总统",
+      "President",
+      "President"
+    ],
+    "vp": [
+      "Office",
+      "副总统",
+      "Vice-President",
+      "Vice-President"
+    ],
+    "citizens": [
+      "Group",
+      "公民",
+      "Citizens",
+      "Citizens"
+    ],
+    "candidates": [
+      "Group",
+      "总统候选人",
+      "Presidential candidates",
+      "Presidential candidates"
+    ],
+    "executive": [
+      "Function",
+      "行政权",
+      "Executive power",
+      "Executive power"
+    ],
+    "ministers": [
+      "Group",
+      "部长",
+      "Ministers",
+      "Ministers"
+    ],
+    "mps": [
+      "Group",
+      "议员",
+      "Members of Parliament",
+      "Members of Parliament"
+    ],
+    "court": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Supreme Court"
+    ],
+    "judges": [
+      "Group",
+      "最高法院法官",
+      "Justices of the Supreme Court",
+      "Justices of the Supreme Court"
+    ],
+    "review": [
+      "Function",
+      "违宪审查",
+      "Constitutional review",
+      "Constitutional review"
+    ],
+    "bill": [
+      "Procedure",
+      "法案",
+      "Bill",
+      "Bill"
+    ],
+    "amend": [
+      "Procedure",
+      "修宪",
+      "Constitutional amendment",
+      "Constitutional amendment"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Political parties"
+    ],
+    "oath": [
+      "Procedure",
+      "就职宣誓",
+      "Oath of office",
+      "Oath of office"
+    ],
+    "removal": [
+      "Procedure",
+      "总统罢免程序",
+      "Presidential removal proceedings",
+      "Presidential removal proceedings"
+    ],
+    "parliament": [
+      "Chamber",
+      "议会",
+      "Parliament",
+      "Parliament"
+    ],
+    "committees": [
+      "Body",
+      "议会委员会",
+      "Parliamentary committees",
+      "Parliamentary committees"
+    ],
+    "ministries": [
+      "Body",
+      "各部厅",
+      "Ministries and departments",
+      "Ministries and departments"
+    ],
+    "districts": [
+      "Group",
+      "区议会",
+      "District Assemblies",
+      "District Assemblies"
+    ],
+    "censure": [
+      "Procedure",
+      "部长谴责动议",
+      "Motion of censure against a Minister",
+      "Motion of censure against a Minister"
+    ],
+    "speaker": [
+      "Office",
+      "议长",
+      "Speaker of Parliament",
+      "Speaker of Parliament"
+    ],
+    "partyFormation": [
+      "Procedure",
+      "组建政党",
+      "Formation of a political party",
+      "Formation of a political party"
+    ]
+  },
+  "sources": {
+    "const": {
+      "title": "Office of the Special Prosecutor · Constitution of the Republic of Ghana, 1992",
+      "url": "https://osp.gov.gh/media/Resources/Ghana_Constitution.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "1992 Constitution as amended through 16 December 1996",
+      "accessed": "2026-12-23"
+    },
+    "orders": {
+      "title": "Parliament of Ghana · Standing Orders of the Parliament of Ghana",
+      "url": "https://www.parliament.gh/orders",
+      "lang": "en",
+      "grade": "A",
+      "version": "In force since 2 January 2024, replacing the Orders of 1 November 2000",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "GH-01",
+      "s": "voters",
+      "v": "proposesCandidateFor",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统候选人须生来具有加纳国籍，年满40岁，并符合议员参选资格。第94条第2款(c)至(e)项的限制不因赦免或时间经过而解除。提名书须有本人及每个区议会辖区至少两名当地登记选民的签名，列明副总统人选，最迟在提名日送交选举委员会。",
+      "en": "A candidate must be Ghanaian by birth, at least 40 and otherwise eligible for Parliament. A pardon or lapse of time cannot lift the bars in article 94(2)(c)–(e). The nomination must name a running mate, bear the signatures of the candidate and at least two resident registered voters in each district assembly area, and reach the Electoral Commission by nomination day.",
+      "refs": [
+        [
+          "const",
+          "Arts. 62(a)–(c), 63(1), 94(2)(c)–(e), (5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-02",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "年满18岁、心智健全的加纳公民有权登记并以无记名票直选总统。候选人须获有效票过半，搭档随之当选副总统。",
+      "en": "Ghanaian citizens of sound mind aged 18 or over are entitled to register and elect the President directly by secret ballot. A candidate needs more than half the valid votes. The running mate is elected Vice-President with the winner.",
+      "refs": [
+        [
+          "const",
+          "Arts. 42, 49(1), 60(2), (4), 63(2)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "GH-01"
+      ]
+    },
+    {
+      "id": "GH-03",
+      "s": "voters",
+      "v": "voteInRunoffFor",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "候选人超过两人且无人过半，21天内由得票前两名再选。并列使前两名涉及三人以上时，除退出者外一同再选。两人决选打平，21天内重选。",
+      "en": "If more than two candidates stand and none wins a majority, the top two face another ballot within 21 days. Ties for the top two places can include more candidates, subject to withdrawals. A tied two-person runoff leads to another ballot within 21 days.",
+      "refs": [
+        [
+          "const",
+          "Art. 63(4)–(8)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "GH-02"
+      ]
+    },
+    {
+      "id": "GH-04",
+      "s": "president",
+      "v": "takesOath",
+      "o": "oath",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "当选人就职前须在议会宣读并签署效忠誓词和总统誓词。任期自宣誓日起四年，最多当选两届。",
+      "en": "Before taking office the winner must take and sign the oath of allegiance and the presidential oath before Parliament. The four-year term starts on swearing-in. No one may be elected more than twice.",
+      "refs": [
+        [
+          "const",
+          "Arts. 57(3), 66(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-05",
+      "s": "president",
+      "v": "exercises",
+      "o": "executive",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统兼任国家元首和政府首脑，行使行政权。内阁由总统、副总统和10至19名部长组成，协助总统确定政府的总体政策。",
+      "en": "The President is both head of state and head of government and holds executive authority. The Cabinet comprises the President, Vice-President and 10 to 19 ministers and assists the President in setting general policy.",
+      "refs": [
+        [
+          "const",
+          "Arts. 57(1), 58(1)–(3), 76(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-06",
+      "s": "president",
+      "v": "appoints",
+      "o": "ministers",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统经议会事先批准，从议员或有资格当选议员的人中任命部长，过半数部长须从议员中选任。",
+      "en": "With Parliament’s prior approval the President appoints ministers from MPs or people eligible for election as MPs. A majority must be drawn from Parliament.",
+      "refs": [
+        [
+          "const",
+          "Art. 78(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-07",
+      "s": "mps",
+      "v": "initiates",
+      "o": "removal",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "至少全体议员三分之一可向议长联署提交书面通知和证据，要求调查总统故意违宪、特定不当行为或因身心状况不能履职。首席大法官依事由召集审裁庭或安排医学委员会调查。",
+      "en": "At least one third of all MPs may give the Speaker signed notice with evidence of a wilful constitutional breach, specified misconduct or incapacity. The Chief Justice convenes a tribunal or arranges a medical board as appropriate.",
+      "refs": [
+        [
+          "const",
+          "Art. 69(1)–(7)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-08",
+      "s": "parliament",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "审裁庭认定有初步罢免依据或医学委员会认定总统不能履职后，议会须在14天内提出议案。辩论后无记名表决，全体议员至少三分之二赞成，总统当日离任。",
+      "en": "After a finding of a prima facie case or incapacity, Parliament must move a resolution within 14 days. After debate, removal takes effect on the day at least two thirds of all MPs approve it in a secret ballot.",
+      "refs": [
+        [
+          "const",
+          "Art. 69(9)–(13)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "GH-07"
+      ]
+    },
+    {
+      "id": "GH-09",
+      "s": "president",
+      "v": "tendersResignationTo",
+      "o": "speaker",
+      "mode": "option",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可签署书面辞呈向议长辞职。",
+      "en": "The President may resign by a signed letter addressed to the Speaker.",
+      "refs": [
+        [
+          "const",
+          "Art. 66(3)(b), (4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-10",
+      "s": "vp",
+      "v": "succeedsTo",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统死亡、辞职或被罢免，副总统当日继任至本届期满。若接任超过总统任期的一半，日后只能再任一个完整任期。继任后提名新副总统，须经议会批准。正副总统都不能履职时由议长代行。议长因两职出缺接任总统的，三个月内举行总统选举。",
+      "en": "On the President’s death, resignation or removal the Vice-President takes over immediately for the rest of the term. Serving more than half a term leaves eligibility for only one further full term. The new President nominates a Vice-President, subject to Parliament’s approval. If neither can act, the Speaker performs the functions. If the Speaker assumes the presidency because both offices are vacant, a presidential election follows within three months.",
+      "refs": [
+        [
+          "const",
+          "Art. 60(6)–(7), (10)–(11), (13)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-11",
+      "s": "parliament",
+      "v": "votesOn",
+      "o": "censure",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "谴责部长或副部长须由全体议员至少三分之一联署，提前七天通知。议长收到通知后14天内辩论，全体议员至少三分之二赞成才通过。",
+      "en": "Censure of a minister or deputy requires seven days’ notice signed by at least one third of all MPs. Debate must occur within 14 days of receipt by the Speaker. At least two thirds of all MPs must vote in favour.",
+      "refs": [
+        [
+          "const",
+          "Art. 82(1)–(6)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-12",
+      "s": "president",
+      "v": "dismisses",
+      "o": "ministers",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可撤销部长或副部长的任命。谴责通过后，当事人若未辞职，总统可决定撤职。辞职、死亡或当选议长、副议长也使职位出缺。",
+      "en": "The President may revoke a minister’s or deputy’s appointment, including after censure if the officeholder has not resigned. Resignation, death or election as Speaker or Deputy Speaker also vacates the office.",
+      "refs": [
+        [
+          "const",
+          "Arts. 81(a)–(d), 82(5)–(6)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-13",
+      "s": "mps",
+      "v": "serveIn",
+      "o": "parliament",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "议会由至少140名民选议员组成，行使立法权。自首次开会起四年届满自行解散，议员随之离席。国家实际处于战争时，经全体议员至少三分之二赞成可以延长，每次不超过12个月，累计不超过四年。",
+      "en": "Legislative power rests with a single Parliament of at least 140 elected members. It dissolves automatically four years after its first sitting and MPs vacate their seats. While Ghana is actually engaged in war, at least two thirds of all MPs may extend the term by up to 12 months at a time and four years in total.",
+      "refs": [
+        [
+          "const",
+          "Arts. 93(1)–(2), 97(1)(a), 113(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-14",
+      "s": "committees",
+      "v": "oversees",
+      "o": "ministries",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议会委员会可按议会决定，调查各部厅的活动和管理，传唤证人并要求出示文件。",
+      "en": "As Parliament determines, its committees may investigate the activities and administration of ministries and departments, compel witnesses to attend and require documents.",
+      "refs": [
+        [
+          "const",
+          "Art. 103(3), (6)(a)–(b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-15",
+      "s": "president",
+      "v": "submitsBillsTo",
+      "o": "parliament",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统可亲自或委托他人提案。主持会议者认为法案涉及新征税、增税或增加公共基金负担等事项时，议会只能审议由总统或其代表提出的法案。",
+      "en": "The President may introduce bills directly or through a representative. If the presiding officer finds that a bill would impose or raise taxes or impose a charge on public funds, Parliament may consider it only on presidential initiative.",
+      "refs": [
+        [
+          "const",
+          "Arts. 106(2), (14), 108(a)(i)–(ii)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-16",
+      "s": "president",
+      "v": "vetoes",
+      "o": "bill",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "一般法案未转交国务委员会的，总统须在七天内答复。拒绝批准后14天内须向议长说明请复议的条款或告知已转该委员会。经议长认定的第108条法案和委员会认定的紧急法案，呈交时须批准。",
+      "en": "Unless referred to the Council of State, an ordinary bill requires a response within seven days. Within 14 days of refusal the President must identify provisions for reconsideration or notify the Speaker of referral. Bills certified under article 108 and bills determined urgent by committee require assent on presentation.",
+      "refs": [
+        [
+          "const",
+          "Art. 106(7)–(10), (12)–(13)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-17",
+      "s": "president",
+      "v": "consentsTo",
+      "o": "bill",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "一般法案经议会复议，获全体议员至少三分之二再次通过，总统须在30天内批准。通常法案通过并获总统批准后成为法律，须在公报刊登才生效。",
+      "en": "If at least two thirds of all MPs pass an ordinary bill again on reconsideration, the President must assent within 30 days. Under the ordinary procedure, passage and assent make a bill law. Gazette publication is required for it to take effect.",
+      "refs": [
+        [
+          "const",
+          "Art. 106(1), (9)–(11), (13)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-18",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "mps",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "每选区一席，多人竞选时得票最多者当选，仅一人获提名时无须投票。参选者须为年满21岁的登记选民，具有加纳国籍，符合选区联系及纳税等条件。对他国负有效忠义务的人、酋长，以及军队、警察、法院和文官等部门的在职人员不能当议员。高等法院裁决当选效力，可上诉至上诉法院。",
+      "en": "Each constituency returns one MP by plurality, with a sole nominee returned unopposed. Candidates must be registered Ghanaian voters aged at least 21 and meet constituency and tax requirements, among others. People owing allegiance to another country, chiefs and serving members of the armed forces, police, judicial and civil services, among others, are barred. The High Court rules on election validity, with appeal to the Court of Appeal.",
+      "refs": [
+        [
+          "const",
+          "Arts. 47(1), 49(1), 50(1), 94(1), (2)(a), (3)(b)–(c), 99(1)(a), (2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-19",
+      "s": "court",
+      "v": "exercises",
+      "o": "review",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "任何人可就法规、行为或不作为是否违宪请求最高法院宣告。除高等法院依第33条保障基本权利的管辖外，最高法院专属初审宪法解释、执行和立法越权问题。其他法院审案时遇到这类问题，须中止审理并移送最高法院裁定。",
+      "en": "A person may ask the Supreme Court to declare an enactment, act or omission unconstitutional. Subject to High Court jurisdiction under article 33, the Supreme Court has exclusive original jurisdiction over constitutional enforcement, interpretation and excess of legislative power. Any other court facing such a question must stay the case and refer it to the Supreme Court.",
+      "refs": [
+        [
+          "const",
+          "Arts. 2(1), 130(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-20",
+      "s": "president",
+      "v": "appoints",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统任命首席大法官和其他最高法院法官，均须咨询国务委员会并获议会批准。任命其他法官还须依司法委员会的建议。",
+      "en": "The President appoints the Chief Justice and other Supreme Court justices after consulting the Council of State and obtaining parliamentary approval. For the other justices the President must also act on the Judicial Council’s advice.",
+      "refs": [
+        [
+          "const",
+          "Art. 144(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-21",
+      "s": "state",
+      "v": "decentralizesTo",
+      "o": "districts",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "议会须立法确保中央向地方移交职能、权力、责任和资源。区议会是区内最高政治机关，享有审议、立法和行政权。",
+      "en": "Parliament must provide for transfers of functions, powers, responsibilities and resources to local units. The District Assembly is the district’s highest political authority and has deliberative, legislative and executive powers.",
+      "refs": [
+        [
+          "const",
+          "Arts. 240(1)–(2)(a), 241(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-22",
+      "s": "citizens",
+      "v": "initiates",
+      "o": "partyFormation",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "公民有组党权。政党须登记并具有全国性，各大区均须设分支，并在每个大区至少三分之二的区设有组织。不得为区议会及更低层级地方选举提名候选人。",
+      "en": "Citizens may form political parties. Parties must register, have a national character and maintain branches in every region with organisation in at least two thirds of its districts. They cannot sponsor candidates for district assemblies or lower local units.",
+      "refs": [
+        [
+          "const",
+          "Art. 55(1)–(4), (6)–(7)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-23",
+      "s": "parliament",
+      "v": "votesOn",
+      "o": "amend",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "修订特别保护条款须刊宪满六个月才可提交，一读后公投须至少40%有投票权者参加，投票者至少75%赞成，议会随后须通过。其他条款须两次刊宪，相隔至少三个月，第二次刊宪满十天后才可提交，二读、三读各获全体议员至少三分之二支持。两类均须征询国务委员会，依程序通过后总统须批准。修宪一章没有写明由谁提出。",
+      "en": "For entrenched provisions introduction follows six months after gazetting. After first reading a referendum requires at least 40% turnout and at least 75% support among those voting. Parliament must then pass the bill. Other amendments need two Gazette notices at least three months apart, a further ten days before introduction, and at least two thirds of all MPs at both second and third readings. Both routes require Council of State advice and presidential assent after due passage. The amendment chapter does not say who may introduce the bill.",
+      "refs": [
+        [
+          "const",
+          "Arts. 289(1), 290(2)–(6), 291(1)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-24",
+      "s": "president",
+      "v": "deliversMessageTo",
+      "o": "parliament",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统须在议会每个会期开始时和议会解散前，向议会报告国情。",
+      "en": "The President must deliver a message on the state of the nation to Parliament at the start of each session and before a dissolution.",
+      "refs": [
+        [
+          "const",
+          "Art. 67"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "GH-25",
+      "s": "mps",
+      "v": "initiates",
+      "o": "bill",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "部长、议员和议会委员会主席预先通知后都可提出法案。每名议员每会期最多提出两件议员法案。涉及增税或增加公共资金负担的法案，仍只能由总统或其代表提出。",
+      "en": "A minister, an MP or a committee chairperson may introduce a bill after giving notice. An MP may introduce no more than two private member’s bills in a session. Bills raising taxes or charges on public funds still require introduction by or on behalf of the President.",
+      "refs": [
+        [
+          "orders",
+          "Orders 159(2), 162(a)(i)–(ii), 190"
+        ],
+        [
+          "const",
+          "Art. 108(a)(i)–(ii)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

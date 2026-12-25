@@ -1,0 +1,703 @@
+{
+  "country": "CD",
+  "entities": {
+    "president": [
+      "Office",
+      "总统",
+      "President of the Republic",
+      "Président de la République"
+    ],
+    "pm": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Premier ministre"
+    ],
+    "gov": [
+      "Body",
+      "政府",
+      "Government",
+      "Gouvernement"
+    ],
+    "congress": [
+      "Chamber",
+      "议会两院联席会议",
+      "Parliament in Congress",
+      "Parlement réuni en Congrès"
+    ],
+    "assembly": [
+      "Chamber",
+      "国民议会",
+      "National Assembly",
+      "Assemblée nationale"
+    ],
+    "senate": [
+      "Chamber",
+      "参议院",
+      "Senate",
+      "Sénat"
+    ],
+    "deputies": [
+      "Group",
+      "国民议会议员",
+      "National deputies",
+      "Députés nationaux"
+    ],
+    "senators": [
+      "Group",
+      "参议员",
+      "Senators",
+      "Sénateurs"
+    ],
+    "provAssemblies": [
+      "Body",
+      "省议会",
+      "Provincial assemblies",
+      "Assemblées provinciales"
+    ],
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Électeurs"
+    ],
+    "candidates": [
+      "Group",
+      "总统和议会选举候选人",
+      "Presidential and parliamentary candidates",
+      "Candidats aux élections présidentielle et législatives"
+    ],
+    "ceni": [
+      "Body",
+      "国家独立选举委员会",
+      "Independent National Electoral Commission",
+      "Commission électorale nationale indépendante"
+    ],
+    "court": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Cour constitutionnelle"
+    ],
+    "judges": [
+      "Group",
+      "宪法法院成员",
+      "Members of the Constitutional Court",
+      "Membres de la Cour constitutionnelle"
+    ],
+    "investiture": [
+      "Procedure",
+      "授权政府就任",
+      "Investiture of the Government",
+      "Investiture du Gouvernement"
+    ],
+    "bill": [
+      "Procedure",
+      "普通法案",
+      "Ordinary bill",
+      "Projet ou proposition de loi ordinaire"
+    ],
+    "amendment": [
+      "Procedure",
+      "修宪",
+      "Constitutional amendment",
+      "Révision constitutionnelle"
+    ],
+    "policy": [
+      "Function",
+      "国家政策",
+      "National policy",
+      "Politique de la Nation"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Partis politiques"
+    ],
+    "suffrage": [
+      "Function",
+      "表达选民意愿",
+      "Expression of the popular vote",
+      "Expression du suffrage"
+    ],
+    "provinces": [
+      "Group",
+      "省",
+      "Provinces",
+      "Provinces"
+    ],
+    "localAffairs": [
+      "Function",
+      "省级事务",
+      "Provincial affairs",
+      "Affaires provinciales"
+    ],
+    "resignation": [
+      "Procedure",
+      "政府视为辞职",
+      "Government deemed to have resigned",
+      "Gouvernement réputé démissionnaire"
+    ]
+  },
+  "sources": {
+    "c": {
+      "title": "Constitution de la République démocratique du Congo, modifiée par la loi n° 11/002 du 20 janvier 2011",
+      "url": "https://senat.cd/docs/CONSTITUTION%20DE%20LA%20RDC%20JOS.05.02.2011.pdf",
+      "lang": "fr",
+      "grade": "A",
+      "version": "Journal officiel de la République démocratique du Congo, 52e année, numéro spécial, 5 février 2011 · texte coordonné",
+      "accessed": "2026-12-23"
+    },
+    "el": {
+      "title": "Loi n° 06/006 du 9 mars 2006 portant organisation des élections, textes coordonnés 2017",
+      "url": "https://www.ceni.cd/sites/default/files/2023-06/Loi%20%C3%A9lectorale%20textes%20coordonn%C3%A9s%202017.pdf",
+      "lang": "fr",
+      "grade": "A",
+      "version": "Journal officiel, numéro spécial, 30 décembre 2017 · articles cités non modifiés par la loi n° 22/029",
+      "accessed": "2026-12-23"
+    },
+    "el22": {
+      "title": "Loi n° 22/029 du 29 juin 2022 modifiant et complétant la loi n° 06/006 du 9 mars 2006",
+      "url": "https://www.ceni.cd/sites/default/files/2023-06/LOI%20ELECTORALE%20N%C2%B022-029%20DU%2029%20JUIN%202022%20%281%29.PDF",
+      "lang": "fr",
+      "grade": "A",
+      "version": "Journal officiel, 63e année, numéro spécial, 5 juillet 2022",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "CD-01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "总统由选民直接选举，得票最多者当选，不设第二轮。任期五年，只可连任一次。",
+      "en": "Voters directly elect the President by a simple majority of votes cast, with no second round. The term is five years, renewable only once.",
+      "refs": [
+        [
+          "c",
+          "art. 70, al. 1 et art. 71"
+        ]
+      ],
+      "threshold": "mostVotes",
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-02",
+      "s": "court",
+      "v": "determinesGroundsForRemoval",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统去世、辞职或永久不能履职，由政府提请宪法法院宣布出缺，参议院议长代行职务，但不得行使任免总理和部长、高级文武官员、法官和检察官的权力。60至90天内选出新总统，遇不可抗力，宪法法院可延至最多120天。",
+      "en": "On death, resignation or permanent incapacity the Constitutional Court declares the vacancy at the Government’s request and the President of the Senate stands in, without the powers to appoint or dismiss the Prime Minister, ministers, senior civil and military officials, judges or prosecutors. A new President is elected within 60 to 90 days, which the Constitutional Court may extend to no more than 120 days in case of force majeure.",
+      "refs": [
+        [
+          "c",
+          "art. 75 et art. 76, al. 1 et 3–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-03",
+      "s": "congress",
+      "v": "impeaches",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统涉嫌叛国重罪、藐视议会、损害名誉或廉洁，或犯有内幕交易等职务相关罪行时，追诉和控告须经两院联席会议全体成员三分之二表决通过，由宪法法院审判。",
+      "en": "Where the President is accused of high treason, contempt of Parliament, breach of honour or probity, insider dealing or other offences connected with the office, prosecution and indictment require two thirds of all members of Parliament in Congress. The Constitutional Court tries the case.",
+      "refs": [
+        [
+          "c",
+          "art. 163, 164, al. 1 et art. 166, al. 1"
+        ]
+      ],
+      "threshold": "twoThirdsOfAllMembers",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-04",
+      "s": "court",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统或总理被定罪的，由宪法法院宣布免去其职务。与职务无关的罪行，追诉暂停至任期结束。",
+      "en": "If the President or the Prime Minister is convicted, the Constitutional Court declares them removed from office. For offences unconnected with the office, proceedings are suspended until the mandate ends.",
+      "refs": [
+        [
+          "c",
+          "art. 167, al. 1–2"
+        ]
+      ],
+      "after": [
+        "CD-03"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-05",
+      "s": "president",
+      "v": "appoints",
+      "o": "pm",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统征询议会多数派后，从多数派中任命总理。没有多数派时，总统委派一人在30天内查明可组成的联盟，可延长一次。其他部长由总理提议、总统任命。",
+      "en": "The President appoints the Prime Minister from within the parliamentary majority after consulting it. If there is no majority, the President asks a person to identify a coalition within 30 days, renewable once. Other ministers are appointed by the President on the Prime Minister’s proposal.",
+      "refs": [
+        [
+          "c",
+          "art. 78, al. 1–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-06",
+      "s": "pm",
+      "v": "submitsProgrammeTo",
+      "o": "assembly",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总理就任前须向国民议会提交政府施政纲领。",
+      "en": "Before taking office the Prime Minister must present the Government’s programme to the National Assembly.",
+      "refs": [
+        [
+          "c",
+          "art. 90, al. 4"
+        ]
+      ],
+      "after": [
+        "CD-05"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-07",
+      "s": "assembly",
+      "v": "votesOn",
+      "o": "investiture",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "国民议会全体议员过半通过施政纲领，政府即获授权就任。",
+      "en": "The Government is invested when the National Assembly approves the programme by an absolute majority of all its members.",
+      "refs": [
+        [
+          "c",
+          "art. 90, al. 5"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "after": [
+        "CD-06"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-08",
+      "s": "pm",
+      "v": "submitsGovernmentResignationTo",
+      "o": "president",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总理向总统递交政府辞呈后，总统终止总理职务。宪法没有写总统可以主动免去总理。",
+      "en": "The President ends the Prime Minister’s functions when the Prime Minister presents the Government’s resignation. The Constitution does not provide for dismissal at the President’s own initiative.",
+      "refs": [
+        [
+          "c",
+          "art. 78, al. 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-09",
+      "s": "assembly",
+      "v": "declaresNoConfidenceIn",
+      "o": "gov",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "针对政府的不信任动议须有四分之一议员签名，提交48小时后才可表决。全体议员过半赞成即通过，政府视为辞职，总理须在24小时内向总统递交辞呈。动议被否决的，签名人在同一会期内不得再提。针对个别部长的动议只须十分之一议员签名，通过后该部长视为辞职。",
+      "en": "A motion of censure against the Government needs the signatures of a quarter of members and may be voted on only 48 hours after filing. An absolute majority of all members carries it. The Government is deemed to have resigned, and the Prime Minister hands in the resignation within 24 hours. If a motion fails, its signatories may not table another in the same session. A motion against a single minister needs only a tenth of members to sign, and the minister is deemed to have resigned if it passes.",
+      "refs": [
+        [
+          "c",
+          "art. 146, al. 2–3 et art. 147, al. 1–2"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-10",
+      "s": "gov",
+      "v": "accountableTo",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府向国民议会负责。部长会议审议后，总理可就施政纲领、总政策声明或一份文本的表决向国民议会承担责任，除非不信任动议通过，该纲领、声明或文本即视为通过。",
+      "en": "The Government answers to the National Assembly. After deliberation in the Council of Ministers the Prime Minister may stake its responsibility on its programme, a general policy statement or the vote on a text, which is deemed adopted unless a motion of censure passes.",
+      "refs": [
+        [
+          "c",
+          "art. 91, al. 5 et art. 146, al. 1 et 4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-11",
+      "s": "gov",
+      "v": "directs",
+      "o": "policy",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府与总统商定国家政策，负责执行并承担责任，由总理领导。国防、安全和外交由总统与政府合作处理。总统是国家元首和军队最高统帅，主持部长会议。",
+      "en": "The Government, led by the Prime Minister, defines national policy in consultation with the President, conducts it and is responsible for it. Defence, security and foreign affairs are areas of cooperation between the two. The President is head of state, supreme commander of the armed forces and chair of the Council of Ministers.",
+      "refs": [
+        [
+          "c",
+          "art. 69, al. 1, art. 79, al. 1, art. 83, al. 1, art. 90, al. 2 et art. 91, al. 1–3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-12",
+      "s": "president",
+      "v": "dissolves",
+      "o": "assembly",
+      "mode": "option",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府与国民议会持续危机时，总统征询总理和两院议长后可解散国民议会，60天内选举。选举后一年内，紧急、戒严或战争状态期间，以及代理总统在任时，都不得解散。",
+      "en": "In a persistent crisis between the Government and the National Assembly, the President may dissolve the Assembly after consulting the Prime Minister and the presidents of both chambers. Elections follow within 60 days. Dissolution is barred in the year after elections, during a state of emergency, siege or war, and under an acting President.",
+      "refs": [
+        [
+          "c",
+          "art. 148, al. 1–3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-13",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "国民议会议员由选民直接选举，任期五年，可连任。一席选区得票最多者当选，多席选区用开放名单比例制，参与分配的名单须达到全国有效票1%。候选人在选区内得到一半有效票的，直接得一席。年满18岁、享有公民和政治权利的刚果人依法有选举权。",
+      "en": "Deputies are directly elected for renewable five-year terms. Single-seat constituencies use simple plurality. Larger ones use open-list proportional representation, for lists with at least 1% of valid votes nationwide. A candidate who wins half of the valid votes in a constituency is given a seat outright. Congolese aged 18 or over who enjoy civil and political rights are electors under statutory conditions.",
+      "refs": [
+        [
+          "c",
+          "art. 5, al. 5, art. 101, al. 1 et art. 103, al. 1"
+        ],
+        [
+          "el",
+          "art. 118, points 2 à 6"
+        ],
+        [
+          "el22",
+          "art. 1er (liste des articles modifiés)"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-14",
+      "s": "provAssemblies",
+      "v": "elects",
+      "o": "senators",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "参议员由省议会选举，代表本省，任期五年，可连任。民选产生的前总统为终身当然参议员。",
+      "en": "The provincial assemblies elect senators, who represent their province, for renewable five-year terms. Former elected Presidents of the Republic are senators for life by right.",
+      "refs": [
+        [
+          "c",
+          "art. 104, al. 2, 5 et 7 et art. 105, al. 1"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-15",
+      "s": "assembly",
+      "v": "prevailsInLegislation",
+      "o": "senate",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "议会有国民议会和参议院两院，法案须依次由两院审议。两院不一致时设混合委员会，仍不能通过同一文本的，由国民议会最后决定。",
+      "en": "Parliament has two chambers, the National Assembly and the Senate, which consider bills in turn. A joint committee meets if they disagree. If no single text is adopted, the National Assembly has the final say.",
+      "refs": [
+        [
+          "c",
+          "art. 100, al. 1 et art. 135, al. 1–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-16",
+      "s": "gov",
+      "v": "submitsBillsTo",
+      "o": "assembly",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府和每名国民议会议员、参议员都可提出法案。政府法案经部长会议通过后送交任一院，预算法草案必须先送国民议会。议员提案若减少公共收入或增加公共开支，须同时提出相应的收入或节省办法。",
+      "en": "The Government and each deputy and senator may introduce bills. Government bills adopted in the Council of Ministers go to either chamber, except the finance bill, which must go to the National Assembly. Members’ proposals that would cut public revenue or add public expenditure must come with matching revenue or savings.",
+      "refs": [
+        [
+          "c",
+          "art. 130, al. 1–2 et art. 134"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-17",
+      "s": "president",
+      "v": "vetoes",
+      "o": "bill",
+      "mode": "option",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统可在收到法律后15天内要求国民议会或参议院再次审议，议会不得拒绝。两院须各以全体成员过半再次通过。",
+      "en": "Within 15 days of receiving a law the President may ask the National Assembly or the Senate to deliberate again, which cannot be refused. Each chamber then adopts the text by an absolute majority of its members.",
+      "refs": [
+        [
+          "c",
+          "art. 137, al. 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-18",
+      "s": "president",
+      "v": "promulgates",
+      "o": "bill",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "法律通过后六天内送交总统，总统在法律送交后、第136条和第137条所定期限届满后的15天内公布。总统逾期没有公布的，法律依宪法自动视为已公布。",
+      "en": "A law is sent to the President within six days of adoption, and the President promulgates it within 15 days of transmission, after the periods in Articles 136 and 137 have expired. If the President does not act in time, promulgation takes effect by operation of the Constitution.",
+      "refs": [
+        [
+          "c",
+          "art. 136 et art. 140, al. 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "days": 15
+    },
+    {
+      "id": "CD-19",
+      "s": "ceni",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统候选人须有原始刚果国籍、年满30岁。国民议会候选人须年满25岁，参议院候选人须年满30岁，都须享有全部公民和政治权利。议会候选人可由政党或政治团体提名，也可独立参选。选举委员会审查资格并公布名单，争议由宪法法院裁决：总统和参议员选举限七天，国民议会选举限十个工作日。",
+      "en": "Presidential candidates must hold Congolese nationality of origin and be at least 30. Candidates must be at least 25 for the National Assembly and 30 for the Senate. All must enjoy full civil and political rights. Parliamentary candidates may be put forward by parties or political groupings or stand as independents. The Electoral Commission checks eligibility and publishes the lists. The Constitutional Court rules on disputes: within seven days for presidential and Senate candidates and ten working days for the National Assembly.",
+      "refs": [
+        [
+          "c",
+          "art. 72, 101, al. 2, art. 102, 104, al. 4 et art. 106"
+        ],
+        [
+          "el",
+          "art. 25, al. 1–2, art. 27, al. 1–2, art. 106, al. 1–2, art. 107, al. 1–2 et art. 135, al. 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-20",
+      "s": "court",
+      "v": "reviewsLegality",
+      "o": "bill",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院审查法律是否合宪。总统、总理、两院议长或任一院十分之一议员可在公布前提请，法院30天内裁决，政府以紧急为由请求时为八天，逾期视为合宪。组织法须在公布前送审。任何人都可就法律或行政法规提请审查。",
+      "en": "The Constitutional Court reviews laws for constitutionality. The President, the Prime Minister, the presidents of the chambers or a tenth of the members of either chamber may refer a law before promulgation, and the Court rules within 30 days, or eight if the Government pleads urgency; after that the law is deemed constitutional. Organic laws must be referred before promulgation. Any person may challenge a law or regulation.",
+      "refs": [
+        [
+          "c",
+          "art. 139, al. 2, art. 160, al. 1–4 et art. 162, al. 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-21",
+      "s": "president",
+      "v": "appoints",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统任命宪法法院九名成员：三名自行选定，三名由两院联席会议指定，三名由最高司法委员会指定。任期九年，不得续任，院长由成员互选。其他法院的法官和检察官由总统按最高司法委员会提议任命。",
+      "en": "The President appoints the nine members of the Constitutional Court: three of the President’s own choice, three designated by Parliament in Congress and three by the High Council of the Judiciary. The nine-year term is non-renewable. Members elect their president. Judges and prosecutors of other courts are appointed on the High Council’s proposal.",
+      "refs": [
+        [
+          "c",
+          "art. 82, al. 1 et art. 158, al. 1, 3 et 5"
+        ]
+      ],
+      "years": 9,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-22",
+      "s": "provinces",
+      "v": "contributesTo",
+      "o": "localAffairs",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "全国有25个省，金沙萨市具有省的地位。各省设省议会和省政府，对省财政、中小学教育、地方公共工程等事务有专属权限。中小学教育须符合中央定的标准。省议会选举省长，任期五年，只可连任一次。省内发生严重而持续的政治危机、机构可能停摆时，总统可解散省议会或免去省长。",
+      "en": "There are 25 provinces, and the city of Kinshasa has provincial status. Each has an assembly and a government with exclusive powers over matters such as provincial finances, schools and local public works. Schools must follow national standards. The provincial assembly elects the governor for five years, renewable once. In a grave and persistent political crisis that threatens to interrupt provincial institutions, the President may dissolve the provincial assembly or remove the governor.",
+      "refs": [
+        [
+          "c",
+          "art. 2, al. 1 et 3, art. 3, al. 1 et 3, art. 195, 197, al. 7, art. 198, al. 2 et 10 et art. 204, points 5, 11 et 13"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-23",
+      "s": "parties",
+      "v": "contributesTo",
+      "o": "suffrage",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "公民可自由组建或加入政党，政党须尊重多元民主、国家统一和主权，并可依法获得公共资助。任何人不得建立一党制。议员任内主动退出本党，视为放弃席位。",
+      "en": "Citizens may freely form or join parties, which must respect pluralist democracy, national unity and sovereignty and may receive public funding under the law. No one may institute a single party. A member of Parliament who deliberately leaves the party during the term is deemed to have given up the seat.",
+      "refs": [
+        [
+          "c",
+          "art. 6, al. 2–5, art. 7, al. 1 et art. 110, dernier alinéa"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-24",
+      "s": "congress",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统、政府、任一院半数议员或十万名公民联名可提修宪。两院须先各以绝对多数认定有必要，再交公投；两院联席会议全体成员五分之三赞成则不必公投。共和政体、普选、总统任期和届数、司法独立等不得修改，也不得借修宪削减人的权利和自由或地方的权力。战争、紧急或戒严状态、代理总统在任，或两院不能自由集会时，不得修宪。",
+      "en": "The President, the Government, half the members of either chamber or a petition by 100,000 people may propose an amendment. Each chamber must first accept it by an absolute majority. It then goes to a referendum, unless three fifths of all members approve it in Congress. The republican form, universal suffrage, the number and length of presidential terms and judicial independence are among the entrenched matters, and a revision may not reduce personal rights and freedoms or the powers of provinces and decentralised entities. No revision may take place during war, emergency or siege, under an acting President, or while the two chambers cannot meet freely.",
+      "refs": [
+        [
+          "c",
+          "art. 218, 219 et 220"
+        ]
+      ],
+      "threshold": "threeFifthsOfCongressCD",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CD-25",
+      "s": "gov",
+      "v": "resignsEnMasse",
+      "o": "resignation",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "预算会期结束前15天，政府仍没有提交预算草案的，视为辞职。",
+      "en": "If the Government has not tabled its draft budget 15 days before the end of the budget session, it is deemed to have resigned.",
+      "refs": [
+        [
+          "c",
+          "art. 126, al. 7"
+        ]
+      ],
+      "days": 15,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

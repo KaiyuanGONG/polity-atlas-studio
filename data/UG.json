@@ -1,0 +1,904 @@
+{
+  "country": "UG",
+  "entities": {
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Voters"
+    ],
+    "citizens": [
+      "Group",
+      "公民",
+      "Citizens",
+      "Citizens"
+    ],
+    "president": [
+      "Office",
+      "总统",
+      "President",
+      "President"
+    ],
+    "vp": [
+      "Office",
+      "副总统",
+      "Vice President",
+      "Vice President"
+    ],
+    "pm": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Prime Minister"
+    ],
+    "minister": [
+      "Office",
+      "部长",
+      "Minister",
+      "Minister"
+    ],
+    "chief": [
+      "Office",
+      "首席大法官",
+      "Chief Justice",
+      "Chief Justice"
+    ],
+    "judges": [
+      "Group",
+      "最高法院法官",
+      "Justices of the Supreme Court",
+      "Justices of the Supreme Court"
+    ],
+    "parliament": [
+      "Chamber",
+      "议会",
+      "Parliament",
+      "Parliament"
+    ],
+    "members": [
+      "Group",
+      "议员",
+      "Members of Parliament",
+      "Members of Parliament"
+    ],
+    "member": [
+      "Office",
+      "议员职务",
+      "Member of Parliament",
+      "Member of Parliament"
+    ],
+    "oath": [
+      "Procedure",
+      "总统就职宣誓",
+      "Presidential oath of office",
+      "Presidential oath of office"
+    ],
+    "executive": [
+      "Function",
+      "行政权",
+      "Executive authority",
+      "Executive authority"
+    ],
+    "bill": [
+      "Procedure",
+      "法案",
+      "Bill",
+      "Bill"
+    ],
+    "printer": [
+      "Body",
+      "乌干达印刷出版公司",
+      "Uganda Printing and Publishing Corporation",
+      "Uganda Printing and Publishing Corporation"
+    ],
+    "publication": [
+      "Function",
+      "政府公报出版",
+      "Publication of the Uganda Gazette",
+      "Publication of the Uganda Gazette"
+    ],
+    "court": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Constitutional Court"
+    ],
+    "review": [
+      "Function",
+      "违宪审查",
+      "Constitutional review",
+      "Constitutional review"
+    ],
+    "local": [
+      "Body",
+      "地方政府",
+      "Local government",
+      "Local government"
+    ],
+    "tax": [
+      "Function",
+      "地方税费征收和拨用",
+      "Local taxation and appropriation",
+      "Local taxation and appropriation"
+    ],
+    "formation": [
+      "Procedure",
+      "成立政党",
+      "Formation of a political party",
+      "Formation of a political party"
+    ],
+    "amendment": [
+      "Procedure",
+      "修宪案",
+      "Constitutional amendment bill",
+      "Constitutional amendment bill"
+    ],
+    "presidentialDuties": [
+      "Function",
+      "总统职权",
+      "Functions of the President",
+      "Functions of the President"
+    ],
+    "specialGroupElectors": [
+      "Group",
+      "特定群体的选举人",
+      "Electors of special interest groups",
+      "Electoral colleges for special interest groups"
+    ]
+  },
+  "sources": {
+    "c": {
+      "title": "Constitution of the Republic of Uganda · Revised edition",
+      "url": "https://mlhud.go.ug/wp-content/uploads/2024/09/REVISED_CONSTITUTION_OF_THE_REPUBLIC_OF_UGANDA1995.pdf",
+      "version": "Revised constitutional text hosted by the Ministry of Lands, Housing and Urban Development, 2024 upload",
+      "lang": "en",
+      "grade": "A",
+      "accessed": "2026-12-23"
+    },
+    "w": {
+      "title": "Constitution of the Republic of Uganda · WIPO Lex UG066",
+      "url": "https://www.wipo.int/wipolex/en/legislation/details/24075",
+      "version": "31 December 2023 consolidation, Act 1 of 2018 included",
+      "lang": "en",
+      "grade": "A",
+      "accessed": "2026-12-23"
+    },
+    "g": {
+      "title": "Uganda Printing and Publishing Corporation · The Uganda Gazette",
+      "url": "https://www.uppc.go.ug/uganda-gazette",
+      "version": "Legal basis and publisher FAQ, accessed 23 December 2026",
+      "lang": "en",
+      "grade": "A",
+      "accessed": "2026-12-23"
+    },
+    "pea": {
+      "title": "Parliamentary Elections Act, 2005 (Act 17 of 2005)",
+      "version": "Original print of the Act, scanned by Parliament. Amended in 2006, 2010, 2015 and 2020; now Cap. 177 in the revised edition, whose section numbers differ.",
+      "url": "https://cmis.parliament.go.ug/cmis/views/652a9967-9bc2-4d1a-aa99-679bc2ed1a2c%253B1.0",
+      "lang": "en",
+      "grade": "A",
+      "accessed": "2026-12-24"
+    },
+    "bill24": {
+      "title": "The Parliamentary Elections (Amendment) Bill, 2020 (Bill No. 24)",
+      "version": "Bills Supplement No. 12, Uganda Gazette No. 46, 4 August 2020. Bill text, not the Act as assented to.",
+      "url": "https://cmis.parliament.go.ug/cmis/views/77efeed6-e2a0-4126-afee-d6e2a02126e3%253B1.0",
+      "lang": "en",
+      "grade": "B",
+      "accessed": "2026-12-24"
+    },
+    "composition": {
+      "title": "Composition of Parliament",
+      "version": "Parliament website, figures as at 29 September 2026",
+      "url": "https://www.parliament.go.ug/page/composition-parliament",
+      "lang": "en",
+      "grade": "B",
+      "accessed": "2026-12-24"
+    }
+  },
+  "claims": [
+    {
+      "id": "UG-01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统兼任国家元首和政府首脑。成年选民无记名直选，首轮须获有效票过半。提名截止后仅一人获提名，选举委员会即宣布其无竞争当选。",
+      "en": "The President heads both state and government. Election is by universal adult suffrage and secret ballot, with more than half of valid votes needed in the first poll. A sole nominee at the close of nominations is declared elected unopposed.",
+      "refs": [
+        [
+          "c",
+          "Arts. 98(1), 103(1), (4), (6a)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-02",
+      "s": "voters",
+      "v": "voteInRunoffFor",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "首轮无人过半，结果公布后30天内由前两名参加第二轮，得票较多者当选。",
+      "en": "If no one wins a majority, the two leading candidates contest a second election within 30 days of declaration. The higher vote wins.",
+      "refs": [
+        [
+          "c",
+          "Art. 103(5)–(6)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-03",
+      "s": "president",
+      "v": "takesOath",
+      "o": "oath",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统履职前须宣誓并签署誓词。通常任期五年，可多次当选。在前任任内当选的，须在前任任满后24小时内就职，其他情形在宣布当选后24小时内就职。",
+      "en": "The President takes and signs the oaths before assuming duties. The normal term is five years and re-election is permitted. The President takes office within 24 hours of the predecessor’s term ending if elected during it, otherwise within 24 hours of declaration.",
+      "refs": [
+        [
+          "c",
+          "Arts. 98(3), 103(8), 105(1)–(3)"
+        ],
+        [
+          "w",
+          "Arts. 98(3), 105(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "years": 5
+    },
+    {
+      "id": "UG-04",
+      "s": "president",
+      "v": "exercises",
+      "o": "executive",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "行政权属于总统，可直接或通过下属官员行使。内阁负责决定、制定和执行政府政策。",
+      "en": "Executive authority vests in the President and may be exercised directly or through subordinate officers. Cabinet determines, formulates and implements government policy.",
+      "refs": [
+        [
+          "c",
+          "Arts. 99(1)–(2), (4), 111(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-05",
+      "s": "president",
+      "v": "tendersResignationTo",
+      "o": "chief",
+      "mode": "option",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可签署书面辞呈致首席大法官，辞呈送达即生效。",
+      "en": "The President may resign by signed writing addressed to the Chief Justice, effective upon receipt.",
+      "refs": [
+        [
+          "c",
+          "Art. 105(3)(b), (4)–(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-06",
+      "s": "parliament",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "就滥权、故意违宪或规定的失当行为，至少三分之一议员联署通知议长。首席大法官组成的三名最高法院法官调查庭认定有初步免职依据后，全体议员至少三分之二赞成即可免职。",
+      "en": "For abuse, wilful constitutional violation or specified misconduct, at least one third of all MPs sign notice to the Speaker. If a tribunal of three Supreme Court justices appointed by the Chief Justice finds a prima facie case, at least two thirds of all MPs can remove the President.",
+      "refs": [
+        [
+          "c",
+          "Art. 107(1)–(6), (13)–(14)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-07",
+      "s": "vp",
+      "v": "succeedsTo",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统死亡、辞职或被免职后，副总统接任至新总统就职。通常须在六个月内选举，剩余任期不超过一年时不依本条另选。",
+      "en": "The Vice President assumes the presidency after death, resignation or removal until an elected President takes office. Elections follow within six months unless one year or less remains, when no election is held under this article.",
+      "refs": [
+        [
+          "c",
+          "Art. 109(1)–(3), (6)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-08",
+      "s": "president",
+      "v": "appoints",
+      "o": "pm",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统从议员或有资格当选议员者中选任总理，须经议会简单多数批准。总理领导议会中的政府事务，协调各部门落实政策，履职前须宣誓。",
+      "en": "The President appoints the Prime Minister from MPs or persons eligible for election as MPs, with parliamentary approval by simple majority. The Prime Minister leads government business in Parliament, coordinates policy implementation and takes the oaths before acting.",
+      "refs": [
+        [
+          "c",
+          "Arts. 89(1), 108A(1)–(2), (5)"
+        ],
+        [
+          "w",
+          "Art. 108A(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-09",
+      "s": "president",
+      "v": "dismisses",
+      "o": "pm",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可撤销总理的任命，总理职位随即出缺。总理辞职、死亡或失去担任议员的资格时，职位也出缺。",
+      "en": "The President may revoke the Prime Minister’s appointment, which vacates the office. It also falls vacant if the Prime Minister resigns, dies or becomes disqualified to be a member of Parliament.",
+      "refs": [
+        [
+          "c",
+          "Art. 108A(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-10",
+      "s": "pm",
+      "v": "accountableTo",
+      "o": "president",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "总理就履行职务单独向总统负责，并对内阁的决定承担集体责任。",
+      "en": "The Prime Minister is individually accountable to the President for the performance of official functions and collectively responsible for any Cabinet decision.",
+      "refs": [
+        [
+          "c",
+          "Art. 108A(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-11",
+      "s": "parliament",
+      "v": "declaresNoConfidenceIn",
+      "o": "minister",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "议会可因滥权、行为失当、身心状况无法履职、管理不善或不胜任谴责部长。须先由至少三分之一议员联署，经议长向总统请愿，送交满30天才可辩论。全体议员过半赞成即通过。部长不辞职的，总统须采取适当行动，条文没有写必须免职。",
+      "en": "Parliament may censure a Minister for abuse of office, misconduct, incapacity, mismanagement or incompetence. At least one third of all MPs must first petition the President through the Speaker, and debate must wait 30 days. More than half of all MPs must approve. If the Minister does not resign, the President must take appropriate action. The text does not say this must be dismissal.",
+      "refs": [
+        [
+          "c",
+          "Art. 118(1)–(6)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-12",
+      "s": "citizens",
+      "v": "beElectedTo",
+      "o": "member",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "议会通常自普选后首次会议起五年，届满自动解散，议员随之失去席位。因战争状态或紧急状态无法正常举行大选时，可经全体议员至少三分之二赞成延长，每次至多六个月。",
+      "en": "Parliament normally lasts five years from its first post-election sitting. Expiry automatically dissolves it and vacates seats. If war or a state of emergency would prevent a normal general election, at least two thirds of all MPs may extend it by up to six months at a time.",
+      "refs": [
+        [
+          "c",
+          "Arts. 77(1)–(4), 83(1)(c), 96"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "years": 5
+    },
+    {
+      "id": "UG-13",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "members",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议会为一院。选区议员由成年选民无记名直选，每个区和每个市另有一名妇女代表，共136个区、10个市，也由选民直选。另设特定群体代表。未当选议员的副总统和部长为无表决权的当然议员。",
+      "en": "In the single Parliament, adult voters directly elect constituency MPs by secret ballot. Voters also directly elect one woman representative for each of the 136 districts and 10 cities. Specified groups have their own representatives. The Vice President and Ministers who are not elected MPs sit ex officio without a vote.",
+      "refs": [
+        [
+          "c",
+          "Arts. 77(1)–(2), 78(1)–(4), 79(1)"
+        ],
+        [
+          "pea",
+          "s. 8(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-14",
+      "s": "citizens",
+      "v": "voteFor",
+      "o": "president",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "年满18岁的公民有投票权，也有义务为公共选举和公投登记为选民。",
+      "en": "Citizens aged 18 or older have the right to vote and the duty to register for public elections and referendums.",
+      "refs": [
+        [
+          "c",
+          "Arts. 59(1)–(3), 68(1), 103(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-15",
+      "s": "citizens",
+      "v": "beElectedTo",
+      "o": "member",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员候选人须为已登记的公民选民，至少完成高级中学课程或具同等学历，且未失格。高等法院裁判当选效力，可上诉至上诉法院。",
+      "en": "An MP must be a citizen and registered voter with at least Advanced Level education or equivalent and no disqualification. The High Court rules on election validity, with appeal to the Court of Appeal.",
+      "refs": [
+        [
+          "c",
+          "Arts. 80(1)–(2), 86(1)(a), (2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-16",
+      "s": "member",
+      "v": "submitsBillsTo",
+      "o": "parliament",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员有权提出个人法案。征税或非减税性质的税收变更等事项，议会只能审议代表政府提出的法案或动议。",
+      "en": "An MP may move a private member’s bill. For taxation other than reductions and other specified financial matters, Parliament may proceed only on a bill or motion introduced on behalf of the Government.",
+      "refs": [
+        [
+          "c",
+          "Arts. 93(a)–(b), 94(4)(b)–(d)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-17",
+      "s": "president",
+      "v": "vetoes",
+      "o": "bill",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统须在30天内批准、退回重议或书面告知议长拒批，逾期未处理视为批准。退回的，议会须重新审议；拒批的，议会可以重新审议。再次通过的，须重新呈批。总统两次退回后，议会第三次以全体至少三分之二通过即可成法。总统拒批一件重议后再次通过的法案，而该案当时已获全体至少三分之二赞成的，也无须批准即成法。",
+      "en": "Within 30 days the President must assent, return the bill or notify the Speaker of refusal in writing. Inaction counts as assent. Parliament must reconsider a returned bill and may reconsider a refused one. A bill passed again goes back for assent. After two returns, a third passage by at least two thirds of all MPs makes it law. A reconsidered bill already passed by at least two thirds of all MPs also becomes law without assent if the President refuses it.",
+      "refs": [
+        [
+          "c",
+          "Art. 91(2)–(7)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-18",
+      "s": "printer",
+      "v": "exercises",
+      "o": "publication",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "获总统批准或依第91条其他程序成为法律的法案须刊登于《乌干达公报》。公报由乌干达印刷出版公司出版。",
+      "en": "Bills assented to or otherwise enacted under article 91 must be published in the Uganda Gazette. The Uganda Printing and Publishing Corporation publishes the Gazette.",
+      "refs": [
+        [
+          "c",
+          "Art. 91(1), (7)–(8)"
+        ],
+        [
+          "g",
+          "Legal basis · Article 91(8) and FAQ “Who publishes the Uganda Gazette and why?”"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-19",
+      "s": "court",
+      "v": "exercises",
+      "o": "review",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "上诉法院由五名法官组成宪法法院，解释宪法，审理法律、行为或不作为违宪的申请。不服宪法法院裁判的当事人有权上诉至最高法院。",
+      "en": "Five Court of Appeal judges sit as the Constitutional Court to interpret the Constitution and hear challenges to laws, acts or omissions. An aggrieved party is entitled to appeal its decision to the Supreme Court.",
+      "refs": [
+        [
+          "c",
+          "Art. 132(3)"
+        ],
+        [
+          "c",
+          "Art. 137(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-20",
+      "s": "president",
+      "v": "appoints",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统依司法服务委员会的建议，经议会批准，任命首席大法官、副首席大法官和最高法院法官等。",
+      "en": "The President appoints the Chief Justice, Deputy Chief Justice and Supreme Court justices, among others, on the advice of the Judicial Service Commission and with parliamentary approval.",
+      "refs": [
+        [
+          "c",
+          "Art. 142(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-21",
+      "s": "local",
+      "v": "exercises",
+      "o": "tax",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "地方政府可依法征收和拨用税费，拨款须列入当地议会批准的预算。区议会汇总下级规划，向国家规划局提交综合发展计划。",
+      "en": "Local governments may levy and appropriate taxes and fees under statute. Spending needs approval in the local council’s budget. District councils integrate lower-level plans for submission to the National Planning Authority.",
+      "refs": [
+        [
+          "c",
+          "Arts. 190, 191(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-22",
+      "s": "citizens",
+      "v": "initiates",
+      "o": "formation",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "宪法保障组党权。政党须符合宪法原则并登记后才可活动。多党制下政党须具全国性，成员资格不得以性别、族裔或宗教等划分。个人可独立参选。",
+      "en": "The Constitution protects party formation. Parties must comply with constitutional principles and register before operating. Under the multiparty system they must be national in character, with membership not based on sex, ethnicity or religion. Independent candidacies are allowed.",
+      "refs": [
+        [
+          "c",
+          "Arts. 71(1)(a)–(b), (e), 72(1)–(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-23",
+      "s": "parliament",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "修宪须用专门法案，第十八章没有限定由谁提出。二读、三读均须全体议员至少三分之二赞成。第260条所列事项和总统可连任的第105条第2款还须公投批准。第261条所列事项还须至少三分之二的区各有至少三分之二区议员追认。第260、261条的修宪案，二读和三读表决须相隔至少14个议会开会日，手续齐备的总统不得拒批。",
+      "en": "Amendment requires a dedicated bill. Chapter Eighteen does not restrict who may introduce it. At least two thirds of all MPs must approve at both second and third readings. Article 260 matters, and article 105(2) on re-election of the President, also need referendum approval. Article 261 matters require ratification by at least two thirds of councillors in each of at least two thirds of districts. For bills under articles 260 and 261 the votes must be at least 14 sitting days apart, and the President may not refuse assent once the required certificates are in place.",
+      "refs": [
+        [
+          "c",
+          "Art. 105(2)–(2a)"
+        ],
+        [
+          "c",
+          "Arts. 259(1)–(2), 260(1)–(2), 261(1)–(2), 262, 263(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-24",
+      "s": "citizens",
+      "v": "beElectedTo",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统候选人须出生即有乌干达国籍、已登记为选民、至少具有高级中学或同等学历，且未失格。提名须在至少三分之二的区各获100名选民支持。不服结果的候选人可在结果公布后15天内向最高法院提出当选效力异议，法院须在45天内裁判。",
+      "en": "An eligible presidential candidate must be a citizen by birth, registered to vote and educated to Advanced Level or equivalent, with no disqualification. Nomination requires 100 voters in each of at least two thirds of districts. Aggrieved candidates may petition the Supreme Court within 15 days of declaration, and it must rule within 45 days.",
+      "refs": [
+        [
+          "c",
+          "Arts. 102(1)–(2), 103(2), 104(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-25",
+      "s": "parliament",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统因身心状况无法履职的，由至少三分之一议员联署通知议长，首席大法官组成五名专科医生的医疗委员会检查。委员会认定不能履职，或总统在七天内未接受检查的，全体议员至少三分之二赞成即可免职。",
+      "en": "For physical or mental incapacity, at least one third of all MPs sign notice to the Speaker and the Chief Justice constitutes a board of five medical specialists. If the board finds the President unable to serve, or the President does not submit to examination within seven days, at least two thirds of all MPs can remove the President.",
+      "refs": [
+        [
+          "c",
+          "Art. 107(1)(c), (7)–(13)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-26",
+      "s": "vp",
+      "v": "temporarilyPerforms",
+      "o": "presidentialDuties",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统因任何原因暂时不能履职时，由副总统代行，直到总统恢复履职。两人都不能履职时由议长代行。",
+      "en": "Whenever the President is unable to perform the functions of office, the Vice President performs them until the President can resume. If both are unable, the Speaker performs them.",
+      "refs": [
+        [
+          "c",
+          "Art. 109(4)–(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-27",
+      "s": "president",
+      "v": "appoints",
+      "o": "minister",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "内阁部长和其他部长均由总统经议会批准任命，人选须是议员或有资格当选议员者。两类部长未经议会批准，各不得超过21人。",
+      "en": "The President appoints Cabinet Ministers and other Ministers with parliamentary approval from MPs or persons qualified to be elected as MPs. Each category is capped at twenty-one unless Parliament approves more.",
+      "refs": [
+        [
+          "c",
+          "Arts. 113(1)–(2), 114(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-28",
+      "s": "president",
+      "v": "dismisses",
+      "o": "minister",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可撤销部长的任命，部长职位随即出缺。部长辞职、死亡或失去担任议员的资格时，职位也出缺。",
+      "en": "The President may revoke a Minister’s appointment, which vacates the office. It also falls vacant if the Minister resigns, dies or becomes disqualified to be a member of Parliament.",
+      "refs": [
+        [
+          "c",
+          "Art. 116(a)–(b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-29",
+      "s": "minister",
+      "v": "accountableTo",
+      "o": "president",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "部长就本部行政单独向总统负责，并对内阁的决定承担集体责任。",
+      "en": "Ministers are individually accountable to the President for the administration of their Ministries and collectively responsible for any Cabinet decision.",
+      "refs": [
+        [
+          "c",
+          "Art. 117"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-E01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "members",
+      "mode": "fact",
+      "path": "entry",
+      "layer": "law",
+      "zh": "选民在选票上给一名候选人打勾或按指印。得票最多的候选人当选，不要求过半数。各区、市的妇女代表也由全体选民投票，用同一套规则，票箱分开。",
+      "en": "Voters tick or thumbprint one candidate on the ballot. The candidate with the largest number of votes is elected, with no absolute majority required. District and city women representatives are elected by all voters under the same rules, with separate ballot boxes.",
+      "refs": [
+        [
+          "pea",
+          "ss. 8(1), 8(4)(a), 30, 58(1)"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review",
+      "threshold": "mostVotes"
+    },
+    {
+      "id": "UG-E02",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "members",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "最高票相等，或第一名只领先不到50票时，有人书面要求就重新点票。重点后最高票仍然相等的，由并列者在三十天内再选一次。",
+      "en": "If the top candidates tie, or the leader is ahead by fewer than fifty votes, a recount is held on written request. If a tie for first remains, the tied candidates face a run-off within thirty days.",
+      "refs": [
+        [
+          "pea",
+          "s. 54(1)–(2)"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-E03",
+      "s": "members",
+      "v": "serveIn",
+      "o": "parliament",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "2026年9月议会共553人：选区议员353人，区和市的妇女代表146人，军队代表10人，青年、残疾人、工人、老年人代表各5人，因任职进入的24人。",
+      "en": "In September 2026 Parliament had 553 members: 353 for constituencies, 146 women for districts and cities, ten for the army, five each for youth, persons with disabilities, workers and older persons, and 24 ex officio.",
+      "refs": [
+        [
+          "c",
+          "Art. 78(1)"
+        ],
+        [
+          "pea",
+          "s. 8(1)–(2)"
+        ],
+        [
+          "composition",
+          "last paragraph"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "UG-E04",
+      "s": "specialGroupElectors",
+      "v": "elects",
+      "o": "members",
+      "mode": "fact",
+      "path": "entry",
+      "layer": "law",
+      "zh": "青年、残疾人和老年人代表不由全体选民选，由专设的选举团选。青年用各地区的区青年委员会，其中的女代表由全国青年大会选。残疾人用各区派出的代表。老年人用各地区的区老年人委员会，四个地区各选一人，再共同选一名女代表。军队和工人代表的选法由规章规定。老年人部分依据2020年的法案文本，签署后的法律文本没有取到。",
+      "en": "Representatives of youth, persons with disabilities and older persons are chosen by electoral colleges, not by all voters. For youth these are the district youth councils of each region, while a national youth conference elects the woman representative. For persons with disabilities they are delegates from each district. For older persons they are the district councils of each of four regions; each region elects one member and all four jointly elect a woman. Regulations set the method for the army and workers. The part on older persons follows the text of the 2020 Bill; the Act as signed was not obtained.",
+      "refs": [
+        [
+          "c",
+          "Art. 78(4)"
+        ],
+        [
+          "pea",
+          "s. 8(4)(b)–(e)"
+        ],
+        [
+          "bill24",
+          "cl. 3, new ss. 8HA, 8HB, 8HE"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "single-pass"
+    }
+  ]
+}

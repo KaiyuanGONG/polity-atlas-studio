@@ -1,0 +1,1440 @@
+{
+ "name": [
+  "英国",
+  "United Kingdom"
+ ],
+ "native": "United Kingdom of Great Britain and Northern Ireland",
+ "figures": {
+  "seats": {
+   "from": "GB-16",
+   "read": "下议院设{}个单议席选区"
+  },
+  "goal": null,
+  "signTo": 0
+ },
+ "nodes": {
+  "president": {
+   "is": [
+    "monarch"
+   ],
+   "name": [
+    "君主",
+    "Monarch"
+   ],
+   "native": [
+    "The Sovereign",
+    "Head of state"
+   ],
+   "line": [
+    "国家元首。按惯例，请最可能得到下议院信任的人当首相",
+    "Head of state. By convention, invites the person most likely to command the confidence of the Commons to be Prime Minister.",
+    "GB-27 GB-01 gbCM28 gbSC1"
+   ]
+  },
+  "pm": {
+   "is": [
+    "primeMinister"
+   ],
+   "name": [
+    "首相",
+    "Prime Minister"
+   ],
+   "native": [
+    "Prime Minister",
+    "Head of government"
+   ],
+   "tag": [
+    "",
+    "PM"
+   ],
+   "line": [
+    "按惯例领导政府，没有固定任期",
+    "By convention, heads the Government. Has no fixed term.",
+    "GB-29 GB-05 gbCM28"
+   ]
+  },
+  "assembly": {
+   "is": [
+    "commons",
+    "members"
+   ],
+   "name": [
+    "下议院",
+    "House of Commons"
+   ],
+   "native": [
+    "House of Commons",
+    "Elected chamber of Parliament"
+   ],
+   "tag": [
+    "",
+    "Commons"
+   ],
+   "line": [
+    "由选民直接选举。按惯例，政府要有它的信任",
+    "Elected directly by the voters. By convention, the Government needs its confidence.",
+    "GB-16 GB-30 GB-06 gbRP18 gbCM27"
+   ],
+   "seats": "seats"
+  },
+  "senate": {
+   "is": [
+    "lords",
+    "lifePeers"
+   ],
+   "name": [
+    "上议院",
+    "House of Lords"
+   ],
+   "native": [
+    "House of Lords",
+    "Second chamber of Parliament"
+   ],
+   "tag": [
+    "",
+    "Lords"
+   ],
+   "line": [
+    "现在多数议员是任命的终身贵族，世袭爵位不再带来席位",
+    "Most members now are appointed life peers. A hereditary peerage no longer brings a seat.",
+    "GB-18 GB-17 gbLP1 gbHL1"
+   ]
+  },
+  "council": {
+   "is": [
+    "courts",
+    "supremeCourtJudge"
+   ],
+   "name": [
+    "法院",
+    "Courts"
+   ],
+   "native": [
+    "Courts and tribunals",
+    "Including the Supreme Court"
+   ],
+   "line": [
+    "不能凭自身权力推翻议会的法律",
+    "Have no power of their own to override Acts of Parliament.",
+    "GB-21 gbHR4"
+   ]
+  },
+  "voters": {
+   "is": [
+    "electors"
+   ],
+   "name": [
+    "选民",
+    "Voters"
+   ],
+   "native": "Electors",
+   "line": [
+    "直接选举下议院",
+    "Directly elect the House of Commons.",
+    "GB-16 gbRP1"
+   ]
+  },
+  "funnel": {
+   "name": [
+    "一区一席",
+    "One seat per constituency"
+   ],
+   "native": [
+    "Single-member constituencies",
+    "Most votes wins"
+   ],
+   "tag": [
+    "",
+    "Constituencies"
+   ],
+   "line": [
+    "每个选区选一人，得票最多者当选，不必过半",
+    "Each constituency elects one member. The most votes wins, and a majority is not needed.",
+    "GB-16 gbPC1 gbRP18"
+   ]
+  },
+  "local": {
+   "is": [
+    "devolvedLegislatures"
+   ],
+   "name": [
+    "三地议会",
+    "Devolved legislatures"
+   ],
+   "native": [
+    "Devolved legislatures",
+    "Scotland, Wales and Northern Ireland"
+   ],
+   "tag": [
+    "",
+    "Devolved"
+   ],
+   "line": [
+    "苏格兰、威尔士和北爱尔兰的议会，在授权范围内立法",
+    "The legislatures of Scotland, Wales and Northern Ireland make laws within their competence.",
+    "GB-24 gbSA28 gbWA107 gbNI5"
+   ]
+  },
+  "parties": {
+   "is": [
+    "parties"
+   ],
+   "name": [
+    "政党",
+    "Political parties"
+   ],
+   "native": [
+    "Registered parties",
+    "On the Electoral Commission’s register"
+   ],
+   "line": [
+    "候选人用党名参选，这个党要先登记",
+    "A candidate may stand under a party name only if the party is registered.",
+    "GB-28 gbPP22"
+   ]
+  },
+  "revision": {
+   "is": [
+    "constitutionalChange"
+   ],
+   "name": [
+    "改变宪制",
+    "Constitutional change"
+   ],
+   "native": [
+    "Constitutional change",
+    "By Act of Parliament"
+   ],
+   "tag": [
+    "",
+    "Change"
+   ],
+   "line": [
+    "没有一部统一的宪法典，由议会立法改变",
+    "There is no single constitutional code. Parliament makes changes by legislation.",
+    "GB-20 gbMI82"
+   ]
+  }
+ },
+ "relations": {
+  "elect-assembly": {
+   "from": "voters",
+   "to": "assembly",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "GB-16 gbRP1"
+   ],
+   "say": [
+    "选民直接选举下议院议员",
+    "Voters directly elect the members of the House of Commons"
+   ]
+  },
+  "appoint-pm": {
+   "from": "president",
+   "to": "pm",
+   "verb": [
+    "按惯例邀请并任命",
+    "invites and appoints, by convention",
+    "GB-01 gbCM28"
+   ],
+   "say": [
+    "君主任命首相，按惯例邀请看来最可能得到下议院信任的人",
+    "The monarch appoints the Prime Minister and by convention invites the person who appears most likely to command the confidence of the Commons"
+   ]
+  },
+  "confidence": {
+   "from": "assembly",
+   "to": "pm",
+   "verb": [
+    "可以表决不信任",
+    "may vote no confidence",
+    "GB-06 gbCM27"
+   ],
+   "say": [
+    "政府在下议院信任表决中失利后，首相按惯例可以辞职，或者请求解散议会",
+    "After the Government loses a confidence vote in the Commons, the Prime Minister may by convention resign or request a dissolution"
+   ],
+   "apart": "资料里信任表决针对的是政府，画面上政府没有单独的机构，线画到首相"
+  },
+  "resign": {
+   "from": "pm",
+   "to": "president",
+   "verb": [
+    "按惯例辞职",
+    "resigns, by convention",
+    "GB-05 gbCM28"
+   ],
+   "say": [
+    "按惯例，首相没有固定任期，自己判断什么时候向君主辞职",
+    "By convention the Prime Minister has no fixed term, and judges when to resign to the monarch"
+   ]
+  },
+  "request-dissolution": {
+   "from": "pm",
+   "to": "president",
+   "verb": [
+    "按惯例请求解散议会",
+    "asks for a dissolution, by convention",
+    "GB-07 GB-08 gbEN16 gbD2"
+   ],
+   "say": [
+    "按现在的做法，首相可以请君主提前解散议会",
+    "In current practice the Prime Minister may ask the monarch to dissolve Parliament early"
+   ]
+  },
+  "dissolve": {
+   "from": "president",
+   "to": "assembly",
+   "verb": [
+    "解散议会",
+    "dissolves Parliament",
+    "GB-08 GB-11 gbD2 gbD4"
+   ],
+   "say": [
+    "君主解散议会，下议院议员的资格随之终止",
+    "The monarch dissolves Parliament, which ends membership of the Commons"
+   ],
+   "apart": "资料里解散的是整个议会，画面上议会分成两院，线画到下议院，因为解散终止的是下议院议员的资格"
+  },
+  "prevail": {
+   "from": "assembly",
+   "to": "senate",
+   "verb": [
+    "可以越过它立法",
+    "can legislate without its consent",
+    "GB-19 gbPA2"
+   ],
+   "say": [
+    "满足法定条件时，下议院通过的法案可以不经上议院同意",
+    "When statutory conditions are met, a bill passed by the Commons can go ahead without the consent of the Lords"
+   ]
+  },
+  "recommend-judges": {
+   "from": "pm",
+   "to": "council",
+   "verb": [
+    "照遴选结果推荐法官",
+    "must recommend the judge selected",
+    "GB-22 gbCR26"
+   ],
+   "say": [
+    "首相必须推荐遴选委员会选出的最高法院法官人选",
+    "The Prime Minister must recommend the person selected as a judge of the Supreme Court"
+   ]
+  },
+  "remove-judges": {
+   "from": "assembly",
+   "to": "council",
+   "verb": [
+    "和上议院共同提请免职",
+    "may ask, with the Lords, for removal",
+    "GB-23 gbCR33"
+   ],
+   "say": [
+    "议会两院可以共同提请免去最高法院法官的职务",
+    "Both Houses of Parliament together may ask for a judge of the Supreme Court to be removed"
+   ],
+   "apart": "资料里提请免职的是议会，画面上两院分开摆，线从下议院画出，整句里写明是两院共同提请"
+  },
+  "incompatible": {
+   "from": "council",
+   "to": "assembly",
+   "verb": [
+    "可以作不相容声明",
+    "may declare incompatibility",
+    "GB-21 gbHR4"
+   ],
+   "say": [
+    "《人权法》列明的法院可以声明议会法律的条款和人权公约里的权利不相容，条款仍然有效",
+    "Courts listed in the Human Rights Act may declare a provision of an Act incompatible with a right under the human rights convention. The provision stays valid"
+   ],
+   "apart": "资料里声明的对象是议会法律，画面上法律没有单独的机构，线画到下议院"
+  },
+  "legislate-for": {
+   "from": "assembly",
+   "to": "local",
+   "verb": [
+    "英国议会仍可为它们立法",
+    "UK Parliament can still legislate",
+    "GB-25 gbSA28 gbWA107 gbNI5"
+   ],
+   "say": [
+    "英国议会仍然可以为苏格兰、威尔士和北爱尔兰立法",
+    "The UK Parliament can still make laws for Scotland, Wales and Northern Ireland"
+   ],
+   "apart": "资料里立法的是英国议会，画面上两院分开摆，线从下议院画出，动词里写明是英国议会"
+  },
+  "change-by-act": {
+   "from": "assembly",
+   "to": "revision",
+   "verb": [
+    "由议会立法改变",
+    "Parliament legislates for it",
+    "GB-20 gbMI82"
+   ],
+   "say": [
+    "英国议会可以立法改变宪制安排",
+    "Parliament can change constitutional arrangements by legislation"
+   ],
+   "apart": "资料里改变宪制的是议会，画面上两院分开摆，线从下议院画出，动词里写明是议会"
+  }
+ },
+ "chapters": {
+  "exec": [
+   [
+    "君主是国家元首。王位按法律规定的顺序继承，不经选举。",
+    "The monarch is head of state. The Crown passes in an order fixed by statute, without election.",
+    "GB-27 gbAS1 gbSC1"
+   ],
+   [
+    "君主任命首相。按惯例，请的是看来最可能得到下议院信任的人。",
+    "The monarch appoints the Prime Minister. By convention, the person invited is the one who appears most likely to command the confidence of the Commons.",
+    "GB-01 gbCM28"
+   ],
+   [
+    "按惯例，首相没有固定任期，一直做到自己辞职。什么时候辞，由首相自己判断。",
+    "By convention the Prime Minister has no fixed term and serves until resigning. When to resign is for the Prime Minister to judge.",
+    "GB-05 gbCM28"
+   ],
+   [
+    "政府在信任表决中失利后，首相按惯例可以辞职，或者请求解散议会。",
+    "After the Government loses a vote of confidence, the Prime Minister may by convention resign or request a dissolution.",
+    "GB-06 gbCM27"
+   ]
+  ],
+  "parl": [
+   [
+    "议会由君主、下议院和上议院组成。下议院 {seats} 席，由选民直接选举。",
+    "Parliament is made up of the Sovereign, the House of Commons and the House of Lords. The Commons has {seats} seats, elected directly by the voters.",
+    "GB-31 GB-16 gbPC1"
+   ],
+   [
+    "现在，上议院多数议员是君主任命的终身贵族。2026 年 4 月 29 日起，没有人能凭世袭爵位当上议院议员。",
+    "Most members of the Lords now are life peers appointed by the Sovereign. Since 29 April 2026 nobody may be a member by virtue of a hereditary peerage.",
+    "GB-18 GB-17 gbLP1 gbHL1"
+   ],
+   [
+    "满足法定条件时，下议院通过的法案可以不经上议院同意，直接呈请君主批准（御准）。",
+    "When statutory conditions are met, a bill passed by the Commons can go for Royal Assent without the consent of the Lords.",
+    "GB-19 gbPA2"
+   ],
+   [
+    "一届议会满五年自动解散。按现在的做法，首相也可以请君主提前解散。",
+    "A Parliament dissolves automatically after five years. In current practice the Prime Minister may also ask the monarch to dissolve it early.",
+    "GB-11 GB-07 GB-08 gbD4 gbEN16 gbD2"
+   ]
+  ],
+  "elec": [
+   [
+    "每个选区选一名下议院议员。得票最多的人当选，不必过半。",
+    "Each constituency elects one member of the Commons. The candidate with the most votes wins, and a majority is not needed.",
+    "GB-16 gbPC1 gbRP18"
+   ],
+   [
+    "选民在投票日要年满 18 岁，已在本区登记，并且是英联邦（含英国）或爱尔兰公民。",
+    "On polling day voters must be at least 18, registered in the constituency, and Commonwealth (including British) or Irish citizens.",
+    "GB-16 gbRP1"
+   ],
+   [
+    "只有一人获提名，不用投票就当选。计票、重计以后还是平票，就由选举主任抽签决定。",
+    "A sole nominee is elected without a vote. If the count and any recount end in a tie, the returning officer decides by lot.",
+    "GB-16 gbRP18"
+   ],
+   [
+    "议会解散后第 25 个工作日是投票日。君主在这期间去世的，投票日推后。",
+    "Polling day is the 25th working day after Parliament is dissolved. If the Sovereign dies in that time, the poll is put back.",
+    "GB-P01 gbRPr1"
+   ]
+  ],
+  "jud": [
+   [
+    "法院不能凭自身权力推翻议会的法律。",
+    "Courts have no power of their own to override Acts of Parliament.",
+    "GB-21 gbHR4"
+   ],
+   [
+    "《人权法》列明的法院，可以声明某个条款和人权公约里的权利不相容。条款仍然有效。",
+    "Courts listed in the Human Rights Act may declare a provision incompatible with a right under the human rights convention. The provision stays valid.",
+    "GB-21 gbHR4"
+   ],
+   [
+    "最高法院法官由遴选委员会选出。首相只能推荐这个人选，由君主任命。",
+    "A selection commission selects judges of the Supreme Court. The Prime Minister may recommend only the person selected, and the Sovereign appoints.",
+    "GB-22 gbCR26"
+   ],
+   [
+    "最高法院法官行为良好就继续任职，通常满 75 岁离任。议会两院可以共同提请免职。",
+    "Judges of the Supreme Court serve during good behaviour and ordinarily retire at 75. Both Houses of Parliament together may ask for a judge to be removed.",
+    "GB-23 gbCR33"
+   ]
+  ],
+  "local": [
+   [
+    "苏格兰、威尔士和北爱尔兰的议会，可以在授权范围内自己立法。",
+    "The legislatures of Scotland, Wales and Northern Ireland may make laws within their competence.",
+    "GB-24 gbSA28 gbWA107 gbNI5"
+   ],
+   [
+    "英国议会仍然可以为这些地方立法。",
+    "The UK Parliament can still make laws for them.",
+    "GB-25 gbSA28 gbWA107 gbNI5"
+   ],
+   [
+    "按惯例，没有当地议会同意，英国议会通常不就下放的事项立法。法院不能强制执行这条惯例。",
+    "By convention the UK Parliament does not normally legislate on devolved matters without the consent of the legislature concerned. Courts cannot enforce this convention.",
+    "GB-26 gbSA28 gbWA107"
+   ]
+  ],
+  "party": [
+   [
+    "下议院候选人用党名参选，这个党要先登记，还要有党的提名负责人授权。",
+    "To stand for the Commons under a party name, a candidate needs the party to be registered and its nominating officer to authorise it.",
+    "GB-28 gbPP22"
+   ],
+   [
+    "英国没有一部效力高于其他法律的统一宪法典，议会可以立法改变宪制。",
+    "The United Kingdom has no single constitutional code that overrides other laws. Parliament can change constitutional arrangements by legislation.",
+    "GB-20 gbMI82"
+   ],
+   [
+    "最高法院的判决写明，对宪制的重大改变不能由大臣单独作出，要由议会立法。",
+    "The Supreme Court has held that a major change to constitutional arrangements cannot be made by ministers alone. It takes legislation by Parliament.",
+    "GB-20 gbMI82"
+   ]
+  ]
+ },
+ "chapterNames": {
+  "parl": {
+   "q": [
+    "两院怎么组成，什么时候解散",
+    "How the two Houses are made up, and when Parliament dissolves"
+   ]
+  },
+  "jud": {
+   "q": [
+    "法院能不能推翻议会的法律",
+    "Whether courts can override an Act of Parliament"
+   ]
+  },
+  "local": {
+   "zh": [
+    "权力下放",
+    "Devolution"
+   ],
+   "short": [
+    "下放",
+    "Devolved"
+   ]
+  },
+  "party": {
+   "zh": [
+    "政党与改变宪制",
+    "Parties and constitutional change"
+   ],
+   "short": [
+    "宪制",
+    "Change"
+   ],
+   "q": [
+    "没有统一的宪法典，怎么改变宪制",
+    "How the constitution changes without a single code"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "ch": "exec",
+   "t": [
+    "1979 年 3 月 28 日，下议院以 311 票对 310 票通过了对政府的不信任案。首相当场表示，第二天会提请解散议会。",
+    "On 28 March 1979 the Commons resolved by 311 votes to 310 that it had no confidence in the Government. The Prime Minister told the House that a dissolution would be proposed the next day.",
+    "GB-12"
+   ],
+   "src": [
+    "英国议会议事录，1979 年 3 月 28 日",
+    "Hansard, 28 March 1979"
+   ],
+   "source": "GB.hansard1979"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "按惯例，君主不凭个人偏好选首相，也不参与组阁谈判。《内阁手册》说，上一次君主亲自挑选或免去首相是在 1834 年。",
+    "By convention the monarch makes no personal choice of Prime Minister and stays out of negotiations. The Cabinet Manual dates the last personal choice or dismissal to 1834.",
+    "GB-02 gbCM29 gbCM213"
+   ],
+   "src": [
+    "《内阁手册》第 2.9 段",
+    "The Cabinet Manual, paragraph 2.9"
+   ],
+   "source": "GB.cabinetManual"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "大选后另一个党拿到下议院过半席位，原首相和政府按惯例马上辞职。",
+    "If an election gives a different party an overall majority in the Commons, the Prime Minister and the Government resign immediately by convention.",
+    "GB-04 gbCM211"
+   ],
+   "src": [
+    "《内阁手册》第 2.11 段",
+    "The Cabinet Manual, paragraph 2.11"
+   ],
+   "source": "GB.cabinetManual"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "君主能不能拒绝解散议会的请求？政府说，特殊情况下可以拒绝，但没有说明是哪些情况。",
+    "Can the monarch refuse a request to dissolve Parliament? The Government says refusal is possible in exceptional circumstances but does not say which.",
+    "GB-09"
+   ],
+   "src": [
+    "英国政府 2021 年的书面回应",
+    "UK Government response, 2021"
+   ],
+   "source": "GB.governmentResponse2021"
+  },
+  {
+   "ch": "parl",
+   "t": [
+    "大臣按惯例都要是议员，大多来自下议院。首相本人按现代惯例一定是下议院议员。",
+    "By convention ministers are members of one of the two Houses, mostly of the Commons. By modern convention the Prime Minister always sits in the Commons.",
+    "GB-15"
+   ],
+   "src": [
+    "《内阁手册》第 3.1 段和第 3.8 段",
+    "The Cabinet Manual, paragraphs 3.1 and 3.8"
+   ],
+   "source": "GB.cabinetManual"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "议会解散以后，首相和大臣继续在任。按惯例，大选前这段时间启动长期性的新举措要慎重。",
+    "After a dissolution the Prime Minister and ministers stay in office. By convention they use discretion over new long-term action before the election.",
+    "GB-P02 gbCM229"
+   ],
+   "src": [
+    "《内阁手册》第 2.29 段",
+    "The Cabinet Manual, paragraph 2.29"
+   ],
+   "source": "GB.cabinetManual"
+  }
+ ],
+ "lever": {
+  "name": [
+   "谁来当首相",
+   "Who becomes Prime Minister"
+  ],
+  "native": "Confidence of the House of Commons",
+  "why": {
+   "say": [
+    "这根拉杆把上任和离任连着演：按惯例，君主请看来最可能得到下议院信任的人当首相。失去信任以后，首相可以辞职，也可以请求解散议会。选这一段，因为首相没有固定任期，执政靠下议院的信任。",
+    "This lever shows taking office and leaving it in one run. By convention the monarch invites the person who appears most likely to have the confidence of the Commons. Once that confidence is lost, the Prime Minister may resign or ask for Parliament to be dissolved. This part was chosen because a Prime Minister has no fixed term and governs with the confidence of the Commons.",
+    "GB-01 GB-06 GB-05 GB-30"
+   ],
+   "up": [
+    "君主任命首相。按惯例，请的是看来最可能得到下议院信任的人。",
+    "The monarch appoints the Prime Minister. By convention, the person invited is the one who appears most likely to have the confidence of the Commons.",
+    "GB-01"
+   ],
+   "down": [
+    "输掉对政府的信任表决以后，首相按惯例可以辞职，也可以请求解散议会。",
+    "After the Government loses a vote of confidence, the Prime Minister may by convention resign or ask for Parliament to be dissolved.",
+    "GB-06"
+   ]
+  }
+ },
+ "script": {
+  "ready": {
+   "t": [
+    "把「谁来当首相」拉到底。",
+    "Pull “Who becomes\nPrime Minister”\nall the way down.",
+    "ui"
+   ],
+   "s": [
+    "实纸是法律，半透明的描图纸是惯例。",
+    "Solid paper is law. Tracing paper is convention.",
+    "ui"
+   ]
+  },
+  "elect": {
+   "t": [
+    "大选选出下议院，一个选区一席，共 {seats} 席。",
+    "A general election\nfills the Commons,\none seat for each of\n{seats} constituencies.",
+    "GB-16 gbPC1"
+   ],
+   "s": [
+    "这一步写在法律里。得票最多的人当选。",
+    "This step is law. The most votes wins.",
+    "GB-16 gbRP18"
+   ]
+  },
+  "confidence": {
+   "t": [
+    "看谁最可能得到下议院的信任。",
+    "Who is most likely\nto command the\nconfidence of\nthe Commons?",
+    "GB-01 gbCM28"
+   ],
+   "s": [
+    "人选不明时，各党要设法弄清楚，并向君主说明。这是惯例。",
+    "If that is unclear, the parties should work it out and tell the monarch. This is convention.",
+    "GB-02 gbCM29"
+   ]
+  },
+  "invite": {
+   "t": [
+    "君主按惯例请这个人当首相，组成政府。",
+    "By convention\nthe monarch invites\nthat person to\nform a government.",
+    "GB-01 gbCM28"
+   ],
+   "s": [
+    "君主不凭个人偏好选人，这也是惯例。",
+    "The monarch makes no personal choice. That is convention too.",
+    "GB-02 gbCM29"
+   ]
+  },
+  "govern": {
+   "t": [
+    "首相没有固定任期，靠下议院的信任执政。",
+    "No fixed term.\nThe Government rests\non the confidence\nof the Commons.",
+    "GB-05 GB-30 gbCM27"
+   ],
+   "s": [
+    "这也是惯例。有没有信任，用表决来检验。",
+    "That is convention too. Votes in the House are the test of confidence.",
+    "GB-06 gbCM27"
+   ]
+  },
+  "lose": {
+   "t": [
+    "下议院表决，不再信任政府。",
+    "The Commons votes\nthat it has\nno confidence in\nthe Government.",
+    "GB-06 gbCM27"
+   ],
+   "s": [
+    "接下来怎么办，靠惯例。所查的文件没有要求先选出下一位。",
+    "What follows is a matter of convention. The texts examined do not require electing a successor first.",
+    "GB-06"
+   ]
+  },
+  "jam": {
+   "t": [
+    "停在这里：首相要选一条路。",
+    "It stops here.\nThe Prime Minister\nhas to choose.",
+    "GB-06"
+   ],
+   "s": [
+    "按惯例，可以辞职，也可以请求解散议会。点按钮选一条。",
+    "By convention the choice is to resign or to request a dissolution. Pick one with the buttons.",
+    "GB-06 gbCM27"
+   ]
+  },
+  "resign": {
+   "t": [
+    "首相向君主辞职。",
+    "The Prime Minister\nresigns to\nthe monarch.",
+    "GB-05 GB-06"
+   ],
+   "s": [
+    "君主按惯例，再请看来最可能得到信任的人组阁。",
+    "By convention the monarch then invites whoever appears most likely to command confidence.",
+    "GB-01 gbCM28"
+   ]
+  },
+  "request": {
+   "t": [
+    "首相请君主解散议会。",
+    "The Prime Minister\nasks the monarch\nto dissolve Parliament.",
+    "GB-07 gbEN16"
+   ],
+   "s": [
+    "请求靠惯例。法律不再要求下议院先表决同意。",
+    "The request rests on convention. The law no longer requires a vote in the Commons first.",
+    "GB-07 gbEN16"
+   ]
+  },
+  "dissolve": {
+   "t": [
+    "君主解散议会，下议院的席位清空。",
+    "The monarch dissolves\nParliament.\nThe seats in the\nCommons are vacated.",
+    "GB-08 GB-11 gbD2"
+   ],
+   "s": [
+    "2022 年的法律恢复了这项权力，法院不能质疑它的行使。",
+    "The 2022 Act restored this power. Courts may not question its use.",
+    "GB-08 GB-10 gbD2 gbD3"
+   ]
+  },
+  "fail": {
+   "t": [
+    "还没拉到底。",
+    "Not all the way\ndown yet.",
+    "ui"
+   ],
+   "s": [
+    "再拉一次，一直拉到底。",
+    "Pull again, all the way down.",
+    "ui"
+   ]
+  },
+  "done": {
+   "t": [
+    "谁能得到下议院的信任，谁来当首相。",
+    "The Prime Minister is\nwhoever can command\nthe confidence\nof the Commons.",
+    "GB-01 GB-06 GB-30"
+   ],
+   "s": [
+    "怎么选下议院、怎么解散议会，写在法律里。请谁当首相、什么时候走，靠的是惯例。",
+    "How the Commons is elected and how Parliament is dissolved are set by law. Whom to invite, and when a Prime Minister goes, rest on convention.",
+    "GB-16 GB-08 GB-01 GB-05 GB-06"
+   ]
+  }
+ },
+ "motion": {
+  "phases": {
+   "elect": [
+    0.04,
+    0.2
+   ],
+   "confidence": [
+    0.2,
+    0.32
+   ],
+   "invite": [
+    0.32,
+    0.44
+   ],
+   "govern": [
+    0.44,
+    0.52
+   ],
+   "lose": [
+    0.52,
+    0.64
+   ],
+   "resign": [
+    0.64,
+    1
+   ],
+   "request": [
+    0.64,
+    0.8
+   ],
+   "dissolve": [
+    0.8,
+    1
+   ]
+  },
+  "jamAt": 0.64,
+  "pullDur": 5.6,
+  "runs": {
+   "resign": [
+    "ready",
+    "elect",
+    "confidence",
+    "invite",
+    "govern",
+    "lose",
+    "jam",
+    "resign",
+    "done"
+   ],
+   "dissolve": [
+    "ready",
+    "elect",
+    "confidence",
+    "invite",
+    "govern",
+    "lose",
+    "jam",
+    "request",
+    "dissolve",
+    "done"
+   ]
+  },
+  "tracing": {
+   "relations": [
+    "appoint-pm",
+    "confidence",
+    "resign",
+    "request-dissolution"
+   ],
+   "script": [
+    "confidence",
+    "invite",
+    "govern",
+    "lose",
+    "jam",
+    "resign",
+    "request"
+   ]
+  }
+ },
+ "story": [
+  "gbCM28",
+  "gbCM27",
+  "gbD2",
+  "gbD4"
+ ],
+ "articles": {
+  "gbCM28": {
+   "num": [
+    "2.8",
+    "2.8"
+   ],
+   "no": [
+    "第 1.1 段、第 2.8 段",
+    "Paragraphs 1.1 and 2.8"
+   ],
+   "title": [
+    "按惯例任命首相",
+    "Appointing the Prime Minister, by convention"
+   ],
+   "gist": [
+    "君主按惯例请看来最可能得到下议院信任的人当首相",
+    "The Sovereign invites the person most likely to command the confidence of the House"
+   ],
+   "zh": "君主任命首相，并照首相的建议任命其他大臣……首相一直任职，直到自己辞职。首相代表政府辞职时，君主会邀请看起来最有可能得到下议院信任的人担任首相，组成政府。",
+   "en": "The Sovereign appoints the Prime Minister and, on his or her advice, other ministers […] Prime Ministers hold office unless and until they resign. If the Prime Minister resigns on behalf of the Government, the Sovereign will invite the person who appears most likely to be able to command the confidence of the House to serve as Prime Minister and to form a government."
+  },
+  "gbCM27": {
+   "num": [
+    "2.7",
+    "2.7"
+   ],
+   "no": [
+    "第 2.7 段",
+    "Paragraph 2.7"
+   ],
+   "title": [
+    "政府要有下议院的信任",
+    "The confidence of the Commons"
+   ],
+   "gist": [
+    "政府靠下议院的信任执政",
+    "A government governs on the confidence of the Commons, which is tested by votes"
+   ],
+   "zh": "政府能不能得到民选下议院的信任，是它有没有权执政的关键。检验办法是就信任动议或不信任动议表决。",
+   "en": "The ability of a government to command the confidence of the elected House of Commons is central to its authority to govern. It is tested by votes on motions of confidence, or no confidence."
+  },
+  "gbD2": {
+   "num": [
+    "2",
+    "2"
+   ],
+   "no": [
+    "第二条",
+    "Section 2"
+   ],
+   "title": [
+    "恢复解散议会的特权",
+    "The prerogative of dissolution restored"
+   ],
+   "gist": [
+    "解散和召集议会的特权重新可以行使",
+    "The powers to dissolve Parliament and call a new one can be used again"
+   ],
+   "para": "第一款",
+   "zh": "《2011 年固定任期议会法》施行前一刻，依女王陛下的特权可以行使的解散议会、召集新议会的权力，现在重新可以行使，如同《2011 年固定任期议会法》从未制定。",
+   "en": "The powers relating to the dissolution of Parliament and the calling of a new Parliament that were exercisable by virtue of Her Majesty’s prerogative immediately before the commencement of the Fixed-term Parliaments Act 2011 are exercisable again, as if the Fixed-term Parliaments Act 2011 had never been enacted."
+  },
+  "gbD3": {
+   "num": [
+    "3",
+    "3"
+   ],
+   "no": [
+    "第三条",
+    "Section 3"
+   ],
+   "title": [
+    "法院不能过问解散",
+    "Courts may not question a dissolution"
+   ],
+   "gist": [
+    "行使、决定和权力的界限，法院都不能质疑",
+    "The use of these powers, decisions on them and their limits are all out of reach"
+   ],
+   "zh": "法院或裁判所不得质疑：（a）第二条所指权力的行使，或声称的行使；（b）与这些权力有关的任何决定，或声称的决定；（c）这些权力的界限或范围。",
+   "en": "A court or tribunal may not question— (a) the exercise or purported exercise of the powers referred to in section 2, (b) any decision or purported decision relating to those powers, or (c) the limits or extent of those powers."
+  },
+  "gbD4": {
+   "num": [
+    "4",
+    "4"
+   ],
+   "no": [
+    "第四条",
+    "Section 4"
+   ],
+   "title": [
+    "满五年自动解散",
+    "Automatic dissolution after five years"
+   ],
+   "gist": [
+    "一届议会最长五年，到期自动解散",
+    "A Parliament not dissolved earlier ends on its fifth anniversary"
+   ],
+   "zh": "没有提前解散的，议会在首次开会满五周年的那一天开始时解散。",
+   "en": "If it has not been dissolved earlier, a Parliament dissolves at the beginning of the day that is the fifth anniversary of the day on which it first met."
+  },
+  "gbRP18": {
+   "num": [
+    "18",
+    "18"
+   ],
+   "no": [
+    "附件一第十八条",
+    "Schedule 1, rule 18"
+   ],
+   "title": [
+    "得票最多的人当选",
+    "The most votes wins"
+   ],
+   "gist": [
+    "数各候选人的票，得票最多的当选",
+    "The votes for each candidate are counted, and the highest total wins"
+   ],
+   "zh": "投票用选票进行，结果按清点各候选人所得票数确定，得到多数票（也就是得票最多）的候选人应宣布当选。",
+   "en": "The votes at the poll shall be given by ballot, the result shall be ascertained by counting the votes given to each candidate and the candidate to whom the majority of votes have been given shall be declared to have been elected."
+  },
+  "gbPC1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "第一条",
+    "Section 1"
+   ],
+   "title": [
+    "每个选区选一名议员",
+    "One member for each constituency"
+   ],
+   "gist": [
+    "每个选区只选一名下议院议员",
+    "Each constituency returns a single member"
+   ],
+   "para": "第一款",
+   "zh": "为举行议会选举，设郡选区和市镇选区（苏格兰为郡选区和城镇选区），每个选区选出一名议员，由依本法作出的枢密令划定。",
+   "en": "There shall for the purpose of parliamentary elections be the county and borough constituencies (or in Scotland the county and burgh constituencies), each returning a single member, which are described in Orders in Council made under this Act."
+  },
+  "gbRP1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "第一条",
+    "Section 1"
+   ],
+   "title": [
+    "谁能在下议院选举中投票",
+    "Who may vote for the Commons"
+   ],
+   "gist": [
+    "投票日要满 18 岁，已登记，国籍符合，没有不能投票的情形",
+    "Registered, aged 18 or over, with the right citizenship and no legal bar"
+   ],
+   "para": "第一款",
+   "zh": "一个人在投票日符合下列条件的，有权在某一选区的议会选举中投票：（a）已登记在该选区的议会选民名册上；（b）没有法律上不能投票的情形（年龄除外）；（c）是英联邦公民或爱尔兰共和国公民；（d）已到投票年龄（即年满 18 岁）。",
+   "en": "A person is entitled to vote as an elector at a parliamentary election in any constituency if on the date of the poll he— (a) is registered in the register of parliamentary electors for that constituency; (b) is not subject to any legal incapacity to vote (age apart); (c) is either a Commonwealth citizen or a citizen of the Republic of Ireland; and (d) is of voting age (that is, 18 years or over)."
+  },
+  "gbPA2": {
+   "num": [
+    "2",
+    "2"
+   ],
+   "no": [
+    "第二条",
+    "Section 2"
+   ],
+   "title": [
+    "下议院可以越过上议院",
+    "When the Commons can go ahead without the Lords"
+   ],
+   "gist": [
+    "同一法案在两个会期都被上议院否决，隔满一年，再加上其他条件",
+    "The same bill must be rejected in two sessions, with a year in between and other conditions met"
+   ],
+   "para": "第一款节录",
+   "zh": "公共法案（金钱法案，以及要把议会最长任期延长到五年以上的法案除外）由下议院在连续两个会期内通过……并在会期结束至少一个月前送交上议院，而上议院在这两个会期都否决的，在第二次否决后，除非下议院另有指示，应呈送国王陛下，经御准成为议会法律，即使上议院没有同意：但从首个会期下议院二读之日至第二个会期下议院通过之日，须满一年，本款才适用。",
+   "en": "If any Public Bill (other than a Money Bill or a Bill containing any provision to extend the maximum duration of Parliament beyond five years) is passed by the House of Commons in two successive sessions […] and, having been sent up to the House of Lords at least one month before the end of the session, is rejected by the House of Lords in each of those sessions, that Bill shall, on its rejection for the second time by the House of Lords, unless the House of Commons direct to the contrary, be presented to His Majesty and become an Act of Parliament on the Royal Assent being signified thereto, notwithstanding that the House of Lords have not consented to the Bill: Provided that this provision shall not take effect unless one year has elapsed between the date of the second reading in the first of those sessions of the Bill in the House of Commons and the date on which it passes the House of Commons in the second of these sessions."
+  },
+  "gbHL1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "第一条",
+    "Section 1"
+   ],
+   "title": [
+    "世袭爵位不再带来上议院席位",
+    "No seat by hereditary peerage"
+   ],
+   "gist": [
+    "没有人能凭世袭爵位进上议院",
+    "Nobody sits in the Lords by virtue of a hereditary peerage"
+   ],
+   "zh": "任何人不得凭世袭爵位成为上议院议员。",
+   "en": "No-one shall be a member of the House of Lords by virtue of a hereditary peerage."
+  },
+  "gbCR26": {
+   "num": [
+    "26",
+    "26"
+   ],
+   "no": [
+    "第二十六条",
+    "Section 26"
+   ],
+   "title": [
+    "最高法院法官怎么推荐",
+    "Recommending a Supreme Court judge"
+   ],
+   "gist": [
+    "首相只能推荐遴选程序最终确定的人",
+    "The Prime Minister may recommend only the person selected"
+   ],
+   "para": "第二、三款",
+   "zh": "推荐只能由首相提出。首相：（a）必须推荐依本条召集的遴选委员会所选定的人；（b）不得推荐其他人。",
+   "en": "A recommendation may be made only by the Prime Minister. The Prime Minister— (a) must recommend any person who is selected as a result of the convening of a selection commission under this section; (b) may not recommend any other person."
+  },
+  "gbCR33": {
+   "num": [
+    "33",
+    "33"
+   ],
+   "no": [
+    "第三十三条",
+    "Section 33"
+   ],
+   "title": [
+    "最高法院法官的任期和免职",
+    "Tenure and removal of Supreme Court judges"
+   ],
+   "gist": [
+    "免去最高法院法官，要两院共同提出请求",
+    "Removal takes an address by both Houses"
+   ],
+   "zh": "最高法院法官在行为良好期间任职，但议会两院共同提出请求的，可以免职。",
+   "en": "A judge of the Supreme Court holds that office during good behaviour, but may be removed from it on the address of both Houses of Parliament."
+  },
+  "gbHR4": {
+   "num": [
+    "4",
+    "4"
+   ],
+   "no": [
+    "第四条",
+    "Section 4"
+   ],
+   "title": [
+    "声明法律不符合人权公约",
+    "Declaration of incompatibility"
+   ],
+   "gist": [
+    "法律列明的法院可以这样声明，条款继续有效",
+    "A listed court may make one, and the provision stays valid"
+   ],
+   "para": "第二款、第六款 a 项",
+   "zh": "法院认定该条款不符合公约权利的，可以作出不相容声明……依本条作出的声明（“不相容声明”）：（a）不影响所涉条款的效力、继续施行或执行……",
+   "en": "If the court is satisfied that the provision is incompatible with a Convention right, it may make a declaration of that incompatibility. […] A declaration under this section (“a declaration of incompatibility”)— (a) does not affect the validity, continuing operation or enforcement of the provision in respect of which it is given […]"
+  },
+  "gbSA28": {
+   "num": [
+    "28",
+    "28"
+   ],
+   "no": [
+    "第二十八条",
+    "Section 28"
+   ],
+   "title": [
+    "苏格兰议会可以立法",
+    "Acts of the Scottish Parliament"
+   ],
+   "gist": [
+    "苏格兰议会可以立法，英国议会也仍可立法",
+    "The Scottish Parliament may legislate, and so may the UK Parliament"
+   ],
+   "para": "第一、七、八款",
+   "zh": "在第二十九条的限制下，本议会可以制定法律，称为苏格兰议会法……本条不影响联合王国议会为苏格兰立法的权力。但现确认，没有苏格兰议会的同意，联合王国议会通常不会就下放事项立法。",
+   "en": "Subject to section 29, the Parliament may make laws, to be known as Acts of the Scottish Parliament. […] This section does not affect the power of the Parliament of the United Kingdom to make laws for Scotland. But it is recognised that the Parliament of the United Kingdom will not normally legislate with regard to devolved matters without the consent of the Scottish Parliament."
+  },
+  "gbSC1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "第一条",
+    "Section 1"
+   ],
+   "title": [
+    "王位继承不再因性别分先后",
+    "Gender and the order of succession"
+   ],
+   "gist": [
+    "2011 年 10 月 28 日后出生的人，继承不分男女先后",
+    "For those born after 28 October 2011, gender gives no precedence"
+   ],
+   "zh": "确定王位继承时，2011 年 10 月 28 日以后出生的人，其性别不使本人或其后代优先于其他任何人（不论其他人何时出生）。",
+   "en": "In determining the succession to the Crown, the gender of a person born after 28 October 2011 does not give that person, or that person's descendants, precedence over any other person (whenever born)."
+  },
+  "gbPP22": {
+   "num": [
+    "22",
+    "22"
+   ],
+   "no": [
+    "第二十二条",
+    "Section 22"
+   ],
+   "title": [
+    "用党名参选要先登记",
+    "Party names need a registered party"
+   ],
+   "gist": [
+    "用党名参选，这个党要先登记",
+    "Standing in a party’s name requires that party to be registered"
+   ],
+   "para": "第一款节录",
+   "zh": "除第四款另有规定外，在有关选举中，只能提名下列对象：（a）以符合条件的登记政党名义参选的人；（b）不声称代表任何政党的人……",
+   "en": "Subject to subsection (4), no nomination may be made in relation to a relevant election unless the nomination is in respect of— (a) a person who stands for election in the name of a qualifying registered party; or (b) a person who does not purport to represent any party […]"
+  },
+  "gbMI82": {
+   "num": [
+    "82",
+    "82"
+   ],
+   "no": [
+    "第 82 段",
+    "Paragraph 82"
+   ],
+   "title": [
+    "重大改变不能由大臣单独作出",
+    "Ministers alone cannot make a major change"
+   ],
+   "gist": [
+    "要由议会立法",
+    "It must be made by Parliamentary legislation"
+   ],
+   "para": "节录",
+   "zh": "我们不能接受仅由大臣就能对英国宪制安排作出重大改变的说法。这一改变须通过英国宪制承认的唯一方式，即议会立法来实现。",
+   "en": "We cannot accept that a major change to UK constitutional arrangements can be achieved by ministers alone; it must be effected in the only way that the UK constitution recognises, namely by Parliamentary legislation."
+  },
+  "gbCM29": {
+   "num": [
+    "2.9",
+    "2.9"
+   ],
+   "no": [
+    "第 2.9 段",
+    "Paragraph 2.9"
+   ],
+   "title": [
+    "人选不明时谁来弄清楚",
+    "Finding out who can command confidence"
+   ],
+   "gist": [
+    "各党和在任首相负责弄清人选，君主不介入政党政治",
+    "The parties and the incumbent Prime Minister work it out. The Sovereign stays out of party politics"
+   ],
+   "zh": "历史上，君主曾动用保留权力免去首相，或者亲自挑选继任者，但上一次这样做是在 1834 年，当时被认为损害了君主。到了现代，惯例是君主不应被卷进政党政治。人选有疑问时，由参与政治过程的各方，特别是在议会有席位的各党，负责设法弄清谁最有条件得到下议院的信任，并向君主说清楚。在任首相是君主的首席顾问，这项责任尤其落在首相身上。首相辞职时，君主也可以请首相推荐，由谁接任最能得到下议院的信任。",
+   "en": "Historically, the Sovereign has made use of reserve powers to dismiss a Prime Minister or to make a personal choice of successor, although this was last used in 1834 and was regarded as having undermined the Sovereign. In modern times the convention has been that the Sovereign should not be drawn into party politics, and if there is doubt it is the responsibility of those involved in the political process, and in particular the parties represented in Parliament, to seek to determine and communicate clearly to the Sovereign who is best placed to be able to command the confidence of the House of Commons. As the Crown’s principal adviser this responsibility falls especially on the incumbent Prime Minister, who at the time of his or her resignation may also be asked by the Sovereign for a recommendation on who can best command the confidence of the House of Commons in his or her place."
+  },
+  "gbCM211": {
+   "num": [
+    "2.11",
+    "2.11"
+   ],
+   "no": [
+    "第 2.11 段",
+    "Paragraph 2.11"
+   ],
+   "title": [
+    "大选后有一个党过半",
+    "When an election gives one party a majority"
+   ],
+   "gist": [
+    "另一个党过半，原首相和政府马上辞职",
+    "If a different party wins a majority, the Prime Minister and government resign immediately"
+   ],
+   "para": "节录",
+   "zh": "大选以后，在任政府仍然保有过半席位的……通常继续在任，恢复正常工作。君主不需要请首相留任。大选使另一个党得到过半席位的，在任首相和政府马上辞职，君主邀请胜选政党的领袖组成政府。……",
+   "en": "After an election, if an incumbent government retains an overall majority […] it will normally continue in office and resume normal business. There is no need for the Sovereign to ask the Prime Minister to continue. If the election results in an overall majority for a different party, the incumbent Prime Minister and government will immediately resign and the Sovereign will invite the leader of the party that has won the election to form a government. […]"
+  },
+  "gbCM213": {
+   "num": [
+    "2.13",
+    "2.13"
+   ],
+   "no": [
+    "第 2.13 段",
+    "Paragraph 2.13"
+   ],
+   "title": [
+    "几个党都可能组阁",
+    "When several governments are possible"
+   ],
+   "gist": [
+    "各党自己商谈，君主按理不参与谈判",
+    "The parties hold discussions. The Sovereign would not expect to take part"
+   ],
+   "para": "节录",
+   "zh": "有可能组成几种不同政府的，各政党可以自行商谈，弄清谁最能得到下议院的信任、应当组成下一届政府。君主按理不参与任何谈判，但参与其事的各方有责任让王宫随时知情。……",
+   "en": "Where a range of different administrations could potentially be formed, political parties may wish to hold discussions to establish who is best able to command the confidence of the House of Commons and should form the next government. The Sovereign would not expect to become involved in any negotiations, although there are responsibilities on those involved in the process to keep the Palace informed. […]"
+  },
+  "gbCM229": {
+   "num": [
+    "2.29",
+    "2.29"
+   ],
+   "no": [
+    "第 2.29 段",
+    "Paragraph 2.29"
+   ],
+   "title": [
+    "大选前政府照常在任",
+    "The Government stays in office before an election"
+   ],
+   "gist": [
+    "大选前大臣继续在任，但启动长期性的新举措要慎重",
+    "Ministers continue in office but use discretion over new long-term action"
+   ],
+   "para": "节录",
+   "zh": "在这段时间里，政府仍然负责治理，大臣仍然主管各自的部门，必要的事务照常进行。大臣继续在任，按习惯，发起任何持续性或长期性的行动都要慎重。……",
+   "en": "During this period, the government retains its responsibility to govern, ministers remain in charge of their departments and essential business is carried on. Ministers continue in office and it is customary for them to observe discretion in initiating any action of a continuing or long-term character. […]"
+  },
+  "gbEN16": {
+   "num": [
+    "16",
+    "16"
+   ],
+   "no": [
+    "第 16 段",
+    "Paragraph 16"
+   ],
+   "title": [
+    "首相请求，君主解散",
+    "Dissolved on the request of the Prime Minister"
+   ],
+   "gist": [
+    "君主可以应首相的请求解散议会",
+    "The Sovereign can dissolve Parliament on the Prime Minister’s request"
+   ],
+   "zh": "第一款明文规定，与解散议会、召集新议会有关的特权重新可以行使，如同 2011 年的法律从未制定。这意味着，和 2011 年的法律以前一样，君主可以应首相的请求，行使恢复了的特权，解散议会。",
+   "en": "Subsection (1) makes express provision to make the prerogative powers relating to the dissolution of Parliament and the calling of a new Parliament exercisable again, as if the 2011 Act had never been enacted. This means that, as was the case prior to the 2011 Act, Parliament can be dissolved by the Sovereign, exercising the revived prerogative power, on the request of the Prime Minister."
+  },
+  "gbRPr1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "附件一第一条、第二条",
+    "Schedule 1, Rules 1 and 2"
+   ],
+   "title": [
+    "解散以后多久投票",
+    "How long from dissolution to the poll"
+   ],
+   "gist": [
+    "解散后第 6 天截止提名，再过 19 天投票，周末和假日不算",
+    "Nominations close by the sixth day, and the poll is on the 19th day after that. Weekends and holidays do not count"
+   ],
+   "para": "节录",
+   "zh": "……递交提名书：大选时……不迟于议会解散之日后第六天……投票：大选时，在递交提名书最后一天之后的第十九天，早上七时至晚上十时。……（第二条）（1）计算时间表的任何期间时，下列日子不计入：（a）星期六或星期日；（b）平安夜、圣诞节、耶稣受难日或银行假日；（c）指定为公众感恩或哀悼的日子……",
+   "en": "[…] Delivery of nomination papers. In the case of a general election […] not later than the sixth day after the date of the dissolution of Parliament […] Polling In the case of a general election, between the hours of 7 in the morning and 10 at night on the 19th day after the last day for delivery of nomination papers. […] (2) (1) In computing any period of time for the purposes of the Timetable— (a) a Saturday or Sunday, (b) Christmas Eve, Christmas Day, Good Friday or a bank holiday (c) a day appointed for public thanksgiving or mourning, shall be disregarded, […]"
+  },
+  "gbLP1": {
+   "num": [
+    "1",
+    "1"
+   ],
+   "no": [
+    "第一条",
+    "Section 1"
+   ],
+   "title": [
+    "终身贵族怎么进上议院",
+    "How life peers enter the Lords"
+   ],
+   "gist": [
+    "君主授予终身爵位，受封者可以在上议院列席和表决",
+    "The Sovereign confers a peerage for life, with a seat and a vote in the Lords"
+   ],
+   "para": "第一、二款",
+   "zh": "（1）女王陛下有权以制诰授予任何人终身贵族爵位，爵位带有本条第二款所列的权利。（2）依本条授予的爵位，在受封者有生之年，使其有权：（a）按制诰指定的称号位列男爵；（b）在本条第四款的限制下，收到出席上议院的召集令，据此列席并表决。爵位在受封者去世时终止。",
+   "en": "(1) Her Majesty shall have power by letters patent to confer on any person a peerage for life having the incidents specified in subsection (2) of this section. (2) A peerage conferred under this section shall, during the life of the person on whom it is conferred, entitle him— (a) to rank as a baron under such style as may be appointed by the letters patent; and (b) subject to subsection (4) of this section, to receive writs of summons to attend the House of Lords and sit and vote therein accordingly, and shall expire on his death."
+  },
+  "gbWA107": {
+   "num": [
+    "107",
+    "107"
+   ],
+   "no": [
+    "第一百零七条",
+    "Section 107"
+   ],
+   "title": [
+    "威尔士议会可以立法",
+    "The Senedd may make laws"
+   ],
+   "gist": [
+    "威尔士议会可以立法，英国议会也仍可立法",
+    "The Senedd may make laws, and so may the UK Parliament"
+   ],
+   "para": "第一、五、六款",
+   "zh": "（1）威尔士议会可以制定法律，称为威尔士议会法（本法称“议会法”）。……（5）本部分不影响联合王国议会为威尔士立法的权力。（6）但现确认，没有威尔士议会的同意，联合王国议会通常不会就下放事项立法。",
+   "en": "(1) The Senedd may make laws, to be known as Acts of Senedd Cymru or Deddfau Senedd Cymru (referred to in this Act as “Acts of the Senedd”). […] (5) This Part does not affect the power of the Parliament of the United Kingdom to make laws for Wales. (6) But it is recognised that the Parliament of the United Kingdom will not normally legislate with regard to devolved matters without the consent of the Senedd."
+  },
+  "gbNI5": {
+   "num": [
+    "5",
+    "5"
+   ],
+   "no": [
+    "第五条",
+    "Section 5"
+   ],
+   "title": [
+    "北爱尔兰议会可以立法",
+    "The Northern Ireland Assembly may make laws"
+   ],
+   "gist": [
+    "北爱尔兰议会可以立法，英国议会也仍可立法",
+    "The Assembly may make laws, and so may the UK Parliament"
+   ],
+   "para": "第一、六款",
+   "zh": "（1）在第六条至第八条的限制下，北爱尔兰议会可以制定法律，称为议会法。……（6）本条不影响联合王国议会为北爱尔兰立法的权力，但北爱尔兰议会的法律可以修改联合王国议会法律所作的，或者依联合王国议会法律所作的规定，以该规定属于北爱尔兰法律的一部分为限。",
+   "en": "(1) Subject to sections 6 to 8, the Assembly may make laws, to be known as Acts. […] (6) This section does not affect the power of the Parliament of the United Kingdom to make laws for Northern Ireland, but an Act of the Assembly may modify any provision made by or under an Act of Parliament in so far as it is part of the law of Northern Ireland."
+  },
+  "gbAS1": {
+   "num": [
+    "I",
+    "I"
+   ],
+   "no": [
+    "第一条",
+    "Section I"
+   ],
+   "title": [
+    "王位传给谁的后裔",
+    "Whose descendants inherit the Crown"
+   ],
+   "gist": [
+    "王位归索菲亚公主信奉新教的直系后裔",
+    "The Crown goes to the Protestant descendants of Princess Sophia"
+   ],
+   "para": "节录",
+   "zh": "……兹宣布，最尊贵的汉诺威选侯夫人、孀居公爵夫人索菲亚公主……为上述各王国皇冠和尊位在新教一系的下一顺位继承人……王位和王权……应归于并一直属于这位最尊贵的索菲亚公主，以及她信奉新教的直系后裔……",
+   "en": "[…] the most Excellent Princess Sophia Electress and Dutchess Dowager of Hannover […] be and is hereby declared to be the next in Succession in the Protestant Line to the Imperiall Crown and Dignity of the said Realms […] the Crown and Regall Government […] shall be remain and continue to the said most Excellent Princess Sophia and the Heirs of Her Body being Protestants […]"
+  }
+ }
+}

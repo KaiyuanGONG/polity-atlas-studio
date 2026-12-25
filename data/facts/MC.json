@@ -1,0 +1,1262 @@
+{
+ "country": "MC",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "摩纳哥",
+   "en": "Monaco"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "prince",
+   "zh": "亲王",
+   "en": "Prince"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "ministerOfState",
+   "zh": "国务大臣",
+   "en": "Minister of State"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府（国务大臣和政府委员会）",
+   "en": "Government (Minister of State and Government Council)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "nationalCouncil",
+   "zh": "国民议会",
+   "en": "National Council"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nationalCouncil",
+   "zh": "国民议会",
+   "en": "National Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "councilMajority",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "多数制席位",
+   "en": "Majority seats"
+  },
+  {
+   "id": "councilProportional",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "比例制席位",
+   "en": "Proportional seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "supremeCourt",
+   "zh": "最高法庭",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "最高法庭的宪法审理",
+   "en": "Constitutional jurisdiction of the Supreme Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByCouncil",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国民议会发起的修宪",
+   "en": "Amendment started by the National Council"
+  },
+  {
+   "id": "amendmentByPrince",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "亲王发起的修宪",
+   "en": "Amendment started by the Prince"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "commune",
+   "zh": "市镇（全国只有一个）",
+   "en": "The Commune (the only one)"
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "emergencyRegime",
+   "claims": [
+    "MC-21"
+   ],
+   "cite": {
+    "article": "art. 93",
+    "quote": "La Constitution ne peut faire l'objet d'aucune mesure de suspension.",
+    "source": "cst"
+   },
+   "note": {
+    "zh": "读了宪法全文，没有紧急状态的规定；第93条写宪法不得中止。",
+    "en": "Read the whole constitution; it has no state of emergency, and Article 93 says the constitution may not be suspended."
+   }
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-20"
+   ],
+   "cite": {
+    "article": "art. 1er",
+    "quote": "La Principauté de Monaco est un État souverain et indépendant dans le cadre des principes généraux du droit international et des conventions particulières avec la France.",
+    "source": "cst"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“单一”“不可分”“联邦”“分权”，都没有。第78条只写全国领土构成一个市镇。",
+    "en": "A search of the constitution for unitary, indivisible, federal and decentralised finds nothing. Article 78 only says the territory forms a single commune."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [
+    "MC-01"
+   ],
+   "cite": {
+    "article": "art. 2",
+    "quote": "Le principe du gouvernement est la monarchie héréditaire et constitutionnelle.",
+    "source": "cst"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MC-06"
+   ],
+   "cite": {
+    "article": "art. 3",
+    "quote": "Le pouvoir exécutif relève de la haute autorité du Prince.",
+    "source": "cst"
+   },
+   "note": {
+    "zh": "第43条另写国务大臣在亲王的最高权威之下执掌政府。",
+    "en": "Article 43 adds that the Minister of State runs the government under the high authority of the Prince."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-11"
+   ],
+   "cite": {
+    "article": "art. 30",
+    "quote": "La liberté d'association est garantie dans le cadre des lois qui la réglementent.",
+    "source": "cst"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“政党”，没有。第30条只写结社自由。",
+    "en": "A search of the constitution for parties finds nothing. Article 30 only guarantees freedom of association."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MC-17"
+   ],
+   "cite": {
+    "article": "art. 90 A",
+    "quote": "Sur les recours en annulation, en appréciation de validité et en indemnité ayant pour objet une atteinte aux libertés et droits consacrés par le Titre III de la Constitution",
+    "source": "cst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有点名“法律”，只写侵害第三编自由和权利的，可以请求撤销或审查效力；第三编以外的违宪不在范围内。",
+    "en": "The text does not name laws. It covers annulment and validity actions over breaches of the freedoms and rights in Title III; other breaches of the constitution are outside its scope."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "MC-17"
+   ],
+   "cite": {
+    "article": "art. 90 A",
+    "quote": "Sur les recours en annulation, en appréciation de validité et en indemnité ayant pour objet une atteinte aux libertés et droits consacrés par le Titre III de la Constitution",
+    "source": "cst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "Le contrôle de la gestion financière est assuré par une Commission Supérieure des Comptes.",
+    "source": "cst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "高级审计委员会。没有监察专员、选举委员会或中央银行的专条；高等司法委员会写在法律里。",
+    "en": "The Supreme Commission of Accounts. No article sets up an ombudsman, an election commission or a central bank; the High Council of the Judiciary is set up by law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 13, 16, 66",
+    "quote": "Le Prince représente la Principauté dans ses rapports avec les puissances étrangères.",
+    "source": "cst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。亲王对外代表国家、颁布法律、任命国务大臣、授予荣典。",
+    "en": "The text never says head of state. The Prince represents the country abroad, promulgates laws, appoints the Minister of State and confers honours."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "MC-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "maleFirst",
+   "basis": "law",
+   "claims": [
+    "MC-01"
+   ],
+   "note": {
+    "zh": "限于同一亲等之内。",
+    "en": "Within the same degree of kinship."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "MC-01"
+   ],
+   "note": {
+    "zh": "没有合格的直系或兄弟姐妹继承人时，由王室委员会指定一名旁系亲属。",
+    "en": "If there is no eligible descendant or sibling, the Crown Council designates a collateral relative."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第10至16条和《王室家族章程》，没有写任期。亲王可以退位。",
+    "en": "Read Articles 10 to 16 and the house statutes; no term is stated. The Prince may abdicate."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-02",
+    "MC-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第3、10、11条和《王室家族章程》。只有去世和退位；王室委员会认定不能履职时只设摄政，亲王仍保有主权。",
+    "en": "Read Articles 3, 10 and 11 and the house statutes. The reign ends only by death or abdication; if the Crown Council finds the Prince unable to act, a regency is set up and the Prince keeps sovereignty."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-02",
+    "MC-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第3、10、11条和《王室家族章程》。只有去世和退位；王室委员会认定不能履职时只设摄政，亲王仍保有主权。",
+    "en": "Read Articles 3, 10 and 11 and the house statutes. The reign ends only by death or abdication; if the Crown Council finds the Prince unable to act, a regency is set up and the Prince keeps sovereignty."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "MC-02"
+   ],
+   "note": {
+    "zh": "可以退位。",
+    "en": "The Prince may abdicate."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MC-06"
+   ],
+   "cite": {
+    "article": "art. 43",
+    "quote": "Le Gouvernement est exercé, sous la haute autorité du Prince, par un Ministre d'État, assisté d'un Conseil de Gouvernement.",
+    "source": "cst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "MC-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MC-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MC-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43至51条，没有写任期。",
+    "en": "Read Articles 43 to 51; no term is stated."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "MC-04"
+   ],
+   "note": {
+    "zh": "宪法没有写提名、同意或选人标准。",
+    "en": "The constitution states no nomination, consent or criterion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ],
+   "cite": {
+    "article": "art. 50",
+    "quote": "Le Ministre d'État et les Conseillers de Gouvernement sont responsables envers le Prince de l'administration de la Principauté.",
+    "source": "cst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43至51条，只写对亲王负责，没有免职的条文。",
+    "en": "Read Articles 43 to 51; they state responsibility to the Prince but contain no clause on dismissal."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ],
+   "cite": {
+    "article": "art. 50",
+    "quote": "Le Ministre d'État et les Conseillers de Gouvernement sont responsables envers le Prince de l'administration de la Principauté.",
+    "source": "cst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43至51条，只写对亲王负责，没有免职的条文。",
+    "en": "Read Articles 43 to 51; they state responsibility to the Prince but contain no clause on dismissal."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ],
+   "cite": {
+    "article": "art. 50",
+    "quote": "Le Ministre d'État et les Conseillers de Gouvernement sont responsables envers le Prince de l'administration de la Principauté.",
+    "source": "cst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43至51条，只写对亲王负责，没有写靠什么留任。",
+    "en": "Read Articles 43 to 51; they state responsibility to the Prince but not what tenure rests on."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43至51条，任命由亲王令作出，没有要求国民议会表决。",
+    "en": "Read Articles 43 to 51; appointment is by sovereign ordinance and no vote of the National Council is required."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ],
+   "cite": {
+    "article": "art. 50",
+    "quote": "Le Ministre d'État et les Conseillers de Gouvernement sont responsables envers le Prince de l'administration de la Principauté.",
+    "source": "cst"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了宪法全文，没有不信任表决；第50条只写对亲王负责。",
+    "en": "Read the whole constitution; there is no vote of no confidence. Article 50 only provides for responsibility to the Prince."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "MC-05"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 24,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MC-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "要先听取王室委员会的意见，决定由亲王作。",
+    "en": "The Crown Council must be consulted first; the Prince decides."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "MC-12"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "MC-E02"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MC-E02"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E01"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "MC-E01"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "MC-E01"
+   ],
+   "note": {
+    "zh": "每人可选的人数等于全院席数。",
+    "en": "Each voter may choose as many as the whole chamber has seats."
+   }
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E02"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MC-10"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MC-09"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "loi n° 839, art. 19",
+    "quote": "La démission d'office est, le cas échéant, prononcée par le tribunal de première instance saisi",
+    "source": "el"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第53至74条和选举法第13至19条，没有人能以一纸决定免去议员。",
+    "en": "Read Articles 53 to 74 of the constitution and Articles 13 to 19 of the election law; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "councilMajority",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "loi n° 839, art. 19",
+    "quote": "La démission d'office est, le cas échéant, prononcée par le tribunal de première instance saisi",
+    "source": "el"
+   },
+   "complete": true,
+   "note": {
+    "zh": "兼任不相容的职务或失去参选资格又不放弃的，由初审法院宣布离任。",
+    "en": "A member who holds an incompatible post or loses eligibility and does not step down is declared out of office by the Court of First Instance."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "MC-E03"
+   ],
+   "note": {
+    "zh": "第20-1条先按选举商数给整席，余下的席位依次给平均票数最高的名单。",
+    "en": "Article 20-1 gives full quotas first, then the remaining seats one by one to the list with the highest average."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E01"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "crossListMarks",
+   "basis": "law",
+   "claims": [
+    "MC-E01",
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "MC-E01"
+   ],
+   "note": {
+    "zh": "每人可选的人数等于全院席数。",
+    "en": "Each voter may choose as many as the whole chamber has seats."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "MC-08",
+    "MC-E03"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MC-10"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MC-09"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和第839号选举法“连任”“再次当选”，没有对国民议会议员的限制。",
+    "en": "A search of the constitution and Law no. 839 on elections for re-election finds no limit for members of the National Council."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-08"
+   ]
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "loi n° 839, art. 19",
+    "quote": "La démission d'office est, le cas échéant, prononcée par le tribunal de première instance saisi",
+    "source": "el"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第53至74条和选举法第13至19条，没有人能以一纸决定免去议员。",
+    "en": "Read Articles 53 to 74 of the constitution and Articles 13 to 19 of the election law; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "councilProportional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "loi n° 839, art. 19",
+    "quote": "La démission d'office est, le cas échéant, prononcée par le tribunal de première instance saisi",
+    "source": "el"
+   },
+   "complete": true,
+   "note": {
+    "zh": "兼任不相容的职务或失去参选资格又不放弃的，由初审法院宣布离任。",
+    "en": "A member who holds an incompatible post or loses eligibility and does not step down is declared out of office by the Court of First Instance."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "MC-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-15"
+   ],
+   "cite": {
+    "article": "art. 66",
+    "quote": "La loi implique l'accord des volontés du Prince et du Conseil National.",
+    "source": "cst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第4、66、67条。法律须亲王和国民议会双方同意，没有写可以推翻亲王的决定。",
+    "en": "Read Articles 4, 66 and 67. A law needs the agreement of both the Prince and the National Council; nothing allows the Prince to be overridden."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "MC-13"
+   ],
+   "note": {
+    "zh": "国民议会只能提出立法建议，由政府决定要不要变成法案。",
+    "en": "The National Council can only make proposals; the government decides whether to turn them into bills."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MC-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "MC-17"
+   ]
+  },
+  {
+   "obj": "amendmentByCouncil",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MC-21"
+   ],
+   "note": {
+    "zh": "按全体议员的法定人数计算。还要亲王同意。",
+    "en": "Counted on the full legal membership. The Prince must also agree."
+   }
+  },
+  {
+   "obj": "amendmentByCouncil",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MC-21"
+   ],
+   "cite": {
+    "article": "art. 94",
+    "quote": "La révision totale ou partielle de la présente Constitution est subordonnée au commun accord du Prince et du Conseil National.",
+    "source": "cst"
+   },
+   "note": {
+    "zh": "读了第93至95条，列完步骤，没有公投。",
+    "en": "Read Articles 93 to 95: the steps are set out in full and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByPrince",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MC-21"
+   ],
+   "cite": {
+    "article": "art. 94",
+    "quote": "La révision totale ou partielle de la présente Constitution est subordonnée au commun accord du Prince et du Conseil National.",
+    "source": "cst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第94条只写须亲王和国民议会一致同意，第95条的三分之二只管国民议会发起的情形。",
+    "en": "Article 94 only requires the agreement of the Prince and the National Council; the two-thirds in Article 95 applies when the Council starts the process."
+   }
+  },
+  {
+   "obj": "amendmentByPrince",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MC-21"
+   ],
+   "cite": {
+    "article": "art. 94",
+    "quote": "La révision totale ou partielle de la présente Constitution est subordonnée au commun accord du Prince et du Conseil National.",
+    "source": "cst"
+   },
+   "note": {
+    "zh": "读了第93至95条，列完步骤，没有公投。",
+    "en": "Read Articles 93 to 95: the steps are set out in full and include no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "MC-20"
+   ],
+   "cite": {
+    "article": "art. 86",
+    "quote": "Le Conseil communal délibère en séance publique sur les affaires de la commune.",
+    "source": "cst"
+   },
+   "note": {
+    "zh": "市镇委员会的决议在国务大臣没有反对时执行。第959号法律另让市长在法律和规章范围内行使市镇治安权。",
+    "en": "Its decisions take effect unless the Minister of State objects. Law no. 959 also lets the Mayor exercise municipal police powers within laws and regulations."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MC-20"
+   ]
+  }
+ ]
+}

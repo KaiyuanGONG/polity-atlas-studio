@@ -1,0 +1,1484 @@
+{
+ "name": [
+  "美国",
+  "United States"
+ ],
+ "native": "United States of America",
+ "figures": {
+  "seats": {
+   "from": "US-54",
+   "read": "众议院有 {} 个席位"
+  },
+  "senators": {
+   "from": "US-E02",
+   "read": "参议院共{}席"
+  },
+  "goal": {
+   "from": "US-P01",
+   "read": "过半是 {} 票"
+  },
+  "signTo": 0
+ },
+ "nodes": {
+  "president": {
+   "is": [
+    "president"
+   ],
+   "name": [
+    "总统",
+    "President"
+   ],
+   "native": [
+    "President of the United States",
+    "Executive power"
+   ],
+   "line": [
+    "行使行政权，由选举人选出，任期四年",
+    "Holds the executive power. Chosen by electors for four years.",
+    "US-10 US-01 us2s1c1 usA12"
+   ]
+  },
+  "vice": {
+   "is": [
+    "vicePresident"
+   ],
+   "name": [
+    "副总统",
+    "Vice President"
+   ],
+   "native": [
+    "Vice President of the United States",
+    "President of the Senate"
+   ],
+   "line": [
+    "担任参议院议长，总统被免职、去世或辞职时接任",
+    "Presides over the Senate. Becomes President if the President is removed, dies or resigns.",
+    "US-52 US-15 us1s3c4 usA25s1"
+   ]
+  },
+  "assembly": {
+   "is": [
+    "houseOfRepresentatives",
+    "representatives"
+   ],
+   "name": [
+    "众议院",
+    "House of Representatives"
+   ],
+   "native": [
+    "House of Representatives",
+    "Seats shared out by population"
+   ],
+   "tag": [
+    "",
+    "House"
+   ],
+   "line": [
+    "席位按人口分给各州，弹劾只能由它提出",
+    "Seats go to the States by population. Only the House may impeach.",
+    "US-75 US-11 US-24 usA14s2 us1s2c5 us1s2c1"
+   ],
+   "seats": "seats"
+  },
+  "senate": {
+   "is": [
+    "senate",
+    "senators"
+   ],
+   "name": [
+    "参议院",
+    "Senate"
+   ],
+   "native": [
+    "Senate of the United States",
+    "Two seats for each State"
+   ],
+   "line": [
+    "每州两席，审判弹劾案，同意大法官的任命",
+    "Two seats for each State. Tries impeachments and consents to the appointment of Justices.",
+    "US-25 US-12 US-30 usA17 us1s3c6 us2s2c2"
+   ],
+   "seats": "senators"
+  },
+  "council": {
+   "is": [
+    "supremeCourt",
+    "justice"
+   ],
+   "name": [
+    "最高法院",
+    "Supreme Court"
+   ],
+   "native": [
+    "Supreme Court of the United States",
+    "Judicial power"
+   ],
+   "line": [
+    "行使司法权，有一名首席大法官和八名大法官",
+    "Exercises the judicial power, with a Chief Justice and eight associate justices.",
+    "US-32 us3s1 usC28s1"
+   ]
+  },
+  "voters": {
+   "is": [
+    "voters"
+   ],
+   "name": [
+    "选民",
+    "Voters"
+   ],
+   "native": "The people of the several States",
+   "line": [
+    "直接选举国会两院，现在各州也按普选结果确定选举人",
+    "Directly elect both Houses of Congress. The States now also use popular votes to determine electors.",
+    "US-24 US-25 US-09 us1s2c1 usA17"
+   ]
+  },
+  "funnel": {
+   "is": [
+    "electors"
+   ],
+   "name": [
+    "选举人",
+    "Electors"
+   ],
+   "native": [
+    "Electors",
+    "The Electoral College"
+   ],
+   "line": [
+    "由各州选派，在本州开会，投票选总统",
+    "Appointed by the States. They meet in their own States and vote for President.",
+    "US-03 US-46 US-01 us2s1c2 usC3s7 usA12"
+   ]
+  },
+  "local": {
+   "is": [
+    "states"
+   ],
+   "name": [
+    "各州",
+    "States"
+   ],
+   "native": "The several States",
+   "line": [
+    "选派选举人，保留没有交给联邦的权力",
+    "Appoint the electors. Keep the powers not delegated to the United States.",
+    "US-03 US-35 us2s1c2 usA10"
+   ]
+  },
+  "parties": {
+   "is": [
+    "parties"
+   ],
+   "name": [
+    "政党",
+    "Political parties"
+   ],
+   "native": [
+    "Political parties",
+    "Defined by statute"
+   ],
+   "line": [
+    "宪法没有写到，联邦法律下了定义",
+    "Not mentioned in the Constitution. Defined in federal law.",
+    "US-82 US-40 usC52p16"
+   ]
+  },
+  "revision": {
+   "is": [
+    "amendmentProposal",
+    "ratification"
+   ],
+   "name": [
+    "修宪",
+    "Constitutional amendment"
+   ],
+   "native": [
+    "Amendments to the Constitution",
+    "Under Article V"
+   ],
+   "tag": [
+    "",
+    "Amendment"
+   ],
+   "line": [
+    "两院各三分之二提出，四分之三的州批准",
+    "Proposed by two thirds of both Houses, ratified by three fourths of the States.",
+    "US-37 US-39 us5"
+   ]
+  }
+ },
+ "relations": {
+  "determine-electors": {
+   "from": "voters",
+   "to": "funnel",
+   "verb": [
+    "现在按普选结果定",
+    "popular votes now determine",
+    "US-09 US-03 us2s1c2"
+   ],
+   "say": [
+    "现在各州按普选结果确定选举人",
+    "The States now use popular votes to determine their electors"
+   ]
+  },
+  "appoint-electors": {
+   "from": "local",
+   "to": "funnel",
+   "verb": [
+    "选派",
+    "appoint",
+    "US-03 us2s1c2"
+   ],
+   "say": [
+    "各州按本州议会规定的方式选派选举人",
+    "Each State appoints electors in the manner its legislature directs"
+   ]
+  },
+  "vote-president": {
+   "from": "funnel",
+   "to": "president",
+   "verb": [
+    "投票选举",
+    "vote for",
+    "US-01 usA12"
+   ],
+   "say": [
+    "选举人投票选举总统",
+    "The electors vote for the President"
+   ]
+  },
+  "count-votes": {
+   "from": "assembly",
+   "to": "funnel",
+   "verb": [
+    "和参议院一起计票",
+    "counts, with the Senate",
+    "US-48 usC3s15 usA12"
+   ],
+   "say": [
+    "参议院议长当着两院打开证书，然后清点选举人票",
+    "The President of the Senate opens the certificates before both Houses, and the votes are then counted"
+   ],
+   "apart": "资料里计票的是国会，画面上两院分开摆，线从众议院画出，整句里写明是两院"
+  },
+  "house-chooses": {
+   "from": "assembly",
+   "to": "president",
+   "verb": [
+    "无人过半时按州选出",
+    "chooses if nobody has a majority",
+    "US-02 usA12h"
+   ],
+   "say": [
+    "没有人得到过半的选举人票时，众议院按州投票选出总统",
+    "If nobody has a majority of the electors, the House chooses the President, voting by State"
+   ]
+  },
+  "impeach": {
+   "from": "assembly",
+   "to": "president",
+   "verb": [
+    "可以弹劾",
+    "may impeach",
+    "US-11 us1s2c5"
+   ],
+   "say": [
+    "众议院可以弹劾总统",
+    "The House of Representatives may impeach the President"
+   ]
+  },
+  "try": {
+   "from": "senate",
+   "to": "president",
+   "verb": [
+    "审判弹劾案",
+    "tries the impeachment",
+    "US-12 us1s3c6"
+   ],
+   "say": [
+    "总统被弹劾后，由参议院审判",
+    "The Senate tries the case after the President is impeached"
+   ]
+  },
+  "succeed": {
+   "from": "vice",
+   "to": "president",
+   "verb": [
+    "总统出缺时接任",
+    "succeeds",
+    "US-15 usA25s1"
+   ],
+   "say": [
+    "总统被免职、去世或辞职时，副总统成为总统",
+    "The Vice President becomes President if the President is removed, dies or resigns"
+   ]
+  },
+  "preside": {
+   "from": "vice",
+   "to": "senate",
+   "verb": [
+    "担任议长",
+    "presides over",
+    "US-52 us1s3c4"
+   ],
+   "say": [
+    "副总统是参议院议长，两边票数相等时才投票",
+    "The Vice President presides over the Senate and votes only when it is equally divided"
+   ]
+  },
+  "appoint-justices": {
+   "from": "president",
+   "to": "council",
+   "verb": [
+    "提名并任命大法官",
+    "nominates and appoints Justices",
+    "US-29 US-31 us2s2c2"
+   ],
+   "say": [
+    "总统提名最高法院法官，参议院同意后任命",
+    "The President nominates Justices of the Supreme Court and appoints them with the Senate’s consent"
+   ]
+  },
+  "consent": {
+   "from": "senate",
+   "to": "council",
+   "verb": [
+    "同意大法官的任命",
+    "consents to appointments",
+    "US-30 us2s2c2"
+   ],
+   "say": [
+    "任命最高法院法官，要经参议院同意",
+    "Appointing a Justice of the Supreme Court requires the consent of the Senate"
+   ]
+  },
+  "return-bill": {
+   "from": "president",
+   "to": "assembly",
+   "verb": [
+    "可以退回法案",
+    "may return a bill",
+    "US-27 us1s7c2"
+   ],
+   "say": [
+    "总统可以把法案退回最先提出它的那一院",
+    "The President may return a bill to the House where it began"
+   ],
+   "apart": "资料里退回的对象是两院通过的法案，画面上法案没有单独的机构，线画到众议院，整句里写明退回最先提出的那一院"
+  },
+  "elect-house": {
+   "from": "voters",
+   "to": "assembly",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "US-24 us1s2c1"
+   ],
+   "say": [
+    "选民直接选举众议员",
+    "Voters directly elect the members of the House of Representatives"
+   ]
+  },
+  "elect-senate": {
+   "from": "voters",
+   "to": "senate",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "US-25 usA17"
+   ],
+   "say": [
+    "选民直接选举参议员",
+    "Voters directly elect the senators"
+   ]
+  }
+ },
+ "chapters": {
+  "exec": [
+   [
+    "行政权属于总统。总统任期四年，在 1 月 20 日中午结束。同一人通常最多当选两次。",
+    "The executive power belongs to the President, who serves four years. The term ends at noon on 20 January. A person may generally be elected no more than twice.",
+    "US-10 US-45 US-14 us2s1c1 usA20s1 usA22"
+   ],
+   [
+    "宪法没有写国会可以用不信任案让总统离任。",
+    "The Constitution does not provide for Congress to remove the President by a vote of no confidence.",
+    "US-79 us2s4"
+   ],
+   [
+    "弹劾是另一条路。众议院弹劾，参议院审判，出席的参议员有三分之二同意才能定罪。",
+    "Impeachment is a separate path. The House impeaches and the Senate tries the case. Conviction takes two thirds of the senators present.",
+    "US-11 US-12 us1s3c6 us1s2c5"
+   ],
+   [
+    "总统被弹劾并定罪的，必须免职，由副总统接任。",
+    "A President who is impeached and convicted must be removed. The Vice President then becomes President.",
+    "US-13 US-15 us2s4 usA25s1"
+   ]
+  ],
+  "parl": [
+   [
+    "国会有两院。众议院 {seats} 席，按人口分给各州。参议院每州两席。",
+    "Congress has two chambers. The House has {seats} seats, shared among the States by population. The Senate has two for each State.",
+    "US-22 US-23 US-54 US-75 US-25 us1s1 usA14s2 usA17"
+   ],
+   [
+    "众议员任期两年。参议员任期六年，每两年改选约三分之一。",
+    "Representatives serve two years. Senators serve six, and about one third of them are chosen every second year.",
+    "US-43 US-44 US-76 usA17 us1s2c1 usA20s1"
+   ],
+   [
+    "总统可以退回法案。两院各有三分之二同意，法案仍然成为法律。",
+    "The President may return a bill. It still becomes law if two thirds of each House agree.",
+    "US-27 US-28 us1s7c2"
+   ],
+   [
+    "宪法没有写谁可以解散国会。",
+    "The Constitution names nobody who may dissolve Congress.",
+    "US-78 US-41 us2s3"
+   ]
+  ],
+  "elec": [
+   [
+    "各州选派选举人，人数等于本州在两院的席位总数。",
+    "Each State appoints electors, as many as its seats in the House and Senate combined.",
+    "US-03 us2s1c2"
+   ],
+   [
+    "总统候选人得到全体选举人的过半票，就当选。没有人过半，才由众议院选，每州一票。",
+    "A candidate who wins a majority of all the electors appointed is elected President. If nobody does, the House chooses, with one vote for each State.",
+    "US-01 US-02 usA12 usA12h"
+   ],
+   [
+    "有一名以上众议员的州要划分选区，一个选区选一名。",
+    "A State with more than one Representative is divided into districts, and each district elects one.",
+    "US-26 usC2s2c"
+   ],
+   [
+    "国会选举的时间、地点和方式由各州议会规定，国会可以用法律修改，选举参议员的地点除外。",
+    "State legislatures set the times, places and manner of congressional elections. Congress may change them by law, except the places of choosing senators.",
+    "US-74 us1s4c1"
+   ]
+  ],
+  "jud": [
+   [
+    "联邦司法权属于最高法院和国会设立的下级法院。",
+    "The federal judicial power belongs to the Supreme Court and the lower courts that Congress sets up.",
+    "US-32 US-33 us3s1"
+   ],
+   [
+    "大法官由总统提名，参议院同意后由总统任命。法官行为良好就继续任职，条文没有写年限。",
+    "The President nominates Justices and appoints them with the Senate’s consent. Judges serve during good behaviour, and the text sets no number of years.",
+    "US-29 US-30 US-31 US-34 us2s2c2 us3s1"
+   ],
+   [
+    "宪法没有写明法院可以判定法律违宪。这个做法来自最高法院 1803 年的判例。",
+    "The Constitution does not state that courts may hold laws unconstitutional. The practice comes from a Supreme Court decision of 1803.",
+    "US-50 US-32 usMarbury us3s1"
+   ]
+  ],
+  "local": [
+   [
+    "宪法没有授予联邦、也没有禁止各州行使的权力，保留给各州或人民。",
+    "Powers not delegated to the United States, nor prohibited to the States, are reserved to the States or to the people.",
+    "US-35 usA10"
+   ],
+   [
+    "联邦宪法、依照宪法制定的法律和条约是全国最高法律，各州法官都受约束。",
+    "The Constitution, laws made in pursuance of it, and treaties are the supreme law of the land. Judges in every State are bound by them.",
+    "US-36 us6c2"
+   ],
+   [
+    "没有本州同意，不得剥夺任何一州在参议院的平等表决权。",
+    "No State may be deprived of its equal suffrage in the Senate without its consent.",
+    "US-81 us5"
+   ]
+  ],
+  "party": [
+   [
+    "宪法正文和修正案都没有写到政党。联邦法律把提名联邦公职候选人的组织定义为政党。",
+    "Neither the Constitution nor its amendments mention political parties. Federal law defines a party as an organization that nominates a candidate for federal office.",
+    "US-82 US-40 usC52p16"
+   ],
+   [
+    "修正案由国会两院各三分之二提出，或者应三分之二的州议会请求，召开会议提出。",
+    "Amendments are proposed by two thirds of both Houses of Congress, or by a convention called on the application of two thirds of the State legislatures.",
+    "US-37 US-38 us5"
+   ],
+   [
+    "修正案要有四分之三的州批准才生效。",
+    "An amendment takes effect only when three fourths of the States ratify it.",
+    "US-39 us5"
+   ]
+  ]
+ },
+ "chapterNames": {
+  "exec": {
+   "q": [
+    "怎么选出，怎么提前离任",
+    "How the President is chosen, how the President may leave early"
+   ]
+  },
+  "parl": {
+   "zh": [
+    "国会",
+    "Congress"
+   ],
+   "short": [
+    "国会",
+    "Congress"
+   ]
+  },
+  "elec": {
+   "q": [
+    "选票怎么变成总统和席位",
+    "How votes become a President and seats"
+   ]
+  },
+  "local": {
+   "zh": [
+    "联邦与各州",
+    "The Union and the States"
+   ],
+   "short": [
+    "各州",
+    "States"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "ch": "elec",
+   "t": [
+    "现在各州和特区都按普选结果确定选举人。缅因州和内布拉斯加州把选区结果和全州结果结合起来。",
+    "The States and D.C. now use popular votes to determine electors. Maine and Nebraska combine district and statewide results.",
+    "US-09"
+   ],
+   "src": [
+    "美国国家档案馆网站，选举人票的分配",
+    "National Archives website, Distribution of Electoral Votes"
+   ],
+   "source": "US.allocation"
+  },
+  {
+   "ch": "elec",
+   "t": [
+    "1824 年大选，最高的有 99 张选举人票，第二名 84 张，都没到 131 张。1825 年 2 月 9 日，众议院选出第二名，13 个州支持。",
+    "In the 1824 election the leading candidate had 99 electoral votes and the runner-up 84. Both fell short of 131. On 9 February 1825 the House chose the runner-up, with 13 states.",
+    "US-06"
+   ],
+   "src": [
+    "美国国家档案馆网站，1824 年选举人票结果",
+    "National Archives website, 1824 Electoral College Results"
+   ],
+   "source": "US.tally"
+  },
+  {
+   "ch": "parl",
+   "t": [
+    "两院对休会时间意见不一时，总统可以决定休会到什么时候。这项权力从来没有用过。",
+    "If the Houses disagree on when to adjourn, the President may set the time. This power has never been used.",
+    "US-51 US-41"
+   ],
+   "src": [
+    "众议院先例集第 17 卷",
+    "House precedents, volume 17"
+   ],
+   "source": "US.precedents17"
+  }
+ ],
+ "lever": {
+  "name": [
+   "选举人票",
+   "Electoral votes"
+  ],
+  "native": "Electoral votes",
+  "why": {
+   "say": [
+    "这根拉杆演的是上任：选民投票定出选举人，选举人再投票选总统。没有人得到过半数，就由众议院来选。选这一段，因为行政权属于总统，选总统也就定下了由谁领导政府。",
+    "This lever shows how a President takes office. Voters settle who the electors are, and the electors then vote for President. If nobody wins a majority, the House of Representatives chooses. This part was chosen because executive power belongs to the President, so this choice also settles who leads the government.",
+    "US-09 US-01 US-02 US-10"
+   ],
+   "up": [
+    "选举人投票，得到过半数的人当选总统。没有人过半，由众议院来选，每州一票。",
+    "The electors vote, and whoever wins a majority becomes President. If nobody does, the House of Representatives chooses, with one vote for each State.",
+    "US-01 US-02"
+   ],
+   "down": [
+    "宪法没有写国会可以用不信任投票让总统离任。写明的国会免职办法是弹劾。",
+    "The Constitution gives Congress no vote of no confidence against the President. The way it sets out for Congress to remove one is impeachment.",
+    "US-79"
+   ]
+  }
+ },
+ "script": {
+  "ready": {
+   "t": [
+    "把「选举人票」拉到底。",
+    "Pull “Electoral votes”\nall the way down.",
+    "ui"
+   ],
+   "s": [
+    "拉的时候，看票怎么一州一州汇到一起。",
+    "As you pull, watch the votes come in State by State.",
+    "ui"
+   ]
+  },
+  "ballot": {
+   "t": [
+    "按现在的做法，选民投票定出本州的选举人。",
+    "In today’s practice\nvoters settle who\ntheir State’s electors are.",
+    "US-09 US-03"
+   ],
+   "s": [
+    "宪法只写由各州选派，怎么选由州议会定。",
+    "The Constitution only says each State appoints them, in the manner its legislature directs.",
+    "US-03 us2s1c2"
+   ]
+  },
+  "meet": {
+   "t": [
+    "十二月，选举人在各自的州投票。",
+    "In December\nthe electors vote,\neach in their own State.",
+    "US-46 usC3s7"
+   ],
+   "s": [
+    "总统票和副总统票分开投。",
+    "They cast separate ballots for President and Vice President.",
+    "US-01 usA12"
+   ]
+  },
+  "count": {
+   "t": [
+    "1 月 6 日国会开会，当着两院开票、计票。",
+    "On 6 January\nCongress meets.\nThe votes are opened\nand counted.",
+    "US-48 usC3s15 usA12"
+   ],
+   "s": [
+    "参议院议长宣布结果。",
+    "The President of the Senate announces the result.",
+    "US-48 usC3s15"
+   ]
+  },
+  "line": {
+   "t": [
+    "现在一共 538 票，过半是 270 票。",
+    "There are now 538 votes.\nA majority is 270.",
+    "US-P01 US-01"
+   ],
+   "s": [
+    "名额来自众议院 {seats} 席、参议院 {senators} 席，再加首都特区 3 名。",
+    "The number comes from {seats} House seats and {senators} Senate seats, plus 3 for the District of Columbia.",
+    "US-03 US-P02 US-04 US-54 US-E02 us2s1c2 usA23"
+   ]
+  },
+  "win": {
+   "t": [
+    "有人过半，当选总统。",
+    "One candidate has\na majority and\nis elected President.",
+    "US-01 usA12"
+   ],
+   "s": [
+    "任期四年，从 1 月 20 日中午开始。",
+    "The term is four years and begins at noon on 20 January.",
+    "US-45 usA20s1"
+   ]
+  },
+  "split": {
+   "t": [
+    "再拉一次。这一次，票很分散。",
+    "Pull again.\nThis time the votes\nare widely split.",
+    "ui"
+   ],
+   "s": [
+    "先把「分票」牌翻过来。",
+    "First turn over the “Split” plate.",
+    "ui"
+   ]
+  },
+  "jam": {
+   "t": [
+    "没有人过半，拉不动了。",
+    "Nobody has\na majority.\nIt stops here.",
+    "US-02 usA12h"
+   ],
+   "s": [
+    "宪法写明，这时由众议院立即来选。",
+    "The Constitution says the House then chooses immediately.",
+    "US-02 usA12h"
+   ]
+  },
+  "house": {
+   "t": [
+    "众议院来选，每州一票。",
+    "The House chooses.\nEach State\nhas one vote.",
+    "US-02 usA12h"
+   ],
+   "s": [
+    "候选人只剩总统票最多的几位，不超过三人。",
+    "It chooses from the leading candidates, no more than three.",
+    "US-02 usA12h"
+   ]
+  },
+  "states": {
+   "t": [
+    "要得到全体州的过半数。",
+    "It takes a majority\nof all the States.",
+    "US-02 usA12h"
+   ],
+   "s": [
+    "至少三分之二的州要有代表出席。",
+    "At least two thirds of the States must be represented.",
+    "US-02"
+   ]
+  },
+  "fail": {
+   "t": [
+    "还没过半，总统还没选出。",
+    "No majority yet.\nNo President\nhas been chosen.",
+    "US-01 US-02"
+   ],
+   "s": [
+    "到任期开始时还没选出，由具备资格的候任副总统代行总统职务。",
+    "If there is still none when the term begins, a qualified Vice President-elect acts as President.",
+    "US-08 usA20s3"
+   ]
+  },
+  "chosen": {
+   "t": [
+    "过半的州投给同一人，总统选出。",
+    "A majority of the States\nagree. The President\nis chosen.",
+    "US-02 usA12h"
+   ],
+   "s": [
+    "选举人没选出来，众议院才来选。",
+    "The House chooses only when the electors have not.",
+    "US-02 usA12h"
+   ]
+  },
+  "done": {
+   "t": [
+    "选总统的是选举人，没有人过半才换众议院。",
+    "Electors choose\nthe President.\nThe House does so only\nif nobody has a majority.",
+    "US-01 US-02"
+   ],
+   "s": [
+    "当选以后任期四年。宪法没有写不信任案。国会要免去总统，走的是弹劾。",
+    "The term is four years. The Constitution has no vote of no confidence. For Congress, removing a President means impeachment.",
+    "US-45 US-79 us2s4"
+   ]
+  }
+ },
+ "motion": {
+  "phases": {
+   "ballot": [
+    0.04,
+    0.22
+   ],
+   "meet": [
+    0.22,
+    0.4
+   ],
+   "count": [
+    0.4,
+    0.58
+   ],
+   "line": [
+    0.58,
+    0.7
+   ],
+   "win": [
+    0.7,
+    1
+   ],
+   "house": [
+    0.7,
+    0.84
+   ],
+   "states": [
+    0.84,
+    1
+   ]
+  },
+  "jamAt": 0.7,
+  "pullDur": 5.2,
+  "runs": {
+   "majority": [
+    "ready",
+    "ballot",
+    "meet",
+    "count",
+    "line",
+    "win",
+    "done"
+   ],
+   "split": [
+    "split",
+    "ballot",
+    "meet",
+    "count",
+    "line",
+    "jam",
+    "house",
+    "states",
+    "chosen",
+    "done"
+   ]
+  }
+ },
+ "story": [
+  "us2s1c2",
+  "usA12",
+  "usA12h"
+ ],
+ "articles": {
+  "us2s1c2": {
+   "num": [
+    "2-1",
+    "II-1"
+   ],
+   "no": [
+    "第二条第一节",
+    "Article II, Section 1"
+   ],
+   "title": [
+    "选派选举人",
+    "Appointing the electors"
+   ],
+   "gist": [
+    "各州选派，人数等于两院席位之和",
+    "Appointed by each State, as many as its seats in both Houses"
+   ],
+   "para": "第二款",
+   "zh": "各州按本州议会规定的方式，选派若干名选举人，人数等于该州在国会应有的参议员和众议员总数。参议员、众议员，以及在联邦担任受信任或有报酬职务的人，不得被选派为选举人。",
+   "en": "Each State shall appoint, in such Manner as the Legislature thereof may direct, a Number of Electors, equal to the whole Number of Senators and Representatives to which the State may be entitled in the Congress: but no Senator or Representative, or Person holding an Office of Trust or Profit under the United States, shall be appointed an Elector."
+  },
+  "usA12": {
+   "num": [
+    "修12",
+    "XII"
+   ],
+   "no": [
+    "第十二修正案",
+    "Amendment XII"
+   ],
+   "title": [
+    "选举人投票",
+    "The electors vote"
+   ],
+   "gist": [
+    "得到过半选举人票的人当选总统",
+    "A majority of the electors appointed elects the President"
+   ],
+   "para": "节录",
+   "zh": "选举人在各自的州开会，投票选举总统和副总统……参议院议长当着两院的面打开所有证书，然后计票。得总统票最多的人，票数超过受选派选举人总数的一半，就是总统……",
+   "en": "The Electors shall meet in their respective states and vote by ballot for President and Vice-President, […] the President of the Senate shall, in the presence of the Senate and House of Representatives, open all the certificates and the votes shall then be counted; -- The person having the greatest number of votes for President, shall be the President, if such number be a majority of the whole number of Electors appointed; […]"
+  },
+  "usA12h": {
+   "num": [
+    "修12",
+    "XII"
+   ],
+   "no": [
+    "第十二修正案",
+    "Amendment XII"
+   ],
+   "title": [
+    "没人过半怎么办",
+    "If nobody has a majority"
+   ],
+   "gist": [
+    "众议院来选，每州一票",
+    "The House chooses, with one vote for each State"
+   ],
+   "para": "节录",
+   "zh": "……没有人得到这样的过半数，众议院就立即从总统票最多、不超过三人的名单里，投票选出总统。选总统时按州计票，每个州的代表团一票；……要有全体州的过半数，才能选出……",
+   "en": "[…] and if no person have such majority, then from the persons having the highest numbers not exceeding three on the list of those voted for as President, the House of Representatives shall choose immediately, by ballot, the President. But in choosing the President, the votes shall be taken by states, the representation from each state having one vote; […] and a majority of all the states shall be necessary to a choice. […]"
+  },
+  "usA23": {
+   "num": [
+    "修23",
+    "XXIII"
+   ],
+   "no": [
+    "第二十三修正案",
+    "Amendment XXIII"
+   ],
+   "title": [
+    "首都特区的票",
+    "Electors for the capital"
+   ],
+   "gist": [
+    "特区也选派选举人，人数有上限",
+    "The District appoints electors too, up to a limit"
+   ],
+   "para": "第一节节录",
+   "zh": "作为美国政府所在地的特区，按国会规定的方式选派总统和副总统选举人，人数等于特区如果是一个州，在国会应有的参议员和众议员总数，但不得多于人口最少的州……",
+   "en": "The District constituting the seat of Government of the United States shall appoint in such manner as the Congress may direct: A number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the District would be entitled if it were a State, but in no event more than the least populous State; […]"
+  },
+  "usC3s7": {
+   "num": [
+    "3-7",
+    "3-7"
+   ],
+   "no": [
+    "第三编第七条",
+    "Title 3, Section 7"
+   ],
+   "title": [
+    "哪天投票",
+    "The day the electors vote"
+   ],
+   "gist": [
+    "十二月，在各州分别投票",
+    "In December, in each State"
+   ],
+   "zh": "各州的总统和副总统选举人，在受选派之后的十二月，第二个星期三之后的第一个星期二，按本州在选举日之前制定的法律，在本州指定的地点开会投票。",
+   "en": "The electors of President and Vice President of each State shall meet and give their votes on the first Tuesday after the second Wednesday in December next following their appointment at such place in each State in accordance with the laws of the State enacted prior to election day."
+  },
+  "usC3s15": {
+   "num": [
+    "3-15",
+    "3-15"
+   ],
+   "no": [
+    "第三编第十五条",
+    "Title 3, Section 15"
+   ],
+   "title": [
+    "国会计票",
+    "Counting the votes in Congress"
+   ],
+   "gist": [
+    "1 月 6 日两院开会计票",
+    "Congress meets on the sixth day of January to count"
+   ],
+   "para": "（a）（e）款节录",
+   "zh": "选举人每次开会后的 1 月 6 日，国会应当开会。……计票结果送交参议院议长，由他当场宣布；这一宣布，就足以认定谁当选美国总统和副总统（如果有人当选）……",
+   "en": "Congress shall be in session on the sixth day of January succeeding every meeting of the electors. […] the result of the same shall be delivered to the President of the Senate, who shall thereupon announce the state of the vote, which announcement shall be deemed a sufficient declaration of the persons, if any, elected President and Vice President of the United States, […]"
+  },
+  "usA20s1": {
+   "num": [
+    "修20",
+    "XX"
+   ],
+   "no": [
+    "第二十修正案",
+    "Amendment XX"
+   ],
+   "title": [
+    "任期哪天结束",
+    "The day terms end"
+   ],
+   "gist": [
+    "总统和议员的任期到哪天为止",
+    "When the terms of the President and of members of Congress end"
+   ],
+   "para": "第一节",
+   "zh": "总统和副总统的任期在 1 月 20 日中午结束，参议员和众议员的任期在 1 月 3 日中午结束，年份仍按没有本条时原应届满的年份；继任者的任期随即开始。",
+   "en": "The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin."
+  },
+  "usA20s3": {
+   "num": [
+    "修20",
+    "XX"
+   ],
+   "no": [
+    "第二十修正案",
+    "Amendment XX"
+   ],
+   "title": [
+    "到时还没选出",
+    "No President chosen in time"
+   ],
+   "gist": [
+    "候任副总统先代行总统职务",
+    "The Vice President elect acts as President for the time being"
+   ],
+   "para": "第三节节录",
+   "zh": "……到了任期开始的时间，还没有选出总统，或者候任总统没有取得任职资格，就由候任副总统代行总统职务，直到有总统取得资格……",
+   "en": "[…] If a President shall not have been chosen before the time fixed for the beginning of his term, or if the President elect shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified; […]"
+  },
+  "usA22": {
+   "num": [
+    "修22",
+    "XXII"
+   ],
+   "no": [
+    "第二十二修正案",
+    "Amendment XXII"
+   ],
+   "title": [
+    "最多当选两次",
+    "Elected no more than twice"
+   ],
+   "gist": [
+    "同一人当选总统不超过两次",
+    "Nobody may be elected President more than twice"
+   ],
+   "para": "第一节节录",
+   "zh": "任何人当选总统不得超过两次。在他人当选的任期里担任总统或代行总统职务超过两年的，当选总统不得超过一次。……",
+   "en": "No person shall be elected to the office of the President more than twice, and no person who has held the office of President, or acted as President, for more than two years of a term to which some other person was elected President shall be elected to the office of the President more than once. […]"
+  },
+  "us2s1c1": {
+   "num": [
+    "2-1",
+    "II-1"
+   ],
+   "no": [
+    "第二条第一节",
+    "Article II, Section 1"
+   ],
+   "title": [
+    "行政权和任期",
+    "Executive power and term"
+   ],
+   "gist": [
+    "行政权属于总统，任期四年",
+    "Vested in the President, for a term of four years"
+   ],
+   "para": "第一款",
+   "zh": "行政权属于美利坚合众国总统。总统任期四年，和任期相同的副总统一起，按下列办法选举。",
+   "en": "The executive Power shall be vested in a President of the United States of America. He shall hold his Office during the Term of four Years, and, together with the Vice President, chosen for the same Term, be elected, as follows"
+  },
+  "us2s4": {
+   "num": [
+    "2-4",
+    "II-4"
+   ],
+   "no": [
+    "第二条第四节",
+    "Article II, Section 4"
+   ],
+   "title": [
+    "弹劾后免职",
+    "Removal after impeachment"
+   ],
+   "gist": [
+    "被弹劾并定罪，必须免职",
+    "Impeachment and conviction mean removal from office"
+   ],
+   "zh": "总统、副总统和美国的一切文职官员，因叛国、贿赂，或其他重大罪行与失当行为被弹劾并定罪的，必须免职。",
+   "en": "The President, Vice President and all civil Officers of the United States, shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors."
+  },
+  "us1s2c5": {
+   "num": [
+    "1-2",
+    "I-2"
+   ],
+   "no": [
+    "第一条第二节",
+    "Article I, Section 2"
+   ],
+   "title": [
+    "弹劾的权力",
+    "The power of impeachment"
+   ],
+   "gist": [
+    "弹劾只能由众议院提出",
+    "Only the House may impeach"
+   ],
+   "para": "第五款",
+   "zh": "众议院选出自己的议长和其他负责人，并独自享有弹劾的权力。",
+   "en": "The House of Representatives shall chuse their Speaker and other Officers; and shall have the sole Power of Impeachment."
+  },
+  "us1s3c6": {
+   "num": [
+    "1-3",
+    "I-3"
+   ],
+   "no": [
+    "第一条第三节",
+    "Article I, Section 3"
+   ],
+   "title": [
+    "审判弹劾案",
+    "Trying an impeachment"
+   ],
+   "gist": [
+    "参议院审判，出席者三分之二才定罪",
+    "The Senate tries it, and conviction takes two thirds of the members present"
+   ],
+   "para": "第六款",
+   "zh": "只有参议院有权审判一切弹劾案。为此开庭时，参议员须宣誓或作郑重声明。受审的是美国总统时，由首席大法官主持。没有出席议员的三分之二同意，不得给任何人定罪。",
+   "en": "The Senate shall have the sole Power to try all Impeachments. When sitting for that Purpose, they shall be on Oath or Affirmation. When the President of the United States is tried, the Chief Justice shall preside: And no Person shall be convicted without the Concurrence of two thirds of the Members present."
+  },
+  "usA25s1": {
+   "num": [
+    "修25",
+    "XXV"
+   ],
+   "no": [
+    "第二十五修正案",
+    "Amendment XXV"
+   ],
+   "title": [
+    "副总统接任",
+    "The Vice President succeeds"
+   ],
+   "gist": [
+    "总统被免职、去世或辞职，由副总统接任",
+    "The Vice President becomes President if the President is removed, dies or resigns"
+   ],
+   "para": "第一节",
+   "zh": "总统被免职、去世或辞职时，由副总统成为总统。",
+   "en": "In case of the removal of the President from office or of his death or resignation, the Vice President shall become President."
+  },
+  "us1s3c4": {
+   "num": [
+    "1-3",
+    "I-3"
+   ],
+   "no": [
+    "第一条第三节",
+    "Article I, Section 3"
+   ],
+   "title": [
+    "副总统和参议院",
+    "The Vice President and the Senate"
+   ],
+   "gist": [
+    "副总统任参议院议长，平票时才投票",
+    "Presides over the Senate, and votes only on a tie"
+   ],
+   "para": "第四款",
+   "zh": "美国副总统是参议院议长，但没有投票权，除非两边票数相等。",
+   "en": "The Vice President of the United States shall be President of the Senate, but shall have no Vote, unless they be equally divided."
+  },
+  "us1s1": {
+   "num": [
+    "1-1",
+    "I-1"
+   ],
+   "no": [
+    "第一条第一节",
+    "Article I, Section 1"
+   ],
+   "title": [
+    "国会分两院",
+    "The chambers of Congress"
+   ],
+   "gist": [
+    "立法权属于国会，国会有两院",
+    "Legislative power belongs to Congress, which has a Senate and a House"
+   ],
+   "zh": "本宪法授予的一切立法权，属于美国国会。国会由参议院和众议院组成。",
+   "en": "All legislative Powers herein granted shall be vested in a Congress of the United States, which shall consist of a Senate and House of Representatives."
+  },
+  "us1s2c1": {
+   "num": [
+    "1-2",
+    "I-2"
+   ],
+   "no": [
+    "第一条第二节",
+    "Article I, Section 2"
+   ],
+   "title": [
+    "众议院怎么选",
+    "Electing the House"
+   ],
+   "gist": [
+    "众议员由各州人民每两年选一次",
+    "Members are chosen by the people of the States every second year"
+   ],
+   "para": "第一款节录",
+   "zh": "众议院由各州人民每两年选出的议员组成……",
+   "en": "The House of Representatives shall be composed of Members chosen every second Year by the People of the several States, […]"
+  },
+  "usA17": {
+   "num": [
+    "修17",
+    "XVII"
+   ],
+   "no": [
+    "第十七修正案",
+    "Amendment XVII"
+   ],
+   "title": [
+    "参议院怎么选",
+    "Electing the Senate"
+   ],
+   "gist": [
+    "每州两人，由州内人民选举",
+    "Two from each State, elected by its people"
+   ],
+   "para": "第一款节录",
+   "zh": "美国参议院由每州两名参议员组成，由本州人民选举，任期六年。每名参议员有一票。……",
+   "en": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. […]"
+  },
+  "us1s7c2": {
+   "num": [
+    "1-7",
+    "I-7"
+   ],
+   "no": [
+    "第一条第七节",
+    "Article I, Section 7"
+   ],
+   "title": [
+    "退回法案和十天期限",
+    "Returning a bill, and the ten days"
+   ],
+   "gist": [
+    "两院各三分之二可以再通过，十天不退回就成为法律",
+    "Two thirds of each House can pass it again. A bill not returned within ten days becomes law"
+   ],
+   "para": "第二款节录",
+   "zh": "……总统同意就签署；不同意，就附上反对理由，退回最先提出法案的那一院……重新审议后，该院有三分之二同意，法案连同反对理由送交另一院，同样重新审议；另一院也有三分之二同意，法案就成为法律。……法案送交总统后十天内（星期日除外）没有退回的，就如同总统已经签署一样成为法律；国会休会使法案无法退回的，不成为法律。",
+   "en": "[…] If he approve he shall sign it, but if not he shall return it, with his Objections to that House in which it shall have originated […] If after such Reconsideration two thirds of that House shall agree to pass the Bill, it shall be sent, together with the Objections, to the other House, by which it shall likewise be reconsidered, and if approved by two thirds of that House, it shall become a Law. […] If any Bill shall not be returned by the President within ten Days (Sundays excepted) after it shall have been presented to him, the Same shall be a Law, in like Manner as if he had signed it, unless the Congress by their Adjournment prevent its Return, in which Case it shall not be a Law."
+  },
+  "us2s3": {
+   "num": [
+    "2-3",
+    "II-3"
+   ],
+   "no": [
+    "第二条第三节",
+    "Article II, Section 3"
+   ],
+   "title": [
+    "通报国情、建议措施、召集和休会",
+    "State of the Union, special sessions and adjournment"
+   ],
+   "gist": [
+    "总统向国会通报国情，可以召集两院",
+    "The President informs Congress, and may convene both Houses"
+   ],
+   "para": "节录",
+   "zh": "总统应随时向国会通报国情，并把自己认为必要、合宜的措施提请国会考虑；总统可以在非常情况下召集两院，或召集其中一院。两院对休会时间意见不一时，总统可以让两院休会，到他认为合适的时间……总统应监督法律得到忠实执行……",
+   "en": "He shall from time to time give to the Congress Information of the State of the Union, and recommend to their Consideration such Measures as he shall judge necessary and expedient; he may, on extraordinary Occasions, convene both Houses, or either of them, and in Case of Disagreement between them, with Respect to the Time of Adjournment, he may adjourn them to such Time as he shall think proper; […] he shall take Care that the Laws be faithfully executed […]"
+  },
+  "us2s2c2": {
+   "num": [
+    "2-2",
+    "II-2"
+   ],
+   "no": [
+    "第二条第二节",
+    "Article II, Section 2"
+   ],
+   "title": [
+    "提名和任命",
+    "Nomination and appointment"
+   ],
+   "gist": [
+    "总统提名，参议院同意后任命",
+    "The President nominates, and appoints with the Senate’s consent"
+   ],
+   "para": "第二款节录",
+   "zh": "……总统提名，并经参议院建议和同意，任命大使、其他公使和领事、最高法院法官，以及任命办法未在本宪法另行规定、职位由法律设立的美国其他官员……",
+   "en": "[…] he shall nominate, and by and with the Advice and Consent of the Senate, shall appoint Ambassadors, other public Ministers and Consuls, Judges of the supreme Court, and all other Officers of the United States, whose Appointments are not herein otherwise provided for, and which shall be established by Law: […]"
+  },
+  "us1s4c1": {
+   "num": [
+    "1-4",
+    "I-4"
+   ],
+   "no": [
+    "第一条第四节",
+    "Article I, Section 4"
+   ],
+   "title": [
+    "国会选举怎么办",
+    "Running congressional elections"
+   ],
+   "gist": [
+    "各州规定，国会可以改",
+    "The States set the rules, and Congress may alter them"
+   ],
+   "para": "第一款",
+   "zh": "参议员和众议员选举的时间、地点和方式，由各州议会规定；但国会可以随时用法律制定或修改这类规定，选举参议员的地点除外。",
+   "en": "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators."
+  },
+  "usC2s2c": {
+   "num": [
+    "2-2c",
+    "2-2c"
+   ],
+   "no": [
+    "第二编第 2c 条",
+    "Title 2, Section 2c"
+   ],
+   "title": [
+    "一区一人",
+    "One member per district"
+   ],
+   "gist": [
+    "众议员按选区选，一区一名",
+    "Representatives are elected by district, one from each"
+   ],
+   "para": "节录",
+   "zh": "有权……选出一名以上众议员的州，……应依法划出同样数目的选区。众议员只能从这些选区里选出，一个选区不得选出一名以上……",
+   "en": "In each State entitled […] to more than one Representative […] , there shall be established by law a number of districts equal to the number of Representatives to which such State is so entitled, and Representatives shall be elected only from districts so established, no district to elect more than one Representative […]"
+  },
+  "us3s1": {
+   "num": [
+    "3-1",
+    "III-1"
+   ],
+   "no": [
+    "第三条第一节",
+    "Article III, Section 1"
+   ],
+   "title": [
+    "法院和法官",
+    "Courts and judges"
+   ],
+   "gist": [
+    "司法权属于最高法院和下级法院",
+    "Judicial power belongs to the Supreme Court and the inferior courts"
+   ],
+   "para": "节录",
+   "zh": "美国的司法权，属于一个最高法院，以及国会随时规定并设立的下级法院。最高法院和下级法院的法官，行为良好就继续任职……",
+   "en": "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish. The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour, […]"
+  },
+  "usC28s1": {
+   "num": [
+    "28-1",
+    "28-1"
+   ],
+   "no": [
+    "第二十八编第一条",
+    "Title 28, Section 1"
+   ],
+   "title": [
+    "大法官的人数",
+    "The Justices"
+   ],
+   "gist": [
+    "一名首席大法官，八名大法官",
+    "A Chief Justice and eight associate justices"
+   ],
+   "zh": "美国最高法院由一名首席大法官和八名大法官组成，其中任何六人到场，就达到法定人数。",
+   "en": "The Supreme Court of the United States shall consist of a Chief Justice of the United States and eight associate justices, any six of whom shall constitute a quorum."
+  },
+  "usA10": {
+   "num": [
+    "修10",
+    "X"
+   ],
+   "no": [
+    "第十修正案",
+    "Amendment X"
+   ],
+   "title": [
+    "留给各州的权力",
+    "Powers kept by the States"
+   ],
+   "gist": [
+    "没交给联邦的，留给各州或人民",
+    "What is not delegated stays with the States or the people"
+   ],
+   "zh": "宪法没有授予合众国、也没有禁止各州行使的权力，分别保留给各州，或保留给人民。",
+   "en": "The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people."
+  },
+  "us6c2": {
+   "num": [
+    "6",
+    "VI"
+   ],
+   "no": [
+    "第六条",
+    "Article VI"
+   ],
+   "title": [
+    "最高法律",
+    "Supreme law"
+   ],
+   "gist": [
+    "联邦宪法和法律高于州的法律",
+    "The federal Constitution and laws stand above State law"
+   ],
+   "para": "第二款",
+   "zh": "本宪法、依照本宪法制定的美国法律，以及依美国权力已经订立或将要订立的一切条约，都是全国的最高法律。各州法官都受它约束，州宪法和州法律有相反规定也一样。",
+   "en": "This Constitution, and the Laws of the United States which shall be made in Pursuance thereof; and all Treaties made, or which shall be made, under the Authority of the United States, shall be the supreme Law of the Land; and the Judges in every State shall be bound thereby, any Thing in the Constitution or Laws of any State to the Contrary notwithstanding."
+  },
+  "us5": {
+   "num": [
+    "5",
+    "V"
+   ],
+   "no": [
+    "第五条",
+    "Article V"
+   ],
+   "title": [
+    "修宪",
+    "Amending the Constitution"
+   ],
+   "gist": [
+    "三分之二提出，四分之三的州批准，不得剥夺州的平等表决权",
+    "Proposed by two thirds, ratified by three fourths of the States. No State loses its equal suffrage without consent"
+   ],
+   "para": "节录",
+   "zh": "两院各有三分之二认为必要时，国会应提出修正案；有三分之二的州议会请求时，国会应召集会议来提出修正案。两种情形下，修正案都要经四分之三的州议会，或四分之三的州的会议批准，才……生效……没有本州同意，不得剥夺任何一州在参议院的平等表决权。",
+   "en": "The Congress, whenever two thirds of both Houses shall deem it necessary, shall propose Amendments to this Constitution, or, on the Application of the Legislatures of two thirds of the several States, shall call a Convention for proposing Amendments, which, in either Case, shall be valid […] when ratified by the Legislatures of three fourths of the several States, or by Conventions in three fourths thereof, […] no State, without its Consent, shall be deprived of its equal Suffrage in the Senate."
+  },
+  "usC52p16": {
+   "num": [
+    "52-16",
+    "52-16"
+   ],
+   "no": [
+    "第五十二编第 30101 条",
+    "Title 52, Section 30101"
+   ],
+   "title": [
+    "政党的定义",
+    "What a political party is"
+   ],
+   "gist": [
+    "提名联邦公职候选人的组织",
+    "An organization that nominates candidates for federal office"
+   ],
+   "para": "第十六项",
+   "zh": "“政党”是指这样的协会、委员会或组织：它为联邦公职选举提名候选人，候选人的名字以它的候选人身份印在选票上。",
+   "en": "The term \"political party\" means an association, committee, or organization which nominates a candidate for election to any Federal office whose name appears on the election ballot as the candidate of such association, committee, or organization."
+  },
+  "usA14s2": {
+   "num": [
+    "修14",
+    "XIV"
+   ],
+   "no": [
+    "第十四修正案",
+    "Amendment XIV"
+   ],
+   "title": [
+    "众议院席位按人口分配",
+    "House seats follow population"
+   ],
+   "gist": [
+    "众议院席位按各州人口分配",
+    "House seats are apportioned among the States by population"
+   ],
+   "para": "第二节节录",
+   "zh": "众议员名额按各州人口分配给各州，人口按每州的全部人数计算，不纳税的印第安人除外……",
+   "en": "Representatives shall be apportioned among the several States according to their respective numbers, counting the whole number of persons in each State, excluding Indians not taxed. […]"
+  },
+  "usMarbury": {
+   "num": [
+    "1803",
+    "1803"
+   ],
+   "no": [
+    "判决理由",
+    "Opinion of the Court"
+   ],
+   "title": [
+    "法院判定法律是否违宪",
+    "Courts decide whether a law fits the Constitution"
+   ],
+   "gist": [
+    "违反宪法的法律无效，由法院判断",
+    "A law contrary to the Constitution is void, and the courts decide"
+   ],
+   "para": "节录",
+   "zh": "……说明法律是什么，断然是司法部门的权限和职责。把规则用到具体案件上的人，必然要阐明和解释这条规则。两部法律互相冲突的，法院必须决定各自的效力。……违反宪法的法律无效；法院和其他部门一样，都受宪法约束。……",
+   "en": "[…] It is emphatically the province and duty of the judicial department to say what the law is. Those who apply the rule to particular cases, must of necessity expound and interpret that rule. If two laws conflict with each other, the courts must decide on the operation of each. […] a law repugnant to the constitution is void; and that courts, as well as other departments, are bound by that instrument. […]"
+  }
+ }
+}

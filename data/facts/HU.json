@@ -1,0 +1,2568 @@
+{
+ "country": "HU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "匈牙利",
+   "en": "Hungary"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会（一院制）",
+   "en": "National Assembly, a single chamber"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "国会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "deputiesList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违反基本法的审查",
+   "en": "Review of laws against the Fundamental Law"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改基本法",
+   "en": "Amending the Fundamental Law"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "首都和各郡",
+   "en": "The capital and the counties"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "localGovernments",
+   "zh": "市和乡镇",
+   "en": "Towns and villages"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencyUnrest",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyDanger",
+   "class": "emergencyRegime",
+   "zh": "危险状态",
+   "en": "State of danger"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "F) cikk (2) bek.",
+    "quote": "Magyarország területe fővárosra, megyékre, városokra és községekre tagozódik.",
+    "source": "fl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索基本法全文“联邦”“统一”“分权”，没有对国家结构的说明。D条的“统一”说的是民族。",
+    "en": "A search of the Fundamental Law for federal, unitary and decentralised finds no description of the state’s structure. In Article D the word unified describes the nation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "B) cikk (2) bek.",
+    "quote": "Magyarország államformája köztársaság.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "HU-10"
+   ],
+   "cite": {
+    "article": "15. cikk (1) bek.",
+    "quote": "A Kormány a végrehajtó hatalom általános szerve",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "HU-23"
+   ],
+   "cite": {
+    "article": "VIII. cikk (3) bek.",
+    "quote": "Pártok az egyesülési jog alapján szabadon alakulhatnak és tevékenykedhetnek.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. b) pont",
+    "quote": "bírói kezdeményezésre soron kívül, de legkésőbb kilencven napon belül felülvizsgálja az egyedi ügyben alkalmazandó jogszabálynak az Alaptörvénnyel való összhangját",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法官认为要适用的法规违反基本法时，中止审理并提请宪法法院，不能自己不适用。",
+    "en": "A judge who finds the applicable law contrary to the Fundamental Law pauses the case and applies to the Constitutional Court; the judge cannot set it aside."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "XXVIII. cikk (1) bek.",
+    "quote": "valamely perben a jogait és kötelezettségeit törvény által felállított, független és pártatlan bíróság tisztességes és nyilvános tárgyaláson, ésszerű határidőn belül bírálja el",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. d) pont",
+    "quote": "alkotmányjogi panasz alapján felülvizsgálja a bírói döntésnek az Alaptörvénnyel való összhangját",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "30. cikk (1) bek.",
+    "quote": "Az alapvető jogok biztosa alapjogvédelmi tevékenységet lát el, eljárását bárki kezdeményezheti.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "43. cikk (1) bek.",
+    "quote": "Az Állami Számvevőszék az Országgyűlés pénzügyi és gazdasági ellenőrző szerve.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "41. cikk (1) bek.",
+    "quote": "A Magyar Nemzeti Bank Magyarország központi bankja.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "30. cikk (2) bek.",
+    "quote": "Az alapvető jogok biztosa az alapvető jogokkal kapcsolatban tudomására jutott visszásságokat kivizsgálja vagy kivizsgáltatja",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "42. cikk (1) bek.",
+    "quote": "Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal működik",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "负责保护公共财产，追查并追回被非法处理的公共财产。",
+    "en": "It protects public property and traces and recovers public property handled unlawfully."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "25. cikk (5) bek.",
+    "quote": "Az Országos Bírói Tanács felügyeli a bíróságok központi igazgatását.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "9. cikk (1) bek.",
+    "quote": "Magyarország államfője a köztársasági elnök",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "10. cikk (1) bek.",
+    "quote": "A köztársasági elnököt az Országgyűlés öt évre választja.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "note": {
+    "zh": "由国会整体投票选出，没有选区。",
+    "en": "Elected by the Assembly as a whole; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "11. cikk (3) bek.",
+    "quote": "aki az országgyűlési képviselők kétharmadának szavazatát megkapta",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "note": {
+    "zh": "第二轮也选不出的，重新提名、重新选举。",
+    "en": "If the second round also fails, new nominations and a new election follow."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "11. cikk (4) bek.",
+    "quote": "a legtöbb érvényes szavazatot kapta",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五分之一议员书面推荐。",
+    "en": "Written nomination by at least one fifth of members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "10. cikk (1) bek.",
+    "quote": "öt évre választja",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "过渡条款：2026年7月19日修正生效，次日当时在任总统任期终止；之后选出的总统任到新宪法施行，最长五年。",
+    "en": "Transitional rule: when the amendment took effect on 19 July 2026 the sitting President’s term ended the next day; the President then elected serves until a new constitution takes effect, for five years at most."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "10. cikk (3) bek.",
+    "quote": "A köztársasági elnököt e tisztségre legfeljebb egy alkalommal lehet újraválasztani.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ],
+   "cite": {
+    "article": "10. cikk (3) bek.",
+    "quote": "A köztársasági elnököt e tisztségre legfeljebb egy alkalommal lehet újraválasztani.",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "写“最多再当选一次”，没有限于连续两届。",
+    "en": "It says re-elected at most once, not limited to consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第9至14条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 9 to 14; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "HU-02"
+   ],
+   "cite": {
+    "article": "13. cikk (6) bek.",
+    "quote": "Ha az Alkotmánybíróság az eljárás eredményeként a köztársasági elnök közjogi felelősségét megállapítja, a köztársasági elnököt tisztségétől megfoszthatja.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HU-02"
+   ],
+   "cite": {
+    "article": "12. cikk (4) bek.",
+    "quote": "az Országgyűlés a jelen lévő országgyűlési képviselők kétharmadának szavazatával határoz",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "认定九十天以上不能履职、不再符合当选条件或有职务冲突。",
+    "en": "Finding incapacity beyond ninety days, loss of eligibility or incompatibility."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HU-02"
+   ],
+   "cite": {
+    "article": "13. cikk (3) bek.",
+    "quote": "A megfosztási eljárás megindításához az országgyűlési képviselők kétharmadának szavazata szükséges.",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只针对由宪法法院剥夺职务这条路。",
+    "en": "Only for the route through the Constitutional Court."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "HU-10"
+   ],
+   "cite": {
+    "article": "18. cikk (1) bek.",
+    "quote": "A miniszterelnök meghatározza a Kormány általános politikáját.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ],
+   "cite": {
+    "article": "16. cikk (3) bek.",
+    "quote": "A miniszterelnököt az Országgyűlés a köztársasági elnök javaslatára választja meg.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ],
+   "note": {
+    "zh": "由国会整体投票选出，没有选区。",
+    "en": "Elected by the Assembly as a whole; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ],
+   "cite": {
+    "article": "16. cikk (4) bek.",
+    "quote": "A miniszterelnök megválasztásához az országgyűlési képviselők több mint a felének szavazata szükséges.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HU-03",
+    "HU-04"
+   ],
+   "cite": {
+    "article": "16. cikk (6) bek.",
+    "quote": "a köztársasági elnök az új javaslatát tizenöt napon belül teszi meg",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "对每个提名人选只表决一次。没选上的，总统十五天内另提人选，次数没有写。",
+    "en": "One vote on each nominee. If the nominee fails, the President proposes again within fifteen days; the number of attempts is not stated."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "HU-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-09"
+   ],
+   "cite": {
+    "article": "20. cikk (2) bek. a) pont",
+    "quote": "az újonnan megválasztott Országgyűlés megalakulásával",
+    "source": "fl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第16、20至22条，没有写年数。新国会成立时任期终止。",
+    "en": "Read Articles 16 and 20 to 22; no number of years. The office ends when a newly elected Assembly is formed."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "HU-05"
+   ],
+   "cite": {
+    "article": "16. cikk (3) bek.",
+    "quote": "Nem választható meg miniszterelnöknek az, aki összesen – megszakításokkal együtt – már legalább nyolc évig miniszterelnöki megbízatást töltött be.",
+    "source": "fl"
+   },
+   "from": "2026-06-20",
+   "note": {
+    "zh": "1990年5月2日以后的任期都算；满八年时在任的，任期随即终止。",
+    "en": "Counts all time in office since 2 May 1990; a sitting Prime Minister leaves on reaching eight years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ],
+   "note": {
+    "zh": "由国会选举，当选即就任，没有任命手续。",
+    "en": "Elected by the Assembly and in office on election; there is no appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-07",
+    "HU-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第20、21条，没有人能以一纸决定免去总理。",
+    "en": "Read Articles 20 and 21; nobody can dismiss the Prime Minister by order."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HU-07",
+    "HU-08"
+   ],
+   "cite": {
+    "article": "20. cikk (4) bek.",
+    "quote": "az Országgyűlés a jelen lévő országgyűlési képviselők kétharmadának szavazatával határoz",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不信任是一条路；认定不再符合当选条件或职务冲突是另一条，要到场议员三分之二。",
+    "en": "No confidence is one way; a finding of lost eligibility or incompatibility, by two thirds of those present, is another."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "HU-07",
+    "HU-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ],
+   "note": {
+    "zh": "只选总理，部长由总统任命，不经国会表决。",
+    "en": "Only the Prime Minister is elected; ministers are appointed by the President without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HU-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "HU-07",
+    "HU-09"
+   ],
+   "cite": {
+    "article": "20. cikk (1) bek.",
+    "quote": "A miniszterelnök megbízatásának megszűnésével a Kormány megbízatása megszűnik.",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能针对总理，不能单独针对部长。",
+    "en": "It can target only the Prime Minister, not a single minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HU-07"
+   ],
+   "cite": {
+    "article": "21. cikk (1) bek.",
+    "quote": "a miniszterelnöki tisztségre javasolt személy megjelölésével",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "议员提出的不信任案须写明继任人选；总理自己要求的信任投票没有这个要求。",
+    "en": "A motion by members must name a successor; a vote requested by the Prime Minister need not."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HU-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-07"
+   ],
+   "cite": {
+    "article": "21. cikk (5) bek.",
+    "quote": "három nap után, de legkésőbb a beterjesztéstől számított nyolc napon belül",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "HU-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HU-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "HU-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HU-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HU-09"
+   ],
+   "cite": {
+    "article": "22. cikk (1) bek.",
+    "quote": "ügyvezető kormányként gyakorolja hatáskörét",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ],
+   "cite": {
+    "article": "1. cikk (1) bek.",
+    "quote": "MAGYARORSZÁG legfőbb népképviseleti szerve az Országgyűlés.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 199,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "cite": {
+    "article": "3. cikk (3) bek.",
+    "quote": "A köztársasági elnök a választások egyidejű kitűzésével feloszlathatja az Országgyűlést",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在两种情形下可以，解散前须听取总理、议长和各党团负责人的意见。",
+    "en": "Only in two cases, after hearing the Prime Minister, the Speaker and the group leaders."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "cite": {
+    "article": "3. cikk (2) bek.",
+    "quote": "Az Országgyűlés kimondhatja feloszlását.",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第一次提名后四十天内没选出总理。",
+    "en": "No Prime Minister elected within forty days of the first nomination."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "当年预算到3月31日还没通过。",
+    "en": "The year’s budget not adopted by 31 March."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "cite": {
+    "article": "3. cikk (2) bek.",
+    "quote": "Az Országgyűlés kimondhatja feloszlását.",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国会自己决议解散，条文没写条件。",
+    "en": "The Assembly’s own decision; no condition is stated."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ],
+   "cite": {
+    "article": "55. cikk (1) bek.",
+    "quote": "Hadiállapot vagy szükségállapot idején az Országgyűlés nem mondhatja ki feloszlását, és nem oszlatható fel.",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "危险状态期间没有这个禁止。",
+    "en": "The state of danger carries no such bar."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 90,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-12"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "HU-E01"
+   ],
+   "note": {
+    "zh": "选区席位只看候选人得票，不受名单影响。",
+    "en": "Constituency seats depend only on votes for candidates."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 106,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (1) bek.",
+    "quote": "Minden nagykorú magyar állampolgárnak joga van ahhoz",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "条文写“成年公民”都可以参选，岁数按选举程序法对选民的写法。",
+    "en": "Every adult citizen may stand; the age follows the Electoral Procedure Act’s wording for voters."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ],
+   "cite": {
+    "article": "2013. évi XXXVI. törvény 102. § (2) bek.",
+    "quote": "aki legkésőbb a szavazás napján betölti tizennyolcadik életévét",
+    "source": "ve"
+   },
+   "note": {
+    "zh": "基本法写“成年公民”，岁数按选举程序法。",
+    "en": "The Fundamental Law says adult citizens; the age is taken from the Electoral Procedure Act."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ],
+   "cite": {
+    "article": "2. cikk (3) bek.",
+    "quote": "az előző Országgyűlés megválasztását követő negyedik év április vagy május hónapjában",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第XXIII条第2款限制的是总次数和累计年数，没有单独限制连任。",
+    "en": "Article XXIII(2) limits the total number of elections and the total years, not consecutive terms as such."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (2) bek.",
+    "quote": "akit legalább három választáson országgyűlési képviselővé megválasztottak",
+    "source": "fl"
+   },
+   "from": "2026-07-19",
+   "note": {
+    "zh": "已经当选三次的不能再参选。修正生效时在任的议员，当时的任期不受影响。",
+    "en": "Anyone already elected three times may not stand. Members serving when the amendment took effect keep their current seat."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalYears",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (2) bek.",
+    "quote": "aki országgyűlési képviselői megbízatást összesen legalább tizenkét évig már betöltött",
+    "source": "fl"
+   },
+   "from": "2026-07-19"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4. cikk (1) bek.",
+    "quote": "tevékenységüket a köz érdekében végzik, e tekintetben nem utasíthatók",
+    "source": "fl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第4条，没有人能以决定免去议员。",
+    "en": "Read Article 4; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4. cikk (4) bek.",
+    "quote": "az Országgyűlés a jelen lévő országgyűlési képviselők kétharmadának szavazatával határoz",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "认定不再符合当选条件、职务冲突，或一年没有参加国会工作。",
+    "en": "Finding loss of eligibility, incompatibility or a year’s absence from the Assembly’s work."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 93,
+   "basis": "law",
+   "claims": [
+    "HU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "HU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-16",
+    "HU-E03"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "HU-16",
+    "HU-E03"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-16",
+    "HU-E03"
+   ],
+   "note": {
+    "zh": "两党联合名单10%，三党以上15%。",
+    "en": "10% for a joint list of two parties, 15% for three or more."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "votesTransferred",
+   "basis": "law",
+   "claims": [
+    "HU-E01"
+   ],
+   "note": {
+    "zh": "落选人的票和当选人多出的票加进名单票。",
+    "en": "Votes of losers and surplus votes of winners are added to the list vote."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "HU-17",
+    "HU-E02"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HU-E03"
+   ],
+   "note": {
+    "zh": "民族名单的票数达到优惠基数就得一席，不需要5%。",
+    "en": "A nationality list wins one seat on reaching a preferential quota, without needing 5%."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 93,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (1) bek.",
+    "quote": "Minden nagykorú magyar állampolgárnak joga van ahhoz",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "条文写“成年公民”都可以参选，岁数按选举程序法对选民的写法。",
+    "en": "Every adult citizen may stand; the age follows the Electoral Procedure Act’s wording for voters."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HU-17"
+   ],
+   "cite": {
+    "article": "2013. évi XXXVI. törvény 102. § (2) bek.",
+    "quote": "aki legkésőbb a szavazás napján betölti tizennyolcadik életévét",
+    "source": "ve"
+   },
+   "note": {
+    "zh": "基本法写“成年公民”，岁数按选举程序法。",
+    "en": "The Fundamental Law says adult citizens; the age is taken from the Electoral Procedure Act."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ],
+   "cite": {
+    "article": "2. cikk (3) bek.",
+    "quote": "az előző Országgyűlés megválasztását követő negyedik év április vagy május hónapjában",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第XXIII条第2款限制的是总次数和累计年数，没有单独限制连任。",
+    "en": "Article XXIII(2) limits the total number of elections and the total years, not consecutive terms as such."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (2) bek.",
+    "quote": "akit legalább három választáson országgyűlési képviselővé megválasztottak",
+    "source": "fl"
+   },
+   "from": "2026-07-19",
+   "note": {
+    "zh": "已经当选三次的不能再参选。修正生效时在任的议员，当时的任期不受影响。",
+    "en": "Anyone already elected three times may not stand. Members serving when the amendment took effect keep their current seat."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalYears",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "HU-18"
+   ],
+   "cite": {
+    "article": "XXIII. cikk (2) bek.",
+    "quote": "aki országgyűlési képviselői megbízatást összesen legalább tizenkét évig már betöltött",
+    "source": "fl"
+   },
+   "from": "2026-07-19"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4. cikk (1) bek.",
+    "quote": "tevékenységüket a köz érdekében végzik, e tekintetben nem utasíthatók",
+    "source": "fl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第4条，没有人能以决定免去议员。",
+    "en": "Read Article 4; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4. cikk (4) bek.",
+    "quote": "az Országgyűlés a jelen lévő országgyűlési képviselők kétharmadának szavazatával határoz",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "认定不再符合当选条件、职务冲突，或一年没有参加国会工作。",
+    "en": "Finding loss of eligibility, incompatibility or a year’s absence from the Assembly’s work."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "HU-14"
+   ],
+   "cite": {
+    "article": "6. cikk (5) bek.",
+    "quote": "egy alkalommal megfontolásra visszaküldheti az Országgyűlésnek",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HU-14"
+   ],
+   "cite": {
+    "article": "6. cikk (5) bek.",
+    "quote": "Az Országgyűlés a törvényt újra megtárgyalja, és elfogadásáról ismét határoz.",
+    "source": "fl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第6条第5款只写国会重新审议并再次表决，没有写多数。第5条第6款的一般规则是到场议员过半数，根本性法律要到场议员三分之二。",
+    "en": "Article 6(5) only says the Assembly debates and decides again, naming no majority. The general rule in Article 5(6) is more than half of those present; cardinal acts need two thirds of those present."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "HU-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "HU-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "HU-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "HU-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "HU-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 5,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-15"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "HU-15"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. a) pont",
+    "quote": "megvizsgálja az elfogadott, de ki nem hirdetett törvényeket",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. b) pont",
+    "quote": "az egyedi ügyben alkalmazandó jogszabálynak az Alaptörvénnyel való összhangját",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "库里亚院长、总检察长、国家财产追回和保护局局长、基本权利专员。",
+    "en": "The President of the Curia, the Prosecutor General, the head of the National Asset Recovery and Protection Office and the Commissioner for Fundamental Rights."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. b) pont",
+    "quote": "bírói kezdeményezésre",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. c) pont",
+    "quote": "alkotmányjogi panasz alapján felülvizsgálja az egyedi ügyben alkalmazott jogszabálynak",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "HU-15"
+   ],
+   "cite": {
+    "article": "6. cikk (4) bek.",
+    "quote": "a törvényt az Alaptörvénnyel való összhangjának vizsgálatára az Alkotmánybíróságnak megküldi",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在公布前。",
+    "en": "Only before promulgation."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "6. cikk (2) bek.",
+    "quote": "az Országgyűlés elnöke az elfogadott törvényt az Alaptörvénnyel való összhangjának vizsgálatára haladéktalanul megküldi az Alkotmánybíróságnak",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在公布前，而且要国会先通过动议。",
+    "en": "Only before promulgation, and after the Assembly has adopted a motion."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (2) bek. e) pont",
+    "quote": "a Kormány, az országgyűlési képviselők egynegyede, a Kúria elnöke, a legfőbb ügyész, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal elnöke vagy az alapvető jogok biztosa kezdeményezésére",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "HU-20"
+   ],
+   "cite": {
+    "article": "24. cikk (3) bek. a) pont",
+    "quote": "megsemmisíti az Alaptörvénnyel ellentétes jogszabályt vagy jogszabályi rendelkezést",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "backToParliament",
+   "basis": "law",
+   "claims": [
+    "HU-15",
+    "HU-20"
+   ],
+   "cite": {
+    "article": "6. cikk (6) bek.",
+    "quote": "az Országgyűlés a törvényt az alaptörvény -ellenesség megszüntetése érdekében újratárgyalja",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公布前审查认定违反的，退回国会重新审议。",
+    "en": "When a law fails review before promulgation, the Assembly debates it again."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "cite": {
+    "article": "S) cikk (2) bek.",
+    "quote": "az országgyűlési képviselők kétharmadának szavazata szükséges",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "HU-24"
+   ],
+   "cite": {
+    "article": "8. cikk (3) bek. a) pont",
+    "quote": "az Alaptörvény módosítására irányuló kérdésről",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "条文写明不能就修改基本法举行全国公投。",
+    "en": "The text bars a national referendum on amending the Fundamental Law."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "HU-22"
+   ],
+   "cite": {
+    "article": "32. cikk (2) bek.",
+    "quote": "a helyi önkormányzat törvény által nem szabályozott helyi társadalmi viszonyok rendezésére, illetve törvényben kapott felhatalmazás alapján önkormányzati rendeletet alkot",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "HU-22"
+   ],
+   "cite": {
+    "article": "32. cikk (2) bek.",
+    "quote": "a helyi önkormányzat törvény által nem szabályozott helyi társadalmi viszonyok rendezésére, illetve törvényben kapott felhatalmazás alapján önkormányzati rendeletet alkot",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "49. cikk (1) bek.",
+    "quote": "esetén hadiállapotot hirdethet ki",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "要全体议员三分之二。",
+    "en": "Two thirds of all members are needed."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "56. cikk (1) bek.",
+    "quote": "A köztársasági elnök jogosult a hadiállapot kihirdetésére, a szükségállapot kihirdetésére és meghosszabbítására",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国会无法集会时代为决定，国会恢复后复核。",
+    "en": "Only when the Assembly is unable to act; the Assembly reviews the decision afterwards."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDuration",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "49. cikk (1) bek.",
+    "quote": "esetén hadiállapotot hirdethet ki",
+    "source": "fl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49、53至56条，没有写天数。",
+    "en": "Read Articles 49 and 53 to 56; no number of days."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "49. cikk (1) bek.",
+    "quote": "külső fegyveres támadás",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (1) bek.",
+    "quote": "egyes törvények alkalmazását felfüggesztheti, törvényi rendelkezésektől eltérhet",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "55. cikk (1) bek.",
+    "quote": "Az országgyűlési képviselők általános választását hadiállapot és szükségállapot idején nem lehet kitűzni és nem lehet megtartani",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (4) bek.",
+    "quote": "A különleges jogrendet a különleges jogrend kihirdetésére jogosult szerv megszünteti",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50. cikk (1) bek.",
+    "quote": "esetén szükségállapotot hirdethet ki",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "要全体议员三分之二。",
+    "en": "Two thirds of all members are needed."
+   }
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "56. cikk (1) bek.",
+    "quote": "A köztársasági elnök jogosult a hadiállapot kihirdetésére, a szükségállapot kihirdetésére és meghosszabbítására",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国会无法集会时代为决定，国会恢复后复核。",
+    "en": "Only when the Assembly is unable to act; the Assembly reviews the decision afterwards."
+   }
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50. cikk (3) bek.",
+    "quote": "A szükségállapotot az Országgyűlés az országgyűlési képviselők kétharmadának szavazatával harminc nappal meghosszabbíthatja",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50. cikk (3) bek.",
+    "quote": "A szükségállapot harminc napra hirdethető ki.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeUnrest",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50. cikk (1) bek.",
+    "quote": "az alkotmányos rend megdöntésére, felforgatására vagy a hatalom kizárólagos megszerzésére irányuló cselekmény",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (1) bek.",
+    "quote": "egyes törvények alkalmazását felfüggesztheti, törvényi rendelkezésektől eltérhet",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "55. cikk (1) bek.",
+    "quote": "Az országgyűlési képviselők általános választását hadiállapot és szükségállapot idején nem lehet kitűzni és nem lehet megtartani",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyUnrest",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (4) bek.",
+    "quote": "A különleges jogrendet a különleges jogrend kihirdetésére jogosult szerv megszünteti",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "51. cikk (1) bek.",
+    "quote": "A Kormány szomszédos országban fennálló fegyveres konfliktus, háborús helyzet vagy humanitárius katasztrófa, továbbá az élet- és vagyonbiztonságot veszélyeztető súlyos esemény",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "51. cikk (3) bek.",
+    "quote": "A Kormány a veszélyhelyzetet az Országgyűlés felhatalmazása alapján meghosszabbíthatja",
+    "source": "fl"
+   },
+   "note": {
+    "zh": "要到场议员三分之二授权。",
+    "en": "Two thirds of those present must authorise it."
+   }
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "51. cikk (2) bek.",
+    "quote": "A veszélyhelyzet harminc napra hirdethető ki.",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeDisaster",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "51. cikk (1) bek.",
+    "quote": "A Kormány szomszédos országban fennálló fegyveres konfliktus, háborús helyzet vagy humanitárius katasztrófa, továbbá az élet- és vagyonbiztonságot veszélyeztető súlyos esemény",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "51. cikk (1) bek.",
+    "quote": "A Kormány szomszédos országban fennálló fegyveres konfliktus, háborús helyzet vagy humanitárius katasztrófa, továbbá az élet- és vagyonbiztonságot veszélyeztető súlyos esemény",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "指邻国发生武装冲突或战争。",
+    "en": "Meaning armed conflict or war in a neighbouring country."
+   }
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (1) bek.",
+    "quote": "egyes törvények alkalmazását felfüggesztheti, törvényi rendelkezésektől eltérhet",
+    "source": "fl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在这种状态下，停用法律或作出不同规定须先有国会授权。",
+    "en": "In this state, suspending or departing from acts needs the Assembly’s authorisation."
+   }
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "52. cikk (2) bek.",
+    "quote": "felfüggeszthető vagy az I. cikk (3) bekezdése szerinti mértéken túl korlátozható",
+    "source": "fl"
+   }
+  },
+  {
+   "obj": "emergencyDanger",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "53. cikk (4) bek.",
+    "quote": "A különleges jogrendet a különleges jogrend kihirdetésére jogosult szerv megszünteti",
+    "source": "fl"
+   },
+   "complete": true
+  }
+ ]
+}

@@ -1,0 +1,1403 @@
+{
+ "country": "NZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "新西兰",
+   "en": "New Zealand"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "君主",
+   "en": "The Sovereign",
+   "entity": "monarch"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "governorGeneral",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "新西兰政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "electorateSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Electorate seats"
+  },
+  {
+   "id": "listSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "政党名单席位",
+   "en": "Party list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院作不一致声明",
+   "en": "Declarations of inconsistency by the courts"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "改变宪制安排",
+   "en": "Constitutional change",
+   "entity": "reservedProvisions"
+  },
+  {
+   "id": "amendmentByAct",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "由议会以普通法律改变",
+   "en": "Change by ordinary Act of Parliament"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "众议院以四分之三通过受保护的选举条款",
+   "en": "Reserved electoral provisions passed by 75% of the House"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "受保护的选举条款经公投通过",
+   "en": "Reserved electoral provisions carried at a poll of electors"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "地区议会和地方当局",
+   "en": "Regional councils and territorial authorities",
+   "entity": "localAuthorities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act 1986 s 2(1)",
+    "quote": "The Sovereign in right of New Zealand is the head of State of New Zealand",
+    "source": "constitutionAct"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文，没有自称联邦、单一或分权的条文。没有单一的成文宪法。",
+    "en": "The whole Constitution Act 1986 was read; it has no words calling the country federal, unitary or decentralised. There is no single written constitution."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文。第2条只写君主是国家元首，没有把国家称作君主国或共和国。",
+    "en": "The whole Constitution Act 1986 was read. Section 2 only says the Sovereign is the head of State; it does not call the country a monarchy or a republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Letters Patent 1983 cl III(a)",
+    "quote": "To exercise on Our behalf the executive authority of Our Realm of New Zealand",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "1983年敕书第3条写总督代表君主行使行政权。1986年《宪法法》没有写行政权归谁。",
+    "en": "Clause III of the Letters Patent 1983 has the Governor-General exercise the executive authority on the Sovereign’s behalf. The Constitution Act 1986 has no vesting clause."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文，没有提到政党。政党写在普通法律1993年《选举法》里。",
+    "en": "The whole Constitution Act 1986 was read; it does not mention parties. They are dealt with in the Electoral Act 1993, an ordinary Act."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Make It 16 [2022] NZSC 134 para [1]–[2]",
+    "quote": "This Court in Attorney-General v Taylor confirmed there was jurisdiction to make a declaration that legislation is inconsistent with the Bill of Rights.",
+    "source": "makeIt16"
+   },
+   "complete": true,
+   "note": {
+    "zh": "判例：高等法院和它的上诉法院可以声明议会法律同《权利法案》不一致，法律照样有效（NZ-19）。没有法院能以此判法律无效。",
+    "en": "Case law: the High Court and the courts above it may declare an Act inconsistent with the Bill of Rights. The Act stays in force (NZ-19); no court may hold it invalid on that ground."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Attorney-General v Taylor [2018] NZSC 104, para [30]",
+    "quote": "the courts can draw on the usual array of remedies, of which declaratory relief is a part",
+    "source": "taylor"
+   },
+   "note": {
+    "zh": "判例。权利写在1990年《权利法案》里，那是普通法律。判决说法院可以动用平常的各种救济，其中包括声明。",
+    "en": "Case law. Rights are in the Bill of Rights Act 1990, an ordinary Act. The judgment says courts may use their usual range of remedies, a declaration among them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文，没有设监督机构。监察专员、审计长、选举委员会由普通法律设立。",
+    "en": "The whole Constitution Act 1986 was read; it sets up no oversight body. The Ombudsmen, the Auditor-General and the Electoral Commission exist under ordinary Acts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "practice",
+   "claims": [
+    "NZ-18"
+   ],
+   "note": {
+    "zh": "惯例：君主和总督只照得到众议院支持的总理或部长的建议办事。",
+    "en": "Convention: the Sovereign and the Governor-General act only on the advice of a Prime Minister or ministers who have the support of the House."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "1986年《宪法法》第5条只写按王位继承法继承。新西兰2013年《王位继承法》的原文没有找到可以读取的官方版本。",
+    "en": "Section 5 of the Constitution Act 1986 only refers to the law of succession. No official copy of New Zealand’s Royal Succession Act 2013 that could be read was found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第5条只写前任去世后由继承人接续，没有年数。",
+    "en": "Section 5 only has the successor follow on death; no number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文，没有写谁可以免去君主。",
+    "en": "The whole Constitution Act 1986 was read; nobody is given power to dismiss the Sovereign."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读1986年《宪法法》全文，没有写谁可以让君主离任。第5条只写由谁继承依英国《王位继承法》等法律确定；那些法律里因信奉天主教失位的规则，新西兰一方的条文没有存件。",
+    "en": "The Constitution Act 1986 was read in full; it does not say who may remove the Sovereign. Section 5 only leaves succession to the Act of Settlement and other succession law; the New Zealand text on losing the Crown by becoming Roman Catholic is not held locally."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "NZ-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-02",
+    "NZ-25"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1983年敕书第2条只写按君主意愿任职。通常五年，没有写进敕书。",
+    "en": "Clause II of the Letters Patent 1983 only says during the Sovereign’s pleasure. Five years is normal but not in the Letters Patent."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "practice",
+   "claims": [
+    "NZ-25"
+   ],
+   "note": {
+    "zh": "惯例：由总理向君主建议人选。敕书只写由君主任命。",
+    "en": "Convention: the Prime Minister advises the Sovereign on whom to appoint. The Letters Patent only say appointed by the Sovereign."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ],
+   "note": {
+    "zh": "敕书第2条写在君主愿意期间任职，没有列理由。",
+    "en": "Clause II says during Our pleasure and lists no grounds."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "NZ-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual 2023 para 2.3",
+    "quote": "The Prime Minister is the head of the government.",
+    "source": "cabinetManual"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例：《内阁手册》说没有法律条文设立总理一职或规定它的作用。",
+    "en": "Convention: the Cabinet Manual says no statute constitutes the office or defines its role."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "practice",
+   "claims": [
+    "NZ-03"
+   ],
+   "note": {
+    "zh": "惯例：组阁谈妥以后由总督任命，议会不先投票。",
+    "en": "Convention: appointed by the Governor-General once a government can be formed, without a prior vote of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual 2023 para 2.2",
+    "quote": "The Prime Minister is appointed by warrant by the Governor-General.",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "惯例：由总督以令状任命。1983年敕书第10条只写总督任命部长，没有单独写总理。",
+    "en": "Convention: appointed by warrant of the Governor-General. Clause X of the Letters Patent 1983 only speaks of ministers, not of a Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Letters Patent 1983 cl X",
+    "quote": "to hold office during pleasure, all such Members of the Executive Council, Ministers of the Crown",
+    "source": "cabinetManual"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "敕书第10条只写在总督愿意期间任职。",
+    "en": "Clause X only says during pleasure."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "NZ-03"
+   ],
+   "note": {
+    "zh": "惯例：总督按各党公开表态，任命能得到众议院信任的政府首长，不参与谈判。",
+    "en": "Convention: the Governor-General acts on the parties’ public statements about who has the confidence of the House and takes no part in negotiations."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual 2023 Introduction, p. 3",
+    "quote": "The King and the Governor-General are free to take those steps as a matter of law. But, as a matter of convention, they do so only on the advice of the Prime Minister or Ministers",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "条文：敕书第10条写各部长在总督愿意期间任职，没有列理由，也没有单写总理。惯例：总督只照有众议院支持的总理或部长的建议办，手册说只有极少情形可以自行决定。",
+    "en": "Text: clause X of the Letters Patent says ministers hold office during pleasure, with no grounds and no separate mention of a Prime Minister. Convention: the Governor-General acts only on the advice of a Prime Minister or ministers supported by the House; the Manual says personal discretion is left for very rare cases."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "practice",
+   "claims": [
+    "NZ-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：众议院信任表决失败后，总理提出政府辞职。",
+    "en": "Convention: after losing a confidence vote in the House, the Prime Minister advises that the administration will resign."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Letters Patent 1983 cl X",
+    "quote": "to hold office during pleasure, all such Members of the Executive Council, Ministers of the Crown",
+    "source": "cabinetManual"
+   },
+   "complete": true,
+   "note": {
+    "zh": "按惯例只在极少情形下由总督自行决定。",
+    "en": "By convention the Governor-General has a personal discretion in only a very few cases."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Letters Patent 1983 cl X",
+    "quote": "to hold office during pleasure, all such Members of the Executive Council, Ministers of the Crown",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "敕书第10条对各部长的写法。",
+    "en": "The wording of clause X for all ministers."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "practice",
+   "claims": [
+    "NZ-07"
+   ],
+   "note": {
+    "zh": "惯例：须得到众议院信任。",
+    "en": "Convention: the government must have the confidence of the House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "NZ-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《内阁手册》第2.2段和第6.41至6.47段。惯例不要求上任前后表决，只看各党公开表态。",
+    "en": "Paragraphs 2.2 and 6.41 to 6.47 of the Cabinet Manual were read. Convention asks for no vote before or after taking office; public statements of support are enough."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "practice",
+   "claims": [
+    "NZ-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：政府明确失去信任的，总理表示政府将辞职（《内阁手册》第6.60段）。辞职之后，由现有议会组成新政府，或者举行选举。手册没有把解散写成代替辞职的选择，所以不填二者选一。",
+    "en": "Convention: once loss of confidence is clear, the Prime Minister advises that the administration will resign (Cabinet Manual para 6.60). After that a new administration is formed from the existing Parliament or an election is called. The Manual does not present dissolution as an alternative to resigning, so the either-or value is not used."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "NZ-07",
+    "NZ-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《内阁手册》第6.58至6.61段没有要求先选出接任人；旧政府看守到新政府任命。",
+    "en": "Paragraphs 6.58 to 6.61 of the Cabinet Manual do not require a successor to be chosen first; the outgoing government stays as caretaker."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "practice",
+   "claims": [
+    "NZ-06"
+   ],
+   "note": {
+    "zh": "惯例：政府须保持众议院支持，部长集体和个人负责。",
+    "en": "Convention: the government must keep the support of the House; ministers are collectively and individually responsible."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NZ-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NZ-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 120,
+   "basis": "law",
+   "claims": [
+    "NZ-13",
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "法律规定分配120席。政党赢得的选区席位多于应得席位时，总数会超过120。",
+    "en": "The law allocates 120 seats. The House is larger when a party wins more electorate seats than its share."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "practice",
+   "claims": [
+    "NZ-09",
+    "NZ-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：由总理提出。1986年《宪法法》第18条第2款只写由总督解散。政府已失去信任而另有多数能组阁时，总督可以拒绝（NZ-11）。",
+    "en": "Convention: on the Prime Minister’s advice. Section 18(2) of the Constitution Act only says the Governor-General dissolves. If the government has lost confidence and another majority can govern, a request may be refused (NZ-11)."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "得票最多者当选。",
+    "en": "The candidate with the most votes wins."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "选区席位先按票数定下，再从政党应得总席数里扣除。",
+    "en": "Electorate seats are settled first by votes and then counted against each party’s total."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 72,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 4.3",
+    "quote": "Currently, there are 65 general electorates and seven Māori electorates.",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "2023年11月的数目。每次人口普查后重划，数目可以变。",
+    "en": "As of November 2023. Boundaries are redrawn after each census and the number can change."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NZ-15"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "NZ-12"
+   ],
+   "note": {
+    "zh": "最长三年，可以提前解散。",
+    "en": "At most three years; Parliament may be dissolved sooner."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 6.3",
+    "quote": "The other grounds in section 55 cover a variety of situations, including death, non-attendance",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》和选举审查报告第6.1至6.4段对《选举法》第55条席位空出情形的概述：死亡、辞职、缺席、国籍或公职变化、重罪定罪、当选被判无效等，没有谁能以一纸决定免去议员。原文没有存件。",
+    "en": "The Constitution Act 1986 and the Electoral Review’s account of the vacancy grounds in section 55 of the Electoral Act (paras 6.1 to 6.4) were read: death, resignation, absence, change of nationality or employment, serious conviction, an election declared void and so on. Nobody may dismiss a member by decision. The Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "electorateSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 6.1",
+    "quote": "Under section 55 of the Electoral Act 1993, there are 14 circumstances in which a Member of Parliament’s (MP’s) seat must be vacated",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "据选举审查报告概述，缺席、国籍变化、严重犯罪定罪等情形下席位空出。不再属于当选时所代表的政党的，经本人或党领袖通知议长后也空出（第55A至55E条）。",
+    "en": "As summarised by the electoral review: seats are vacated for non-attendance, some changes of citizenship, conviction of a serious crime and other grounds. A member who ceases to belong to the party for which they were elected also vacates the seat after notice to the Speaker (ss 55A–55E)."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 48,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 4.3",
+    "quote": "in the absence of any overhang seats, there would be 48 list seats",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "全国一个选区。120席减去选区席位，按2023年11月的数目是48席。",
+    "en": "The whole country is one district: 120 less the electorate seats, 48 on the figures of November 2023."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "sainteLague",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 4.5",
+    "quote": "After each general election, the Electoral Commission follows the Sainte-Laguë method of seat allocation, and the steps prescribed in sections 191 to 193 of the Electoral Act",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "据选举审查报告；《选举法》第191至193条没有存件。",
+    "en": "As described by the electoral review; sections 191 to 193 of the Electoral Act are not held locally."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "一次投票分席。",
+    "en": "Seats are allocated from one vote."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "全国政党票的5%，或者赢下一个选区。",
+    "en": "5% of the nationwide party vote, or one electorate seat."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ],
+   "note": {
+    "zh": "政党应得总席数先由选区席位填，不足的由名单补。",
+    "en": "A party’s total is first filled by its electorate seats; list seats make up the rest."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 48,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 4.3",
+    "quote": "in the absence of any overhang seats, there would be 48 list seats",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "没有超额席位时的数目。2023年大选后实际有51席。",
+    "en": "The number without overhang seats. After the 2023 election there were 51."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NZ-15"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "NZ-12"
+   ],
+   "note": {
+    "zh": "最长三年，可以提前解散。",
+    "en": "At most three years; Parliament may be dissolved sooner."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 12.47",
+    "quote": "Any New Zealand citizen who is lawfully enrolled to vote is eligible to become a candidate for election.",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》第10至12、17条和选举审查报告对1993年《选举法》第47、80条参选资格的概述（第12.46至12.49段），没有届数或年数限制。《选举法》原文没有存件。",
+    "en": "Sections 10 to 12 and 17 of the Constitution Act 1986 and the Electoral Review’s account of candidate qualifications under sections 47 and 80 of the Electoral Act 1993 (paras 12.46 to 12.49) set no limit on terms or years. The Electoral Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-14"
+   ]
+  },
+  {
+   "obj": "listSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 6.3",
+    "quote": "The other grounds in section 55 cover a variety of situations, including death, non-attendance",
+    "source": "electoralReview"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1986年《宪法法》和选举审查报告第6.1至6.4段对《选举法》第55条席位空出情形的概述：死亡、辞职、缺席、国籍或公职变化、重罪定罪、当选被判无效等，没有谁能以一纸决定免去议员。原文没有存件。",
+    "en": "The Constitution Act 1986 and the Electoral Review’s account of the vacancy grounds in section 55 of the Electoral Act (paras 6.1 to 6.4) were read: death, resignation, absence, change of nationality or employment, serious conviction, an election declared void and so on. Nobody may dismiss a member by decision. The Act itself is not held locally."
+   }
+  },
+  {
+   "obj": "listSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Independent Electoral Review 2023 para 6.1",
+    "quote": "Under section 55 of the Electoral Act 1993, there are 14 circumstances in which a Member of Parliament’s (MP’s) seat must be vacated",
+    "source": "electoralReview"
+   },
+   "note": {
+    "zh": "据选举审查报告概述，缺席、国籍变化、严重犯罪定罪等情形下席位空出。不再属于当选时所代表的政党的，经本人或党领袖通知议长后也空出（第55A至55E条）。",
+    "en": "As summarised by the electoral review: seats are vacated for non-attendance, some changes of citizenship, conviction of a serious crime and other grounds. A member who ceases to belong to the party for which they were elected also vacates the seat after notice to the Speaker (ss 55A–55E)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-17",
+    "NZ-18"
+   ],
+   "cite": {
+    "article": "Constitution Act 1986 s 16",
+    "quote": "A Bill passed by the House of Representatives shall become law when the Sovereign or the Governor-General assents to it and signs it in token of such assent.",
+    "source": "constitutionAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文：1986年《宪法法》第16条只写御准并签署后成为法律，没有写能不能拒绝，也没有退回程序，和英国的写法一样。《内阁手册》导言说，在法律上可以不御准。惯例：君主和总督只照有众议院支持的总理或部长的建议办（NZ-18）。",
+    "en": "Text: section 16 of the Constitution Act 1986 only says a bill becomes law once assented to and signed; it does not say whether assent may be refused and has no return procedure, like the United Kingdom statute. The Cabinet Manual’s introduction says assent may be withheld as a matter of law. Convention: the Sovereign and Governor-General act only on the advice of ministers supported by the House (NZ-18)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "statementOnly",
+   "basis": "law",
+   "claims": [
+    "NZ-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法院不得只因同《权利法案》不一致就判法律无效或不适用。可以作声明，政府须答复，议会须辩论。",
+    "en": "No court may hold an enactment invalid or refuse to apply it only because it is inconsistent with the Bill of Rights. A declaration may be made; the government must respond and Parliament must debate it."
+   }
+  },
+  {
+   "obj": "amendmentByAct",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual 2023 Introduction, p. 6",
+    "quote": "many parts of the constitution can be amended by legislation passed by a simple majority of the Members of Parliament",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "多数宪制规则可以用普通法律改。手册写“议员的简单多数”，没有写分母；这里按表决票数计，众议院《议事规则》没有存件。",
+    "en": "Many constitutional rules can be changed by ordinary Act. The Manual says a simple majority of the Members and gives no base; votes cast is used here because the Standing Orders are not held locally."
+   }
+  },
+  {
+   "obj": "amendmentByAct",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NZ-24"
+   ],
+   "note": {
+    "zh": "只用于1993年《选举法》第268条列出的六组条款。",
+    "en": "Only for the six groups of provisions listed in section 268 of the Electoral Act 1993."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NZ-24"
+   ],
+   "note": {
+    "zh": "第268条写四分之三或者公投，二者取一。",
+    "en": "Section 268 asks for 75% or a poll, one or the other."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NZ-24"
+   ],
+   "cite": {
+    "article": "Electoral Act 1993 s 268(2)(b), quoted in Ngaronoa [2018] NZSC 123 para [13]",
+    "quote": "has been carried by a majority of the valid votes cast at a poll of the electors of the General and Maori electoral districts",
+    "source": "ngaronoa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了判决引用的第268条全文。第2款b项只写公投有效票过半，没有写众议院要多少票。",
+    "en": "Section 268 was read in full as quoted in the judgment. Subsection (2)(b) only requires a majority of valid votes at the poll and does not say what vote the House needs."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "NZ-24"
+   ],
+   "note": {
+    "zh": "第268条第2款b项：由普通和毛利选区选民投票，有效票过半通过。",
+    "en": "Section 268(2)(b): carried by a majority of valid votes at a poll of the electors of the General and Maori electoral districts."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Health Act 1956 s 23(e), quoted in [2018] NZSC 59",
+    "quote": "to make bylaws under and for the purposes of this Act or any other Act authorising the making of bylaws for the protection of public health",
+    "source": "newHealth"
+   },
+   "note": {
+    "zh": "地方当局有办理事务的一般权能，受法律限制（NZ-22）。判决引用的《卫生法》写可以依法律制定附例。",
+    "en": "Local authorities have a general power of competence subject to legislation (NZ-22). The Health Act, quoted in the judgment, lets them make bylaws under Acts."
+   }
+  }
+ ]
+}

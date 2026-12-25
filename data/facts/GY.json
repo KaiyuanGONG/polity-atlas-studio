@@ -1,0 +1,1891 @@
+{
+ "country": "GY",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "圭亚那",
+   "en": "Guyana"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "membersConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Geographical constituency seats"
+  },
+  {
+   "id": "membersTopUp",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国补充名单席位",
+   "en": "National top-up list seats"
+  },
+  {
+   "id": "membersMinisters",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "非民选部长和议会秘书",
+   "en": "Non-elected Ministers and Parliamentary Secretaries"
+  },
+  {
+   "id": "memberSpeaker",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "院外议长",
+   "en": "Speaker from outside the Assembly"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第164条第2款没有列出的条款",
+   "en": "Route for provisions not listed in article 164(2)"
+  },
+  {
+   "id": "amendmentByTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第164条第2款b项所列条款、不经公投的路径",
+   "en": "Route without a referendum for provisions listed in article 164(2)(b)"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "须经公投的路径",
+   "en": "Route with a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "local",
+   "zh": "大区（大区议会）",
+   "en": "Regions (regional councils)"
+  },
+  {
+   "id": "premier",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1",
+    "quote": "Guyana is an indivisible, secular, democratic sovereign state",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "第1条写“不可分”。检索全文，没有“单一制”或“联邦”。",
+    "en": "Article 1 says indivisible. A search of the full text finds neither unitary nor federal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1",
+    "quote": "shall be known as the Co-operative Republic of Guyana",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "国名是圭亚那合作共和国。",
+    "en": "The country is named the Co-operative Republic of Guyana."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "GY-04"
+   ],
+   "cite": {
+    "article": "art. 99(1)",
+    "quote": "The executive authority of Guyana shall be vested in the President",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GY-23"
+   ],
+   "cite": {
+    "article": "art. 10",
+    "quote": "The right to form political parties and their freedom of action are guaranteed.",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "政党的言行不得造成种族或族群分裂（第160A条）。",
+    "en": "Parties may not act or communicate in ways that may lead to racial or ethnic division (article 160A)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "GY-19",
+    "GY-21"
+   ],
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院，终审是加勒比法院。下级法院遇到基本权利问题，除明显无理的以外须移送高等法院。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and finally the Caribbean Court of Justice. Lower courts must refer rights questions to the High Court unless they are frivolous or vexatious."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "GY-19"
+   ],
+   "cite": {
+    "article": "art. 153(1)",
+    "quote": "that person or association (or that other person) may apply to the High Court for redress",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "向高等法院申请。",
+    "en": "By application to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "第154A条第1款所列国际条约中的权利受侵害的，可以向人权委员会申请救济。",
+    "en": "For rights in the treaties covered by article 154A(1), a person may apply to the Human Rights Commission for redress."
+   },
+   "cite": {
+    "article": "art. 154A(4)",
+    "quote": "that person may apply to the Human Rights Commission in such manner as the Commission may prescribe, for redress",
+    "source": "constitutionLro"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 223(1)–(2)",
+    "quote": "There shall be an Auditor General for Guyana, whose office shall be a public office.",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "审计长审计公共账目。",
+    "en": "The Auditor General audits public accounts."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 192(1)",
+    "quote": "the Ombudsman may investigate any action taken by any department of Government",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "监察专员，调查政府部门的行政行为。",
+    "en": "The Ombudsman investigates administrative action by government departments."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "GY-31"
+   ],
+   "cite": {
+    "article": "art. 162(1)",
+    "quote": "shall exercise general direction and supervision over the registration of electors and the administrative conduct of all elections of members of the National Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "选举委员会，指导和监督选民登记和选举。",
+    "en": "The Elections Commission directs and supervises registration and elections."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "GY-29"
+   ],
+   "cite": {
+    "article": "art. 128(1)",
+    "quote": "who shall act in accordance with the advice of the Judicial Service Commission",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "司法委员会，对司法总长和首席大法官以外的法官任命提出须照办的建议，总统可以请它复议一次。",
+    "en": "The Judicial Service Commission gives binding advice on judges other than the Chancellor and the Chief Justice. The President may ask it to reconsider once."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 212D, 212G(1), 212O(1)",
+    "quote": "There are hereby established the following Commissions, the goals of which are to strengthen social justice and the rule of law",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "人权、妇女与性别平等、原住民、儿童权利四个委员会，另有族群关系委员会（第212A条）。",
+    "en": "Four commissions cover human rights, women and gender equality, indigenous peoples and the rights of the child. There is also an Ethnic Relations Commission (article 212A)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 212AA(1)",
+    "quote": "monitor and review the functioning of all public procurement systems",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "公共采购委员会，监督公共采购。",
+    "en": "The Public Procurement Commission monitors public procurement."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 89",
+    "quote": "There shall be a President of the Co-operative Republic of Guyana, who shall be Head of State, the supreme executive authority",
+    "source": "constitutionLro"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GY-04",
+    "GY-07"
+   ],
+   "cite": {
+    "article": "art. 89",
+    "quote": "There shall be a President of the Co-operative Republic of Guyana, who shall be Head of State, the supreme executive authority",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "总统是最高行政机关，主持内阁。总理是总统履行行政职能的主要助手，另作一个职位。",
+    "en": "The President is the supreme executive authority and presides over the Cabinet. The Prime Minister is the President’s principal assistant and is recorded as a separate office."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "withParliamentBallot",
+   "basis": "law",
+   "claims": [
+    "GY-01"
+   ],
+   "note": {
+    "zh": "选民投给名单的一票，同时算投给名单上指定的总统候选人。",
+    "en": "A vote for a list also counts as a vote for the presidential candidate named on it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GY-01"
+   ],
+   "note": {
+    "zh": "得票最多的名单上指定的候选人当选，不要求过半数。",
+    "en": "The candidate named on the list with the most votes is elected. No majority is required."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GY-01"
+   ],
+   "note": {
+    "zh": "只投一次。得票相同时公开抽签。",
+    "en": "There is one vote. A tie is settled by public drawing of lots."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GY-17"
+   ],
+   "note": {
+    "zh": "同国民议会选举是同一张选票。英联邦其他国家公民符合居住条件的也可以投票。",
+    "en": "The same ballot elects the National Assembly. Commonwealth citizens who meet the residence rules may also vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-02",
+    "GY-12"
+   ],
+   "note": {
+    "zh": "第92条写做到下一次选出的总统就任时为止，没有写年数。议会一届最长五年，选举随议会解散举行。",
+    "en": "Article 92 has the President stay until the next elected President takes office and gives no number of years. Elections follow the dissolution of Parliament, which lasts five years at most."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GY-02"
+   ],
+   "cite": {
+    "article": "art. 90(2)",
+    "quote": "A person elected as President after the year 2000 is eligible for re-election only once.",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "2000年以后当选的总统只能再当选一次。接任总统满国民议会所定期限的，只能当选一次。",
+    "en": "A President elected after 2000 may be re-elected only once. A person who acceded to the office and served at least the period set by the National Assembly may be elected only once."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GY-02"
+   ],
+   "cite": {
+    "article": "art. 90(2)",
+    "quote": "A person elected as President after the year 2000 is eligible for re-election only once.",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "条文写只能再当选一次，没有限定连续，所以一共最多两届。",
+    "en": "The text allows re-election only once and does not limit this to consecutive terms, so the total is two."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-03",
+    "GY-26"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去总统，只能走第106、179、180条的程序。",
+    "en": "Nobody can dismiss the President by a simple decision; only the procedures in articles 106, 179 and 180 apply."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GY-03",
+    "GY-08"
+   ],
+   "note": {
+    "zh": "两条路。违宪或严重失职的，专门法庭查实指控后，由全体民选议员三分之二通过决议。信任表决被全体民选议员过半数否决的，连总统在内的内阁须辞职，但要留任到选出下任总统。",
+    "en": "Two ways. For violating the Constitution or gross misconduct, two thirds of all elected members may pass a resolution once a tribunal substantiates a charge. If a majority of all elected members defeats the Government on confidence, the Cabinet including the President must resign, but stays until the next elected President takes office."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "GY-26"
+   ],
+   "note": {
+    "zh": "医务委员会认定总统没有能力履职，并由司法总长书面证明后，总统即不再任职。调查须先由总统所在名单的多数议员提出。",
+    "en": "The President ceases to hold office once a medical board finds incapacity and the Chancellor certifies it. A majority of the members from the President’s own list must first ask for the inquiry."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "GY-03"
+   ],
+   "note": {
+    "zh": "违宪或失职的一条路，先由司法总长任命的专门法庭查实。",
+    "en": "On the misconduct route, a tribunal appointed by the Chancellor must first substantiate a charge."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "otherTenureBasis",
+   "basis": "law",
+   "claims": [
+    "GY-02"
+   ],
+   "note": {
+    "zh": "做到下一次选出的总统就任时为止。",
+    "en": "Until the person elected at the next election takes office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-05",
+    "GY-07",
+    "GY-27"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑。第101至106条没有要求议会就部长任命表决。",
+    "en": "The President is also head of government. Articles 101 to 106 require no vote in the Assembly on ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "GY-08",
+    "GY-09",
+    "GY-10"
+   ],
+   "note": {
+    "zh": "连总统在内的内阁须辞职。政府留任，通常须在三个月内举行选举，下任总统宣誓后离任。",
+    "en": "The Cabinet including the President must resign. The Government stays in office, must normally hold an election within three months and leaves after the next President takes the oath."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-08",
+    "GY-09"
+   ],
+   "note": {
+    "zh": "第106条第6、7款没有要求先选定接任人。",
+    "en": "Article 106(6) and (7) do not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GY-11"
+   ],
+   "note": {
+    "zh": "议会由总统和国民议会组成。",
+    "en": "Parliament consists of the President and the National Assembly."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GY-13"
+   ],
+   "cite": {
+    "article": "art. 70(2)",
+    "quote": "The President may at any time by proclamation dissolve Parliament.",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "总统随时可以决定。代行总统职务的人不能解散。",
+    "en": "The President may do so at any time. A person performing the President’s functions may not."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E01"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 7
+   },
+   "basis": "law",
+   "claims": [
+    "GY-E01"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "GY-E03"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GY-E02",
+    "GY-E03"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "GY-E04"
+   ],
+   "note": {
+    "zh": "先按本区得票分席；超出应得总数时席位保留，全院总席数增加。",
+    "en": "Allocated first on the votes of the constituency; any excess over the national entitlement is kept and the Assembly grows."
+   }
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "GY-E02",
+    "GY-E05"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E02"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E02"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "GY-E01"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GY-17"
+   ],
+   "note": {
+    "zh": "英联邦其他国家公民符合居住条件的也可以投票。",
+    "en": "Commonwealth citizens who meet the residence rules may also vote."
+   }
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GY-12"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-17"
+   ]
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "第156条列出失去席位的情形，召回权属于名单代表和政党，没有让任命或选出议员的人免职。",
+    "en": "Article 156 lists how a seat is lost. Recall belongs to the list’s Representative and the party; nobody else has a power to dismiss."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "GY-33"
+   ],
+   "note": {
+    "zh": "名单代表同所属政党协商后，以该议员失去政党信任为由发出召回通知，议长须宣布席位空缺。",
+    "en": "After consulting the party, the list’s Representative may issue a recall notice because the party has lost confidence in the member. The Speaker must then declare the seat vacant."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GY-33"
+   ],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "失去公民身份、长期缺席，或书面声明不再支持原名单、改支持别的名单的，失去席位。有争议时由高等法院裁判。",
+    "en": "The seat is lost on loss of citizenship, prolonged absence, or a written declaration of no longer supporting the list or of supporting another. Disputes go to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E01"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "GY-E03"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "GY-E03"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GY-E02",
+    "GY-E03"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "GY-E04"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "GY-E02",
+    "GY-E05"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E02"
+   ],
+   "note": {
+    "zh": "用投给选区名单的同一票。",
+    "en": "The same vote as for the constituency list."
+   }
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GY-17",
+    "GY-E02"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "GY-E01"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GY-17"
+   ],
+   "note": {
+    "zh": "英联邦其他国家公民符合居住条件的也可以投票。",
+    "en": "Commonwealth citizens who meet the residence rules may also vote."
+   }
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GY-12"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "读了第52至63条和第155、156条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第90条）。",
+    "en": "Read: articles 52 to 63, 155 and 156. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (article 90)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-17"
+   ]
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "第156条列出失去席位的情形，召回权属于名单代表和政党，没有让任命或选出议员的人免职。",
+    "en": "Article 156 lists how a seat is lost. Recall belongs to the list’s Representative and the party; nobody else has a power to dismiss."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "GY-33"
+   ],
+   "note": {
+    "zh": "名单代表同所属政党协商后，以该议员失去政党信任为由发出召回通知，议长须宣布席位空缺。",
+    "en": "After consulting the party, the list’s Representative may issue a recall notice because the party has lost confidence in the member. The Speaker must then declare the seat vacant."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersTopUp",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GY-33"
+   ],
+   "cite": {
+    "article": "art. 156(1)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period, and in such circumstances, as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "失去公民身份、长期缺席，或书面声明不再支持原名单、改支持别的名单的，失去席位。有争议时由高等法院裁判。",
+    "en": "The seat is lost on loss of citizenship, prolonged absence, or a written declaration of no longer supporting the list or of supporting another. Disputes go to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "cite": {
+    "article": "art. 105",
+    "quote": "be a member of the Assembly by virtue of holding the office of Minister but shall not vote in the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "总统任命的是部长或议会秘书这个职务，本人因任该职当然成为议员，没有表决权。",
+    "en": "The President appoints the person as Minister or Parliamentary Secretary. That office brings membership of the Assembly, without a vote."
+   }
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ]
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "note": {
+    "zh": "席位跟着部长职务走，第103、105、183条没有写年数。",
+    "en": "The seat goes with the ministerial office; articles 103, 105 and 183 give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ]
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ]
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "note": {
+    "zh": "席位随职务当然取得，没有另外任命。",
+    "en": "The seat comes with the office; there is no separate appointment to it."
+   },
+   "cite": {
+    "article": "art. 105",
+    "quote": "be a member of the Assembly by virtue of holding the office of Minister but shall not vote in the Assembly",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "cite": {
+    "article": "art. 105",
+    "quote": "be a member of the Assembly by virtue of holding the office of Minister but shall not vote in the Assembly",
+    "source": "constitutionLro"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第103、105、183、186条，没有单独免去席位的规定。总统可以随时免去部长职务，席位随之终止。",
+    "en": "Read: articles 103, 105, 183 and 186. None gives a power to remove the seat alone. The President may end the ministerial office at any time and the seat ends with it."
+   }
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "cite": {
+    "article": "art. 105",
+    "quote": "be a member of the Assembly by virtue of holding the office of Minister but shall not vote in the Assembly",
+    "source": "constitutionLro"
+   },
+   "complete": true
+  },
+  {
+   "obj": "membersMinisters",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "otherTenureBasis",
+   "basis": "law",
+   "claims": [
+    "GY-27"
+   ],
+   "cite": {
+    "article": "art. 105",
+    "quote": "be a member of the Assembly by virtue of holding the office of Minister but shall not vote in the Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "担任部长或议会秘书期间保有席位。",
+    "en": "Held for as long as the person is Minister or Parliamentary Secretary."
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "note": {
+    "zh": "由国民议会选举，院外议长因任该职成为议员。",
+    "en": "Elected by the Assembly. An outsider becomes a member by virtue of the office."
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "note": {
+    "zh": "由国民议会选出，不由选民选出。",
+    "en": "Chosen by the Assembly, not by voters."
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 1
+   },
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ]
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第56、157条没有写年数。",
+    "en": "The seat goes with the office; articles 56 and 157 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "第56、157条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Articles 56 and 157 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "memberSpeaker",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "otherTenureBasis",
+   "basis": "law",
+   "claims": [
+    "GY-E06"
+   ],
+   "cite": {
+    "article": "art. 157(b)",
+    "quote": "in the case of a Speaker elected from among persons who are not members of the Assembly if he or she ceases to be a citizen of Guyana",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GY-15",
+    "GY-16"
+   ],
+   "note": {
+    "zh": "总统不同意的，须在21天内附理由退回议长。议会六个月内决议再次提交的，总统须在90天内同意。",
+    "en": "A President who withholds assent must return the bill to the Speaker with reasons within 21 days. If the Assembly resolves within six months to present it again, the President must assent within 90 days."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GY-15"
+   ],
+   "cite": {
+    "article": "art. 170(4)",
+    "quote": "upon a motion supported by the votes of not less than two-thirds of all the elected members of the National Assembly",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "只数民选议员：须全体民选议员的三分之二。",
+    "en": "Only elected members count: two thirds of all of them."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "GY-19"
+   ],
+   "cite": {
+    "article": "art. 8",
+    "quote": "that other law shall, to the extent of the inconsistency, be void",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "只在抵触的范围内无效。",
+    "en": "Void only to the extent of the inconsistency."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "只数民选议员：须全体民选议员过半数。",
+    "en": "Only elected members count: a majority of all of them."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "第164条只要求第2款所列条款经公投。",
+    "en": "Article 164 requires a referendum only for the provisions listed in paragraph (2)."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "只数民选议员：须全体民选议员的三分之二。达不到的，改走公投一条路。",
+    "en": "Only elected members count: two thirds of all of them. If this is not reached, the referendum route applies."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "得到三分之二支持的，不必交公投。",
+    "en": "No referendum is needed once two thirds support the bill."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "只数民选议员：须全体民选议员过半数。",
+    "en": "Only elected members count: a majority of all of them."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "GY-24"
+   ],
+   "note": {
+    "zh": "第164条第2款a项所列条款一律要公投；b项所列条款没有得到三分之二支持的也要。公投在议会通过后两到六个月内举行，须得参加投票者过半数。",
+    "en": "Always required for provisions listed in article 164(2)(a), and for those in (b) that lack two-thirds support. The vote is held two to six months after passage and needs a majority of those voting."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-22"
+   ],
+   "cite": {
+    "article": "arts. 75, 78",
+    "quote": "Parliament shall provide that local democratic organs shall be autonomous and take decisions which are",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "宪法只写议会立法保障地方机关自主并作出有约束力的决定，成员和职权由法律规定（第75、78条）。手上没有地方机关的法律。",
+    "en": "The Constitution only says Parliament shall provide for the autonomy and binding decisions of local organs and may legislate on their powers (articles 75 and 78). The law on local organs is not on hand."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "assistingPremier",
+   "basis": "law",
+   "claims": [
+    "GY-04"
+   ],
+   "cite": {
+    "article": "art. 101(2)",
+    "quote": "The Prime Minister shall be the principal assistant of the President in the discharge of his or her executive functions",
+    "source": "constitutionLro"
+   },
+   "complete": true
+  },
+  {
+   "obj": "premier",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GY-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-05",
+    "GY-06"
+   ],
+   "note": {
+    "zh": "第101、183条没有写年数。",
+    "en": "Articles 101 and 183 give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "premier",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-06"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GY-06"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GY-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "GY-05"
+   ],
+   "note": {
+    "zh": "总统从有资格当选总统的民选议员中自行挑选。",
+    "en": "The President chooses among elected members who are eligible to be elected President."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "GY-06"
+   ],
+   "cite": {
+    "article": "art. 183(3)(b)",
+    "quote": "if the President so directs",
+    "source": "constitutionLro"
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GY-06"
+   ],
+   "cite": {
+    "article": "art. 183(3)(b)",
+    "quote": "if the President so directs",
+    "source": "constitutionLro"
+   },
+   "complete": true
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GY-08"
+   ],
+   "note": {
+    "zh": "信任表决失败时，总理随内阁辞职。",
+    "en": "The Prime Minister resigns with the Cabinet after a defeat on confidence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 183(2)",
+    "quote": "ceases to be a member of the Assembly for any cause other than a dissolution of Parliament",
+    "source": "constitutionLro"
+   },
+   "note": {
+    "zh": "不因解散而失去议席的，或选出总统时，职位随之空缺。",
+    "en": "The office falls vacant on loss of the seat other than by dissolution, and on the election of a President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "premier",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "GY-06"
+   ],
+   "note": {
+    "zh": "总统可以指示其离任；下任总统选出时也随之空缺。",
+    "en": "The office ends if the President so directs, and also on the election of a President."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1238 @@
+{
+ "country": "CL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "智利",
+   "en": "Chile"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "ministers",
+   "zh": "总统和部长",
+   "en": "President and ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "国会",
+   "en": "National Congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "deputiesChamber",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputies",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "Seats in the Chamber of Deputies"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会通过修宪案",
+   "en": "Amendment passed by Congress"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localUnits",
+   "zh": "大区",
+   "en": "Regions"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [
+    "CL-22"
+   ],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "El Estado de Chile es unitario.",
+    "source": "cpr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [
+    "CL-22"
+   ],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "La administración del Estado será funcional y territorialmente descentralizada, o desconcentrada en su caso, de conformidad a la ley.",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文说的是国家行政分权，由法律规定。",
+    "en": "The words are about decentralising the administration, as set by law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4",
+    "quote": "Chile es una república democrática.",
+    "source": "cpr"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "CL-07"
+   ],
+   "cite": {
+    "article": "Art. 24",
+    "quote": "El gobierno y la administración del Estado corresponden al Presidente de la República, quien es el Jefe del Estado.",
+    "source": "cpr"
+   },
+   "note": {
+    "zh": "部长是总统的直接合作者（第33条）。",
+    "en": "Ministers are the President’s direct collaborators (Article 33)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "CL-06",
+    "CL-23"
+   ],
+   "cite": {
+    "article": "Art. 19 N° 15",
+    "quote": "Los partidos políticos no podrán intervenir en actividades ajenas a las que les son propias ni tener privilegio alguno o monopolio de la participación ciudadana",
+    "source": "cpr"
+   },
+   "note": {
+    "zh": "第19条第15项保障结社权和政治多元，并管政党的登记、经费和禁止情形，没有写可以自由组党。",
+    "en": "Article 19(15) protects association and political pluralism and regulates party registers, funding and bans; it does not say parties may be freely formed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "CL-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "其他法院不能自己不适用法律，要由宪法法院判定。",
+    "en": "Other courts cannot set a law aside themselves; the Constitutional Court must decide."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20",
+    "quote": "podrá ocurrir por sí o por cualquiera a su nombre, a la Corte de Apelaciones respectiva, la que adoptará de inmediato las providencias que juzgue necesarias para restablecer el imperio del derecho",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "保护之诉，另有人身保护（第21条）。",
+    "en": "The protection action, plus a separate action for personal liberty (Article 21)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 93",
+    "quote": "En el caso del número 6º, la cuestión podrá ser planteada por cualquiera de las partes o por el juez que conoce del asunto.",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在进行中的案件里，由当事人或法官向宪法法院提出，不必由法院批准移送。",
+    "en": "Raised with the Constitutional Court during a pending case by a party or the judge; no court has to approve the referral."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 98",
+    "quote": "Un organismo autónomo con el nombre de Contraloría General de la República ejercerá el control de la legalidad de los actos de la Administración, fiscalizará el ingreso y la inversión de los fondos del Fisco",
+    "source": "cpr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "CL-23"
+   ],
+   "cite": {
+    "article": "Art. 94 bis",
+    "quote": "Un organismo autónomo, con personalidad jurídica y patrimonio propios, denominado Servicio Electoral, ejercerá la administración, supervigilancia y fiscalización de los procesos electorales y plebiscitarios",
+    "source": "cpr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "Existirá un organismo autónomo, con patrimonio propio, de carácter técnico, denominado Banco Central",
+    "source": "cpr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 19 N° 12",
+    "quote": "Habrá un Consejo Nacional de Televisión, autónomo y con personalidad jurídica, encargado de velar por el correcto funcionamiento de este medio de comunicación.",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家电视委员会，只管电视。写在权利一章里。",
+    "en": "National Television Council, for television only. The text sits in the chapter on rights."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "CL-07"
+   ],
+   "cite": {
+    "article": "Art. 24",
+    "quote": "quien es el Jefe del Estado",
+    "source": "cpr"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "CL-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ],
+   "note": {
+    "zh": "空白票和废票不算。",
+    "en": "Blank and invalid ballots are not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "CL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "CL-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CL-01",
+    "CL-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CL-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CL-04"
+   ],
+   "cite": {
+    "article": "Art. 25",
+    "quote": "no podrá ser reelegido para el período siguiente",
+    "source": "cpr"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第25条只禁止紧接着的下一届，没有写隔届以后，也没有写一生最多几届。",
+    "en": "Article 25 only bars the next term. It says nothing about a later return or a lifetime total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第25、29条没有写累计年数。",
+    "en": "Articles 25 and 29 give no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-09",
+    "CL-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第25至30条和第52、53条，离任只有任满、辞职、不能履职和宪法指控，没有由某人决定免职这一项。",
+    "en": "Articles 25 to 30, 52 and 53 were read: the office ends by expiry, resignation, incapacity or constitutional accusation, never by someone’s decision to dismiss."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "CL-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "参议院像陪审团一样裁决。",
+    "en": "The Senate decides as a jury."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "CL-09"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "CL-10"
+   ],
+   "note": {
+    "zh": "原文是在任参议员。",
+    "en": "The words are senators in office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-07",
+    "CL-08"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，自行任免部长，没有议会表决。",
+    "en": "The President leads the government and freely appoints and removes ministers; there is no vote in Congress."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有不信任表决。第52条写明众议院的决议不影响部长的政治责任。部长只能经宪法指控、由参议院判定有罪而免职（第53条，主张 CL-12）。",
+    "en": "The full text was searched and has no vote of no confidence. Article 52 says the Chamber’s resolutions do not affect ministers’ political responsibility. Congress can remove a minister only by constitutional accusation and a guilty finding in the Senate (Article 53; claim CL-12)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CL-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ],
+   "cite": {
+    "article": "Art. 46",
+    "quote": "El Congreso Nacional se compone de dos ramas: la Cámara de Diputados y el Senado.",
+    "source": "cpr"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "La Cámara de Diputados se renovará en su totalidad cada cuatro años.",
+    "source": "cpr"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，“解散”只用于政党和制宪会议，没有写谁能解散国会。第32条列出的总统职权里也没有。",
+    "en": "The full text was searched: dissolve is used only for parties and the constitutional convention. Nobody is given the power to dissolve Congress, and it is not among the President’s powers in Article 32."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3,
+    "max": 8
+   },
+   "basis": "law",
+   "claims": [
+    "CL-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "CL-E02",
+    "CL-16"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CL-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "第18.700号法第121条的现行全文手上没有。选举局写出的分席步骤没有提到门槛，但这不等于读过法律。",
+    "en": "The current full text of Article 121 of Law 18.700 is not at hand. The steps published by the Electoral Service mention no threshold, but that is not the same as reading the law."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputies",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "CL-E04",
+    "CL-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "CL-E04"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 155,
+   "basis": "law",
+   "claims": [
+    "CL-14",
+    "CL-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CL-25"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ],
+   "note": {
+    "zh": "最多可以接着连任两次。任期做满一半以上就算一届。",
+    "en": "Up to two consecutive re-elections. Serving more than half a term counts as one."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第51条只限制接着连任，没有写一生最多几届。",
+    "en": "Article 51 only limits consecutive re-election and gives no lifetime total."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第51条没有写累计年数。",
+    "en": "Article 51 gives no total in years."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-14"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "Cesará en el cargo el diputado o senador que se ausentare del país por más de treinta días sin permiso de la Cámara a que pertenezca",
+    "source": "cpr"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条列出失去席位的情形，没有由某人决定免职这一项。",
+    "en": "Article 60 lists how a seat is lost; dismissal by decision is not among them."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 93 N° 14",
+    "quote": "Pronunciarse sobre las inhabilidades, incompatibilidades y causales de cesación en el cargo de los parlamentarios",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法法院判定是否出现第60条的离任情形。",
+    "en": "The Constitutional Court rules on whether a ground in Article 60 has occurred."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "desde la fecha que lo declare por sentencia firme el Tribunal Calificador de Elecciones, a requerimiento del Consejo Directivo del Servicio Electoral",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举资格法庭判定严重违反选举经费规则。选举法院按法院归类。",
+    "en": "The Elections Qualifying Tribunal, for grave breaches of campaign finance rules. Electoral courts are counted as courts."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 49",
+    "quote": "Los senadores durarán ocho años en su cargo y se renovarán alternadamente cada cuatro años",
+    "source": "cpr"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，“解散”只用于政党和制宪会议，没有写谁能解散国会。第32条列出的总统职权里也没有。",
+    "en": "The full text was searched: dissolve is used only for parties and the constitutional convention. Nobody is given the power to dissolve Congress, and it is not among the President’s powers in Article 32."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 5
+   },
+   "basis": "law",
+   "claims": [
+    "CL-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "CL-E03",
+    "CL-16"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CL-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "第18.700号法第121条的现行全文手上没有。选举局写出的分席步骤没有提到门槛，但这不等于读过法律。",
+    "en": "The current full text of Article 121 of Law 18.700 is not at hand. The steps published by the Electoral Service mention no threshold, but that is not the same as reading the law."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "CL-E04",
+    "CL-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "CL-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "CL-15",
+    "CL-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CL-25"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ],
+   "note": {
+    "zh": "最多可以接着连任一次。任期做满一半以上就算一届。",
+    "en": "One consecutive re-election. Serving more than half a term counts as one."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第51条只限制接着连任，没有写一生最多几届。",
+    "en": "Article 51 only limits consecutive re-election and gives no lifetime total."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第51条没有写累计年数。",
+    "en": "Article 51 gives no total in years."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CL-15"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "Cesará en el cargo el diputado o senador que se ausentare del país por más de treinta días sin permiso de la Cámara a que pertenezca",
+    "source": "cpr"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60条列出失去席位的情形，没有由某人决定免职这一项。",
+    "en": "Article 60 lists how a seat is lost; dismissal by decision is not among them."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 93 N° 14",
+    "quote": "Pronunciarse sobre las inhabilidades, incompatibilidades y causales de cesación en el cargo de los parlamentarios",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法法院判定是否出现第60条的离任情形。",
+    "en": "The Constitutional Court rules on whether a ground in Article 60 has occurred."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "desde la fecha que lo declare por sentencia firme el Tribunal Calificador de Elecciones, a requerimiento del Consejo Directivo del Servicio Electoral",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举资格法庭判定严重违反选举经费规则。选举法院按法院归类。",
+    "en": "The Elections Qualifying Tribunal, for grave breaches of campaign finance rules. Electoral courts are counted as courts."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "CL-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "CL-18"
+   ],
+   "note": {
+    "zh": "两院都要达到。",
+    "en": "Required in both chambers."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "CL-21"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "CL-21"
+   ],
+   "cite": {
+    "article": "Art. 94",
+    "quote": "se entenderá derogado desde la publicación en el Diario Oficial de la sentencia que acoja el reclamo, la que no producirá efecto retroactivo",
+    "source": "cpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "先要在具体案件里判为不适用，再由在任成员五分之四判定违宪。",
+    "en": "Only after the rule has been set aside in a case, and by four fifths of the members in office."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 7,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "CL-24"
+   ],
+   "note": {
+    "zh": "两院各以在任议员计算。总统全部否决的，两院要各以三分之二坚持。",
+    "en": "Counted in each chamber on members in office. If the President rejects the whole text, each chamber needs two thirds to insist."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "CL-24"
+   ],
+   "note": {
+    "zh": "只有总统在两院坚持原案以后可以交公民投票，须在30天内。宪法里还留着2019年以后制定新宪法的一次性程序，已经办完，没有算作一条路。",
+    "en": "Only the President may call one, within 30 days after both chambers insist. The constitution still contains the one-off procedures of 2019 onward for writing a new constitution; they have run their course and are not counted as a route."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CL-22"
+   ],
+   "cite": {
+    "article": "Art. 113",
+    "quote": "El consejo regional será un órgano de carácter normativo, resolutivo y fiscalizador, dentro del ámbito propio de competencia del gobierno regional",
+    "source": "cpr"
+   },
+   "note": {
+    "zh": "权限由宪法组织法规定，没有立法权。",
+    "en": "Powers are set by constitutional organic law; there is no power to make laws."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CL-22"
+   ],
+   "cite": {
+    "article": "Art. 119",
+    "quote": "ejercerá funciones normativas, resolutivas y fiscalizadoras y otras atribuciones que se le encomienden, en la forma que determine la ley orgánica constitucional respectiva",
+    "source": "cpr"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2613 @@
+{
+ "country": "MA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "摩洛哥",
+   "en": "Morocco"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "政府首脑",
+   "en": "Head of Government"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "gov",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parl",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lower",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesLocal",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "地方选区席位",
+   "en": "Local constituency seats"
+  },
+  {
+   "id": "deputiesRegional",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "大区选区席位",
+   "en": "Regional constituency seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "upper",
+   "zh": "参议院",
+   "en": "House of Councillors",
+   "partOf": "parliament"
+  },
+  {
+   "id": "councillorsLocalCouncils",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "市镇、省和州议会议员选出的席位",
+   "en": "Seats elected by communal, prefectural and provincial councillors"
+  },
+  {
+   "id": "councillorsRegionalCouncils",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "大区议会选出的席位",
+   "en": "Seats elected by regional councils"
+  },
+  {
+   "id": "councillorsChambersLists",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "行业商会席位：两席选区",
+   "en": "Professional chamber seats: two-seat constituencies"
+  },
+  {
+   "id": "councillorsChambersSingle",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "行业商会席位：单席选区",
+   "en": "Professional chamber seats: single-seat constituencies"
+  },
+  {
+   "id": "councillorsEmployers",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "雇主组织席位",
+   "en": "Employers’ organisation seats"
+  },
+  {
+   "id": "councillorsEmployees",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "雇员代表席位",
+   "en": "Employee seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "local",
+   "zh": "大区",
+   "en": "Regions"
+  },
+  {
+   "id": "amendmentByExecutive",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国王或政府首脑提出，直接交公投",
+   "en": "Draft of the King or the Head of Government put to a referendum"
+  },
+  {
+   "id": "amendmentByMembers",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议员提案，两院通过后交公投",
+   "en": "Members’ proposal passed by both Houses and put to a referendum"
+  },
+  {
+   "id": "amendmentByJointSitting",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国王提出部分修订，两院联席会议批准",
+   "en": "Partial revision by the King approved by a joint sitting"
+  },
+  {
+   "id": "unitsProvincial",
+   "class": "territorialUnit",
+   "zh": "省和州",
+   "en": "Prefectures and provinces"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergencyException",
+   "class": "emergencyRegime",
+   "zh": "非常状态",
+   "en": "State of exception"
+  },
+  {
+   "id": "emergencySiege",
+   "class": "emergencyRegime",
+   "zh": "戒严状态",
+   "en": "State of siege"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 1 فقرة 4",
+    "quote": "التنظيم الترابي للمملكة تنظيم لا مركزي، يقوم على الجهوية المتقدمة.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第一章写地方组织实行分权，以进一步的大区化为基础。全文没有“联邦”“单一制”一类的话。",
+    "en": "Chapter One says territorial organisation is decentralised and based on advanced regionalisation. The full text has no word for federal or unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 1 فقرة 1",
+    "quote": "نظام الحكم بالمغرب نظام ملكية دستورية",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "MA-06"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "MA-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MA-19",
+    "MA-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索了宪法全文，没有写普通法院可以认定法律违宪；第133条要求移送宪法法院。",
+    "en": "A search of the full constitution finds no power of ordinary courts to hold a law unconstitutional; Article 133 sends the plea to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 118",
+    "quote": "حق التقاضي مضمون لكل شخص للدفاع عن حقوقه وعن مصالحه التي يحميها القانون.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "行政决定可向行政法院起诉。第15条另写公民可以向公权机关请愿。",
+    "en": "Administrative decisions may be challenged in the administrative courts. Article 15 separately lets citizens petition public authorities."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "MA-26"
+   ],
+   "force": "notYetInForce",
+   "complete": true,
+   "note": {
+    "zh": "第133条的办法由第35.24号组织法规定，要到2028年7月才施行。",
+    "en": "The organic law that gives effect to Article 133 enters into force only in July 2028."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 147",
+    "quote": "يتولى المجلس الأعلى للحسابات ممارسة المراقبة العليا على تنفيذ قوانين المالية.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高审计院。",
+    "en": "The Supreme Audit Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 162",
+    "quote": "الوسيط مؤسسة وطنية مستقلة ومتخصصة، مهمتها الدفاع عن الحقوق في نطاق العلاقات بين الإدارة والمرتفقين",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "调解专员。条文写维护权利，没有写怎样受理申诉。",
+    "en": "The Mediator. The text speaks of defending rights and does not describe how complaints are received."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 167",
+    "quote": "تتولى الهيئة الوطنية للنزاهة والوقاية من الرشوة ومحاربتها",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家廉政和反贿赂机构。",
+    "en": "The National Authority for Probity and the Prevention and Fight against Corruption."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 161",
+    "quote": "المجلس الوطني لحقوق الإنسان مؤسسة وطنية تعددية ومستقلة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权委员会。第164条另设平等和反歧视机构。",
+    "en": "The National Human Rights Council. Article 164 adds an authority for parity and against discrimination."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "MA-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会。",
+    "en": "The Supreme Judicial Council."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 165",
+    "quote": "تتولى الهيئة العليا للاتصال السمعي البصري السهر على احترام التعبير التعددي لتيارات الرأي والفكر",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "视听传播最高管理局。",
+    "en": "The High Authority for Audiovisual Communication."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 166",
+    "quote": "مجلس المنافسة هيئة مستقلة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "竞争委员会，监督市场竞争。",
+    "en": "The Competition Council, which oversees market competition."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "cite": {
+    "article": "الفصل 42 فقرة 1",
+    "quote": "الملك رئيس الدولة، وممثلها الأسمى",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirNamed",
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "note": {
+    "zh": "条文写长子继承，国王生前可另指定一子；没有指定时按条文顺序。",
+    "en": "The eldest son succeeds unless the King designates another son during his lifetime; without a designation the order in the text applies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，只写了继承和未成年时的摄政，没有写任期、退位、免职或不能履职。",
+    "en": "A search of the full constitution finds only succession and regency for a minor; it says nothing on a term, abdication, removal or incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，只写了继承和未成年时的摄政，没有写任期、退位、免职或不能履职。",
+    "en": "A search of the full constitution finds only succession and regency for a minor; it says nothing on a term, abdication, removal or incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，只写了继承和未成年时的摄政，没有写任期、退位、免职或不能履职。",
+    "en": "A search of the full constitution finds only succession and regency for a minor; it says nothing on a term, abdication, removal or incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "MA-01"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MA-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文称“政府首脑”。部长会议由国王主持，政府会议由政府首脑主持。",
+    "en": "The text uses the title Head of Government. The King chairs the Council of Ministers; the Head of Government chairs the Council of Government."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MA-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MA-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-05"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有写年数。政府辞职或被众议院撤回信任时离任。",
+    "en": "A search of the full constitution finds no number of years. The post ends with resignation or loss of confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "MA-02"
+   ],
+   "note": {
+    "zh": "须从众议院选举中排名第一的政党里任命，条文没有写党内由谁出任。",
+    "en": "The person must come from the party that led the election to the House of Representatives; the text does not say who within it."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "MA-05",
+    "MA-25"
+   ],
+   "note": {
+    "zh": "首脑辞职后，国王终止整个政府的职务。国王可以主动免去的是一名或几名政府成员，条文没有写可以免去首脑。",
+    "en": "After the Head of Government resigns the King ends the functions of the whole government. The King may on his own initiative remove one or more members; the text does not extend this to the Head of Government."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "MA-11",
+    "MA-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MA-11",
+    "MA-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "MA-04"
+   ],
+   "note": {
+    "zh": "国王先任命，再由众议院以全体过半数通过施政纲领，政府才算就职。条文没有写期限，也没有写不通过怎么办。",
+    "en": "The King appoints first; the government is invested once the House of Representatives approves the programme by an absolute majority of its members. The text gives no deadline and does not say what follows a defeat."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MA-11",
+    "MA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "参议院也可以通过质询动议（第106条），政府首脑答复后不再表决，没有写离任。",
+    "en": "The House of Councillors may also pass a motion of questioning (Article 106); after the reply there is no further vote and no departure is provided."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-11",
+    "MA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第103至106条，没有要求先定出接任人。",
+    "en": "Articles 103 to 106 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MA-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-12"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MA-07"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 395,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MA-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王先征询宪法法院院长，并通知政府首脑和两院议长。",
+    "en": "The King first consults the President of the Constitutional Court and informs the Head of Government and both Speakers."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "MA-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府首脑先征询国王、众议院议长和宪法法院院长，法令在国王主持的部长会议上通过。",
+    "en": "The Head of Government first consults the King, the Speaker and the President of the Constitutional Court; the decree is adopted in the Council of Ministers, which the King chairs."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "2021年修改后的第84条没有写最低得票率",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MA-E03",
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 305,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "deputiesLocal",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "2021年修改后的第84条没有写最低得票率",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MA-E03",
+    "MA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 90,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08",
+    "MA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和众议院组织法第6条的参选限制（MA-18），没有届数限制。",
+    "en": "Article 62 of the constitution and the eligibility rules in Article 6 of the organic law (MA-18) set no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-08"
+   ]
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "deputiesRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 120,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MA-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05",
+    "MA-E06"
+   ],
+   "note": {
+    "zh": "由地方议员选出。",
+    "en": "Elected by members of local councils."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E06"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MA-E05",
+    "MA-E06"
+   ],
+   "note": {
+    "zh": "一组由大区议会议员选，另一组由市镇、省和州议会议员选，两组分开投票。",
+    "en": "One group is chosen by regional councillors and the other by communal, prefectural and provincial councillors, in separate ballots."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 48,
+   "basis": "law",
+   "claims": [
+    "MA-E06"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsLocalCouncils",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05",
+    "MA-E06"
+   ],
+   "note": {
+    "zh": "由地方议员选出。",
+    "en": "Elected by members of local councils."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MA-E06"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MA-E05",
+    "MA-E06"
+   ],
+   "note": {
+    "zh": "一组由大区议会议员选，另一组由市镇、省和州议会议员选，两组分开投票。",
+    "en": "One group is chosen by regional councillors and the other by communal, prefectural and provincial councillors, in separate ballots."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 24,
+   "basis": "law",
+   "claims": [
+    "MA-E06"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsRegionalCouncils",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsChambersLists",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsChambersSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsEmployers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "MA-09",
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "MA-E08"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MA-E07"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "MA-E05"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和参议院组织法第28.11号全文，没有届数限制。",
+    "en": "A search of the constitution and of Organic Law 28.11 finds no limit on terms."
+   }
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-09"
+   ]
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第60至69条，没有人能以决定免去议员。改变所属政党的，由宪法法院宣布席位空缺，记在 removalDecider。",
+    "en": "Articles 60 to 69 let nobody dismiss a member by decision. If a member leaves the party that nominated them, the Constitutional Court declares the seat vacant; see removalDecider."
+   }
+  },
+  {
+   "obj": "councillorsEmployees",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 61",
+    "quote": "وتصرح المحكمة الدستورية بشغور المقعد، بناء على إحالة من رئيس المجلس الذي يعنيه الأمر",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MA-16"
+   ],
+   "note": {
+    "zh": "要求重新审议，两院不得拒绝。法律最终通过并送交政府后，国王须在30天内颁令施行。",
+    "en": "The request for a new reading cannot be refused. The King must promulgate within 30 days after a finally approved law is sent to the government."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-16",
+    "MA-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第50、95条，只写重新审议，没有写再通过要多少票。",
+    "en": "Articles 50 and 95 only provide for a new reading and give no majority for passing the bill again."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MA-22"
+   ],
+   "note": {
+    "zh": "条文写在职权和辖区内有规章权。大区、省级和市镇三级都一样。",
+    "en": "The text gives regulatory power within their competences and territory. This covers regions, prefectures and provinces, and communes alike."
+   }
+  },
+  {
+   "obj": "amendmentByExecutive",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ],
+   "note": {
+    "zh": "国王可以直接交公投；政府首脑的提案先经政府会议和部长会议，再交公投。议会不表决。",
+    "en": "The King may go straight to a referendum; the Head of Government’s proposal passes the Council of Government and the Council of Ministers first. Parliament does not vote."
+   }
+  },
+  {
+   "obj": "amendmentByExecutive",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByMembers",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ],
+   "note": {
+    "zh": "两院各以全体成员三分之二通过。",
+    "en": "Two thirds of the full membership of each House."
+   }
+  },
+  {
+   "obj": "amendmentByMembers",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByJointSitting",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ],
+   "note": {
+    "zh": "两院联席会议全体成员的三分之二。",
+    "en": "Two thirds of the combined membership in a joint sitting."
+   }
+  },
+  {
+   "obj": "amendmentByJointSitting",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MA-24"
+   ],
+   "note": {
+    "zh": "第174条写由联席会议批准，步骤里没有公投。",
+    "en": "Article 174 has the joint sitting approve the draft; no referendum is among the steps."
+   }
+  },
+  {
+   "obj": "unitsProvincial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MA-22"
+   ],
+   "note": {
+    "zh": "条文写在职权和辖区内有规章权。大区、省级和市镇三级都一样。",
+    "en": "The text gives regulatory power within their competences and territory. This covers regions, prefectures and provinces, and communes alike."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MA-22"
+   ],
+   "note": {
+    "zh": "条文写在职权和辖区内有规章权。大区、省级和市镇三级都一样。",
+    "en": "The text gives regulatory power within their competences and territory. This covers regions, prefectures and provinces, and communes alike."
+   }
+  },
+  {
+   "obj": "emergencyException",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 59",
+    "quote": "أمكن للملك أن يُعلن حالة الاستثناء بظهير، بعد استشارة كل من رئيس الحكومة",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 74",
+    "quote": "بمقتضى ظهير يوقعه بالعطف رئيس الحكومة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国王的敕令，须由政府首脑副署，并在部长会议上审议。",
+    "en": "By royal decree countersigned by the Head of Government, after deliberation in the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 74",
+    "quote": "يمكن الإعلان لمدة ثلاثين يوما عن حالة الحصار",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只有法律可以延长。",
+    "en": "Only a law may extend it."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 74",
+    "quote": "ولا يمكن تمديد هذا الأجل إلا بالقانون",
+    "source": "const"
+   },
+   "note": {
+    "zh": "三十天以后只有法律可以延长，法律由议会通过。",
+    "en": "After thirty days only a law, passed by parliament, may extend it."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2944 @@
+{
+ "country": "MR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "毛里塔尼亚",
+   "en": "Mauritania"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "pm"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "gov"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parl"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesSingleMember",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "单席选区席位",
+   "en": "Single-member constituency seats"
+  },
+  {
+   "id": "deputiesTwoMember",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "两席选区席位",
+   "en": "Two-member constituency seats"
+  },
+  {
+   "id": "deputiesMultiMember",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "三席以上选区席位",
+   "en": "Seats in constituencies with three or more"
+  },
+  {
+   "id": "deputiesNationalLists",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "deputiesAbroad",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "国外选区席位",
+   "en": "Seats for citizens abroad"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过后交公投",
+   "en": "Two-thirds vote, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "市镇和大区",
+   "en": "Communes and regions",
+   "entity": "locals"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "council",
+   "zh": "宪法委员会",
+   "en": "Constitutional Council"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统决定只交议会",
+   "en": "President submits it to Parliament only"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "戒严和紧急状态",
+   "en": "State of siege and state of emergency"
+  },
+  {
+   "id": "emergencyExceptional",
+   "class": "emergencyRegime",
+   "zh": "非常权力（第39条）",
+   "en": "Exceptional powers (Article 39)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La Mauritanie est une République Islamique, indivisible, démocratique et sociale.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "原文写的是“不可分”。",
+    "en": "The text says indivisible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La Mauritanie est une République Islamique, indivisible, démocratique et sociale.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "原文写“伊斯兰共和国”。",
+    "en": "The text says Islamic republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MR-12"
+   ],
+   "cite": {
+    "article": "Art. 25",
+    "quote": "Le Président de la République exerce le pouvoir exécutif.",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "MR-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "诉讼中可以主张，决定案件结果的法律侵犯宪法保障的权利和自由。",
+    "en": "In a case, a party may claim that the law on which the outcome depends infringes rights guaranteed by the constitution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 91",
+    "quote": "Le pouvoir judiciaire, gardien de la liberté individuelle, assure le respect de ce principe dans les conditions prévues par la loi.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文只写司法机关守护个人自由，没有写怎样提出。",
+    "en": "The text only makes the judiciary the guardian of individual liberty and does not say how a claim is brought."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "La Cour des Comptes est l’Institution supérieure, indépendante chargée du contrôle des finances publiques.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Audit."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Il est assisté par le Conseil supérieur de la magistrature qu’il préside.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "最高司法委员会，由总统主持。",
+    "en": "The Higher Judicial Council, chaired by the President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "La Commission Nationale des Droits de l’Homme est l’Institution consultative indépendante de promotion et de protection des Droits de l’Homme.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "国家人权委员会。",
+    "en": "The National Human Rights Commission."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94",
+    "quote": "Il reçoit les réclamations des citoyens relatives à des différends non réglés, dans le cadre de leurs relations avec les administrations de l’Etat",
+    "source": "f"
+   },
+   "note": {
+    "zh": "教令和申诉高级委员会，也发表宗教法律意见。",
+    "en": "The High Council for Fatwa and Petitions, which also gives religious legal opinions."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MR-12"
+   ],
+   "cite": {
+    "article": "Art. 23",
+    "quote": "Le Président de la République est le chef de l’Etat.",
+    "source": "f"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "MR-03"
+   ],
+   "note": {
+    "zh": "不得超过75岁。",
+    "en": "Not over 75."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ],
+   "note": {
+    "zh": "原文是“只可连选一次”。",
+    "en": "The text says re-eligible only once."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 23 à 41, 92, 93",
+    "quote": "il est jugé par la Haute Cour de Justice.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "通读全文，没有人能以一纸决定免去总统。",
+    "en": "The full text gives nobody the power to dismiss the President by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "MR-04"
+   ],
+   "note": {
+    "zh": "永久不能履职的，由宪法委员会确认，总统或总理提请。叛国由高等司法法院审判，条文没有写定罪后怎样离任。",
+    "en": "The Constitutional Council establishes permanent incapacity on a request from the President or the Prime Minister. High treason is tried by the High Court of Justice, but the text does not say how a conviction ends the term."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "MR-04"
+   ],
+   "note": {
+    "zh": "国民议会议长，其次是宪法委员会主席。",
+    "en": "The Speaker of the National Assembly, then the President of the Constitutional Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "earlyElection",
+   "basis": "law",
+   "claims": [
+    "MR-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-04"
+   ],
+   "note": {
+    "zh": "不可抗力除外。",
+    "en": "Except in cases of force majeure."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MR-12"
+   ],
+   "cite": {
+    "article": "Art. 42",
+    "quote": "Il dirige et coordonne l’action du Gouvernement.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "总理在总统领导下确定政府政策，部长会议由总统主持。",
+    "en": "The Prime Minister sets the policy of the Government under the authority of the President, who chairs the Council of Ministers."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 30, 42, 43, 74, 75",
+    "quote": "Il nomme le Premier Ministre et met fin à ses fonctions.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "有关总理的各条没有写年数。",
+    "en": "The articles on the Prime Minister give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "MR-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "MR-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MR-08",
+    "MR-09",
+    "MR-10"
+   ],
+   "note": {
+    "zh": "总统职位出缺时，政府也视为辞职。",
+    "en": "The Government is also deemed to have resigned when the presidency falls vacant."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MR-08",
+    "MR-09",
+    "MR-10"
+   ],
+   "note": {
+    "zh": "总统职位出缺时，政府也视为辞职。",
+    "en": "The Government is also deemed to have resigned when the presidency falls vacant."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "MR-08",
+    "MR-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MR-08",
+    "MR-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "MR-07",
+    "MR-09"
+   ],
+   "note": {
+    "zh": "任命后一个月内，总理须就纲领提出信任问题。反对票达到全体议员过半数，政府辞职。",
+    "en": "Within a month of appointment the Prime Minister must stake the Government’s confidence on its programme. It resigns if a majority of all deputies vote against."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MR-10",
+    "MR-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 74, 75",
+    "quote": "entraîne la démission immédiate du Gouvernement.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "第74、75条没有要求同时提出接任人。",
+    "en": "Articles 74 and 75 do not require naming a successor."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MR-10"
+   ],
+   "note": {
+    "zh": "只计赞成票。",
+    "en": "Only votes in favour are counted."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 48,
+    "unit": "hour"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceBan",
+   "state": "stated",
+   "value": "barSameGround",
+   "basis": "law",
+   "claims": [
+    "MR-10"
+   ],
+   "note": {
+    "zh": "动议被否决的，签署人同一会期不得再提；对付信任表决的动议除外。",
+    "en": "If a motion fails, its signatories may not file another in the same session, except in answer to a confidence question."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "MR-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "MR-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "MR-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "collectiveResponsibility",
+   "basis": "law",
+   "claims": [
+    "MR-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "MR-25"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministerMembership",
+   "state": "stated",
+   "value": "mustLeaveSeat",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 44",
+    "quote": "Les fonctions des membres du gouvernement sont incompatibles avec l'exercice de tout mandat parlementaire",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MR-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 176,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "须先征询总理和议长。",
+    "en": "After consulting the Prime Minister and the Speaker."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "短期内两次因失去信任更换政府的，第77条另有规定。期限阿拉伯语本写36个月，法语本写36天。",
+    "en": "Article 77 has a separate rule after two changes of Government through lost confidence within a short time: 36 months in the Arabic text, 36 days in the French."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "解散后的选举过后12个月内、行使非常权力期间、代行总统期间都不行。",
+    "en": "Barred for 12 months after an election that follows a dissolution, while exceptional powers are in use, and by an acting President."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "解散后的选举过后12个月内、行使非常权力期间、代行总统期间都不行。",
+    "en": "Barred for 12 months after an election that follows a dissolution, while exceptional powers are in use, and by an acting President."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "解散后的选举过后12个月内、行使非常权力期间、代行总统期间都不行。",
+    "en": "Barred for 12 months after an election that follows a dissolution, while exceptional powers are in use, and by an acting President."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-16"
+   ],
+   "note": {
+    "zh": "至少30天。",
+    "en": "At least 30 days."
+   }
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-15",
+    "MR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Communiqué du Conseil des Ministres du 11 janvier 2023, point 3",
+    "quote": "élus suivant le mode de scrutin majoritaire à deux tours dans toutes les circonscriptions électorales de 1 et 2 sièges",
+    "source": "cm23"
+   },
+   "note": {
+    "zh": "本组就是只有1席的选区。依据的是2023年1月内阁会议对组织法草案的说明，后来通过的组织法原文没有引。",
+    "en": "This group is the constituencies with one seat. This rests on the Council of Ministers’ account of the draft organic law in January 2023; the law as adopted is not cited."
+   }
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ],
+   "note": {
+    "zh": "单席和两席选区各有多少席，写在组织法附表里，没有找到能引用的文本。现有来源只说全院176席中125席由各选区选出，其中4席在国外。",
+    "en": "How many seats fall in one-seat and in two-seat constituencies is set by the table annexed to the organic law, of which no citable copy was found. Available sources only say that 125 of the 176 seats are filled in constituencies, four of them abroad."
+   }
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 45 à 55",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22 nouveau",
+    "quote": "Le député qui démissionne de son parti en cours de mandat perd ipso facto son siège.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "任内退党的，自动失去席位。第2018-030号组织法全文没有读到。",
+    "en": "A deputy who leaves the party during the term loses the seat automatically. The full text of Organic Law 2018-030 was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesSingleMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7 nouveau",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由宪法委员会确认失去资格。",
+    "en": "The Constitutional Council establishes forfeiture when a deputy is ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-15",
+    "MR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Communiqué du Conseil des Ministres du 11 janvier 2023, point 3",
+    "quote": "élus suivant le mode de scrutin majoritaire à deux tours dans toutes les circonscriptions électorales de 1 et 2 sièges",
+    "source": "cm23"
+   },
+   "note": {
+    "zh": "本组就是有2席的选区。依据的是2023年1月内阁会议对组织法草案的说明，后来通过的组织法原文没有引。",
+    "en": "This group is the constituencies with two seats. This rests on the Council of Ministers’ account of the draft organic law in January 2023; the law as adopted is not cited."
+   }
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 24, 25",
+    "quote": "Dans les circonscriptions électorales ayant plus de deux sièges, le scrutin sera un scrutin de liste à la représentation proportionnelle à un tour.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "第2012-029号组织法第24、25条没有写最低得票。第22条的5%只管退还保证金。",
+    "en": "Articles 24 and 25 of Organic Law 2012-029 set no minimum share. The 5% in Article 22 concerns only the deposit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "MR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ],
+   "note": {
+    "zh": "单席和两席选区各有多少席，写在组织法附表里，没有找到能引用的文本。现有来源只说全院176席中125席由各选区选出，其中4席在国外。",
+    "en": "How many seats fall in one-seat and in two-seat constituencies is set by the table annexed to the organic law, of which no citable copy was found. Available sources only say that 125 of the 176 seats are filled in constituencies, four of them abroad."
+   }
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 45 à 55",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22 nouveau",
+    "quote": "Le député qui démissionne de son parti en cours de mandat perd ipso facto son siège.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "任内退党的，自动失去席位。第2018-030号组织法全文没有读到。",
+    "en": "A deputy who leaves the party during the term loses the seat automatically. The full text of Organic Law 2018-030 was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesTwoMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7 nouveau",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由宪法委员会确认失去资格。",
+    "en": "The Constitutional Council establishes forfeiture when a deputy is ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-15",
+    "MR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Communiqué du Conseil des Ministres du 11 janvier 2023, point 3",
+    "quote": "élus suivant le système de listes à la proportionnelle à un tour dans les circonscriptions électorales de 3 sièges et plus",
+    "source": "cm23"
+   },
+   "note": {
+    "zh": "本组是3席以上的选区。最多几席写在法定附表里，没有找到能引用的文本。依据的是2023年1月内阁会议对组织法草案的说明，后来通过的组织法原文没有引。",
+    "en": "This group is the constituencies with three seats or more. The highest number is in the statutory table, of which no citable copy was found. This rests on the Council of Ministers’ account of the draft organic law in January 2023; the law as adopted is not cited."
+   }
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 24, 25",
+    "quote": "Dans les circonscriptions électorales ayant plus de deux sièges, le scrutin sera un scrutin de liste à la représentation proportionnelle à un tour.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "第2012-029号组织法第24、25条没有写最低得票。第22条的5%只管退还保证金。",
+    "en": "Articles 24 and 25 of Organic Law 2012-029 set no minimum share. The 5% in Article 22 concerns only the deposit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 37,
+   "basis": "judgment",
+   "claims": [
+    "MR-15",
+    "MR-E01",
+    "MR-E04"
+   ],
+   "note": {
+    "zh": "算出来的：176席的一半（88席）按比例制选出，减去三份全国名单的51席。没有哪份来源直接写37。",
+    "en": "A calculation: half of the 176 seats (88) are filled by proportional lists, less the 51 seats of the three national lists. No source states 37 directly."
+   }
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 45 à 55",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22 nouveau",
+    "quote": "Le député qui démissionne de son parti en cours de mandat perd ipso facto son siège.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "任内退党的，自动失去席位。第2018-030号组织法全文没有读到。",
+    "en": "A deputy who leaves the party during the term loses the seat automatically. The full text of Organic Law 2018-030 was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesMultiMember",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7 nouveau",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由宪法委员会确认失去资格。",
+    "en": "The Constitutional Council establishes forfeiture when a deputy is ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-15",
+    "MR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 11,
+    "max": 20
+   },
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ],
+   "note": {
+    "zh": "三份名单各算一个全国选区：综合20席、妇女20席、青年11席。",
+    "en": "Each of the three lists is its own nationwide constituency: 20 general, 20 women’s and 11 youth seats."
+   }
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 24, 25",
+    "quote": "Dans les circonscriptions électorales ayant plus de deux sièges, le scrutin sera un scrutin de liste à la représentation proportionnelle à un tour.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "第2012-029号组织法第24、25条没有写最低得票。第22条的5%只管退还保证金。",
+    "en": "Articles 24 and 25 of Organic Law 2012-029 set no minimum share. The 5% in Article 22 concerns only the deposit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forWomen",
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ],
+   "cite": {
+    "article": "L.O. n° 2012-029, art. 3 nouveau",
+    "quote": "vingt députées élues sur une liste nationale réservée aux femmes.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "20席留给女性名单，11席留给青年名单。",
+    "en": "Twenty seats go to a women’s list and eleven to a youth list."
+   }
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forOtherGroup",
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ],
+   "note": {
+    "zh": "20席留给女性名单，11席留给青年名单。",
+    "en": "Twenty seats go to a women’s list and eleven to a youth list."
+   }
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 51,
+   "basis": "law",
+   "claims": [
+    "MR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 45 à 55",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22 nouveau",
+    "quote": "Le député qui démissionne de son parti en cours de mandat perd ipso facto son siège.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "任内退党的，自动失去席位。第2018-030号组织法全文没有读到。",
+    "en": "A deputy who leaves the party during the term loses the seat automatically. The full text of Organic Law 2018-030 was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesNationalLists",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7 nouveau",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由宪法委员会确认失去资格。",
+    "en": "The Constitutional Council establishes forfeiture when a deputy is ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "四席怎样分选区，写在2023年的组织法里，没有找到能引用的文本。现有来源只说国外4席由旅居国外的公民直接选举。",
+    "en": "How the four seats are divided into constituencies is set by the 2023 organic law, of which no citable copy was found. Available sources only say that citizens abroad directly elect four deputies."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MR-E04"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "separateRoll",
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "MR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "firstRoundShare",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "runoffEntry",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "runoffRule",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ],
+   "note": {
+    "zh": "用哪种选法要看每个选区有几席：1席、2席用两轮多数制，3席以上用比例制。国外选区各有几席没有找到能引用的文本。",
+    "en": "The method depends on the size of each constituency: two-round majority for one or two seats, proportional lists for three or more. No citable text on the size of the constituencies abroad was found."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forOverseas",
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MR-E05"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MR-02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "Les députés à l’Assemblée Nationale sont élus pour cinq (5) ans au suffrage universel direct.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "宪法第45至55条和第2012-029号组织法没有写届数上限。",
+    "en": "Articles 45 to 55 and Organic Law 2012-029 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MR-15"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 45 à 55",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22 nouveau",
+    "quote": "Le député qui démissionne de son parti en cours de mandat perd ipso facto son siège.",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "任内退党的，自动失去席位。第2018-030号组织法全文没有读到。",
+    "en": "A deputy who leaves the party during the term loses the seat automatically. The full text of Organic Law 2018-030 was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7 nouveau",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "lo12"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由宪法委员会确认失去资格。",
+    "en": "The Constitutional Council establishes forfeiture when a deputy is ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MR-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MR-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "MR-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "MR-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MR-19"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-19"
+   ],
+   "note": {
+    "zh": "最早第8天。",
+    "en": "No earlier than the eighth day."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "组织法和议事规则必须送审。",
+    "en": "Organic laws and the Assembly’s rules are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "组织法和议事规则必须送审。",
+    "en": "Organic laws and the Assembly’s rules are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "组织法和议事规则必须送审。",
+    "en": "Organic laws and the Assembly’s rules are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "组织法和议事规则必须送审。",
+    "en": "Organic laws and the Assembly’s rules are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ],
+   "note": {
+    "zh": "组织法和议事规则必须送审。",
+    "en": "Organic laws and the Assembly’s rules are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 87",
+    "quote": "Une disposition déclarée inconstitutionnelle ne peut être promulguée ni mise en application.",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "议员提案须至少三分之一议员签署。",
+    "en": "A proposal by deputies needs the signatures of at least a third of them."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "议员提案须至少三分之一议员签署。",
+    "en": "A proposal by deputies needs the signatures of at least a third of them."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "原则指多元政治和权力轮替。",
+    "en": "The principles are pluralism and the alternation of power."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "原则指多元政治和权力轮替。",
+    "en": "The principles are pluralism and the alternation of power."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedTerms",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "原则指多元政治和权力轮替。",
+    "en": "The principles are pluralism and the alternation of power."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "otherProtectedMatter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99",
+    "quote": "si elle met en cause l'existence de l'Etat ou porte atteinte à l'intégrité du territoire",
+    "source": "f"
+   },
+   "note": {
+    "zh": "国家存在和领土完整。",
+    "en": "The existence of the State and its territorial integrity."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInVacancy",
+   "basis": "law",
+   "claims": [
+    "MR-04"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ],
+   "note": {
+    "zh": "有效票简单多数。",
+    "en": "A simple majority of valid votes."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "MR-22"
+   ],
+   "note": {
+    "zh": "宪法只写由民选议会自主管理，权限由法律规定。地方法律没有读到。",
+    "en": "The constitution mentions only self-administration by elected councils; the statutes that set the powers were not available."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "MR-24"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "L’état de siège et l’état d'urgence sont décrétés par le Président de la République, pour une durée maximale de trente (30) jours.",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "Cette durée peut être prorogée par le Parlement.",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "L’état de siège et l’état d'urgence sont décrétés par le Président de la République, pour une durée maximale de trente (30) jours.",
+    "source": "f"
+   }
+  },
+  {
+   "obj": "emergencyExceptional",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 39",
+    "quote": "le Président de la République prend les mesures exigées par ces circonstances après consultation officielle du Premier ministre",
+    "source": "f"
+   },
+   "note": {
+    "zh": "还须征询议长和宪法委员会。",
+    "en": "The Speaker and the Constitutional Council must also be consulted."
+   }
+  },
+  {
+   "obj": "emergencyExceptional",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 39",
+    "quote": "L'Assemblée Nationale ne peut être dissoute pendant l'exercice des pouvoirs exceptionnels.",
+    "source": "f"
+   },
+   "note": {
+    "zh": "期间不得解散国民议会。",
+    "en": "The National Assembly may not be dissolved meanwhile."
+   }
+  }
+ ]
+}

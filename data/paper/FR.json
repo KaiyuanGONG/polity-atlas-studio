@@ -1,0 +1,341 @@
+{
+  "name": ["法国", "France"],
+  "native": "République française",
+  "figures": {
+    "seats": {"from": "FR-31", "read": "不超过 {} 名"},
+    "senators": {"from": "FR-32", "read": "不超过 {} 名"},
+    "goal": {"from": "FR-03", "of": "seats"},
+    "signTo": {"from": "FR-03", "read": "至少本院{}议员签署", "of": "seats"},
+    "hours": {"from": "FR-03", "read": "提交满{}小时"}
+  },
+  "nodes": {
+    "president": {
+      "is": ["president"],
+      "name": ["总统", "President"],
+      "native": "Président de la République",
+      "line": ["任命总理，可以解散国民议会", "Appoints the Prime Minister. May dissolve the National Assembly.", "FR-02 FR-24 FR-01 fr6 fr8 fr12"]
+    },
+    "pm": {
+      "is": ["primeMinister"],
+      "name": ["总理", "Prime Minister"],
+      "native": "Premier ministre",
+      "wall": ["", "PM"],
+      "line": ["领导政府，政府对议会负责", "Directs the Government, which answers to Parliament.", "FR-02 FR-08 FR-10 fr8 fr21 fr20"]
+    },
+    "assembly": {
+      "is": ["nationalAssembly", "deputies"],
+      "name": ["国民议会", "National Assembly"],
+      "native": "Assemblée nationale",
+      "line": ["可以通过不信任案", "Can adopt a motion of censure.", "FR-31 FR-03 fr24 fr49"],
+      "seats": "seats"
+    },
+    "senate": {
+      "is": ["senate", "senators"],
+      "name": ["参议院", "Senate"],
+      "native": "Sénat",
+      "line": ["间接选举，代表地方单位", "Elected indirectly. Represents the territorial communities.", "FR-33 FR-34 fr24"],
+      "seats": "senators"
+    },
+    "council": {
+      "is": ["constitutionalCouncil", "councilMembers"],
+      "name": ["宪法委员会", "Constitutional Council"],
+      "native": "Conseil constitutionnel",
+      "line": ["审查法律是否合宪", "Reviews whether laws are constitutional.", "FR-35 FR-39 FR-40 fr56 fr61"]
+    },
+    "voters": {
+      "is": ["voters"],
+      "name": ["选民", "Voters"],
+      "native": "Électeurs",
+      "line": ["直接选举总统和国民议会", "Directly elect the President and the National Assembly.", "FR-01 FR-28 fr6 fr24"]
+    },
+    "funnel": {
+      "name": ["两轮投票", "Two-round voting"],
+      "native": "Scrutin à deux tours",
+      "line": ["选国民议会：首轮要过两道线，次轮得票最多者当选", "For the National Assembly: two thresholds in the first round, the most votes wins the second.", "FR-28 FR-29 FR-30 frL123 frL126"]
+    },
+    "local": {
+      "is": ["localAuthorities"],
+      "name": ["地方单位", "Territorial communities"],
+      "native": "Collectivités territoriales",
+      "tag": ["", "Communities"],
+      "line": ["由民选议事会自主管理", "Run their own affairs through elected councils.", "FR-44 fr72"]
+    },
+    "parties": {
+      "is": ["parties"],
+      "name": ["政党", "Political parties"],
+      "native": "Partis politiques",
+      "line": ["自由组成，参与选举", "Form freely and take part in elections.", "FR-45 fr4"]
+    },
+    "revision": {
+      "is": ["revision"],
+      "name": ["修宪", "Constitutional amendment"],
+      "native": "Révision",
+      "tag": ["", "Amendment"],
+      "line": ["两院通过，再经公投或联席会议批准", "Passed by both chambers, then approved by referendum or by the two chambers in Congress.", "FR-46 FR-47 FR-48 fr89"]
+    }
+  },
+  "relations": {
+    "elect-president": {"from": "voters", "to": "president", "verb": ["直接选举", "directly elect", "FR-01 fr6"], "say": ["选民直接选举总统", "Voters directly elect the President"]},
+    "elect-assembly": {
+      "from": "voters",
+      "to": "assembly",
+      "verb": ["直接选举", "directly elect", "FR-28 fr24"],
+      "say": ["选民直接选举国民议会", "Voters directly elect the National Assembly"]
+    },
+    "appoint-pm": {"from": "president", "to": "pm", "verb": ["任命", "appoints", "FR-02 fr8"], "say": ["总统任命总理", "The President appoints the Prime Minister"]},
+    "censure": {
+      "from": "assembly",
+      "to": "pm",
+      "verb": ["对政府的不信任案", "can censure the Government", "FR-03 fr49"],
+      "say": ["国民议会可以通过对政府的不信任案", "The National Assembly can adopt a motion of censure against the Government"],
+      "apart": "资料里不信任案针对的是政府，画面上政府没有单独的机构，线画到总理"
+    },
+    "resign": {
+      "from": "pm",
+      "to": "president",
+      "verb": ["递交政府辞呈", "submits resignation", "FR-04 fr50"],
+      "say": ["总理向总统递交政府辞呈", "The Prime Minister submits the Government’s resignation to the President"]
+    },
+    "dissolve": {
+      "from": "president",
+      "to": "assembly",
+      "verb": ["解散", "may dissolve", "FR-24 fr12"],
+      "say": ["总统可以解散国民议会", "The President may dissolve the National Assembly"]
+    },
+    "name-council": {
+      "from": "president",
+      "to": "council",
+      "verb": ["任命三名成员", "appoints three members", "FR-35 fr56"],
+      "say": ["总统任命宪法委员会的三名成员", "The President appoints three members of the Constitutional Council"]
+    },
+    "refer-law": {
+      "from": "assembly",
+      "to": "council",
+      "verb": ["六十名议员可提请审查", "60 members may refer a law", "FR-39 fr61"],
+      "say": ["六十名国民议会议员可以把法律提请宪法委员会审查", "Sixty members of the National Assembly may refer a law to the Constitutional Council"],
+      "apart": "资料里有权提请审查的有好几方，六十名国民议会议员是其中之一，线从国民议会画出"
+    },
+    "local-senate": {
+      "from": "senate",
+      "to": "local",
+      "verb": ["代表", "represents", "FR-34 fr24"],
+      "say": ["参议院代表地方单位", "The Senate represents the territorial communities"]
+    }
+  },
+  "chapters": {
+    "exec": [
+      ["总统由全民直接选举产生，任期五年，连续任职不超过两届。", "Voters directly elect the President for five years, with no more than two consecutive terms.", "FR-01 fr6"],
+      ["总理由总统任命，条文没有要求议会先行选举。", "The President appoints the Prime Minister. The article requires no prior election by Parliament.", "FR-02 fr8"],
+      ["不信任案通过后，总理必须递交政府辞呈。", "Once a motion of censure is adopted, the Prime Minister must submit the Government’s resignation.", "FR-04 fr50"]
+    ],
+    "parl": [
+      ["国民议会最多 {seats} 席，由选民直接选举。", "The National Assembly has at most {seats} members, elected directly by the voters.", "FR-31 FR-28 fr24"],
+      ["参议院最多 {senators} 席，间接选举，代表地方单位。", "The Senate has at most {senators} members. It is elected indirectly and represents the territorial communities.", "FR-32 FR-33 FR-34 fr24"],
+      ["只有国民议会能通过不信任案，参议院不能。", "Only the National Assembly can adopt a motion of censure. The Senate cannot.", "FR-03 FR-10 fr49"]
+    ],
+    "elec": [
+      ["每个选区选出一名国民议会议员，最多投两轮。", "Each constituency elects one member of the National Assembly, in two rounds at most.", "FR-28 frL123"],
+      ["首轮当选要过两道线：有效票过半，且达到登记选民的四分之一。", "Winning in the first round takes more than half the valid votes, and a quarter of registered voters.", "FR-29 frL126"],
+      ["总统选举首轮没人过半，通常在之后第十四天投第二轮。", "If no one wins a majority for President, a second round is normally held on the fourteenth day after.", "FR-27 fr7"]
+    ],
+    "jud": [
+      ["宪法委员会有九名任命成员，任期九年，不得连任。", "The Constitutional Council has nine appointed members. Their nine-year term cannot be renewed.", "FR-38 fr56"],
+      ["法律公布之前，可以提请它审查是否合宪。", "Before a law is promulgated, it can be referred to the Council for constitutional review.", "FR-39 fr61"],
+      ["总统是司法机关独立的保障者。", "The President is guarantor of the independence of the judicial authority.", "FR-41 fr64"]
+    ],
+    "local": [
+      ["国家不可分，组织上实行地方分权。", "The Republic is indivisible, and its organisation is decentralised.", "FR-42 fr1"],
+      ["地方单位包括市镇、省和大区等。", "Territorial communities include the communes, the departments and the regions.", "FR-43 fr72"],
+      ["各地由民选议事会自主管理。", "They run their own affairs through elected councils.", "FR-44 fr72"]
+    ],
+    "party": [
+      ["政党参与选举，自由组成和活动，须遵循国家主权和民主原则。", "Parties form and act freely and take part in elections. They must respect national sovereignty and democracy.", "FR-45 fr4"],
+      ["修宪要两院通过同一文本，再经公民投票。", "To amend the Constitution, both chambers pass the same text, which then goes to a referendum.", "FR-46 FR-47 fr89"],
+      ["总统提出的草案也可以不公投，改交两院联席会议，获有效票五分之三即通过。", "A bill put forward by the President can skip the referendum and go to both chambers in Congress. It passes with three-fifths of the valid votes.", "FR-48 FR-49 fr89"]
+    ]
+  },
+  "practice": [
+    {
+      "ch": "parl",
+      "t": ["国民议会在 1962 年和 2024 年各通过过一次不信任案。", "The National Assembly adopted a motion of censure in 1962, and another in 2024.", "FR-50 FR-09"],
+      "src": ["法国国民议会网站第 64 号综述", "National Assembly website, summary sheet no. 64"],
+      "source": "FR.censureGuide"
+    },
+    {
+      "ch": "exec",
+      "t": ["1986、1993 和 1997 年，议会多数和总统政见不同，总统任命了能得到多数赞成的总理。", "In 1986, 1993 and 1997 the majority in the National Assembly and the President held different political views. The President appointed a Prime Minister that majority would support.", "FR-06"],
+      "src": ["法国宪法委员会网站对共治的说明", "Constitutional Council website, on cohabitation"],
+      "source": "FR.cohabitation"
+    }
+  ],
+  "lever": {
+    "name": ["不信任案", "Motion of censure"],
+    "native": "Motion de censure",
+    "why": {
+      "say": ["这根拉杆演的是离任：国民议会通过不信任动议，整个政府就要辞职。法国的总统由选民直接选出，总理由总统任命。选这一段，因为它演出了总理还要对议会负责。", "This lever shows how a government leaves office. Once the National Assembly passes a motion of censure, the whole Government must resign. In France voters elect the President, and the President appoints the Prime Minister. This part was chosen because it shows that the Prime Minister also answers to Parliament.", "FR-03 FR-04 FR-01 FR-02 FR-10 fr49 fr6 fr8 fr20"],
+      "up": ["总理由总统任命，条文没有要求议会先选人。", "The President appoints the Prime Minister. The text does not ask parliament to choose first.", "FR-02"],
+      "down": ["国民议会通过不信任动议以后，总理必须递交整个政府的辞呈。", "Once the National Assembly passes a motion of censure, the Prime Minister must submit the resignation of the whole Government.", "FR-03 FR-04 fr49 fr50"]
+    }
+  },
+  "script": {
+    "ready": {
+      "t": ["把「不信任案」拉到底。", "Pull the motion\nof censure\nall the way down.", "ui"],
+      "s": ["拉的时候，看看议会席位怎么亮起来。", "As you pull, watch the seats light up.", "ui"]
+    },
+    "sign": {
+      "t": ["十分之一的议员签名，提案才算数。", "One tenth of\nmembers must sign\nfor it to count.", "FR-03"],
+      "s": ["{seats} 席满员时，至少 {signTo} 人。", "With all {seats} seats filled, that is at least {signTo}.", "FR-03 FR-31"]
+    },
+    "wait": {"t": ["等满 {hours} 小时，才能投票。", "Then {hours} hours\nmust pass.", "FR-03"], "s": ["这是宪法写明的停顿。", "The Constitution sets this pause.", "FR-03"]},
+    "vote": {
+      "t": ["只数赞成票。", "Only votes\nin favour count.", "FR-03"],
+      "s": ["全体议员过半才通过，满员时是 {goal} 票。", "It takes a majority of all members. With every seat filled, that is {goal}.", "FR-03 FR-31"]
+    },
+    "fail": {"t": ["还没过半，提案没有通过。", "No majority.\nThe motion fails.", "FR-03"], "s": ["再拉一次，一直拉到底。", "Pull again, all the way down.", "ui"]},
+    "fall": {
+      "t": ["通过了，政府辞职。", "It passes.\nThe Government\nresigns.", "FR-03 FR-04"],
+      "s": ["总理必须递交政府辞呈。", "The Prime Minister must submit the Government’s resignation.", "FR-04"]
+    },
+    "letter": {
+      "t": ["辞呈交到总统手里。", "The resignation\ngoes to the\nPresident.", "FR-04"],
+      "s": ["总统据此终止总理的职务。", "The President then ends the Prime Minister’s tenure.", "FR-05"]
+    },
+    "thread": {
+      "t": ["总统接着任命总理。", "The President\nappoints a\nPrime Minister.", "FR-02"],
+      "s": ["新政府同样要对议会负责。", "The new Government answers to Parliament too.", "FR-10"]
+    },
+    "done": {
+      "t": ["国民议会能让政府辞职，总理仍由总统任命。", "The Assembly can make\nthe Government resign.\nThe President still appoints\nthe Prime Minister.", "FR-03 FR-04 FR-02"],
+      "s": ["这就是法国的总统和总理。", "That is France’s President and Prime Minister.", "FR-01 FR-02"]
+    }
+  },
+  "story": ["fr49", "fr50", "fr8"],
+  "articles": {
+    "fr1": {
+      "title": ["共和国的组织", "Organisation of the Republic"],
+      "gist": ["国家不可分，组织上实行地方分权", "The Republic is indivisible and its organisation is decentralised"],
+      "zh": "法兰西是不可分的、世俗的、民主的和社会的共和国。……其组织是地方分权的。",
+      "en": "France is a Republic that is indivisible, secular, democratic and social. […] Its organisation is decentralised."
+    },
+    "fr4": {
+      "title": ["政党", "Political parties"],
+      "gist": ["政党参与选举，自由组成和活动", "Parties take part in elections, and form and act freely"],
+      "para": "第一款",
+      "zh": "政党和政治团体协助选举意志的表达。它们自由组成并自由开展活动。它们必须遵循国家主权和民主的原则。",
+      "en": "Political parties and groups play a part in the expression of the vote. They form and carry on their activities freely. They must respect the principles of national sovereignty and of democracy."
+    },
+    "fr6": {
+      "title": ["总统的产生", "Election of the President"],
+      "gist": ["全民直接选举，任期五年", "Elected directly by the voters for five years"],
+      "para": "第一、二款",
+      "zh": "共和国总统由直接普遍选举产生，任期五年。任何人连续任职不得超过两届。",
+      "en": "The President of the Republic is elected for five years by direct universal suffrage. No one may serve more than two consecutive terms."
+    },
+    "fr7": {
+      "title": ["总统选举的两轮", "Two rounds for the presidency"],
+      "gist": ["过半才当选，否则两人进入第二轮", "More than half the valid votes wins, otherwise two candidates go to a second round"],
+      "para": "第一款",
+      "cut": "Le Président de ~ au premier tour.",
+      "zh": "共和国总统以有效选票的绝对多数当选。第一轮投票未达到绝对多数的，在其后第十四日举行第二轮投票。只有第一轮得票最多的两名候选人可以参加第二轮；得票更多的候选人退出的，由其后的候选人递补。",
+      "en": "The President of the Republic is elected by an absolute majority of the valid votes cast. If no one obtains it in the first round, a second round is held on the fourteenth day that follows. Only two candidates may stand in it, those with the most votes in the first round. If a better-placed candidate withdraws, the next one moves up."
+    },
+    "fr8": {
+      "title": ["任命总理", "Appointing the Prime Minister"],
+      "gist": ["总统任命总理", "The President appoints the Prime Minister"],
+      "para": "第一款",
+      "cut": "Le Président de ~ démission du Gouvernement.",
+      "zh": "共和国总统任命总理。总理提出政府辞呈时，总统终止其职务。",
+      "en": "The President of the Republic appoints the Prime Minister. The President ends the Prime Minister’s tenure when the Prime Minister submits the resignation of the Government."
+    },
+    "fr12": {
+      "title": ["解散国民议会", "Dissolving the National Assembly"],
+      "gist": ["总统咨询后可以解散国民议会", "After consultation, the President may dissolve the National Assembly"],
+      "zh": "共和国总统在咨询总理和两院议长后，可以宣布解散国民议会。大选在解散后至少二十日、至多四十日内举行。……选举后一年内不得再次解散。",
+      "en": "After consulting the Prime Minister and the presidents of the two chambers, the President of the Republic may declare the National Assembly dissolved. A general election is held at least twenty and at most forty days after the dissolution. […] No further dissolution may take place in the year after that election."
+    },
+    "fr20": {
+      "title": ["政府的职责", "Role of the Government"],
+      "gist": ["政府决定国家政策，并对议会负责", "The Government sets national policy and answers to Parliament"],
+      "zh": "政府决定并执行国家政策。……政府依照第四十九条和第五十条规定的条件和程序对议会负责。",
+      "en": "The Government determines and carries out national policy. […] It answers to Parliament under the conditions and procedures set out in Articles 49 and 50."
+    },
+    "fr24": {
+      "title": ["议会两院", "The two chambers of Parliament"],
+      "gist": ["国民议会直接选举，参议院间接选举", "The National Assembly is elected directly, the Senate indirectly"],
+      "para": "第二至四款",
+      "cut": "[…] Il comprend l'Assemblée ~ de la République.",
+      "zh": "议会由国民议会和参议院组成。国民议会议员不超过五百七十七名，由直接选举产生。参议院议员不超过三百四十八名，由间接选举产生，代表共和国各地方单位。",
+      "en": "Parliament consists of the National Assembly and the Senate. Members of the National Assembly, who may number no more than five hundred and seventy-seven, are elected by direct suffrage. The Senate, which may have no more than three hundred and forty-eight members, is elected by indirect suffrage. It represents the territorial communities of the Republic."
+    },
+    "fr49": {
+      "title": ["不信任案", "Motion of censure"],
+      "gist": ["国民议会过半数可以通过不信任案", "The National Assembly can adopt a motion of censure by a majority of its members"],
+      "para": "第二款节录",
+      "cut": "L'Assemblée nationale met ~ membres composant l'Assemblée.",
+      "zh": "国民议会以通过不信任案的方式追究政府的责任。此种提案须有国民议会至少十分之一的议员签署，方可受理。提案提交四十八小时后，方可表决。只统计赞成不信任案的票数，提案须获国民议会全体议员的过半数方为通过。",
+      "en": "The National Assembly holds the Government to account by passing a motion of censure. Such a motion is admissible only if at least one tenth of the members of the National Assembly have signed it. The vote may not take place until forty-eight hours after it is tabled. Only votes in favour of the motion are counted, and it is adopted only by a majority of all the members of the Assembly."
+    },
+    "fr50": {
+      "title": ["政府辞职", "Resignation of the Government"],
+      "gist": ["不信任案通过，总理必须递交政府辞呈", "Once a motion of censure is adopted, the Prime Minister must submit the Government’s resignation"],
+      "zh": "国民议会通过不信任案，或者不赞同政府的施政纲领或总政策声明时，总理必须向共和国总统提出政府辞呈。",
+      "en": "When the National Assembly adopts a motion of censure, or rejects the Government’s programme or a general policy statement, the Prime Minister must submit the resignation of the Government to the President of the Republic."
+    },
+    "fr56": {
+      "title": ["宪法委员会", "Constitutional Council"],
+      "gist": ["九名任命成员，任期九年，不得连任", "Nine appointed members, nine years, not renewable"],
+      "para": "第一、二款节录",
+      "cut": "Le Conseil constitutionnel comprend ~ n'est pas renouvelable. […] Trois des membres ~ président du Sénat. […] En sus des ~ de la République.",
+      "zh": "宪法委员会由九名成员组成，任期九年，不得连任。……三名成员由共和国总统任命，三名由国民议会议长任命，三名由参议院议长任命。……除上述九名成员外，前任共和国总统依法为宪法委员会终身成员。",
+      "en": "The Constitutional Council has nine members, whose term lasts nine years and cannot be renewed. […] Three members are appointed by the President of the Republic, three by the President of the National Assembly and three by the President of the Senate. […] Besides these nine, former Presidents of the Republic belong to the Constitutional Council for life, by right."
+    },
+    "fr61": {
+      "title": ["法律的合宪审查", "Constitutional review of laws"],
+      "gist": ["法律公布前可以提请审查", "A law may be referred for review before it is promulgated"],
+      "para": "第一、二款节录",
+      "cut": "Les lois organiques, […] doivent être soumis ~ ou soixante sénateurs.",
+      "zh": "组织法……必须提交宪法委员会，由它裁定是否符合宪法。为同样目的，法律在公布前，可以由共和国总统、总理、国民议会议长、参议院议长，或者六十名国民议会议员或六十名参议院议员，提请宪法委员会审查。",
+      "en": "Organic laws […] must be submitted to the Constitutional Council, which decides whether they conform to the Constitution. For the same purpose, other laws may be sent to it before promulgation. The President of the Republic, the Prime Minister, the president of either chamber, sixty members of the National Assembly or sixty senators may do so."
+    },
+    "fr64": {
+      "title": ["司法独立", "Judicial independence"],
+      "gist": ["总统是司法机关独立的保障者", "The President guarantees the independence of the judicial authority"],
+      "cut": "Le Président de ~ de l'autorité judiciaire. […] Les magistrats du siège sont inamovibles.",
+      "zh": "共和国总统是司法机关独立的保障者。……审判法官的职位受保障。",
+      "en": "The President of the Republic is guarantor of the independence of the judicial authority. […] Judges have security of tenure."
+    },
+    "fr72": {
+      "title": ["地方单位", "Territorial communities"],
+      "gist": ["地方由民选议事会自主管理", "They run their own affairs through elected councils"],
+      "cut": "Les collectivités territoriales ~ par l'article 74. […] Dans les conditions ~ des conseils élus […].",
+      "zh": "共和国的地方单位为市镇、省、大区、特别地位单位和第七十四条规定的海外单位。……这些单位依照法律规定的条件，由民选议事会自主管理。",
+      "en": "The territorial communities of the Republic are the communes, the departments, the regions, the communities with special status and the overseas communities governed by Article 74. […] Under the conditions laid down by law, they run their own affairs freely through elected councils […]."
+    },
+    "fr89": {
+      "title": ["修改宪法", "Amending the Constitution"],
+      "gist": ["两院通过相同文本，再经公民投票", "Both chambers pass the same text, then a referendum is held"],
+      "cut": "Le projet ou la proposition de révision doit être […] voté par les ~ des suffrages exprimés.",
+      "zh": "修宪草案或提案须……由两院以相同文本表决通过。修改经公民投票批准后最终确定。不过，共和国总统决定将修宪草案提交两院联席会议时，不举行公民投票；此时草案须获有效票五分之三多数方为批准。",
+      "en": "A bill to amend the Constitution, from the Government or from members, must be […] passed by both chambers in identical terms. The amendment is final once approved by referendum. A Government bill is not put to a referendum, however, when the President of the Republic decides to submit it to Parliament meeting in Congress. It is then approved only by a three-fifths majority of the valid votes cast."
+    },
+    "frL123": {
+      "title": ["国民议会的选举方式", "Electing the National Assembly"],
+      "gist": ["每个选区选一人，最多投两轮", "One member per constituency, two rounds at most"],
+      "zh": "国民议会议员以单名选区两轮多数制选举产生。",
+      "en": "Members of the National Assembly are elected in single-member constituencies by majority vote over two rounds."
+    },
+    "frL126": {
+      "title": ["怎样当选", "What it takes to be elected"],
+      "gist": ["首轮要过两道线，次轮得票最多者当选", "Two thresholds in the first round, the most votes in the second"],
+      "zh": "候选人未同时获得下列票数的，不得在第一轮当选：一、有效票的绝对多数；二、相当于登记选民四分之一的票数。第二轮以相对多数当选。票数相同时，年长的候选人当选。",
+      "en": "No one is elected in the first round without obtaining both: 1. an absolute majority of the valid votes cast; 2. a number of votes equal to one quarter of the registered voters. In the second round a relative majority is enough. If votes are equal, the oldest candidate is elected."
+    },
+    "fr21": {
+      "title": ["总理的职责", "What the Prime Minister does"],
+      "gist": ["总理领导政府的行动，保证法律执行", "Directs the Government’s action and sees that the laws are carried out"],
+      "para": "第一款节录",
+      "zh": "总理领导政府的行动。……总理保证法律的执行。",
+      "en": "The Prime Minister directs the action of the Government. […] The Prime Minister sees that the laws are carried out."
+    }
+  }
+}

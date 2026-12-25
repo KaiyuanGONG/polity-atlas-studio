@@ -1,0 +1,1725 @@
+{
+ "country": "KN",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "圣基茨和尼维斯",
+   "en": "Saint Kitts and Nevis"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "君主",
+   "en": "Sovereign"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "gg",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "reps",
+   "partOf": "soleChamber",
+   "zh": "民选代表",
+   "en": "Representatives"
+  },
+  {
+   "id": "soleChamberSeatsSenatorsPm",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "soleChamber",
+   "zh": "总理建议任命的参议员",
+   "en": "Senators appointed on the Prime Minister’s advice"
+  },
+  {
+   "id": "soleChamberSeatsSenatorsOpposition",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "soleChamber",
+   "zh": "反对党领袖建议任命的参议员",
+   "en": "Senators appointed on the Opposition Leader’s advice"
+  },
+  {
+   "id": "soleChamberSeatsExOfficio",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "因职议员（院外议长、总检察长）",
+   "en": "Ex officio seats (outside Speaker, Attorney-General)"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款的路径",
+   "en": "Route for ordinary provisions"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第38条、附表一和其中所列条款的路径",
+   "en": "Route for section 38, Schedule 1 and the provisions it lists"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "island",
+   "zh": "尼维斯岛（尼维斯岛议会和行政机构）",
+   "en": "Nevis (Nevis Island Legislature and Administration)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "shall be a sovereign democratic federal state",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第1条写圣基茨岛和尼维斯岛是一个联邦国家，国名之一也叫“联邦”。圣基茨岛没有自己的立法机关。",
+    "en": "Section 1 calls the two islands a federal state, and one of the permitted names uses the word Federation. The island of Saint Christopher has no legislature of its own."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "may be styled Saint Christopher and Nevis or Saint Kitts and Nevis",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国名和第一章没有写共和国或君主国。",
+    "en": "Neither the name nor Chapter I uses the word republic or monarchy."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "KN-03"
+   ],
+   "note": {
+    "zh": "写在君主名下，总督可代为行使，一般须照内阁的建议办。",
+    "en": "Vested in the Sovereign. The Governor-General may exercise it and as a rule must act on the advice of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "KN-23"
+   ],
+   "note": {
+    "zh": "写在结社自由一条里：可以组建或加入政党。",
+    "en": "Stated in the section on freedom of association: people may form or belong to political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "KN-20"
+   ],
+   "cite": {
+    "article": "s. 18(3)",
+    "quote": "shall refer the question to the High Court unless, in his or her opinion, the raising of the question is merely frivolous or vexatious",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院和枢密院。下级法院遇到基本权利问题，可以移送高等法院，当事人要求时须移送，除非明显无理。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and the Sovereign in Council. Lower courts may refer rights questions to it and must do so if a party asks, unless the question is frivolous."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "KN-20"
+   ],
+   "cite": {
+    "article": "s. 18(1)",
+    "quote": "may apply to the High Court for redress",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "向高等法院申请。被拘留的人可以由别人代为申请。",
+    "en": "By application to the High Court. Someone else may apply for a detained person."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 76(1)–(2)",
+    "quote": "There shall be a Director of Audit whose office shall be a public office.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "审计长每年至少审计一次公共账目。",
+    "en": "The Director of Audit audits public accounts at least once a year."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 33(1), 34(1)",
+    "quote": "There shall be a Supervisor of Elections whose duty it shall be to exercise general supervision over the registration of voters in elections of Representatives and over the conduct of such elections",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举监督官管选民登记和选举，另有选举委员会（第33条）。选区划界又另有委员会（第49条）。东加勒比各国共用的司法和法律服务委员会由《最高法院令》设立，宪法没有设立的专条，所以没有填。",
+    "en": "The Supervisor of Elections oversees registration and elections, alongside an Electoral Commission (section 33). A separate commission reviews constituency boundaries (section 49). The Judicial and Legal Services Commission shared by Eastern Caribbean states is set up by the Supreme Court Order, not by a section of the Constitution, so it is not entered."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "KN-02",
+    "KN-03",
+    "KN-18"
+   ],
+   "note": {
+    "zh": "宪法没有用“国家元首”一词。条文写总督代表君主行使职权，行政权归君主，所以君主是元首。",
+    "en": "The Constitution does not use the words head of state. The Governor-General acts for the Sovereign, in whom executive authority is vested, so the Sovereign is the head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "KN-01",
+    "KN-25"
+   ],
+   "note": {
+    "zh": "《王位继承法》在本国适用英国2013年的《王位继承法》和后来修改它的法律。宪法没有写继承顺序。",
+    "en": "The Succession to the Crown Act applies the United Kingdom’s 2013 Act and any later Act amending it. The Constitution does not state the order of succession."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主的任期。",
+    "en": "A search of the full Constitution finds no term for the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-01",
+    "KN-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-01",
+    "KN-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-01",
+    "KN-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去君主。",
+    "en": "A search of the full Constitution finds no power to dismiss the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主怎样提前离任。",
+    "en": "A search of the full Constitution finds nothing on the Sovereign leaving early."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "KN-01",
+    "KN-25"
+   ],
+   "note": {
+    "zh": "世袭君主按填法归这一项。条文只写继任者继承称号，没有写年限。",
+    "en": "Hereditary monarchs are recorded here. The text refers to heirs and successors and gives no number of years."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写任职多久由君主决定，没有写年数。",
+    "en": "The text has the Governor-General serve at the Sovereign’s pleasure and gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文只写由君主任命本国公民，没有写须根据谁的提名或建议。",
+    "en": "The text says the Sovereign appoints a citizen and does not require anyone’s nomination or advice."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "KN-02"
+   ],
+   "cite": {
+    "article": "s. 21",
+    "quote": "shall hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "KN-05",
+    "KN-06",
+    "KN-27"
+   ],
+   "note": {
+    "zh": "内阁由总理和其他部长组成，负责向总督提出治理国家的建议，对国民议会集体负责。其他部长照总理的建议任命。",
+    "en": "The Cabinet, made up of the Prime Minister and other ministers, advises the Governor-General on governing and is collectively responsible to the National Assembly. Other ministers are appointed on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KN-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-08",
+    "KN-09",
+    "KN-26"
+   ],
+   "note": {
+    "zh": "第52条没有写年数。",
+    "en": "Section 52 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-08",
+    "KN-26"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-08",
+    "KN-26"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "KN-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "KN-04"
+   ],
+   "note": {
+    "zh": "总督自行判断哪位民选代表可能得到多数代表支持。",
+    "en": "The Governor-General judges which Representative is likely to command the support of a majority of the Representatives."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "KN-08",
+    "KN-09"
+   ],
+   "cite": {
+    "article": "s. 52(7)",
+    "quote": "the Governor-General may remove the Prime Minister from office",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "列明两种情形。不信任决议后三天内既不辞职也不建议解散的，必须免职。大选后国民议会首次开会前，总督认为总理得不到多数代表支持的，可以免职。",
+    "en": "Two cases are listed. The Prime Minister must be removed on neither resigning nor advising dissolution within three days of a no-confidence resolution. Between a general election and the first sitting, removal is allowed if the Governor-General judges that the Prime Minister cannot command a majority of the Representatives."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "KN-07",
+    "KN-08"
+   ],
+   "note": {
+    "zh": "不信任决议须全体民选代表过半数。总理可以在三天内改为建议解散议会。",
+    "en": "The resolution needs a majority of all Representatives. Within three days the Prime Minister may advise dissolution instead."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "KN-09"
+   ],
+   "cite": {
+    "article": "s. 52(7)",
+    "quote": "the Governor-General may remove the Prime Minister from office",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只限大选后、国民议会首次开会前，由总督自己判断。",
+    "en": "Only between a general election and the first sitting, on the Governor-General’s own judgment."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "KN-26"
+   ],
+   "note": {
+    "zh": "不因解散而失去议席，或大选后首次开会时不是民选代表的，总理职位随之空缺。",
+    "en": "The office falls vacant on loss of the seat other than by dissolution, or if the holder is not a Representative when the Assembly first meets after a dissolution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "KN-08",
+    "KN-26"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-04",
+    "KN-05",
+    "KN-06"
+   ],
+   "note": {
+    "zh": "第52、53条没有要求议会表决。",
+    "en": "Sections 52 and 53 require no vote in Parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "KN-07",
+    "KN-08"
+   ],
+   "note": {
+    "zh": "总理三天内可以辞职，也可以建议解散；都不做的，总督必须免去总理。总理因此辞职或被免时，其他部长同时离任。",
+    "en": "Within three days the Prime Minister may resign or advise dissolution. Failing both, the Governor-General must remove the Prime Minister. The other ministers leave when the Prime Minister resigns or is removed for this reason."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-07",
+    "KN-08"
+   ],
+   "note": {
+    "zh": "第52条第6款没有要求先选定接任人。",
+    "en": "Section 52(6) does not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "note": {
+    "zh": "议会由君主和国民议会组成，民选代表和参议员同院开会。",
+    "en": "Parliament consists of the Sovereign and one National Assembly, in which Representatives and Senators sit together."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "KN-10"
+   ],
+   "note": {
+    "zh": "总督照总理的建议解散议会。",
+    "en": "The Governor-General dissolves Parliament on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "KN-10"
+   ],
+   "note": {
+    "zh": "总理职位空缺，总督认为短期内没有人能得到多数民选代表支持时，须解散议会，由总督自己判断。",
+    "en": "If the office of Prime Minister is vacant and the Governor-General sees no prospect of finding someone with majority support, the Governor-General must dissolve Parliament on their own judgment."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KN-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KN-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KN-13"
+   ],
+   "cite": {
+    "article": "National Assembly Elections Act s. 91(9)",
+    "quote": "is found to have the largest number of votes shall then be declared by the returning officer or designated officer to be elected",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KN-13"
+   ],
+   "cite": {
+    "article": "National Assembly Elections Act s. 91(9)",
+    "quote": "is found to have the largest number of votes shall then be declared by the returning officer or designated officer to be elected",
+    "source": "elections"
+   },
+   "note": {
+    "zh": "一轮。得票相同的，由在该区登记为选民的选举官投决定票；没有投的，由国民议会从同票者中选定。",
+    "en": "One round. In a tie, a returning officer registered there may cast the deciding vote. Otherwise the Assembly chooses one of the tied candidates."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Assembly Elections Act s. 76",
+    "quote": "No person shall vote for the election of more than one candidate.",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Assembly Elections Act s. 76",
+    "quote": "No person shall vote for the election of more than one candidate.",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 11
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 26(1)(a), Schedule 2 rule 1",
+    "quote": "There shall be not less than eight constituencies in the island of Saint Christopher and not less than three constituencies in the island of Nevis",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "席数等于选区数，圣基茨岛至少8个，尼维斯岛至少3个。现在的数目在划界公告里，手上没有条文。",
+    "en": "One seat for each constituency: at least eight in Saint Christopher and three in Nevis. The current number is in the boundaries proclamation, which is not on hand."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KN-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KN-12"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第31条列出代表失去席位的情形，没有让任何人决定免去代表。",
+    "en": "Section 31 lists how a Representative’s seat is lost and gives nobody a power to dismiss one."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第31条列明的情形即失去席位，例如失去公民身份、长期缺席。有争议时由高等法院裁判（第36条）。",
+    "en": "The seat is lost when a case listed in section 31 arises, such as loss of citizenship or prolonged absence. Disputes go to the High Court (section 36)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 26(2)",
+    "quote": "The number of Senators shall be three or such greater number (not exceeding two-thirds of the number of Representatives) as may be prescribed by Parliament",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "参议员至少3席，议会可以立法增加。反对党领袖提出三分之一，除不尽时进一；其余由总理提出。参议员兼任总检察长时另加一席。",
+    "en": "There are at least three senators and Parliament may raise the number. The Leader of the Opposition advises on one third, rounded up, and the Prime Minister on the rest. One more seat is added while a Senator is Attorney-General."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KN-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "note": {
+    "zh": "总督须照总理的建议任命。",
+    "en": "The Governor-General must follow the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "cite": {
+    "article": "s. 31(2)",
+    "quote": "if his or her appointment is revoked by the Governor-General, acting in accordance with the advice of the Leader of the Opposition",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总督照总理的建议撤销任命。",
+    "en": "The Governor-General revokes the appointment on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "note": {
+    "zh": "由总理决定，总督撤销。",
+    "en": "The Prime Minister decides and the Governor-General makes the revocation."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第31条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 31 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 1
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 26(2)",
+    "quote": "The number of Senators shall be three or such greater number (not exceeding two-thirds of the number of Representatives) as may be prescribed by Parliament",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "参议员至少3席，议会可以立法增加。反对党领袖提出三分之一，除不尽时进一；其余由总理提出。",
+    "en": "There are at least three senators and Parliament may raise the number. The Leader of the Opposition advises on one third, rounded up, and the Prime Minister on the rest."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KN-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第26至31条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 26 to 31."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "note": {
+    "zh": "总督须照反对党领袖的建议任命。反对党领袖职位空缺或来不及征得意见时，总督可以自行判断。",
+    "en": "The Governor-General must follow the Leader of the Opposition’s advice. The Governor-General may decide personally if that office is vacant or its advice cannot be obtained in time."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "cite": {
+    "article": "s. 31(2)",
+    "quote": "if his or her appointment is revoked by the Governor-General, acting in accordance with the advice of the Leader of the Opposition",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总督照反对党领袖的建议撤销任命。",
+    "en": "The Governor-General revokes the appointment on the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "KN-14"
+   ],
+   "note": {
+    "zh": "由反对党领袖决定，总督撤销。",
+    "en": "The Leader of the Opposition decides and the Governor-General makes the revocation."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 31(3)(a)–(c)",
+    "quote": "if he or she is absent from the sittings of the Assembly for such period and in such circumstances as may be prescribed in the rules of procedure of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第31条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 31 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "两席都不一定有：国民议会从议员以外选出议长时有一席，总检察长一职是公务员职位时有一席。院外议长没有表决权（第41条第4款）。",
+    "en": "Neither seat always exists. One arises when the Assembly elects a Speaker from outside its membership, the other while the office of Attorney-General is a public office. An outside Speaker has no vote (section 41(4))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第26条没有写年数。",
+    "en": "The seat goes with the office; section 26 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第26条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Section 26 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "KN-11"
+   ],
+   "cite": {
+    "article": "s. 26(3)–(4)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the Assembly",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "KN-18"
+   ],
+   "note": {
+    "zh": "宪法写总督表示同意或不予同意，一般须照内阁或获授权部长的建议。议事规则第62条另写总督可以在签署前要求议会修改法案。",
+    "en": "The Constitution has the Governor-General signify assent or withhold it, normally on the advice of the Cabinet or an authorised minister. Standing Order 62 also lets the Governor-General ask for amendments before assent."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KN-18"
+   ],
+   "note": {
+    "zh": "第42条没有写不予同意以后议会怎样再通过。议事规则第62条只写总督要求修改的，议会审议后再送签。读了第37至43条。",
+    "en": "Section 42 does not say how Parliament may pass a bill again after assent is withheld. Standing Order 62 only covers amendments requested by the Governor-General. Read: sections 37 to 43."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 2",
+    "quote": "the other law shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只在抵触的范围内无效。",
+    "en": "Void only to the extent of the inconsistency."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KN-24"
+   ],
+   "note": {
+    "zh": "只数民选代表：须全体民选代表的三分之二。修改第104条的部分适用范围，还须尼维斯岛议会同意（第38条第5款）。",
+    "en": "Only Representatives count: two thirds of all of them. Some changes to section 104 also need the consent of the Nevis Island Assembly (section 38(5))."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "KN-24"
+   ],
+   "note": {
+    "zh": "第38条只要求本条、附表一和其中所列条款经公投。",
+    "en": "Section 38 requires a referendum only for that section, Schedule 1 and the provisions listed there."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KN-24"
+   ],
+   "note": {
+    "zh": "只数民选代表：须全体民选代表的三分之二。提出和二读之间至少隔90天。",
+    "en": "Only Representatives count: two thirds of all of them. At least 90 days must pass between introduction and second reading."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "KN-24"
+   ],
+   "note": {
+    "zh": "圣基茨岛和尼维斯岛各须有效票的三分之二。第38条第4款列明的几种修改不用公投。",
+    "en": "Each island must approve by two thirds of the valid votes. Section 38(4) lists a few changes that need no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "KN-22"
+   ],
+   "note": {
+    "zh": "对附表五所列事项有专属立法权。议会的法律只在涉外、国防等列明情形下适用于这些事项。圣基茨岛没有自己的立法机关。",
+    "en": "It has exclusive power over the matters listed in Schedule 5. Acts of Parliament reach those matters only in listed cases such as external affairs and defence. Saint Christopher has no legislature of its own."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "KN-24"
+   ],
+   "cite": {
+    "article": "Schedule 1 Part 1",
+    "quote": "(ix) Chapter X (except sections 104 and 108(2)); (x) Schedules 2 and 5",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "权限写在宪法第37条、第十章和附表五，修改须经公投，尼维斯岛要有三分之二有效票同意。议会可以用三分之二多数单独增加尼维斯的专属事项（第37条第6款）。",
+    "en": "The powers are in section 37, Chapter X and Schedule 5. Changing them needs a referendum with two thirds of the valid votes in Nevis. Parliament alone may add to Nevis’s exclusive matters by a two-thirds vote (section 37(6))."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "KN-22"
+   ],
+   "cite": {
+    "article": "s. 103(1)",
+    "quote": "the Nevis Island Legislature may make laws, which shall be styled Ordinances",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法第十章只为尼维斯岛设立立法机关和行政机构。",
+    "en": "Chapter X creates a legislature and an administration for Nevis only."
+   }
+  }
+ ]
+}

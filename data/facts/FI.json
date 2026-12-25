@@ -1,0 +1,1517 @@
+{
+ "country": "FI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "芬兰",
+   "en": "Finland"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府（国务院）",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会（Eduskunta）",
+   "en": "Eduskunta",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeatsMainland",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "其余12个选区席位",
+   "en": "Seats of the other 12 constituencies"
+  },
+  {
+   "id": "soleChamberSeatsAland",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "奥兰选区席位",
+   "en": "Åland seat"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "laws",
+   "zh": "法律的批准",
+   "en": "Confirmation of laws"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "judicialReview",
+   "zh": "法院对法律的审查",
+   "en": "Judicial review of statutes"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Amendment of the Constitution"
+  },
+  {
+   "id": "amendmentOrdinary",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般程序",
+   "en": "Ordinary procedure"
+  },
+  {
+   "id": "amendmentUrgent",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "紧急程序",
+   "en": "Urgent procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "福利区",
+   "en": "Wellbeing services counties"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "zh": "奥兰省",
+   "en": "Åland"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4 §",
+    "quote": "Suomen alue on jakamaton.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写国家是联邦、单一或不可分。第4条写的是领土不可分割，指的是领土。",
+    "en": "A search of the full text finds no description of the state as federal, unitary or indivisible. Section 4 says the territory is indivisible, which concerns territory only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "1 §",
+    "quote": "Suomi on täysivaltainen tasavalta.",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "FI-12"
+   ],
+   "cite": {
+    "article": "3 § 2 momentti",
+    "quote": "Hallitusvaltaa käyttävät tasavallan presidentti sekä valtioneuvosto",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "FI-24"
+   ],
+   "cite": {
+    "article": "25 § 3 momentti",
+    "quote": "Oikeus asettaa ehdokkaita eduskuntavaaleissa on rekisteröidyillä puolueilla",
+    "source": "pl"
+   },
+   "note": {
+    "zh": "第13条写结社自由，没有提政党。第25、54条写登记政党可以提名候选人。",
+    "en": "Section 13 guarantees freedom of association without naming parties. Sections 25 and 54 let registered parties nominate candidates."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "FI-21"
+   ],
+   "cite": {
+    "article": "106 §",
+    "quote": "tuomioistuimen on annettava etusija perustuslain säännökselle",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在适用某条法律会和宪法明显冲突时。议会的宪法委员会在法案通过前提出意见（第74条），不判断已生效的法律。",
+    "en": "Only where applying the provision would clearly conflict with the Constitution. The parliament’s Constitutional Law Committee gives opinions on bills before adoption (section 74) and does not rule on laws in force."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "21 §",
+    "quote": "oikeus saada oikeuksiaan ja velvollisuuksiaan koskeva päätös tuomioistuimen tai muun riippumattoman lainkäyttöelimen käsiteltäväksi",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "90 §",
+    "quote": "eduskunnan yhteydessä on riippumaton valtiontalouden tarkastusvirasto",
+    "source": "pl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "108 §, 109 §",
+    "quote": "Tehtäväänsä hoitaessaan oikeusasiamies valvoo perusoikeuksien ja ihmisoikeuksien toteutumista.",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会监察专员和政府司法总监都监督机关守法以及基本权利的落实。宪法没有写受理申诉。",
+    "en": "Both the Parliamentary Ombudsman and the Chancellor of Justice oversee the legality of public bodies and the observance of basic rights. The Constitution does not mention complaints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "FI-01",
+    "FI-07",
+    "FI-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索全文没有“国家元首”一词。总统任命政府、签署法律，并会同政府主持外交（第61、79、93条）。",
+    "en": "The words head of state do not appear. The President appoints the Government, signs laws and leads foreign policy together with the Government (sections 61, 79 and 93)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ],
+   "note": {
+    "zh": "只有一名候选人的，不投票即当选。",
+    "en": "A sole candidate is elected without a vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "54 §",
+    "quote": "enemmän kuin puolet annetuista äänistä",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "14 §",
+    "quote": "on oikeus äänestää valtiollisissa vaaleissa ja kansanäänestyksessä",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "54 §",
+    "quote": "Sama henkilö voidaan valita presidentiksi enintään kahdeksi peräkkäiseksi toimikaudeksi.",
+    "source": "pl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第54条只限制连续届数，没有写一生总数。",
+    "en": "Section 54 limits consecutive terms only and gives no lifetime total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "54 §",
+    "quote": "Sama henkilö voidaan valita presidentiksi enintään kahdeksi peräkkäiseksi toimikaudeksi.",
+    "source": "pl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第54条没有写累计年数。",
+    "en": "Section 54 gives no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "由选民选出，没有任命手续。",
+    "en": "Elected by voters; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FI-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写谁能以决定免去总统。",
+    "en": "A search of the full text finds nobody who can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "FI-02"
+   ],
+   "cite": {
+    "article": "55 § 3 momentti",
+    "quote": "valtioneuvosto toteaa hänet pysyvästi estyneeksi hoitamaan presidentintointa",
+    "source": "pl"
+   },
+   "note": {
+    "zh": "只在政府认定总统永久不能履职时，随后尽快另选。弹劾法院可以审理叛国等三类罪，条文只写审理期间停止履职，没有写判决是否免职（第113条）。",
+    "en": "Only where the Government finds the President permanently unable to serve; a new election then follows as soon as possible. The Court of Impeachment can try three kinds of crime, but section 113 says only that the President steps aside during the trial, not whether conviction ends the term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "66 §",
+    "quote": "Pääministeri johtaa valtioneuvoston toimintaa",
+    "source": "pl"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "FI-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "FI-05",
+    "FI-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "由议会选出，没有选区。",
+    "en": "Elected by parliament; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FI-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "FI-05",
+    "FI-06"
+   ],
+   "note": {
+    "zh": "两名人选先后表决都没过半的，进行第三次投票，得票最多的当选。",
+    "en": "If two successive nominees fail to win over half, a third vote is held and the person with most votes is elected."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "FI-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "FI-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "FI-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FI-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第60至67条没有写年数。",
+    "en": "Sections 60 to 67 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "FI-07",
+    "FI-04"
+   ],
+   "note": {
+    "zh": "总统任命议会选出的人。第一个人选由总统根据各党团谈判结果通知议会。",
+    "en": "The President appoints the person parliament has elected. The first nominee is announced by the President on the basis of the groups’ negotiations."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "FI-09",
+    "FI-10"
+   ],
+   "note": {
+    "zh": "政府请辞的，总统批准；失去议会信任的，即使没有请辞也必须免职。条文没有给总统别的免职权。",
+    "en": "The President accepts a resignation on request and must dismiss a Government that has lost parliament’s confidence. No other power of dismissal is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "FI-08",
+    "FI-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "FI-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "FI-05",
+    "FI-06"
+   ],
+   "note": {
+    "zh": "选的是总理。政府上任后还要立即提交施政纲领，议员可以借此提出不信任（第62、44条）。",
+    "en": "The vote elects the Prime Minister. The new Government must then submit its programme without delay, which may lead to a confidence vote (sections 62 and 44)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "FI-08",
+    "FI-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "针对整个政府的。",
+    "en": "When the vote targets the whole Government."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "FI-08",
+    "FI-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只针对一名部长的。",
+    "en": "When it targets one minister only."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FI-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第43、44、64条没有要求先选出接任人。",
+    "en": "Sections 43, 44 and 64 do not require a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "FI-08"
+   ],
+   "cite": {
+    "article": "41 § 2 momentti",
+    "quote": "Päätökset täysistunnossa tehdään annettujen äänten enemmistöllä",
+    "source": "pl"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FI-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "FI-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "FI-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只能在总理提出并说明理由以后，听取各党团意见，并且议会在会期中。条文写总统“可以”下令，没有要求照办。",
+    "en": "Only on a reasoned initiative of the Prime Minister, after hearing the parliamentary groups and while parliament is in session. The text says the President may order the election and does not oblige it."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 6,
+    "max": 37
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "2023 eduskuntavaalit",
+    "quote": "Uudenmaan vaalipiiri (37 paikkaa) … Lapin vaalipiiri (6 paikkaa)",
+    "source": "he338"
+   },
+   "note": {
+    "zh": "按2023年选举的分配：拉普兰6席，乌西马37席。每次选举前按公民人数重算。",
+    "en": "As allotted for the 2023 election: 6 in Lapland and 37 in Uusimaa. Recalculated before each election by number of citizens."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "89 §",
+    "quote": "ensimmäinen ehdokas saa vertausluvukseen puolueen tai yhteislistan hyväksi annettujen äänten koko lukumäärän, toinen puolet siitä, kolmas kolmanneksen, neljäs neljänneksen ja niin edelleen",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "条文没有点名，除数是1、2、3、4。竞选联盟合并计票。",
+    "en": "The Act does not name the method; the divisors are 1, 2, 3, 4. Electoral alliances are counted together."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "91 §",
+    "quote": "Tästä nimisarjasta valitaan sarjan alusta alkaen niin monta ehdokasta kuin vaalipiirissä on valittava edustajia",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举法第89至91条，没有写最低得票比例。",
+    "en": "Sections 89 to 91 of the election Act set no minimum share of the vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "58 §, 76 §",
+    "quote": "sen ehdokkaan numero, jonka hyväksi hän antaa äänensä",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "选民必须写一名候选人的号码，这一票同时计入他的政党或联合名单。",
+    "en": "Voters must write one candidate’s number; the vote also counts for that candidate’s party or joint list."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "58 §, 76 §",
+    "quote": "sen ehdokkaan numero, jonka hyväksi hän antaa äänensä",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 199,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "28 §",
+    "quote": "eduskunta voi hankittuaan asiasta perustuslakivaliokunnan kannanoton erottaa hänet edustajantoimesta",
+    "source": "pl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独以决定免去议员，见罢免一题。",
+    "en": "Nobody can dismiss a member by a single decision; see removal."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "28 §",
+    "quote": "päätöksellä, jota on kannattanut vähintään kaksi kolmasosaa annetuista äänistä",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须三分之二投票数：严重并反复不履行职责的，可以免去或暂停；因故意犯罪被判监禁或犯选举罪的，可以宣告资格终止。先要宪法委员会表态。",
+    "en": "By two thirds of votes cast: for serious and repeated neglect of duties, or after a prison sentence for an intentional crime or a conviction for an election offence. The Constitutional Law Committee gives its position first."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMainland",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "27 §",
+    "quote": "Edustajantoimi lakkaa myös, jos kansanedustaja menettää vaalikelpoisuutensa.",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失被选资格，或当选总统、出任不得兼任的职务。",
+    "en": "On losing eligibility, becoming President or taking an incompatible office."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "110 §",
+    "quote": "Kahdella tai useammalla valitsijayhdistyksellä on oikeus muodostaa yhteislista. Yhteislistan ehdokkaita saa olla enintään neljä.",
+    "source": "vl"
+   },
+   "note": {
+    "zh": "只选一人。选民团体可以组成最多四人的联合名单，这时按名单总票数比较，得票最多的名单里个人票最多的当选（第89、91条）。",
+    "en": "Only one member is elected. Voters’ associations may form a joint list of up to four; list totals are then compared, and the top candidate on the leading list is elected (sections 89 and 91)."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "91 §",
+    "quote": "Tästä nimisarjasta valitaan sarjan alusta alkaen niin monta ehdokasta kuin vaalipiirissä on valittava edustajia",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "只选一人，没有名单门槛。",
+    "en": "A single seat; no list threshold applies."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "58 §, 76 §",
+    "quote": "sen ehdokkaan numero, jonka hyväksi hän antaa äänensä",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "58 §, 76 §",
+    "quote": "sen ehdokkaan numero, jonka hyväksi hän antaa äänensä",
+    "source": "vl"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FI-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "24 §",
+    "quote": "Siihen kuuluu kaksisataa kansanedustajaa, jotka valitaan neljäksi vuodeksi kerrallaan.",
+    "source": "pl"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Constitution and the election Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "28 §",
+    "quote": "eduskunta voi hankittuaan asiasta perustuslakivaliokunnan kannanoton erottaa hänet edustajantoimesta",
+    "source": "pl"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独以决定免去议员，见罢免一题。",
+    "en": "Nobody can dismiss a member by a single decision; see removal."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "28 §",
+    "quote": "päätöksellä, jota on kannattanut vähintään kaksi kolmasosaa annetuista äänistä",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须三分之二投票数：严重并反复不履行职责的，可以免去或暂停；因故意犯罪被判监禁或犯选举罪的，可以宣告资格终止。先要宪法委员会表态。",
+    "en": "By two thirds of votes cast: for serious and repeated neglect of duties, or after a prison sentence for an intentional crime or a conviction for an election offence. The Constitutional Law Committee gives its position first."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAland",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "27 §",
+    "quote": "Edustajantoimi lakkaa myös, jos kansanedustaja menettää vaalikelpoisuutensa.",
+    "source": "pl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失被选资格，或当选总统、出任不得兼任的职务。",
+    "en": "On losing eligibility, becoming President or taking an incompatible office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "FI-18"
+   ],
+   "note": {
+    "zh": "总统三个月内不批准的，法律退回议会。",
+    "en": "If the President does not confirm a law within three months, it returns to parliament."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "FI-18"
+   ],
+   "note": {
+    "zh": "原样再通过的，不经批准也生效。",
+    "en": "If passed again unchanged, it takes effect without confirmation."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "FI-21"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ],
+   "note": {
+    "zh": "第一次过半投票数即可，大选后的议会再以三分之二通过。",
+    "en": "A simple majority suffices the first time; the parliament elected next must pass it by two thirds."
+   }
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ],
+   "note": {
+    "zh": "第73条列完全部步骤，没有公投。",
+    "en": "Section 73 lists every step and includes no referendum."
+   }
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ]
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ]
+  },
+  {
+   "obj": "amendmentUrgent",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ],
+   "note": {
+    "zh": "修正案本身要投票数三分之二通过。在这之前，先要有投票数六分之五宣布紧急。",
+    "en": "The change itself needs two thirds of the votes cast. Before that, five sixths of the votes cast must declare it urgent."
+   }
+  },
+  {
+   "obj": "amendmentUrgent",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ],
+   "note": {
+    "zh": "第73条列完全部步骤，没有公投。",
+    "en": "Section 73 lists every step and includes no referendum."
+   }
+  },
+  {
+   "obj": "amendmentUrgent",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "FI-20"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "2 §, 22 §",
+    "quote": "Hyvinvointialue on julkisoikeudellinen yhteisö, jolla on alueellaan itsehallinto siten kuin siitä tässä laissa säädetään.",
+    "source": "hyva"
+   },
+   "note": {
+    "zh": "宪法第121条只写比市镇大的区域由法律规定自治，职权来自普通法律。",
+    "en": "Section 121 of the Constitution leaves self-government above municipal level to statute, so these powers come from ordinary law."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "FI-23"
+   ],
+   "cite": {
+    "article": "121 §",
+    "quote": "joiden hallinnon tulee perustua kunnan asukkaiden itsehallintoon",
+    "source": "pl"
+   },
+   "note": {
+    "zh": "宪法还写市镇有征税权，征税的依据由法律规定。",
+    "en": "The Constitution also gives municipalities the right to levy tax, on terms set by statute."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "75 §, 120 §",
+    "quote": "Ahvenanmaan maakuntapäivien oikeudesta tehdä aloitteita sekä Ahvenanmaan maakuntalakien säätämisestä on voimassa, mitä niistä itsehallintolaissa säädetään.",
+    "source": "pl"
+   },
+   "note": {
+    "zh": "奥兰省议会制定省法律，具体事项由奥兰自治法规定。",
+    "en": "The Åland legislature passes provincial laws; the subjects are set out in the Act on the Autonomy of Åland."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "centreMayChangeDivision",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "75 §",
+    "quote": "Ahvenanmaan itsehallintolain ja Ahvenanmaan maanhankintalain säätämisjärjestyksestä on voimassa, mitä siitä mainituissa laeissa erikseen säädetään.",
+    "source": "pl"
+   },
+   "note": {
+    "zh": "宪法第75条把自治法的修改程序交给自治法本身，手上没有奥兰自治法原文。",
+    "en": "Section 75 leaves the procedure for amending the Autonomy Act to that Act itself, whose text is not on file."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "120 §",
+    "quote": "Ahvenanmaan maakunnalla on itsehallinto sen mukaan kuin Ahvenanmaan itsehallintolaissa erikseen säädetään.",
+    "source": "pl"
+   }
+  }
+ ]
+}

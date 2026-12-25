@@ -1,0 +1,1231 @@
+{
+ "country": "LK",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "斯里兰卡",
+   "en": "Sri Lanka"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法机关",
+   "en": "Legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "districtSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "District seats"
+  },
+  {
+   "id": "nationalListSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法案的合宪审查",
+   "en": "Constitutional review of bills"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "第十二章修宪程序",
+   "en": "Amendment under Chapter XII"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "provincialCouncils",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "By two thirds of Parliament"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过后再交公投",
+   "en": "By Parliament and then a referendum"
+  },
+  {
+   "id": "amendmentProvincialChapter",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改省议会一章",
+   "en": "Amending the chapter on Provincial Councils"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "公共安全公告和紧急条例（第155条）",
+   "en": "Public security Proclamations and emergency regulations (Article 155)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2",
+    "quote": "The Republic of Sri Lanka is a Unitary State.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2",
+    "quote": "The Republic of Sri Lanka is a Unitary State.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "LK-10"
+   ],
+   "note": {
+    "zh": "第4条(b)写由总统行使。内阁负责指导和管理政府，总统是内阁首长。",
+    "en": "Article 4(b) gives it to the President. The Cabinet, headed by the President, directs and controls the government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "LK-24"
+   ],
+   "note": {
+    "zh": "写了政党参选要得到认可，结社自由一条没有提组党。",
+    "en": "The text deals with recognised parties in elections; the clause on association does not mention forming parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "LK-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在法案成为法律之前审查。成为法律以后，任何法院都不能再过问其效力（第80条第3款）。",
+    "en": "Bills only, before they become law. Afterwards no court may question validity (Article 80(3))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 17, 126(1)",
+    "quote": "The Supreme Court shall have sole and rights exclusive jurisdiction to hear and determine any question jurisdiction relating to the infringement or imminent infringement",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "直接向最高法院提出，限于行政机关的行为。",
+    "en": "Direct to the Supreme Court, for executive or administrative action only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 156(1)",
+    "quote": "charged Administration with the duty of investigating and reporting upon com- plaints or allegations of the infringement of fundamental rights",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "议会行政监察专员。",
+    "en": "Parliamentary Commissioner for Administration (Ombudsman)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "There shall be an Election Commission",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 153(1)",
+    "quote": "There shall be an Auditor-General",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 156(1)",
+    "quote": "provide for the Commissioner establishment of the office of the Parliamentary for Commissioner for Administration (Ombudsman)",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 156A(1)",
+    "quote": "establishment of a Commission to investigate allegations bribery or of bribery or corruption",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "LK-19"
+   ],
+   "note": {
+    "zh": "宪法委员会批准最高法院和上诉法院法官人选。另有司法事务委员会（第111D条）。",
+    "en": "The Constitutional Council approves nominees to the Supreme Court and Court of Appeal. There is also a Judicial Service Commission (Article 111D)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "LK-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第30条写总统是国家元首、行政首长和政府首脑。另设总理，由总统任免（第43、47条）。",
+    "en": "Article 30 makes the President Head of State, of the Executive and of the Government. There is also a Prime Minister, appointed and removable by the President (Articles 43 and 47)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "LK-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第30条写总统是国家元首、行政首长和政府首脑。另设总理，由总统任免（第43、47条）。",
+    "en": "Article 30 makes the President Head of State, of the Executive and of the Government. There is also a Prime Minister, appointed and removable by the President (Articles 43 and 47)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ],
+   "note": {
+    "zh": "任期中途空缺时，由议会从议员中选人做完剩下的任期。",
+    "en": "A mid-term vacancy is filled by Parliament from among its members for the rest of the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "rankedElimination",
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ],
+   "note": {
+    "zh": "没人过半时只留前两名，再计入其他选票的第二、第三选择。",
+    "en": "With no majority, only the top two remain and other ballots’ second and third preferences are counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ],
+   "note": {
+    "zh": "排序选票一次投完。",
+    "en": "Ranked ballots are cast once."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LK-14"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ],
+   "note": {
+    "zh": "选民选上两次以后不能再选，不管是否连任。",
+    "en": "No one twice elected by the People may be elected again, consecutive or not."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ],
+   "note": {
+    "zh": "只数由选民选上的次数，议会补选的不算在内。",
+    "en": "Counts only elections by the People, not a vacancy filled by Parliament."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第38条。只有议会和最高法院参与免职。",
+    "en": "Article 38 was read. Only Parliament and the Supreme Court take part in removal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LK-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会两次表决之间，要由最高法院认定指控属实。",
+    "en": "Between Parliament’s two votes, the Supreme Court must find the allegations proved."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "LK-03"
+   ],
+   "note": {
+    "zh": "议会第一次表决后，要由最高法院认定指控属实，才能再表决免职。",
+    "en": "After the first vote, the Supreme Court must find the charge proved before Parliament can vote to remove."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-04"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，任命总理和部长不经议会表决（第43至47条）。",
+    "en": "The President heads the government and appoints the Prime Minister and ministers without a vote (Articles 43 to 47)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "allMinistersLeave",
+   "basis": "law",
+   "claims": [
+    "LK-07"
+   ],
+   "cite": {
+    "article": "Arts. 43(3), 49(2)",
+    "quote": "notwithstanding the dissolution of the Cabinet of Ministers under the provisions of the Constitution, the President shall continue in office",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "内阁连同总理解散，担任政府首脑的总统留任。总统也可以改为解散议会。",
+    "en": "The Cabinet, with the Prime Minister, is dissolved; the President, who heads the government, stays. The President may dissolve Parliament instead."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "LK-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会首次开会后两年六个月内，要议会先决议请求。",
+    "en": "In the first two years and six months, Parliament must first ask by resolution."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 4,
+    "max": 19
+   },
+   "basis": "law",
+   "claims": [
+    "LK-E01"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListBonus",
+   "basis": "law",
+   "claims": [
+    "LK-E03"
+   ],
+   "note": {
+    "zh": "每个选区先给得票最多的党一席，其余按最大余数分。",
+    "en": "The leading party in each district first gets one seat; the rest go by largest remainders."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LK-E02",
+    "LK-E03"
+   ],
+   "note": {
+    "zh": "只投一次票，按这一次的得票分席。",
+    "en": "There is a single vote, and seats are allocated on it."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "LK-13",
+    "LK-E03"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "LK-13",
+    "LK-E03"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "LK-E02"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "LK-E02"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LK-E02",
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 196,
+   "basis": "law",
+   "claims": [
+    "LK-13",
+    "LK-E01"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LK-14"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "The seat of a Member shall become vacant",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第66条。席位只在列明情形下空出。",
+    "en": "Article 66 was read. Seats fall vacant only in the listed cases."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 66(i), 81",
+    "quote": "upon a resolution for his expulsion being passed in terms of Article 81",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统调查委员会建议剥夺公民权时，议会可以决议除名。",
+    "en": "Parliament may expel by resolution when a Special Presidential Commission has recommended civic disability."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "LK-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "被参选时所属的党开除，一个月后失去席位，可以先向最高法院申诉。",
+    "en": "Expulsion by the party under which one stood costs the seat after a month, subject to a petition to the Supreme Court."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66(d), (f)",
+    "quote": "if he becomes subject to any disqualification specified in Article 89 or 91",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去资格、未经议会准许连续缺席三个月等情形出现，席位即空出。退出参选时所属的党，一个月后也空出（第99条第13款）。",
+    "en": "The seat falls vacant on disqualification or three months of absence without leave, among other events. It also falls vacant a month after leaving the party under which one stood (Article 99(13))."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 29,
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LK-E02",
+    "LK-E04"
+   ],
+   "note": {
+    "zh": "用选区里投的同一票，只投一次。",
+    "en": "The same district vote is used, cast once."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第98条第4至7款和第99A条，没有写最低得票率。",
+    "en": "Articles 98(4) to (7) and 99A set no minimum share of the vote."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "LK-E02",
+    "LK-E04"
+   ],
+   "note": {
+    "zh": "用选区里投的同一票。",
+    "en": "The same vote as cast in the district."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LK-E02",
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 29,
+   "basis": "law",
+   "claims": [
+    "LK-13",
+    "LK-E04"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LK-14"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ]
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第62至66条和第88至91条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 62 to 66 and 88 to 91 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "The seat of a Member shall become vacant",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第66条。席位只在列明情形下空出。",
+    "en": "Article 66 was read. Seats fall vacant only in the listed cases."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 66(i), 81",
+    "quote": "upon a resolution for his expulsion being passed in terms of Article 81",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统调查委员会建议剥夺公民权时，议会可以决议除名。",
+    "en": "Parliament may expel by resolution when a Special Presidential Commission has recommended civic disability."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "LK-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "被参选时所属的党开除，一个月后失去席位，可以先向最高法院申诉。",
+    "en": "Expulsion by the party under which one stood costs the seat after a month, subject to a petition to the Supreme Court."
+   }
+  },
+  {
+   "obj": "nationalListSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66(d), (f)",
+    "quote": "if he becomes subject to any disqualification specified in Article 89 or 91",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去资格、未经议会准许连续缺席三个月等情形出现，席位即空出。退出参选时所属的党，一个月后也空出（第99条第13款）。",
+    "en": "The seat falls vacant on disqualification or three months of absence without leave, among other events. It also falls vacant a month after leaving the party under which one stood (Article 99(13))."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第79、80条。议长签署证明后就成为法律，总统没有签署或退回的环节。",
+    "en": "Articles 79 and 80 were read. A bill becomes law on the Speaker’s certificate; the President neither signs nor returns it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LK-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "backToParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 123(4)",
+    "quote": "such Bill or such provision shall not be passed except in the manner stated in the determination of the Supreme Court",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会可以修改法案，或按法院指明的特别多数、公投来通过。",
+    "en": "Parliament may amend the bill, or pass it by the special majority or referendum the Court specifies."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "LK-23"
+   ],
+   "note": {
+    "zh": "可以就省清单和共同清单制定省法规。",
+    "en": "They may make statutes on the Provincial and Concurrent Lists."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LK-21"
+   ],
+   "cite": {
+    "article": "Art. 154G(2)(b)",
+    "quote": "where one or more Councils do not agree to the amendment or repeal such Bill is passed by the special majority required by Article 82",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "要先征求各省意见，但有省不同意时，议会仍能以三分之二通过。",
+    "en": "The Councils must be consulted, but Parliament may still act by two thirds if some disagree."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "LK-23"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LK-21"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LK-21",
+    "LK-22"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LK-21"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LK-22"
+   ],
+   "note": {
+    "zh": "涉及第83条所列条文，或把任期延长到六年以上时适用。",
+    "en": "Applies to the provisions listed in Article 83 and to terms beyond six years."
+   }
+  },
+  {
+   "obj": "amendmentProvincialChapter",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "more": true,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "LK-21"
+   ],
+   "cite": {
+    "article": "Art. 154G(2)(a)",
+    "quote": "where every such Council agrees to the amendment or repeal, such Bill is passed by a majority of the Members of Parliament present and voting",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "各省议会都同意时用这个多数。有省不同意，仍要全体议员三分之二。",
+    "en": "This applies when every Provincial Council agrees. If any does not, two thirds of all members are needed."
+   }
+  },
+  {
+   "obj": "amendmentProvincialChapter",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LK-21"
+   ]
+  }
+ ]
+}

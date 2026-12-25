@@ -1,0 +1,1943 @@
+{
+ "country": "BE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "比利时",
+   "en": "Belgium"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "federalGovernment",
+   "zh": "联邦政府",
+   "en": "Federal Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "federalParliament",
+   "zh": "联邦议会两院",
+   "en": "Federal Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "Chamber of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "houseMembers",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "Chamber seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senatorsDutch",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "佛兰德议会指派的参议员",
+   "en": "Senators designated by the Flemish Parliament"
+  },
+  {
+   "id": "senatorsFrench",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "法语区各议会指派的参议员",
+   "en": "Senators designated by the French-speaking parliaments"
+  },
+  {
+   "id": "senatorGerman",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "德语社区议会指派的参议员",
+   "en": "Senator designated by the German-speaking Community parliament"
+  },
+  {
+   "id": "senatorsCoOpted",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "补选参议员",
+   "en": "Co-opted senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "法律的批准和公布",
+   "en": "Royal assent and promulgation of laws"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "statutes",
+   "zh": "合宪审查",
+   "en": "Review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "communitiesAndRegions",
+   "zh": "三个社区和三个大区",
+   "en": "The three communities and three regions"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "省和市镇",
+   "en": "Provinces and municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [
+    "BE-22"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1",
+    "quote": "België is een federale Staat, samengesteld uit de gemeenschappen en de gewesten.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有把国家称作王国、君主国或共和国。第1条只写联邦国家；第4条顺带用了“全国”（Rijk）一词，第85条起写国王。",
+    "en": "A search of the full text finds the state called neither a kingdom, a monarchy nor a republic. Article 1 says only a federal State; Article 4 uses “Rijk” (realm) in passing, and the King appears from Article 85."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "BE-07"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [
+    "BE-07"
+   ],
+   "cite": {
+    "article": "art. 106",
+    "quote": "Geen akte van de Koning kan gevolg hebben, wanneer zij niet medeondertekend is door een minister, die daardoor alleen reeds, ervoor verantwoordelijk wordt.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "国王的行为没有大臣副署不生效，由大臣负责。",
+    "en": "No act of the King takes effect without a minister’s countersignature, and the minister bears responsibility."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 77, 5°",
+    "quote": "de wetten met betrekking tot de financiering van politieke partijen en de controle op de verkiezingsuitgaven",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "只在两院平等审议的事项里提到政党经费，没有写组党自由。第27条写一般结社权。",
+    "en": "Parties appear only in the list of matters both houses decide equally, for party funding. Article 27 covers association in general."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "BE-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只审查权限划分和宪法、法律列明的条款。其他法院须先向它提问。",
+    "en": "It reviews only the division of powers and the provisions listed in the Constitution and statute. Other courts refer questions to it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 142",
+    "quote": "De zaak kan bij het Hof aanhangig worden gemaakt door iedere bij wet aangewezen overheid, door ieder die doet blijken van een belang of, prejudicieel, door ieder rechtscollege.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "有利害关系的人都可以起诉，一般在公布后六个月内。",
+    "en": "Anyone who shows an interest may sue, normally within six months of publication."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 142",
+    "quote": "prejudicieel, door ieder rechtscollege",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 144",
+    "quote": "Geschillen over burgerlijke rechten behoren bij uitsluiting tot de bevoegdheid van de rechtbanken.",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 180",
+    "quote": "Dit Hof is belast met het nazien en het vereffenen der rekeningen van het algemeen bestuur en van allen die tegenover de staatskas rekenplichtig zijn.",
+    "source": "gw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 151, § 2–3",
+    "quote": "Er bestaat voor geheel België een Hoge Raad voor de Justitie.",
+    "source": "gw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BE-05",
+    "BE-07",
+    "BE-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索全文没有“国家元首”一词。大臣由国王任命，法律由国王公布，联邦行政权也写在国王名下。",
+    "en": "The words head of state do not appear. The King appoints ministers, promulgates laws and holds the federal executive power."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "BE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "BE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "BE-01"
+   ],
+   "note": {
+    "zh": "没有后代时，国王可以经两院同意指定继任人（第86条）。",
+    "en": "If there are no descendants, the King may name a successor with the consent of both houses (Article 86)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写任期。",
+    "en": "The Constitution gives no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-02",
+    "BE-03"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去国王。第93条只写不能理政时由两院联席会议安排摄政；退位没有程序。",
+    "en": "A search of the full text finds nobody who can remove the King. Article 93 provides only for a regency, arranged by the two houses together, if the King cannot reign; abdication has no written procedure."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-02",
+    "BE-03"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去国王。第93条只写不能理政时由两院联席会议安排摄政；退位没有程序。",
+    "en": "A search of the full text finds nobody who can remove the King. Article 93 provides only for a regency, arranged by the two houses together, if the King cannot reign; abdication has no written procedure."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "BE-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BE-05",
+    "BE-06"
+   ],
+   "note": {
+    "zh": "通常先由国王任命。众议院推出接任人时，国王任命的就是那个人（BE-10）。",
+    "en": "Normally appointed by the King first. Where the House puts forward a successor, the King appoints that person (BE-10)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BE-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第96至104条没有写年数。",
+    "en": "Articles 96 to 104 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "BE-04",
+    "BE-06"
+   ],
+   "note": {
+    "zh": "惯例：国王听取各方意见，任命组阁人，由其谈成能得到众议院多数信任的联合政府，组阁人通常自己当首相。第96条只写国王任免大臣，没有写人选标准。",
+    "en": "By convention the King consults, then names a formateur who builds a coalition able to win the confidence of the House and usually becomes Prime Minister. Article 96 says only that the King appoints and dismisses ministers and sets no criterion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "BE-05"
+   ],
+   "note": {
+    "zh": "这是第96条的写法：国王任免大臣，没有列理由。命令须有大臣副署才有效。众议院的说明书只讲了首相自己辞职和众议院推出接任人两种情形，前一种国王可以接受、拒绝或先放一放（BE-11）。",
+    "en": "This follows Article 96: the King appoints and dismisses ministers, with no grounds listed, and the decree needs a minister’s countersignature. The House’s own guide describes only resignation, which the King may accept, refuse or hold over, and replacement by the House (BE-11)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BE-09",
+    "BE-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须同时或在三天内推出接任人。",
+    "en": "A successor must be put forward at the same time or within three days."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BE-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第96条写国王免去大臣，须有大臣副署。",
+    "en": "Article 96 lets the King dismiss ministers, with a minister’s countersignature."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "practice",
+   "claims": [
+    "BE-06"
+   ],
+   "note": {
+    "zh": "惯例：国王任命后，政府到众议院宣读施政声明，再表决信任。宪法没有要求。",
+    "en": "By convention the Government, once appointed, presents its statement to the House, which then votes on confidence. The Constitution does not require it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "BE-09",
+    "BE-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只有推出接任人时政府才必须辞职。没有推出接任人的，国王可以解散众议院（BE-12）。",
+    "en": "The Government must resign only if a successor is put forward. Otherwise the King may dissolve the House (BE-12)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BE-09"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "practice",
+   "claims": [
+    "BE-12",
+    "BE-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：第46条写由国王解散，只限三种情形，命令须有大臣副署。众议院的说明书把这里的国王解释为政府。",
+    "en": "By convention: Article 46 names the King and allows only three cases, and the decree needs a countersignature. The House’s guide equates the King here with the Government."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宣布修宪后两院自动解散。",
+    "en": "Both houses are dissolved automatically once a revision is declared."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BE-14"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 4,
+    "max": 24
+   },
+   "basis": "law",
+   "claims": [
+    "BE-E01"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "BE-E03"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BE-E03"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "BE-14",
+    "BE-E03"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "BE-14",
+    "BE-E03"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "BE-E02"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BE-E02"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "BE-13",
+    "BE-E01"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BE-14"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BE-14"
+   ]
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "De leden van beide Kamers vertegenwoordigen de Natie en niet enkel degenen die hen hebben verkozen.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第42条写议员代表全国。",
+    "en": "Nothing lets anyone dismiss a member. Article 42 says members represent the Nation."
+   }
+  },
+  {
+   "obj": "houseMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51",
+    "quote": "houdt onmiddellijk op zitting te hebben en treedt niet weder in functie dan krachtens een nieuwe verkiezing",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "接受联邦政府任命的其他有薪职位时，立即失去议席。没有写谁能以决定罢免议员。",
+    "en": "A member who accepts another paid office from the federal Government loses the seat at once. Nobody is given power to remove a member by decision."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在宣布修宪后自动解散。第46条只准解散众议院。",
+    "en": "Dissolved only by operation of law once a revision is declared. Article 46 allows only the House to be dissolved."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ],
+   "note": {
+    "zh": "由大区议会的各党议员指派。",
+    "en": "Designated by party members of the regional parliament."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 29,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ],
+   "note": {
+    "zh": "名单须在佛兰德议会至少有1席才能分席。得票按佛兰德议会选举计。",
+    "en": "A list must also hold a seat in the Flemish Parliament. Votes are those cast at the Flemish election."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 29,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ],
+   "cite": {
+    "article": "art. 117",
+    "quote": "worden gekozen voor vijf jaar",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "第70条不写年数，任期到指派议会改选后首次开会为止；这些议会每五年改选。",
+    "en": "Article 70 gives no number: the term ends when the designating parliament first meets after renewal, and those parliaments are elected every five years."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "De leden van beide Kamers vertegenwoordigen de Natie en niet enkel degenen die hen hebben verkozen.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第42条写议员代表全国。",
+    "en": "Nothing lets anyone dismiss a member. Article 42 says members represent the Nation."
+   }
+  },
+  {
+   "obj": "senatorsDutch",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51",
+    "quote": "houdt onmiddellijk op zitting te hebben en treedt niet weder in functie dan krachtens een nieuwe verkiezing",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "接受联邦政府任命的其他有薪职位时，立即失去议席。没有写谁能以决定罢免议员。",
+    "en": "A member who accepts another paid office from the federal Government loses the seat at once. Nobody is given power to remove a member by decision."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ],
+   "note": {
+    "zh": "由大区和社区议会的各党议员指派。",
+    "en": "Designated by party members of the regional and community parliaments."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ],
+   "note": {
+    "zh": "名单须在法语社区议会、瓦隆议会和布鲁塞尔议会法语组至少有1席才能分席。",
+    "en": "A list must also hold a seat in the French Community, Walloon and Brussels French-language assemblies."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ],
+   "cite": {
+    "article": "art. 117",
+    "quote": "worden gekozen voor vijf jaar",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "第70条不写年数，任期到指派议会改选后首次开会为止；这些议会每五年改选。",
+    "en": "Article 70 gives no number: the term ends when the designating parliament first meets after renewal, and those parliaments are elected every five years."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "De leden van beide Kamers vertegenwoordigen de Natie en niet enkel degenen die hen hebben verkozen.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第42条写议员代表全国。",
+    "en": "Nothing lets anyone dismiss a member. Article 42 says members represent the Nation."
+   }
+  },
+  {
+   "obj": "senatorsFrench",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51",
+    "quote": "houdt onmiddellijk op zitting te hebben en treedt niet weder in functie dan krachtens een nieuwe verkiezing",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "接受联邦政府任命的其他有薪职位时，立即失去议席。没有写谁能以决定罢免议员。",
+    "en": "A member who accepts another paid office from the federal Government loses the seat at once. Nobody is given power to remove a member by decision."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ],
+   "note": {
+    "zh": "由德语社区议会指派。",
+    "en": "Designated by the parliament of the German-speaking community."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "kieswetboek art. 214",
+    "quote": "door het Parlement bij volstrekte meerderheid werd aangewezen",
+    "source": "kies"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "选举法第214条只写由该议会过半数指定，没有写投几轮。",
+    "en": "Article 214 of the Electoral Code says only that the parliament designates by absolute majority and gives no number of ballots."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "votesPerVoter",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BE-E04"
+   ]
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BE-13"
+   ],
+   "cite": {
+    "article": "art. 117",
+    "quote": "worden gekozen voor vijf jaar",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "第70条不写年数，任期到指派议会改选后首次开会为止；这些议会每五年改选。",
+    "en": "Article 70 gives no number: the term ends when the designating parliament first meets after renewal, and those parliaments are elected every five years."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "De leden van beide Kamers vertegenwoordigen de Natie en niet enkel degenen die hen hebben verkozen.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第42条写议员代表全国。",
+    "en": "Nothing lets anyone dismiss a member. Article 42 says members represent the Nation."
+   }
+  },
+  {
+   "obj": "senatorGerman",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51",
+    "quote": "houdt onmiddellijk op zitting te hebben en treedt niet weder in functie dan krachtens een nieuwe verkiezing",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "接受联邦政府任命的其他有薪职位时，立即失去议席。没有写谁能以决定罢免议员。",
+    "en": "A member who accepts another paid office from the federal Government loses the seat at once. Nobody is given power to remove a member by decision."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "cooption",
+   "basis": "law",
+   "claims": [
+    "BE-E05"
+   ],
+   "note": {
+    "zh": "由各党已经产生的参议员增补。",
+    "en": "Added by senators already in office."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "BE-E05"
+   ]
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BE-13",
+    "BE-14"
+   ],
+   "note": {
+    "zh": "任期到众议院改选后首次开会为止，众议院任期五年；提前大选时会变短。",
+    "en": "The term ends when the newly elected House first meets. The House has a five-year term, shorter if elections come early."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65",
+    "quote": "De leden van de Kamer van volksvertegenwoordigers worden gekozen voor vijf jaar.",
+    "source": "gw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有写两院议员最多连任几届。",
+    "en": "A search of the full text finds no limit on terms in either house."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 42",
+    "quote": "De leden van beide Kamers vertegenwoordigen de Natie en niet enkel degenen die hen hebben verkozen.",
+    "source": "gw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第42条写议员代表全国。",
+    "en": "Nothing lets anyone dismiss a member. Article 42 says members represent the Nation."
+   }
+  },
+  {
+   "obj": "senatorsCoOpted",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51",
+    "quote": "houdt onmiddellijk op zitting te hebben en treedt niet weder in functie dan krachtens een nieuwe verkiezing",
+    "source": "gw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "接受联邦政府任命的其他有薪职位时，立即失去议席。没有写谁能以决定罢免议员。",
+    "en": "A member who accepts another paid office from the federal Government loses the seat at once. Nobody is given power to remove a member by decision."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BE-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第109条只写国王批准并公布法律，没有写能不能拒绝，也没有退回程序。",
+    "en": "Article 109 says only that the King assents to and promulgates laws; it does not say whether assent can be refused and has no return procedure."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 8, 9",
+    "quote": "geheel of ten dele de wet, het decreet of de in",
+    "source": "hof"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 28",
+    "quote": "Het rechtscollege dat de prejudiciële vraag heeft gesteld evenals elk ander rechtscollege dat in dezelfde zaak uitspraak doet, moeten voor de oplossing van het geschil",
+    "source": "hof"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院提问的，裁判约束同一案件的各级法院。",
+    "en": "On a referred question, the ruling binds every court hearing that case."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "note": {
+    "zh": "每院还须有三分之二议员出席。",
+    "en": "Two thirds of the members of each house must also be present."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "note": {
+    "zh": "第195条列完全部步骤，没有公投。",
+    "en": "Article 195 lists every step and includes no referendum."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "note": {
+    "zh": "过渡规定：2024年选出的两院可以不解散就修改五处条文，自2026年7月24日起。",
+    "en": "Transitional rule in force since 24 July 2026: the houses elected in 2024 may change five listed provisions without a dissolution."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "BE-22"
+   ],
+   "cite": {
+    "article": "art. 127, § 2",
+    "quote": "Deze decreten hebben kracht van wet",
+    "source": "gw"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BE-24"
+   ],
+   "cite": {
+    "article": "art. 77, 1° en 3°",
+    "quote": "de verklaring tot herziening van de Grondwet, alsook de herziening en de coördinatie van de Grondwet",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "修宪和特别多数法律都须参议院同意，参议员多数由社区和大区议会指派。大区的权限由特别多数法律划定，须两个语言组各自过半。",
+    "en": "Constitutional change and special-majority laws both need the Senate, most of whose members are designated by the community and regional parliaments. Regional powers are set by special-majority law, which needs a majority in each language group."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BE-22"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 162 en 190",
+    "quote": "Geen wet, geen besluit of verordening van algemeen, provinciaal of gemeentelijk bestuur is verbindend dan na te zijn bekendgemaakt in de vorm bij de wet bepaald.",
+    "source": "gw"
+   },
+   "note": {
+    "zh": "第159条写法院只在省和地方规章合乎法律时才适用。",
+    "en": "Under Article 159 courts apply provincial and local regulations only so far as they accord with statute."
+   }
+  }
+ ]
+}

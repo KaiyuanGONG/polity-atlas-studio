@@ -1,0 +1,356 @@
+{
+  "name": ["中国", "China"],
+  "native": "中华人民共和国",
+  "figures": {
+    "seatsMax": {"from": "CN-20", "read": "名额不超过{}人"},
+    "goal": null,
+    "signTo": 0
+  },
+  "nodes": {
+    "president": {
+      "is": ["president"],
+      "name": ["国家主席", "President"],
+      "native": "中华人民共和国主席",
+      "line": ["提名总理人选，根据大会的决定任免总理", "Nominates the Premier, and appoints or removes the Premier as the Congress decides.", "CN-01 CN-03 CN-08 CN-10 cn79 cn62 cn80"]
+    },
+    "pm": {
+      "is": ["premier"],
+      "name": ["国务院总理", "Premier"],
+      "native": "中华人民共和国国务院总理",
+      "line": ["总理领导国务院的工作，国务院对大会负责", "Directs the work of the State Council, which is responsible to the Congress.", "CN-12 CN-11 CN-13 cn85 cn88 cn92"]
+    },
+    "assembly": {
+      "is": ["npc", "npcDeputies"],
+      "name": ["全国人民代表大会", "National People’s Congress"],
+      "native": ["最高国家权力机关", "全国人民代表大会"],
+      "tag": ["", "People’s Congress"],
+      "line": ["选举国家主席，决定总理人选", "Elects the President and decides on the choice of Premier.", "CN-10 CN-02 CN-07 CN-16 cn57 cn62 cn63"],
+      "seatsMax": "seatsMax"
+    },
+    "senate": {
+      "is": ["npcsc"],
+      "name": ["全国人大常委会", "NPC Standing Committee"],
+      "native": "全国人民代表大会常务委员会",
+      "tag": ["", "Standing Committee"],
+      "line": ["大会的常设机关，解释宪法", "The permanent organ of the Congress. Interprets the Constitution.", "CN-17 CN-31 cn57 cn67"]
+    },
+    "council": {
+      "is": ["courts", "supremeCourt"],
+      "name": ["人民法院", "People’s courts"],
+      "native": ["国家的审判机关", "人民法院"],
+      "line": ["依照法律规定独立行使审判权，由人大产生", "Exercise adjudicatory power independently, as prescribed by law. Created by the people’s congresses.", "CN-28 CN-25 cn131 cn3 cn128"]
+    },
+    "voters": {
+      "is": ["voters"],
+      "name": ["选民", "Voters"],
+      "native": ["县、乡两级", "选民"],
+      "line": ["直接选举县、乡两级人大代表", "Directly elect deputies at county and township level.", "CN-21 cn97"]
+    },
+    "funnel": {
+      "name": ["逐级选举", "Election by level"],
+      "native": ["由下一级人大选举", "逐级选举"],
+      "line": ["省、直辖市、设区的市的代表，由下一级人大选举", "Deputies of provinces, municipalities and cities with districts are elected by the congresses one level below.", "CN-22 CN-20 cn97 cnE16"]
+    },
+    "local": {
+      "is": ["localCongresses", "directDeputies", "provincialCongresses"],
+      "name": ["地方人大", "Local people’s congresses"],
+      "native": "地方各级人民代表大会",
+      "tag": ["", "Local congresses"],
+      "line": ["地方国家权力机关", "Local state organs of power.", "CN-23 CN-25 cn96 cn3"]
+    },
+    "parties": {
+      "name": ["政党", "Political parties"],
+      "native": ["中国共产党领导的多党合作和政治协商制度", "政党"],
+      "line": ["第一条写明中国共产党领导，序言写明多党合作", "Article 1 sets out leadership by the Communist Party of China. The Preamble sets out multiparty cooperation.", "CN-32 CN-33 cn1 cnP"]
+    },
+    "revision": {
+      "is": ["amendment"],
+      "name": ["修宪", "Constitutional amendment"],
+      "native": "宪法的修改",
+      "tag": ["", "Amendment"],
+      "line": ["全国人大以全体代表三分之二以上的多数通过", "Adopted by the National People’s Congress, with the votes of at least two-thirds of all its deputies.", "CN-35 cn64"]
+    }
+  },
+  "relations": {
+    "elect-local": {
+      "from": "voters",
+      "to": "local",
+      "verb": ["直接选举县乡代表", "elect county, township deputies", "CN-21 cn97"],
+      "say": ["", "Voters directly elect deputies to the people’s congresses of counties and townships"]
+    },
+    "elect-assembly": {
+      "from": "local",
+      "to": "assembly",
+      "verb": ["省级选举全国人大代表", "province level elects NPC deputies", "CN-19 CN-52 cnE16"],
+      "say": ["省、自治区、直辖市的人大选举全国人大代表", "The people’s congresses of provinces, autonomous regions and municipalities directly under the central government elect deputies to the National People’s Congress"]
+    },
+    "elect-president": {"from": "assembly", "to": "president", "verb": ["选举", "elects", "CN-10 cn62"], "say": ["", "The National People’s Congress elects the President"]},
+    "nominate-pm": {
+      "from": "president",
+      "to": "assembly",
+      "verb": ["提名总理人选", "nominates Premier", "CN-01 cn62"],
+      "say": ["", "The President nominates the Premier to the National People’s Congress"],
+      "apart": "资料里提名的对象是总理人选，提名交给大会决定，线画到大会"
+    },
+    "decide-pm": {
+      "from": "assembly",
+      "to": "pm",
+      "verb": ["决定人选", "decides on", "CN-02 cn62"],
+      "say": ["", "The National People’s Congress decides on the choice of Premier"]
+    },
+    "appoint-pm": {
+      "from": "president",
+      "to": "pm",
+      "verb": ["根据决定任免", "appoints or removes as decided", "CN-03 CN-08 cn80"],
+      "say": ["", "The President appoints or removes the Premier in accordance with the decisions of the National People’s Congress and its Standing Committee"]
+    },
+    "answer-to": {
+      "from": "pm",
+      "to": "assembly",
+      "verb": ["国务院对大会负责", "State Council answers to it", "CN-13 CN-14 cn92"],
+      "say": ["", "The State Council is responsible to the National People’s Congress and reports to it on its work"],
+      "apart": "资料里对大会负责的是国务院，画面上国务院没有单独的机构，线从总理画出"
+    },
+    "recall-pm": {
+      "from": "assembly",
+      "to": "pm",
+      "verb": ["有权罢免", "may remove", "CN-07 cn63"],
+      "say": ["", "The National People’s Congress has the power to remove the Premier"]
+    },
+    "standing": {
+      "from": "assembly",
+      "to": "senate",
+      "verb": ["常设机关", "permanent organ", "CN-17 cn57"],
+      "say": ["", "The permanent organ of the National People’s Congress is its Standing Committee"],
+      "apart": "资料的方向是常委会到大会，这里从大会画到它的常设机关"
+    },
+    "court": {
+      "from": "council",
+      "to": "assembly",
+      "verb": ["最高人民法院对它负责", "Supreme Court answers to it", "CN-29 cn133"],
+      "say": ["", "The Supreme People’s Court is responsible to the National People’s Congress"]
+    }
+  },
+  "chapters": {
+    "exec": [
+      ["国家主席由全国人民代表大会选举产生。", "The President is elected by the National People’s Congress.", "CN-10 cn79"],
+      ["总理的人选由国家主席提名，由大会决定。", "The President nominates the Premier, and the Congress decides.", "CN-01 CN-02 cn62"],
+      ["国务院对大会负责；大会闭会时，对常委会负责。", "The State Council is responsible to the Congress, or to its Standing Committee when the Congress is not in session.", "CN-13 CN-15 cn92"]
+    ],
+    "parl": [
+      ["全国人民代表大会是最高国家权力机关。", "The National People’s Congress is the highest state organ of power.", "CN-16 cn57"],
+      ["代表由省、自治区、直辖市、特别行政区和军队选出。", "Deputies are elected by provinces, autonomous regions, municipalities, special administrative regions and the armed forces.", "CN-19 cn59"],
+      ["常务委员会是它的常设机关。", "The Standing Committee is its permanent organ.", "CN-17 cn57"]
+    ],
+    "elec": [
+      ["县、乡两级的人大代表，由选民直接选举。", "Voters directly elect deputies at county and township level.", "CN-21 cn97"],
+      ["省、直辖市和设区的市的人大代表，由下一级人大选举。", "Deputies of provinces, municipalities and cities with districts are elected by the congresses one level below.", "CN-22 cn97"],
+      ["全国人大代表的名额不超过三千人。", "The National People’s Congress may have no more than 3,000 deputies.", "CN-20 cnE16"]
+    ],
+    "jud": [
+      ["人民法院依照法律规定独立行使审判权。", "The people’s courts exercise adjudicatory power independently, as prescribed by law.", "CN-28 cn131"],
+      ["最高人民法院对全国人大和它的常委会负责。", "The Supreme People’s Court is responsible to the National People’s Congress and its Standing Committee.", "CN-29 CN-30 cn133"],
+      ["常委会解释宪法，监督宪法的实施。", "The Standing Committee interprets the Constitution and oversees its enforcement.", "CN-31 cn67"]
+    ],
+    "local": [
+      ["地方各级人民代表大会是地方国家权力机关。", "Local people’s congresses at all levels are local state organs of power.", "CN-23 cn96"],
+      ["职权划分的原则：在中央的统一领导下，充分发挥地方的主动性、积极性。", "Principle: full scope for local initiative and motivation, under unified central leadership.", "CN-24 cn3"],
+      ["行政、监察、审判、检察机关都由人大产生。", "Administrative, supervisory, adjudicatory and procuratorial organs are all created by the congresses.", "CN-25 cn3"]
+    ],
+    "party": [
+      ["中国共产党领导写在宪法第一条。", "Leadership by the Communist Party of China is written into Article 1.", "CN-32 cn1"],
+      ["宪法序言写明中国共产党领导的多党合作和政治协商制度。", "The Preamble sets out the system of multiparty cooperation and political consultation led by the Communist Party of China.", "CN-33 cnP"],
+      ["修宪由全国人大以全体代表三分之二以上的多数通过。", "The National People’s Congress adopts amendments with the votes of at least two-thirds of all its deputies.", "CN-35 cn64"]
+    ]
+  },
+  "chapterNames": {
+    "exec": {"q": ["怎么产生，怎么离任", "How they take office, how they leave"]},
+    "parl": {"zh": ["人民代表大会", "People’s Congresses"], "short": ["人大", "Congress"], "q": ["怎么组成，各管什么", "How they are formed, what each does"]},
+    "elec": {"q": ["代表怎么选出来", "How deputies are elected"]},
+    "jud": {"q": ["谁来审判，谁来解释宪法", "Who hears cases, who interprets the Constitution"]},
+    "local": {"q": ["职权怎么划分", "How powers are divided"]}
+  },
+  "practice": [],
+  "lever": {
+    "name": ["决定人选", "Choice of Premier"],
+    "native": "",
+    "why": {
+      "say": ["这根拉杆演的是上任：国家主席提名总理人选，全国人民代表大会决定，国家主席再按决定任命。选这一段，因为提名、决定和任命分属国家主席和大会，拉一遍就能看清先后。", "This lever shows how a Premier takes office. The President nominates, the National People’s Congress decides, and the President appoints in line with that decision. This part was chosen because the steps are shared between the President and the Congress, and pulling the lever shows their order.", "CN-01 CN-02 CN-03 cn62 cn80"],
+      "up": ["国家主席提名，全国人民代表大会决定。得票要超过全体代表的半数。", "The President nominates, and the National People’s Congress decides. It takes the votes of more than half of all deputies.", "CN-01 CN-02"],
+      "down": ["全国人民代表大会有权罢免总理，罢免案由大会全体会议表决。", "The National People’s Congress has the power to remove the Premier. The proposal goes to a vote of the full Congress.", "CN-07"]
+    }
+  },
+  "script": {
+    "ready": {
+      "t": ["把「决定人选」拉到底。", "Pull the choice\nof Premier\nall the way down.", "ui"],
+      "s": ["拉的时候，看看总理的人选怎么定下来。", "As you pull, see how the Premier is chosen.", "ui"]
+    },
+    "sign": {
+      "t": ["国家主席提名总理人选。", "The President\nnominates\nthe Premier.", "CN-01"],
+      "s": ["依据是宪法第六十二条。", "The basis is Article 62 of the Constitution.", "CN-01 cn62"]
+    },
+    "wait": {"t": ["提名交到大会。", "The nomination\ngoes to the\nCongress.", "CN-01"], "s": ["决定权在全国人民代表大会。", "The National People’s Congress decides.", "CN-02"]},
+    "vote": {
+      "t": ["得票超过全体代表的半数，才算通过。", "It takes more than\nhalf of all\nthe deputies.", "CN-02"],
+      "s": ["依据是全国人大议事规则第四十条。", "The basis is Article 40 of the NPC Rules of Procedure.", "CN-02 cnR40"]
+    },
+    "fail": {
+      "t": ["拉杆还没到底，人选还没定下来。", "The lever is not\nall the way down.\nNothing is\ndecided yet.", "ui"],
+      "s": ["再拉一次，一直拉到底。", "Pull again, all the way down.", "ui"]
+    },
+    "fall": {
+      "t": ["通过了，人选定了。", "It passes.\nThe choice is made.", "CN-02"],
+      "s": ["作出决定的，是全国人民代表大会。", "The National People’s Congress made the decision.", "CN-02"]
+    },
+    "letter": {
+      "t": ["决定送到国家主席手里。", "The decision\ngoes to the\nPresident.", "CN-03"],
+      "s": ["主席根据大会的决定来任命。", "The President appoints in accordance with it.", "CN-03"]
+    },
+    "thread": {"t": ["国家主席任命总理。", "The President\nappoints\nthe Premier.", "CN-03"], "s": ["依据的，是大会的决定。", "The decision of the Congress is the basis.", "CN-03"]},
+    "done": {
+      "t": ["主席提名，大会决定，再由主席任命。", "The President nominates,\nthe Congress decides,\nthe President appoints.", "CN-01 CN-02 CN-03"],
+      "s": ["大会也有权罢免总理。这些都写在宪法里。", "The Congress also has the power to remove the Premier. All of this is in the Constitution.", "CN-07"]
+    }
+  },
+  "story": ["cn62", "cnR40", "cn80", "cn63"],
+  "articles": {
+    "cn1": {
+      "title": ["中国共产党领导", "Communist Party leadership"],
+      "gist": ["写在宪法第一条", "Written into Article 1 of the Constitution"],
+      "para": "第二款节录",
+      "cut": "……中国共产党领导是中国特色社会主义最本质的特征。……",
+      "en": "[…] Leadership by the Communist Party of China is the defining feature of socialism with Chinese characteristics. […]",
+      "official": true
+    },
+    "cn3": {
+      "title": ["国家机构的产生", "How state organs are formed"],
+      "gist": ["由人民代表大会产生，对它负责", "Created by the people’s congresses and responsible to them"],
+      "para": "第三、四款",
+      "en": "The administrative, supervisory, adjudicatory and procuratorial organs of the state are all created by the people’s congresses. They are responsible to the congresses and subject to their oversight. The division of functions and powers between central and local state organs follows the principle of giving full scope to local initiative and motivation under the unified leadership of the central authorities."
+    },
+    "cn57": {
+      "title": ["全国人民代表大会", "National People’s Congress"],
+      "gist": ["最高国家权力机关", "The highest state organ of power"],
+      "en": "The National People’s Congress of the People’s Republic of China is the highest state organ of power. Its permanent organ is the National People’s Congress Standing Committee.",
+      "official": true
+    },
+    "cn59": {
+      "title": ["大会的组成", "Composition of the Congress"],
+      "gist": ["由各地和军队选出的代表组成", "Deputies elected by the regions and the armed forces"],
+      "para": "第一款",
+      "en": "The National People’s Congress consists of deputies elected by the provinces, autonomous regions, municipalities directly under the central government, special administrative regions and armed forces. All ethnic minorities should have an appropriate number of deputies."
+    },
+    "cn62": {
+      "title": ["选举和决定", "Elections and decisions"],
+      "gist": ["主席提名，大会决定总理人选", "The President nominates, the Congress decides on the Premier"],
+      "para": "节录",
+      "en": "The National People’s Congress exercises the following functions and powers: […] (4) electing the President and Vice President of the People’s Republic of China; (5) deciding on the choice of Premier of the State Council, upon nomination by the President of the People’s Republic of China; […]"
+    },
+    "cn63": {
+      "title": ["罢免", "Removal from office"],
+      "gist": ["大会有权罢免总理", "The Congress has the power to remove the Premier"],
+      "para": "节录",
+      "cut": "全国人民代表大会有权罢免下列人员：……（二）国务院总理、副总理、国务委员、各部部长、各委员会主任、审计长、秘书长；……",
+      "en": "The National People’s Congress has the power to remove from office: […] (2) the Premier, Vice Premiers, State Councillors, ministers of ministries and commissions, the Auditor General and the Secretary General of the State Council; […]"
+    },
+    "cn64": {
+      "title": ["修改宪法", "Amending the Constitution"],
+      "gist": ["全体代表三分之二以上的多数通过", "Adopted by at least two-thirds of all the deputies"],
+      "en": "Amendments to the Constitution are proposed by the National People’s Congress Standing Committee or by at least one-fifth of the deputies to the National People’s Congress, and are adopted by the Congress with the votes of at least two-thirds of all its deputies. Laws and other proposals are adopted with the votes of a majority of all its deputies."
+    },
+    "cn67": {
+      "title": ["解释宪法", "Interpreting the Constitution"],
+      "gist": ["常委会解释宪法，监督实施", "The Standing Committee interprets the Constitution and oversees its enforcement"],
+      "para": "节录",
+      "cut": "全国人民代表大会常务委员会行使下列职权：（一）解释宪法，监督宪法的实施；……",
+      "en": "The National People’s Congress Standing Committee exercises the following functions and powers: (1) interpreting the Constitution and overseeing its enforcement; […]"
+    },
+    "cn79": {
+      "title": ["国家主席的产生", "How the President is chosen"],
+      "gist": ["由全国人民代表大会选举", "Elected by the National People’s Congress"],
+      "para": "第一、三款",
+      "cut": "中华人民共和国主席、副主席由全国人民代表大会选举。……中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。",
+      "en": "The President and Vice President of the People’s Republic of China are elected by the National People’s Congress. […] Their term of office is the same as that of the National People’s Congress."
+    },
+    "cn80": {
+      "title": ["任免总理", "Appointment and removal"],
+      "gist": ["主席根据大会的决定任免", "The President acts on the decisions of the Congress"],
+      "para": "节录",
+      "en": "Pursuant to decisions of the National People’s Congress and its Standing Committee, the President of the People’s Republic of China promulgates laws and appoints or removes the Premier, Vice Premiers, State Councillors, ministers of ministries and commissions, the Auditor General and the Secretary General of the State Council […]"
+    },
+    "cn85": {
+      "title": ["国务院", "State Council"],
+      "gist": ["最高国家行政机关", "The highest state administrative organ"],
+      "en": "The State Council of the People’s Republic of China, that is, the Central People’s Government, is the executive organ of the highest state organ of power and the highest state administrative organ."
+    },
+    "cn92": {
+      "title": ["对大会负责", "Responsible to the Congress"],
+      "gist": ["国务院对大会负责并报告工作", "The State Council is responsible to the Congress and reports on its work"],
+      "en": "The State Council is responsible to the National People’s Congress and reports to it on its work. When the National People’s Congress is not in session, the State Council is responsible to its Standing Committee and reports to it on its work."
+    },
+    "cn96": {
+      "title": ["地方人民代表大会", "Local people’s congresses"],
+      "gist": ["地方国家权力机关", "Local state organs of power"],
+      "para": "第一款",
+      "en": "Local people’s congresses at all levels are local state organs of power.",
+      "official": true
+    },
+    "cn97": {
+      "title": ["地方代表的选举", "Electing local deputies"],
+      "gist": ["县乡直接选举，往上由下一级人大选举", "Direct election in counties and townships. Above that, election by the congress one level below"],
+      "para": "第一款",
+      "en": "Deputies to the people’s congresses of provinces, municipalities directly under the central government and cities divided into districts are elected by the people’s congresses at the next lower level. Deputies to the people’s congresses of counties, cities not divided into districts, municipal districts, townships, ethnic townships and towns are elected directly by voters."
+    },
+    "cn131": {
+      "title": ["依法独立行使审判权", "Independent adjudication under law"],
+      "gist": ["人民法院依照法律规定独立行使审判权", "The people’s courts exercise adjudicatory power independently, as prescribed by law"],
+      "en": "The people’s courts exercise adjudicatory power independently, as prescribed by law, free from interference by administrative organs, social organisations and individuals."
+    },
+    "cn133": {
+      "title": ["最高人民法院对谁负责", "The Supreme People’s Court"],
+      "gist": ["最高人民法院对大会和常委会负责", "The Supreme People’s Court is responsible to the Congress and its Standing Committee"],
+      "para": "节录",
+      "cut": "最高人民法院对全国人民代表大会和全国人民代表大会常务委员会负责。……",
+      "en": "The Supreme People’s Court is responsible to the National People’s Congress and its Standing Committee. […]"
+    },
+    "cnP": {
+      "num": ["序", "P"],
+      "no": ["序言", "Preamble"],
+      "title": ["多党合作和政治协商", "Multiparty cooperation and consultation"],
+      "gist": ["中国共产党领导的多党合作和政治协商制度", "The system of multiparty cooperation and political consultation led by the Communist Party of China"],
+      "para": "第十自然段节录",
+      "cut": "……中国共产党领导的多党合作和政治协商制度将长期存在和发展。",
+      "en": "[…] The system of multiparty cooperation and political consultation led by the Communist Party of China will continue and develop for a long time to come."
+    },
+    "cnE16": {
+      "title": ["代表名额", "Number of deputies"],
+      "gist": ["名额不超过三千人", "No more than three thousand"],
+      "para": "第一、二款",
+      "en": "Deputies to the National People’s Congress are elected by the people’s congresses of provinces, autonomous regions and municipalities directly under the central government, and by the People’s Liberation Army. The number of deputies to the National People’s Congress shall not exceed three thousand."
+    },
+    "cnR40": {
+      "title": ["怎样算通过", "What it takes to pass"],
+      "gist": ["得票超过全体代表的半数", "More than half of all the deputies"],
+      "para": "第一款",
+      "en": "When a session of the National People’s Congress elects people or decides on appointments, it votes by secret ballot. A person is elected, or an appointment approved, only with votes from more than half of all the deputies."
+    },
+    "cnR61": {
+      "title": ["签署主席令任命", "Appointment by presidential order"],
+      "gist": ["主席根据大会的决定签署主席令", "The President signs the order in accordance with the decision of the Congress"],
+      "para": "第二款",
+      "en": "Where the National People’s Congress decides on the appointment of the Premier, Vice Premiers and State Councillors of the State Council, the ministers in charge of ministries and commissions, the Governor of the People’s Bank of China, the Auditor General and the Secretary General, the President of the People’s Republic of China, in accordance with that decision, signs a presidential order to appoint them and makes it public."
+    },
+    "cn88": {
+      "title": ["总理的工作", "What the Premier does"],
+      "gist": ["总理领导国务院的工作", "The Premier directs the work of the State Council"],
+      "para": "第一款",
+      "en": "The Premier directs the work of the State Council. The Vice Premiers and State Councillors assist the Premier in that work."
+    },
+    "cn128": {
+      "title": ["审判机关", "Adjudicatory organs"],
+      "gist": ["人民法院是国家的审判机关", "The people’s courts are the adjudicatory organs of the state"],
+      "en": "The people’s courts of the People’s Republic of China are the adjudicatory organs of the state.",
+      "official": true
+    }
+  }
+}

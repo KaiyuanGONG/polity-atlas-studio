@@ -1,0 +1,1455 @@
+{
+ "country": "AM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "亚美尼亚",
+   "en": "Armenia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "按政党名单分配的席位",
+   "en": "Seats allotted to party lists",
+   "entity": "members"
+  },
+  {
+   "id": "soleChamberSeatsMinority",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "少数民族代表席位",
+   "en": "Seats for national minorities"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "非核心条文由国民议会修改",
+   "en": "Other articles amended by the National Assembly"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "entity": "constitutionalReferendum",
+   "partOf": "amendment",
+   "zh": "核心条文经公投修改",
+   "en": "Core articles amended by referendum"
+  },
+  {
+   "id": "amendmentByFallbackVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会没通过后交公投",
+   "en": "Referendum after a failed vote in the Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州",
+   "en": "Provinces (marzes)"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "communities",
+   "zh": "社区",
+   "en": "Communities"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "Martial law"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第9条",
+    "quote": "Հայաստանի Հանրապետությունում երաշխավորվում է տեղական ինքնակառավարումը` որպես ժողովրդավարության էական հիմքերից մեկը:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "写在第一章“宪制基础”里。全文没有“联邦”“单一”“不可分”一类的自称。",
+    "en": "In chapter 1, on the foundations of the constitutional order. The text nowhere calls the state federal, unitary or indivisible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "Հայաստանի Հանրապետությունն ինքնիշխան, ժողովրդավարական, սոցիալական, իրավական պետություն է:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国名含“共和国”。",
+    "en": "The name of the state contains “Republic”."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "AM-07"
+   ],
+   "note": {
+    "zh": "条文写政府是行政权的最高机关。",
+    "en": "The text calls the Government the highest body of executive power."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "AM-22"
+   ],
+   "cite": {
+    "article": "第8条第2款",
+    "quote": "Կուսակցությունները կազմավորվում և գործում են ազատորեն:",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "AM-18"
+   ],
+   "note": {
+    "zh": "法院对要适用的规范有合理怀疑的，须提请宪法法院，不能自己认定（第169条第4款）。",
+    "en": "A court with well-founded doubts about a norm it must apply has to refer it; it cannot decide itself (art. 169(4))."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "AM-18"
+   ],
+   "note": {
+    "zh": "要有终审裁判，并用尽其他司法途径。",
+    "en": "A final court act is needed and other judicial remedies must be exhausted."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第61条第1款",
+    "quote": "Յուրաքանչյուր ոք ունի իր իրավունքների և ազատությունների արդյունավետ դատական պաշտպանության իրավունք:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "另写可以向国际人权机构申诉（第61条第2款）。",
+    "en": "Applications to international human rights bodies are also provided for (art. 61(2))."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第52条",
+    "quote": "Մարդու իրավունքների պաշտպանի աջակցությունը ստանալու իրավունք:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "人权保护官。",
+    "en": "Human Rights Defender."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第191条第1款",
+    "quote": "Մարդու իրավունքների պաշտպանն անկախ պաշտոնատար անձ է, որը հետևում է պետական և տեղական ինքնակառավարման մարմինների ու պաշտոնատար անձանց",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "人权保护官，监督各级机关遵守人权，并受理个人求助（第52条）。",
+    "en": "Human Rights Defender: monitors respect for rights by public bodies and assists individuals (art. 52)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第194条第1款",
+    "quote": "Կենտրոնական ընտրական հանձնաժողովն անկախ պետական մարմին է, որը կազմակերպում է Ազգային ժողովի և տեղական ինքնակառավարման մարմինների ընտրությունները, հանրաքվեները",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第196条第1款",
+    "quote": "Հեռուստատեսության և ռադիոյի հանձնաժողովն անկախ պետական մարմին է, որն ապահովում է հեռարձակվող լրատվության միջոցների ազատությունը, անկախությունը և բազմազանությունը",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第198条第1款",
+    "quote": "Հաշվեքննիչ պալատն անկախ պետական մարմին է, որը հանրային ֆինանսների և սեփականության ոլորտում հաշվեքննություն է իրականացնում",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第200条第1款",
+    "quote": "Կենտրոնական բանկը Սահմանադրությամբ և օրենքով իրեն վերապահված գործառույթներն իրականացնելիս անկախ է:",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "AM-20"
+   ],
+   "cite": {
+    "article": "第175条第1款",
+    "quote": "լուծում է դատավորին կարգապահական պատասխանատվության ենթարկելու հարցը",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "最高司法委员会。",
+    "en": "Supreme Judicial Council."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "AM-07"
+   ],
+   "note": {
+    "zh": "第123条第1款写总统是国家元首。",
+    "en": "Art. 123(1) calls the President head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ],
+   "note": {
+    "zh": "第一轮要全体议员四分之三，第二轮五分之三。",
+    "en": "The first round needs three-quarters of all members, the second three-fifths."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ],
+   "note": {
+    "zh": "三轮都没选出的，十天内重新选举。",
+    "en": "If all three rounds fail, a new election is held within ten days."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ],
+   "note": {
+    "zh": "第二轮五分之三。第三轮在前两名中选，全体过半数当选。",
+    "en": "Three-fifths in the second round. In the third, between the top two, more than half of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ],
+   "note": {
+    "zh": "条文只限制当选总次数。",
+    "en": "The text limits only the total number of elections."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-02"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "AM-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "AM-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "AM-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "AM-03",
+    "AM-04",
+    "AM-05"
+   ],
+   "note": {
+    "zh": "新一届议会组成后，人选由议会多数派提出，不另投票，总统须任命。中途空缺时由议会投票选举。",
+    "en": "After a general election the parliamentary majority presents the candidate without a separate vote and the President must appoint. In a mid-term vacancy the Assembly elects by vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "AM-04"
+   ],
+   "note": {
+    "zh": "这是中途空缺时投票的规则。大选后由多数派提出人选，不投票。",
+    "en": "This is the rule for a vote on a mid-term vacancy. After a general election the majority presents a candidate without a vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AM-04"
+   ],
+   "note": {
+    "zh": "第一次没选出，七天后再选一次。再选不出，国民议会自动解散。",
+    "en": "If the first vote fails, a second is held after seven days. If that fails too, the Assembly is dissolved by law."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AM-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-12"
+   ],
+   "note": {
+    "zh": "没有写年数。新一届议会开会、不信任或纲领没通过，都要辞职（第158条）。",
+    "en": "No number of years. The Government resigns when a new Assembly opens, or after a failed confidence or programme vote (art. 158)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AM-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "AM-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第130条",
+    "quote": "Սահմանադրության 158-րդ հոդվածով սահմանված դեպքերում Հանրապետության նախագահն անհապաղ ընդունում է Կառավարության հրաժարականը:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总统只能立即接受辞职。",
+    "en": "The President can only accept the resignation at once."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "AM-10",
+    "AM-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "AM-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "AM-09",
+    "AM-03"
+   ],
+   "note": {
+    "zh": "政府组成后二十天内提交纲领，要全体议员过半数通过，没通过又没选出新总理的，议会解散。中途更换总理时，另由议会投票选举。",
+    "en": "Within 20 days of its formation the Government submits its programme, which needs more than half of all members. If it fails and no new Prime Minister is elected, the Assembly is dissolved. A mid-term Prime Minister is also elected by the Assembly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "AM-10",
+    "AM-12"
+   ],
+   "note": {
+    "zh": "决定通过，总理视为辞职，政府随之辞职。",
+    "en": "Once the motion passes the Prime Minister is deemed to have resigned, and the Government resigns with them."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AM-10"
+   ],
+   "note": {
+    "zh": "政府自己提出的信任案没通过的，不要求先定接任人（第157条）。",
+    "en": "No successor is needed when the Government loses a confidence vote it asked for itself (art. 157)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AM-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "AM-04",
+    "AM-09"
+   ],
+   "note": {
+    "zh": "选不出总理，或政府纲领没通过，国民议会依法自动解散。没有人能主动解散。",
+    "en": "The Assembly is dissolved by operation of law if no Prime Minister is elected or the programme fails. Nobody can dissolve it by choice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 101
+   },
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ],
+   "note": {
+    "zh": "全国一个选区，一百零一席按票数分配，可能再加席位使多数派达到52%。",
+    "en": "One national district. The 101 seats are shared by votes; extra seats may be added to bring the majority to 52%."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListBonus",
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ],
+   "note": {
+    "zh": "先按有效票比例取整，余席给余数最大的名单。过半但不到52%的一方补到52%；没有一方过半、又组不成联合的，前两名进入第二轮，胜方补到52%。",
+    "en": "Seats are first shared in proportion, with leftovers to the largest remainders. A list with a majority below 52% is raised to 52%. If no list has a majority and no coalition forms, the top two meet in a second round and the winner is raised to 52%."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ],
+   "note": {
+    "zh": "分母是赞成票总数加上误差数（选举法典第95条第4款）。联盟另有8%和10%两档。",
+    "en": "The base is all valid votes plus recorded inaccuracies (Electoral Code art. 95(4)). Alliances face 8% or 10%."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 8,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ],
+   "note": {
+    "zh": "不超过三个政党的联盟。四党或更多的要10%。",
+    "en": "For alliances of up to three parties; four or more need 10%."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 101,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ],
+   "note": {
+    "zh": "至少一百零一席。补到52%时会增加。",
+    "en": "At least 101; more when a majority is raised to 52%."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "AM-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AM-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第98条第2款",
+    "quote": "Պատգամավորի լիազորությունները դադարեցվում են յուրաքանչյուր օրացուցային կիսամյակի ընթացքում քվեարկությունների առնվազն կեսից անհարգելի բացակայելու",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第168条第6项",
+    "quote": "որոշում է կայացնում պատգամավորի լիազորությունները դադարեցնելու հարցի վերաբերյալ",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "限无故缺席半数以上表决，或违反不得兼职的规定（第98条第2款）。",
+    "en": "Only for missing half of the votes without good reason or for holding an incompatible post (art. 98(2))."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "allottedToParties",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第95条第9款",
+    "quote": "Պատգամավորների 4 մանդատ բաշխվում է ազգային փոքրամասնության ներկայացուցիչների միջև",
+    "source": "electoralCode"
+   },
+   "note": {
+    "zh": "没有单独的选票。按各名单在一百零一席中已得的席位算出系数，依次分给过线的名单，由名单第二部分的少数民族候选人担任。",
+    "en": "There is no separate ballot. The seats go to lists over the threshold by a quotient based on their share of the 101 seats, and are taken by the minority candidates in part two of the list."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第95条第9款",
+    "quote": "Ամ -ն կուսակցության (կուսակցությունների դաշինքին) ցուցակի առաջին մասից հասած մանդատների թիվն է",
+    "source": "electoralCode"
+   },
+   "note": {
+    "zh": "用一百零一席那一组的结果。",
+    "en": "Uses the result of the 101-seat group."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "AM-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第90条第1款；另读第48、95、98条",
+    "quote": "Ազգային ժողովն ընտրվում է հինգ տարի ժամկետով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第98条第2款",
+    "quote": "Պատգամավորի լիազորությունները դադարեցվում են յուրաքանչյուր օրացուցային կիսամյակի ընթացքում քվեարկությունների առնվազն կեսից անհարգելի բացակայելու",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsMinority",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第168条第6项",
+    "quote": "որոշում է կայացնում պատգամավորի լիազորությունները դադարեցնելու հարցի վերաբերյալ",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "限无故缺席半数以上表决，或违反不得兼职的规定（第98条第2款）。",
+    "en": "Only for missing half of the votes without good reason or for holding an incompatible post (art. 98(2))."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-17"
+   ],
+   "note": {
+    "zh": "总统只能签署公布，或请宪法法院审查。总统不办，由议长签署公布。",
+    "en": "The President can only sign and promulgate, or refer the law to the Constitutional Court. If the President does neither, the Speaker signs."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第170条第2、3款",
+    "quote": "Սահմանադրական դատարանն իր որոշմամբ կարող է սահմանել Սահմանադրությանը չհամապատասխանող նորմատիվ իրավական ակտի կամ դրա մի մասի իրավական ուժը կորցնելու ավելի ուշ ժամկետ:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "决定公布时生效，法院可以把失效日期推后。",
+    "en": "Decisions take effect on publication; the Court may set a later date for the act to lapse."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-23"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "AM-23"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-24"
+   ],
+   "note": {
+    "zh": "这是决定交付公投的票数。",
+    "en": "This is the majority for putting the draft to a referendum."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByFallbackVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AM-23"
+   ],
+   "note": {
+    "zh": "三分之二没通过时，五分之三可以决定交付公投。",
+    "en": "If the two-thirds vote fails, three-fifths may put the draft to a referendum."
+   }
+  },
+  {
+   "obj": "amendmentByFallbackVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AM-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第160条第1款",
+    "quote": "Կառավարությունը մարզերում իր տարածքային քաղաքականությունն իրագործում է մարզպետների միջոցով:",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "州由政府任命的州长执行中央政策，没有自己的议会。",
+    "en": "Provinces carry out the Government's policy through governors and have no assembly of their own."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第182条第3款",
+    "quote": "Համայնքի ավագանին օրենքով սահմանված կարգով ընդունում է ենթաօրենսդրական նորմատիվ իրավական ակտեր",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "社区议会可以依法制定低于法律的规章。",
+    "en": "Community councils adopt rules below the level of law, as provided by law."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [
+    "AM-21"
+   ]
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第119条第1、3款",
+    "quote": "զինված հարձակման, դրա անմիջական վտանգի առկայության կամ պատերազմ հայտարարվելու դեպքերում Կառավարությունը հայտարարում է ռազմական դրություն",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第119条第1、3款",
+    "quote": "Ազգային ժողովը կարող է պատգամավորների ընդհանուր թվի ձայների մեծամասնությամբ վերացնել ռազմական դրությունը",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第120条第1、3款",
+    "quote": "Սահմանադրական կարգին սպառնացող անմիջական վտանգի դեպքում Կառավարությունը հայտարարում է արտակարգ դրություն",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第120条第1、3款",
+    "quote": "Ազգային ժողովը կարող է պատգամավորների ընդհանուր թվի ձայների մեծամասնությամբ վերացնել արտակարգ դրությունը",
+    "source": "constitution"
+   }
+  }
+ ],
+ "noObjects": []
+}

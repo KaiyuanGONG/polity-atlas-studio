@@ -1,0 +1,2303 @@
+{
+ "country": "SI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "斯洛文尼亚",
+   "en": "Slovenia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（只算国民议会一院）",
+   "en": "Parliament, counting the National Assembly only"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nationalAssembly",
+   "partOf": "parliament",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "按得票比例分的席位",
+   "en": "Seats shared out by vote"
+  },
+  {
+   "id": "soleChamberSeatsMinorities",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "意大利族和匈牙利族席位",
+   "en": "Italian and Hungarian minority seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪",
+   "en": "Constitutional amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipality",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyMain",
+   "class": "emergencyRegime",
+   "zh": "战争状态和紧急状态",
+   "en": "State of war and state of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4. člen",
+    "quote": "Slovenija je ozemeljsko enotna in nedeljiva država.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文说国家在领土上统一、不可分割。",
+    "en": "The text calls the state territorially united and indivisible."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "9. člen",
+    "quote": "V Sloveniji je zagotovljena lokalna samouprava.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在总则里，保障地方自治。",
+    "en": "Placed among the general provisions: local self-government is guaranteed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "1. člen",
+    "quote": "Slovenija je demokratična republika.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "SI-08"
+   ],
+   "cite": {
+    "article": "Zakon o Vladi Republike Slovenije, 1. člen",
+    "quote": "je organ izvršilne oblasti in najvišji organ državne uprave Republike Slovenije",
+    "source": "zvrs"
+   },
+   "note": {
+    "zh": "宪法没有这样一句，写在政府法第1条。",
+    "en": "The constitution has no such sentence; it is in Article 1 of the Government Act."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "SI-23"
+   ],
+   "cite": {
+    "article": "42. člen, 4. odst.",
+    "quote": "Poklicni pripadniki obrambnih sil in policije ne morejo biti člani političnih strank.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法写人人可以自由结社，提到政党的地方只有禁止入党和违宪审查，没有写组党自由。",
+    "en": "The constitution guarantees free association; it mentions parties only when barring membership and on review, not when granting freedom to form them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "156. člen",
+    "quote": "mora postopek prekiniti in začeti postopek pred ustavnim sodiščem",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院须中止案件并送宪法法院，不能自己不适用法律。",
+    "en": "Ordinary courts must pause the case and go to the Constitutional Court; they cannot set a law aside."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "15. člen, 4. odst.",
+    "quote": "Zagotovljena sta sodno varstvo človekovih pravic in temeljnih svoboščin ter pravica do odprave posledic njihove kršitve.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "160. člen, 1. odst.",
+    "quote": "o ustavnih pritožbah zaradi kršitev človekovih pravic in temeljnih svoboščin s posamičnimi akti",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "一般要先用完其他法律途径。监察专员写在第159条，宪法没写它受理个人申诉。",
+    "en": "Other remedies normally come first. Article 159 provides for an ombudsman but does not say that it takes individual complaints."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "150. člen",
+    "quote": "Računsko sodišče je najvišji organ kontrole državnih računov, državnega proračuna in celotne javne porabe.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "152. člen",
+    "quote": "Slovenija ima centralno banko. V svojem delovanju je ta banka samostojna",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "159. člen",
+    "quote": "se z zakonom določi varuh pravic državljanov",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "SI-21"
+   ],
+   "cite": {
+    "article": "131. člen",
+    "quote": "Sodni svet sestavlja enajst članov.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "102. člen",
+    "quote": "Predsednik republike predstavlja Republiko Slovenijo in je vrhovni poveljnik njenih obrambnih sil.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有用“国家元首”这个称呼。",
+    "en": "The text does not use the title head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "cite": {
+    "article": "103. člen, 2. odst.",
+    "quote": "Za predsednika republike je kandidat izvoljen z večino veljavnih glasov.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah predsednika republike, 23. člen",
+    "quote": "se glasovanje ponovi med kandidatoma, ki sta dobila največ glasov",
+    "source": "zvpr"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十名议员。",
+    "en": "At least ten deputies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "还要三名议员或三千名选民联署。",
+    "en": "With the support of three deputies or 3,000 voters."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五千名选民。",
+    "en": "At least 5,000 voters."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah predsednika republike, 2. člen",
+    "quote": "ki je na dan glasovanja dopolnil osemnajst let starosti",
+    "source": "zvpr"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah predsednika republike, 2. člen",
+    "quote": "ki je na dan glasovanja dopolnil osemnajst let starosti",
+    "source": "zvpr"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "cite": {
+    "article": "103. člen, 3. odst.",
+    "quote": "Predsednik republike je izvoljen za dobo petih let, vendar največ dvakrat zaporedoma.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "战争或紧急状态期间届满的，延到结束后六个月。",
+    "en": "A term ending during war or emergency runs until six months after it ends."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "cite": {
+    "article": "103. člen, 3. odst.",
+    "quote": "Predsednik republike je izvoljen za dobo petih let, vendar največ dvakrat zaporedoma.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "cite": {
+    "article": "103. člen, 3. odst.",
+    "quote": "Predsednik republike je izvoljen za dobo petih let, vendar največ dvakrat zaporedoma.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条第3款只限制连续两届，没有写隔开以后能不能再当。",
+    "en": "Article 103(3) limits only two consecutive terms and does not say whether a later return is possible."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第102至109条，没有累计年数的限制。",
+    "en": "Read Articles 102 to 109; no cap on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-02",
+    "SI-27"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第102至109条和总统选举法第3.a至3.d条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 102 to 109 and sections 3.a to 3.d of the presidential election act; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "SI-02"
+   ],
+   "cite": {
+    "article": "109. člen",
+    "quote": "z dvotretjinsko večino glasov vseh sodnikov pa lahko odloči o odvzemu funkcije",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SI-27"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah predsednika republike, 3.a člen",
+    "quote": "Predsedniku republike preneha mandat z dnem, ko državni zbor ugotovi, da so nastali razlogi iz prvega odstavka tega člena.",
+    "source": "zvpr"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限失去选举权、长期不能履职、被定罪、兼任不相容职务和辞职。",
+    "en": "Only for loss of the vote, lasting incapacity, conviction, an incompatible post or resignation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SI-02"
+   ],
+   "cite": {
+    "article": "109. člen",
+    "quote": "ga državni zbor lahko obtoži pred ustavnim sodiščem",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只针对宪法法院免职这条路。",
+    "en": "Only for removal by the Constitutional Court."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SI-08"
+   ],
+   "cite": {
+    "article": "114. člen, 1. odst.",
+    "quote": "Predsednik vlade skrbi za enotnost politične in upravne usmeritve vlade ter usklajuje delo ministrov.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SI-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ],
+   "cite": {
+    "article": "111. člen, 2. odst.",
+    "quote": "Predsednika vlade voli državni zbor z večino glasov vseh poslancev, če ni s to ustavo drugače določeno. Glasovanje je tajno.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ],
+   "note": {
+    "zh": "由国民议会整体投票选出，没有选区。",
+    "en": "Elected by the Assembly as a whole; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "SI-04",
+    "SI-05",
+    "SI-06"
+   ],
+   "note": {
+    "zh": "第二次在十四天内提名后表决，第三次须由国民议会在四十八小时内决定举行。",
+    "en": "The second vote follows nominations within fourteen days; the third needs a decision of the Assembly within 48 hours."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SI-05",
+    "SI-06"
+   ],
+   "note": {
+    "zh": "第二次仍要全体议员过半数，第三次只要所投赞成、反对票过半数。",
+    "en": "The second vote still needs a majority of all deputies; the third only a majority of votes for and against."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SI-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "SI-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第二次起，议会党团或至少十名议员也可以提名。",
+    "en": "From the second attempt, a parliamentary group or at least ten deputies may also nominate."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-12"
+   ],
+   "cite": {
+    "article": "115. člen",
+    "quote": "ko se po volitvah sestane nov državni zbor",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第110至119条，没有写年数。新一届国民议会开会时任期结束。",
+    "en": "Read Articles 110 to 119; no number of years. The office ends when a newly elected Assembly meets."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ],
+   "note": {
+    "zh": "选出来就是总理，没有任命手续。",
+    "en": "The person elected is Prime Minister; there is no appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第110至119条，没有人能以一纸决定免去总理。",
+    "en": "Read Articles 110 to 119; nobody can dismiss the Prime Minister by order."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "SI-26"
+   ],
+   "cite": {
+    "article": "119. člen",
+    "quote": "Ustavno sodišče obravnava obtožbo na način, kakor je določen v 109. členu.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SI-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "SI-11"
+   ],
+   "cite": {
+    "article": "118. člen",
+    "quote": "državni zbor vlado ali ministre razreši",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SI-09"
+   ],
+   "cite": {
+    "article": "116. člen, 1. odst.",
+    "quote": "Državni zbor lahko izglasuje nezaupnico vladi le tako, da na predlog najmanj desetih poslancev z večino glasov vseh poslancev izvoli novega predsednika vlade.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第118条另写质询后可以免去政府，那一条没有要求先选出继任总理。",
+    "en": "Article 118 also lets the Assembly dismiss the government after an interpellation, without requiring a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-09",
+    "SI-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 2,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-09"
+   ],
+   "cite": {
+    "article": "116. člen, 2. odst.",
+    "quote": "mora poteči najmanj oseminštirideset ur",
+    "source": "const"
+   },
+   "note": {
+    "zh": "原文写四十八小时。",
+    "en": "The text says 48 hours."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "SI-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "三十天内没选出新总理、也没重新给原总理信任，就解散国民议会。",
+    "en": "If within thirty days no new Prime Minister is elected and confidence is not restored, the Assembly is dissolved."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SI-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "SI-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SI-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SI-12"
+   ],
+   "cite": {
+    "article": "115. člen",
+    "quote": "morajo pa opravljati tekoče posle do izvolitve novega predsednika vlade",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SI-25"
+   ],
+   "cite": {
+    "article": "112. člen",
+    "quote": "Ministre imenuje in razrešuje državni zbor na predlog predsednika vlade.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "部长直接由国民议会任命。",
+    "en": "Ministers are appointed by the Assembly itself."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SI-13",
+    "SI-14"
+   ],
+   "cite": {
+    "article": "80. člen, 1. odst.",
+    "quote": "Državni zbor sestavljajo poslanci državljanov Slovenije in šteje 90 poslancev.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法没有“议会由哪几院组成”的句子。国民委员会单独写一节，代表社会、经济、职业和地方利益，只能提法案、给意见、要求国民议会再表决一次，自己不对法律表决，所以没有算作一院。",
+    "en": "The constitution has no sentence saying which chambers make up parliament. The National Council has a section of its own and represents social, economic, professional and local interests. It can propose bills, give opinions and ask the National Assembly to vote again but does not itself vote on laws, so it is not counted as a chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 90,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SI-07"
+   ],
+   "cite": {
+    "article": "111. člen, 4. odst.",
+    "quote": "predsednik republike razpusti državni zbor in razpiše nove volitve",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条件具备时总统必须解散，没有选择余地。",
+    "en": "When the conditions are met the President must dissolve and has no choice."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "SI-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "SI-07",
+    "SI-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 2,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-07"
+   ],
+   "cite": {
+    "article": "81. člen, 3. odst.",
+    "quote": "se izvoli nov najkasneje dva meseca po razpustu prejšnjega",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 11,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 20. člen",
+    "quote": "V vsaki volilni enoti se voli enajst poslancev.",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 92. člen",
+    "quote": "delijo z vsemi števili od 1 do 88 (d'Hondtov sistem)",
+    "source": "zvdz"
+   },
+   "note": {
+    "zh": "选区内先按“总票数除以席数加一”的基数给席位；再按全国得票用洪德法算出应得总数，补足差额。",
+    "en": "Within a district, seats first go by a quota of votes over seats plus one; national totals by the d’Hondt method then set how many more each list receives."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 92. člen",
+    "quote": "ki na območju države niso dobile najmanj 4% od skupnega števila glasov",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 8. člen",
+    "quote": "Pravico voliti in biti voljen za poslanca italijanske oziroma madžarske narodne skupnosti imajo pripadniki teh narodnih skupnosti, ki imajo volilno pravico.",
+    "source": "zvdz"
+   },
+   "note": {
+    "zh": "民族席位单独选举，不从这88席里扣。",
+    "en": "The minority seats are elected separately and are not deducted from these 88."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 73. člen",
+    "quote": "Volivec lahko glasuje samo za enega kandidata.",
+    "source": "zvdz"
+   },
+   "note": {
+    "zh": "圈一名候选人，这一票先计入他所在的名单。",
+    "en": "The voter circles one candidate and the vote first counts for that candidate’s list."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 88,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 7. člen",
+    "quote": "ki je na dan glasovanja že dopolnil osemnajst let starosti",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 7. člen",
+    "quote": "ki je na dan glasovanja že dopolnil osemnajst let starosti",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "81. člen, 1. odst.",
+    "quote": "Državni zbor se voli za štiri leta.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "82. člen, 1. odst.",
+    "quote": "Poslanci so predstavniki vsega ljudstva in niso vezani na kakršnakoli navodila.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第80至95条，没有人能以决定免去议员。议员不受任何指示约束。",
+    "en": "Read Articles 80 to 95; nobody can dismiss a deputy by order. Deputies are not bound by instructions."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 19. člen",
+    "quote": "po ugotovitvi državnega zbora o prenehanju mandata",
+    "source": "zvdz"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举法写明由国民议会认定议员任期提前终止，然后才补选。哪些情形会终止写在《议员法》里，手上没有原文。",
+    "en": "The Elections Act has the National Assembly establish that a deputy’s term has ended early before any by-election. The grounds are in the Deputies Act, whose text is not at hand."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 2. člen",
+    "quote": "Italijanska in madžarska narodna skupnost volita v državni zbor vsaka po enega poslanca.",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 96. člen",
+    "quote": "je izvoljen tisti kandidat, ki je dobil največje število glasov",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不按名单分席位。",
+    "en": "Seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 8. člen",
+    "quote": "Pravico voliti in biti voljen za poslanca italijanske oziroma madžarske narodne skupnosti imajo pripadniki teh narodnih skupnosti, ki imajo volilno pravico.",
+    "source": "zvdz"
+   },
+   "note": {
+    "zh": "只有这两个民族的选民能投，他们也有权投普通选区的票。",
+    "en": "Only voters of these minorities take part; they also hold the ordinary vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 74. člen",
+    "quote": "Volivec glasuje samo za enega kandidata",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "80. člen, 3. odst.",
+    "quote": "V državni zbor se vedno izvoli po en poslanec italijanske in madžarske narodne skupnosti.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 7. člen",
+    "quote": "ki je na dan glasovanja že dopolnil osemnajst let starosti",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SI-17"
+   ],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 7. člen",
+    "quote": "ki je na dan glasovanja že dopolnil osemnajst let starosti",
+    "source": "zvdz"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "cite": {
+    "article": "81. člen, 1. odst.",
+    "quote": "Državni zbor se voli za štiri leta.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“再次当选”，限制的是总统和宪法法院法官，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms and re-election finds limits for the President and constitutional judges, none for deputies."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "82. člen, 1. odst.",
+    "quote": "Poslanci so predstavniki vsega ljudstva in niso vezani na kakršnakoli navodila.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第80至95条，没有人能以决定免去议员。议员不受任何指示约束。",
+    "en": "Read Articles 80 to 95; nobody can dismiss a deputy by order. Deputies are not bound by instructions."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o volitvah v državni zbor, 19. člen",
+    "quote": "po ugotovitvi državnega zbora o prenehanju mandata",
+    "source": "zvdz"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举法写明由国民议会认定议员任期提前终止，然后才补选。哪些情形会终止写在《议员法》里，手上没有原文。",
+    "en": "The Elections Act has the National Assembly establish that a deputy’s term has ended early before any by-election. The grounds are in the Deputies Act, whose text is not at hand."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-15"
+   ],
+   "cite": {
+    "article": "91. člen, 1. odst.",
+    "quote": "Zakone razglaša predsednik republike najkasneje 8 dni po njihovem sprejemu.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条和第107条，只写总统最迟八天内公布，没有写他能不能退回或拒绝。可以要求再表决的是国民委员会。",
+    "en": "Read Articles 88 to 91 and 107: the President promulgates within eight days, and nothing says whether the President may return or refuse. It is the National Council that can ask for a second vote."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SI-15"
+   ],
+   "note": {
+    "zh": "总统没有退回权。国民委员会要求再表决时，要全体议员过半数。",
+    "en": "The President has no power of return. When the National Council asks for a second vote, a majority of all deputies is needed."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "SI-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "SI-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "SI-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五千名选民。",
+    "en": "At least 5,000 voters."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "otherSponsor",
+   "basis": "law",
+   "claims": [
+    "SI-16"
+   ],
+   "cite": {
+    "article": "97. člen",
+    "quote": "predlaga državnemu zboru sprejem zakonov",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民委员会。",
+    "en": "The National Council."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SI-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 8,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "ordinaryMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "86. člen",
+    "quote": "z večino opredeljenih glasov navzočih poslancev",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只数赞成和反对票。",
+    "en": "Only votes for and against are counted."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "sittingQuorum",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "86. člen",
+    "quote": "Državni zbor sklepa, če je na seji navzoča večina poslancev.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 43. člen",
+    "quote": "Ustavno sodišče lahko v celoti ali delno razveljavi zakon, ki ni v skladu z ustavo.",
+    "source": "zusts"
+   },
+   "note": {
+    "zh": "公布前只能就条约请宪法法院提意见。",
+    "en": "Before promulgation the Court can be asked only for an opinion on treaties."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "156. člen",
+    "quote": "mora postopek prekiniti in začeti postopek pred ustavnim sodiščem",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- državni zbor, - tretjina poslancev",
+    "source": "zusts"
+   },
+   "complete": true,
+   "note": {
+    "zh": "整个国民议会。",
+    "en": "The National Assembly as a body."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员；信息专员、央行、审计法院、总检察长只限自己经办的事项。",
+    "en": "The Ombudsman; the Information Commissioner, the central bank, the Court of Audit and the Prosecutor General only in matters they handle."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "156. člen",
+    "quote": "mora postopek prekiniti in začeti postopek pred ustavnim sodiščem",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- predstavniški organ samoupravne lokalne skupnosti",
+    "source": "zusts"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限影响到地方自治权利的规定。",
+    "en": "Only for rules that affect local self-government."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "162. člen, 2. odst.",
+    "quote": "Vsakdo lahko da pobudo za začetek postopka, če izkaže svoj pravni interes.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "otherApplicant",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民委员会；全国性工会只限涉及劳动者权利的规定。",
+    "en": "The National Council; national trade unions only for rules affecting workers’ rights."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "Zakon o Ustavnem sodišču, 23.a člen, 1. odst.",
+    "quote": "- tretjina poslancev, - državni svet, - vlada, - varuh človekovih pravic",
+    "source": "zusts"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "SI-19"
+   ],
+   "cite": {
+    "article": "161. člen, 1. odst.",
+    "quote": "Če ustavno sodišče ugotovi, da je zakon protiustaven, ga v celoti ali delno razveljavi.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "可以推迟失效，最长一年。",
+    "en": "The effect may be delayed by up to one year."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "SI-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "二十名议员。",
+    "en": "Twenty deputies."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "SI-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "SI-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少三万名选民。",
+    "en": "At least 30,000 voters."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SI-24"
+   ],
+   "note": {
+    "zh": "启动程序先要出席议员三分之二同意。",
+    "en": "Opening the procedure first needs two thirds of those present."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "SI-24"
+   ],
+   "cite": {
+    "article": "170. člen",
+    "quote": "če to zahteva najmanj trideset poslancev",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SI-22"
+   ],
+   "cite": {
+    "article": "160. člen, 1. odst.",
+    "quote": "o skladnosti predpisov lokalnih skupnosti z ustavo in z zakoni",
+    "source": "const"
+   },
+   "note": {
+    "zh": "地方规章不能违反宪法和法律。宪法还规定可以用法律设立大区。",
+    "en": "Local rules must comply with the constitution and laws. The constitution also lets a law create regions."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "92. člen, 1. odst.",
+    "quote": "O razglasitvi vojnega ali izrednega stanja, nujnih ukrepih in njihovi odpravi odloča na predlog vlade državni zbor.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由政府提议。",
+    "en": "On the government’s proposal."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "92. člen, 3. odst.",
+    "quote": "Kadar se državni zbor ne more sestati, odloča o zadevah iz prvega in drugega odstavka predsednik republike.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国民议会不能开会时，开会后立即交它确认。",
+    "en": "Only when the Assembly cannot meet; it must confirm the decision as soon as it does."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "otherEmergencyCause",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "92. člen, 1. odst.",
+    "quote": "kadar velika in splošna nevarnost ogroža obstoj države",
+    "source": "const"
+   },
+   "note": {
+    "zh": "紧急状态的理由是“重大而普遍的危险威胁国家存在”，没有分类。战争状态没有另写理由。",
+    "en": "The ground for emergency is a great and general danger threatening the state’s existence, not broken down further. None is given for the state of war."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "16. člen, 1. odst.",
+    "quote": "je izjemoma dopustno začasno razveljaviti ali omejiti v vojnem in izrednem stanju",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "108. člen, 1. odst.",
+    "quote": "lahko predsednik republike na predlog vlade izdaja uredbe z zakonsko močjo",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国民议会不能开会时。",
+    "en": "Only when the Assembly cannot meet."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "81. člen, 2. odst.",
+    "quote": "preneha njegov mandat šest mesecev po prenehanju vojne ali izrednega stanja",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "16. člen, 2. odst.",
+    "quote": "ne dopušča nobenega začasnega razveljavljanja ali omejevanja pravic, določenih v 17., 18., 21., 27., 28., 29. in 41. členu",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "92. člen, 1. odst.",
+    "quote": "O razglasitvi vojnega ali izrednega stanja, nujnih ukrepih in njihovi odpravi odloča na predlog vlade državni zbor.",
+    "source": "const"
+   },
+   "complete": true
+  }
+ ]
+}

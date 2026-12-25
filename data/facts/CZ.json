@@ -1,0 +1,1898 @@
+{
+ "country": "CZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "捷克",
+   "en": "Czechia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会两院",
+   "en": "The two chambers of Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "chamberOfDeputies",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "Seats in the Chamber of Deputies"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "唯一的修宪路径",
+   "en": "The only amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州（含布拉格）",
+   "en": "Regions, including Prague"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 1 odst. 1",
+    "quote": "Česká republika je svrchovaný, jednotný a demokratický právní stát",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 8",
+    "quote": "Zaručuje se samospráva územních samosprávných celků.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 1 odst. 1",
+    "quote": "Česká republika je svrchovaný, jednotný a demokratický právní stát",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "国名就是共和国，条文没有另写政体名称。",
+    "en": "The country’s name is a republic; no separate name for the regime is given."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "CZ-12"
+   ],
+   "cite": {
+    "article": "čl. 67 odst. 1",
+    "quote": "Vláda je vrcholným orgánem výkonné moci.",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "总统也写在“行政权”这一编里。",
+    "en": "The President is also placed in the chapter on executive power."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "CZ-23"
+   ],
+   "cite": {
+    "article": "čl. 5",
+    "quote": "Politický systém je založen na svobodném a dobrovolném vzniku a volné soutěži politických stran",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "cite": {
+    "article": "čl. 95 odst. 2",
+    "quote": "Dojde-li soud k závěru, že zákon, jehož má být při řešení věci použito, je v rozporu s ústavním pořádkem, předloží věc Ústavnímu soudu.",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院必须移送，不能自己不适用。",
+    "en": "Ordinary courts must refer the question and cannot set the law aside themselves."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Listina, čl. 36 odst. 1",
+    "quote": "Každý se může domáhat stanoveným postupem svého práva u nezávislého a nestranného soudu",
+    "source": "listina"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 87 odst. 1 písm. d)",
+    "quote": "o ústavní stížnosti proti pravomocnému rozhodnutí a jinému zásahu orgánů veřejné moci do ústavně zaručených základních práv a svobod",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 97 odst. 1",
+    "quote": "Nejvyšší kontrolní úřad je nezávislý orgán.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 98 odst. 1",
+    "quote": "Česká národní banka je ústřední bankou státu.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "CZ-12"
+   ],
+   "cite": {
+    "article": "čl. 54 odst. 1",
+    "quote": "Prezident republiky je hlavou státu.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "note": {
+    "zh": "决选票数相同的，重新举行选举。",
+    "en": "If the second round is tied, a new election is called."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "五万名公民联署。",
+    "en": "50,000 citizens’ signatures."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少二十名众议员或十名参议员。",
+    "en": "At least twenty deputies or ten senators."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 56 odst. 6",
+    "quote": "Právo volit má každý občan České republiky, který dosáhl věku 18 let.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "cite": {
+    "article": "čl. 57 odst. 2",
+    "quote": "Nikdo nemůže být zvolen více než dvakrát za sebou.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "cite": {
+    "article": "čl. 57 odst. 2",
+    "quote": "Nikdo nemůže být zvolen více než dvakrát za sebou.",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第57条第2款只限制连续当选，没有写隔开以后能不能再当。",
+    "en": "Article 57(2) limits only consecutive elections and does not say whether a later return is possible."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至66条，没有累计年数的限制。",
+    "en": "Read Articles 54 to 66; no cap on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至66条，没有人能以一纸决定免去总统，只能由宪法法院判决失去职位。",
+    "en": "Read Articles 54 to 66; nobody can dismiss the President by order; only a Constitutional Court ruling ends the office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "CZ-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "CZ-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体众议员五分之三同意。",
+    "en": "Three fifths of all deputies must agree."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "CZ-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "出席参议员五分之三通过起诉，两院都要通过。",
+    "en": "Three fifths of senators present bring the charge; both chambers are needed."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 77 odst. 1",
+    "quote": "Předseda vlády organizuje činnost vlády, řídí její schůze, vystupuje jejím jménem",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CZ-12"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CZ-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CZ-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "前两届政府都没得到信任的，第三次按众议院议长的提名任命。",
+    "en": "If two governments in a row fail to win confidence, the third Prime Minister is appointed on the speaker’s proposal."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "CZ-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-09"
+   ],
+   "cite": {
+    "article": "čl. 73 odst. 2",
+    "quote": "Vláda podá demisi vždy po ustavující schůzi nově zvolené Poslanecké sněmovny.",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第67至78条，没有写年数。新众议院成立会议后政府必须辞职。",
+    "en": "Read Articles 67 to 78; no number of years. The government must resign after the first meeting of a new Chamber of Deputies."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "CZ-03"
+   ],
+   "cite": {
+    "article": "čl. 68 odst. 2",
+    "quote": "Předsedu vlády jmenuje prezident republiky a na jeho návrh jmenuje ostatní členy vlády",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "没有写挑选标准。任命后须过众议院信任。第三次改为按议长提名。",
+    "en": "No criterion is stated. The government must then win confidence. The third attempt follows the speaker’s proposal."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "CZ-09",
+    "CZ-10"
+   ],
+   "cite": {
+    "article": "čl. 75",
+    "quote": "Prezident republiky odvolá vládu, která nepodala demisi, ačkoliv ji byla povinna podat.",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "第62条只总括地写总统任免总理。具体情形写在第73至75条：不信任后总统接受辞职，应当辞职而不辞的，总统必须免去。",
+    "en": "Article 62 says in general terms that the president appoints and dismisses the prime minister. The cases are in Articles 73 to 75: the president accepts the resignation after no confidence and must dismiss a government that should have resigned but did not."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "CZ-08",
+    "CZ-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "CZ-08",
+    "CZ-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "CZ-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-04"
+   ],
+   "note": {
+    "zh": "至少三分之一众议员到场。",
+    "en": "At least one third of deputies must be present."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "CZ-08",
+    "CZ-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第72、73条只写通过后政府辞职、总统接受，没有要求同时定出接任人。",
+    "en": "Articles 72 and 73 say only that the government resigns and the president accepts it. They do not require naming a successor at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 50,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "CZ-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CZ-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "CZ-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CZ-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CZ-09",
+    "CZ-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 15 odst. 2",
+    "quote": "Parlament je tvořen dvěma komorami, a to Poslaneckou sněmovnou a Senátem.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限四种列明情形，总统可以不解散。",
+    "en": "Only in four listed cases, and the President may choose not to."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "CZ-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体众议员五分之三提议的，总统必须解散。",
+    "en": "If three fifths of all deputies propose it, the President must dissolve."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "三个月内没有就与信任挂钩的政府法案作出决议。",
+    "en": "No decision within three months on a government bill tied to confidence."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "inDeadlock",
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "休会超过上限，或超过三个月凑不够法定人数。",
+    "en": "Recess beyond the limit, or no quorum for more than three months."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "CZ-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院自己提议。",
+    "en": "On the chamber’s own proposal."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAtTermEnd",
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《选举法》第24、26、48条：分14个州选举，每州几席等投票后按各州有效票数算出，法律没有预先给数目。",
+    "en": "Read sections 24, 26 and 48 of the Elections Act: voting is in 14 regions, and each region’s seats are worked out from its valid votes after polling. The law gives no numbers in advance."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "cite": {
+    "article": "zákon č. 247/1995 Sb., § 51 odst. 3",
+    "quote": "přikáží se zbývající mandáty postupně těm volebním stranám, které vykazují největší zbytek dělení podle odstavce 2",
+    "source": "volby"
+   },
+   "note": {
+    "zh": "先在州内用“席数加二”作除数给整席，剩下的席位和余票合到全国，用“席数加一”作除数，再给余数最大的。",
+    "en": "Regional seats are first given with a quota using seats plus two; leftover seats and votes go to a national count using seats plus one, then to the largest remainders."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 8,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "note": {
+    "zh": "两党联盟8%，三党以上联盟11%。",
+    "en": "8% for a two-party coalition, 11% for three or more."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "zákon č. 247/1995 Sb., § 39",
+    "quote": "nejvýš u 4 kandidátů uvedených na témže hlasovacím lístku vyznačit, kterému z kandidátů dává přednost",
+    "source": "volby"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "note": {
+    "zh": "过线的不到两家时，门槛逐次降低一个百分点。",
+    "en": "If fewer than two lists pass, the marks drop one point at a time."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "CZ-19"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CZ-18"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "otherSeatBasis",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "zákon č. 247/1995 Sb., § 48 odst. 2",
+    "quote": "Republikovým mandátovým číslem se dělí celkový počet platných hlasů odevzdaných v každém volebním kraji.",
+    "source": "volby"
+   },
+   "note": {
+    "zh": "按各州投出的有效票数分，不按人口。",
+    "en": "By valid votes cast in each region, not by population."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 87 odst. 1 písm. f)",
+    "quote": "v pochybnostech o ztrátě volitelnosti a o neslučitelnosti výkonu funkcí poslance nebo senátora podle čl. 25",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第22至25条和第87条，没有人能以决定免去议员。",
+    "en": "Read Articles 22 to 25 and 87; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 87 odst. 1 písm. f)",
+    "quote": "v pochybnostech o ztrátě volitelnosti a o neslučitelnosti výkonu funkcí poslance nebo senátora podle čl. 25",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失参选资格或任职冲突时席位自动终止，有疑问的由宪法法院认定。",
+    "en": "A seat lapses on loss of eligibility or incompatibility; the Constitutional Court decides doubtful cases."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-06"
+   ],
+   "cite": {
+    "article": "čl. 33 odst. 1",
+    "quote": "Dojde-li k rozpuštění Poslanecké sněmovny, přísluší Senátu přijímat zákonná opatření ve věcech, které nesnesou odkladu",
+    "source": "ustava"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“解散”，只写众议院，没有写参议院能不能解散。",
+    "en": "A search of the constitution for dissolution finds only the Chamber of Deputies; nothing is said about the Senate."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ],
+   "note": {
+    "zh": "决选票数相同时两人都不当选。",
+    "en": "If the second round is tied, neither is elected."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "CZ-19"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CZ-18"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“当选”“连续”，连任限制只写了总统，没有对议员的限制。",
+    "en": "A search of the constitution for elected and in succession finds a limit only for the President, none for members of Parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 87 odst. 1 písm. f)",
+    "quote": "v pochybnostech o ztrátě volitelnosti a o neslučitelnosti výkonu funkcí poslance nebo senátora podle čl. 25",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第22至25条和第87条，没有人能以决定免去议员。",
+    "en": "Read Articles 22 to 25 and 87; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 87 odst. 1 písm. f)",
+    "quote": "v pochybnostech o ztrátě volitelnosti a o neslučitelnosti výkonu funkcí poslance nebo senátora podle čl. 25",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失参选资格或任职冲突时席位自动终止，有疑问的由宪法法院认定。",
+    "en": "A seat lapses on loss of eligibility or incompatibility; the Constitutional Court decides doubtful cases."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "CZ-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "CZ-13"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-13"
+   ],
+   "note": {
+    "zh": "只由众议院表决。",
+    "en": "Only the Chamber of Deputies votes."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "CZ-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "CZ-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "CZ-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "localPropose",
+   "basis": "law",
+   "claims": [
+    "CZ-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [
+    "CZ-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "选举法、两院往来规则和参议院议事规则须两院都通过。",
+    "en": "Election laws, rules on relations between the chambers and the Senate’s rules need both chambers."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限第118条的情形。",
+    "en": "Only in the case of section 118."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "随宪法申诉一起提出。",
+    "en": "Together with a constitutional complaint."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "CZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "localPropose",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "cite": {
+    "article": "čl. 9 odst. 2",
+    "quote": "Změna podstatných náležitostí demokratického právního státu je nepřípustná.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "note": {
+    "zh": "这是众议院的线。参议院须出席者五分之三。",
+    "en": "This is the Chamber of Deputies’ mark. The Senate needs three fifths of those present."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CZ-24"
+   ],
+   "cite": {
+    "article": "čl. 39 odst. 4",
+    "quote": "je třeba souhlasu třípětinové většiny všech poslanců a třípětinové většiny přítomných senátorů",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "写了全部表决要求，没有公投。",
+    "en": "All voting requirements are listed and none is a referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CZ-22"
+   ],
+   "cite": {
+    "article": "čl. 104 odst. 3",
+    "quote": "Zastupitelstva mohou v mezích své působnosti vydávat obecně závazné vyhlášky.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 14,
+   "basis": "law",
+   "claims": [
+    "CZ-22"
+   ],
+   "cite": {
+    "article": "ústavní zákon č. 347/1997 Sb., čl. 1",
+    "quote": "Na území České republiky se vytvářejí tyto vyšší územní samosprávné celky",
+    "source": "kraje"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CZ-22"
+   ],
+   "cite": {
+    "article": "čl. 104 odst. 3",
+    "quote": "Zastupitelstva mohou v mezích své působnosti vydávat obecně závazné vyhlášky.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 43 odst. 1",
+    "quote": "Parlament rozhoduje o vyhlášení válečného stavu, je-li Česká republika napadena",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "须两院全体成员各过半数（第39条第3款）。另外几种状态写在1998年第110号宪法性法律里，手上没有原文。",
+    "en": "Needs more than half of all members of each chamber (Article 39(3)). Other states are in Constitutional Act 110/1998, whose text is not at hand."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 43 odst. 1",
+    "quote": "je-li Česká republika napadena, nebo je-li třeba plnit mezinárodní smluvní závazky o společné obraně proti napadení",
+    "source": "ustava"
+   }
+  }
+ ]
+}

@@ -1,0 +1,804 @@
+{
+  "country": "SL",
+  "entities": {
+    "pres": [
+      "Office",
+      "总统",
+      "President",
+      "President"
+    ],
+    "vp": [
+      "Office",
+      "副总统",
+      "Vice-President",
+      "Vice-President"
+    ],
+    "speaker": [
+      "Office",
+      "议长",
+      "Speaker of Parliament",
+      "Speaker of Parliament"
+    ],
+    "electors": [
+      "Group",
+      "选民",
+      "Electors",
+      "Electors"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Political parties"
+    ],
+    "house": [
+      "Chamber",
+      "议会",
+      "Parliament",
+      "Parliament"
+    ],
+    "members": [
+      "Group",
+      "议员",
+      "Members of Parliament",
+      "Members of Parliament"
+    ],
+    "minister": [
+      "Office",
+      "部长",
+      "Minister",
+      "Minister"
+    ],
+    "cabinet": [
+      "Body",
+      "内阁",
+      "Cabinet",
+      "Cabinet"
+    ],
+    "exec": [
+      "Function",
+      "行政权",
+      "Executive power",
+      "Executive power"
+    ],
+    "bill": [
+      "Procedure",
+      "法案的制定",
+      "Enactment of a bill",
+      "Enactment of a bill"
+    ],
+    "amend": [
+      "Procedure",
+      "修宪",
+      "Alteration of the Constitution",
+      "Alteration of the Constitution"
+    ],
+    "review": [
+      "Procedure",
+      "违宪审查",
+      "Constitutional review",
+      "Constitutional review"
+    ],
+    "validity": [
+      "Procedure",
+      "议员当选效力审查",
+      "Determination of validity of election to Parliament",
+      "Determination of validity of election to Parliament"
+    ],
+    "court": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Supreme Court"
+    ],
+    "high": [
+      "Body",
+      "高等法院",
+      "High Court",
+      "High Court"
+    ],
+    "chief": [
+      "Office",
+      "首席大法官",
+      "Chief Justice",
+      "Chief Justice"
+    ],
+    "council": [
+      "Body",
+      "地方议会",
+      "Local council",
+      "Local council"
+    ],
+    "local": [
+      "Function",
+      "地方立法和行政权",
+      "Local legislative and executive powers",
+      "Local legislative and executive powers"
+    ],
+    "chiefMembers": [
+      "Group",
+      "大酋长议员",
+      "Paramount Chief Members of Parliament",
+      "Paramount Chief Members of Parliament"
+    ]
+  },
+  "sources": {
+    "constitution": {
+      "title": "The Constitution of Sierra Leone, 1991 (Act No. 6 of 1991)",
+      "url": "https://ec.gov.sl/wp-content/uploads/2022/09/The-Constitution-of-SL-1991.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "In force 1 October 1991 · English enactment reproduced by the Electoral Commission, not a consolidated edition",
+      "accessed": "2026-12-23"
+    },
+    "districtAct": {
+      "title": "The Constitution of Sierra Leone (Amendment) Act, 2001",
+      "url": "https://ec.gov.sl/wp-content/uploads/2022/09/The-constitution-of-Sierra-Leone-Amendment-Act.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "Act No. 15 of 2001 · Gazette Vol. CXXXIII No. 6, 7 February 2002 · insertion of s. 38A",
+      "accessed": "2026-12-23"
+    },
+    "localAct": {
+      "title": "The Local Government Act, 2022",
+      "url": "https://wardc.gov.sl/wp-content/uploads/2020/07/The-Local-Government-Act-2022.pdf",
+      "lang": "en",
+      "grade": "A",
+      "version": "Act No. 26 of 2022 · Extraordinary Gazette No. 91, 30 December 2022",
+      "accessed": "2026-12-23"
+    },
+    "ministry": {
+      "title": "Ministry of Information and Civic Education · Government Weekly Press Conference, Civic Day USA Edition",
+      "url": "https://moice.gov.sl/government-weekly-press-conference-moice-21/",
+      "lang": "en",
+      "grade": "B",
+      "version": "Published 25 September 2026 on an event of 24 September. The Attorney General compares the rules in force with the amendment bill then awaiting assent",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "SL-01",
+      "s": "parties",
+      "v": "proposesCandidateFor",
+      "o": "pres",
+      "mode": "power",
+      "layer": "law",
+      "path": "entry",
+      "zh": "总统候选人须由政党提名，并且是塞拉利昂公民、政党成员，年满40岁，具备当选议员的资格。政党也可支持议会和地方选举候选人。政党纲领不得违反宪法，领袖须具备当选议员的资格。只限某一部族、族群或宗教的团体不得登记为政党。",
+      "en": "A presidential candidate must be nominated by a political party and be a citizen, a party member, at least 40 and qualified for election to Parliament. Parties may also sponsor parliamentary and local candidates. Their programmes must conform to the Constitution and their leaders must qualify for Parliament. A body restricted to one tribal, ethnic or religious group may not be registered as a party.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 35(1),(2),(4),(5), 41, 42(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-02",
+      "s": "electors",
+      "v": "directlyElect",
+      "o": "pres",
+      "mode": "fact",
+      "layer": "law",
+      "path": "entry",
+      "zh": "总统是国家元首。议会选举的登记选民以无记名票直选总统，候选人须得到至少55%的有效票才当选。提名截止后只有一名候选人的，该人视为当选。副总统人选由总统候选人事先指定，随其当选。总统当选效力争议由最高法院裁决。",
+      "en": "The President is head of state. Registered parliamentary voters elect the President by secret ballot, and a candidate needs at least 55% of the valid votes. A sole candidate at the close of nominations is deemed elected. Each candidate designates a vice-presidential candidate who is elected with them. The Supreme Court resolves disputes over the validity of the election.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 40(1), 42(2)(a)–(c),(e), 45(2), 54(2)–(3)"
+        ],
+        [
+          "ministry",
+          "Constitutional Review"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "SL-01"
+      ],
+      "when": [
+        "总检察长2026年9月24日说明，修宪案拟把总统当选门槛由55%改为过半数，把议员选举由最高票当选改为比例代表，并准许双重国籍者参选议员，当时仍待总统签署。没有查到签署、刊登公报或施行日期，这里按修宪前的条文写。",
+        "On 24 September 2026 the Attorney General said the amendment bill would lower the presidential threshold from 55% to 50% plus one, move parliamentary elections from first-past-the-post to proportional representation and let dual citizens stand for Parliament. It was then awaiting assent. No signature, Gazette publication or commencement date was found, so the text before that bill is followed."
+      ]
+    },
+    {
+      "id": "SL-03",
+      "s": "electors",
+      "v": "elects",
+      "o": "pres",
+      "mode": "fact",
+      "layer": "law",
+      "path": "term",
+      "zh": "总统每届五年，无论是否连续，最多两届。当选人在宣布当选之日或前任任期届满之日就职，以较晚者为准，由首席大法官或代行其职权者主持宣誓。国家处于战争、本国领土受波及且总统认为无法选举时，议会可决议延长任期，每次不超过六个月。",
+      "en": "A presidential term is five years and no one may serve more than two, consecutive or not. The winner assumes office on being declared elected or when the predecessor’s term expires, whichever is later, and the Chief Justice or acting Chief Justice administers the oath. If war physically involves the national territory and the President considers elections impracticable, Parliament may extend the term by resolution, up to six months at a time.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 42(3), 46(1),(4),(5), 49(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-04",
+      "s": "house",
+      "v": "impeaches",
+      "o": "pres",
+      "mode": "power",
+      "layer": "law",
+      "path": "exit",
+      "zh": "指控总统违宪或履职时有严重不当行为，须至少半数议员书面联署通知议长。议会秘密开会，不作辩论。全体议员至少三分之二支持，首席大法官即须任命调查庭，调查庭须在动议通过后三个月内报告。",
+      "en": "At least half of all MPs must give signed notice to the Speaker alleging a constitutional breach or gross misconduct. Parliament votes in secret session without debate. Support from two thirds of all MPs requires the Chief Justice to appoint a tribunal, which must report within three months of passage.",
+      "refs": [
+        [
+          "constitution",
+          "Section 51(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "threshold": "twoThirdsOfAllMembers"
+    },
+    {
+      "id": "SL-05",
+      "s": "house",
+      "v": "triggersRemoval",
+      "o": "pres",
+      "mode": "power",
+      "layer": "law",
+      "path": "exit",
+      "zh": "调查庭认定指控成立后，议会可秘密开会。全体议员至少三分之二认定情节不容总统继续任职，总统立即离任。未获证实的指控不再追究。",
+      "en": "If the tribunal substantiates a charge, Parliament in secret session may find it incompatible with remaining in office. This requires at least two thirds of all MPs and immediately ends the presidency. Unsubstantiated charges go no further.",
+      "refs": [
+        [
+          "constitution",
+          "Section 51(4),(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "SL-04"
+      ],
+      "threshold": "twoThirdsOfAllMembers"
+    },
+    {
+      "id": "SL-06",
+      "s": "vp",
+      "v": "succeedsTo",
+      "o": "pres",
+      "mode": "duty",
+      "layer": "law",
+      "path": "exit",
+      "zh": "总统死亡、辞职、退休或依第50、51条离任，副总统宣誓继任，任完余期。总统辞职或退休须书面通知首席大法官，抄送议长和首席选举专员。议员大选将在三个月内举行，或已宣布公共紧急状态时，总统不得辞职或退休。副总统职位空缺时，由总统任命具备议员参选资格的人。",
+      "en": "Upon death, resignation, retirement or removal under section 50 or 51, the Vice-President takes the oath and serves the remaining term. Resignation or retirement must be addressed in writing to the Chief Justice, with copies to the Speaker and Chief Electoral Commissioner. The President may not resign or retire while a parliamentary general election is pending within three months or a public emergency has been declared. When the vice-presidency is vacant the President appoints someone qualified for election to Parliament.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 49(1)(b),(c) and proviso, (3)–(5), 54(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-07",
+      "s": "pres",
+      "v": "exercises",
+      "o": "exec",
+      "mode": "fact",
+      "layer": "law",
+      "path": "role",
+      "zh": "总统是最高行政长官，行政权归总统，可亲自行使或通过内阁成员、部长、副部长和下属公职人员行使。副总统是总统履行行政职能的主要助手。",
+      "en": "The President is the supreme executive authority and exercises executive power directly or through Cabinet members, ministers, deputy ministers or subordinate public officers. The Vice-President is the principal executive assistant.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 40(1), 53(1),(2),(5), 54(1), 56(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-08",
+      "s": "pres",
+      "v": "chairs",
+      "o": "cabinet",
+      "mode": "duty",
+      "layer": "law",
+      "path": "role",
+      "zh": "内阁由总统、副总统和总统选入的部长组成，确定政府总方针并向总统提供建议。总统定期主持内阁会议，缺席时由副总统主持。",
+      "en": "The Cabinet comprises the President, Vice-President and ministers selected by the President. It sets general policy and advises the President. The President chairs regular meetings and the Vice-President presides in the President’s absence.",
+      "refs": [
+        [
+          "constitution",
+          "Section 59(1),(3),(4)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-09",
+      "s": "house",
+      "v": "votesOn",
+      "o": "minister",
+      "mode": "power",
+      "layer": "law",
+      "path": "entry",
+      "zh": "总统设置部长和副部长职位，提名须经议会批准。现任议员不得获任。获任者须具备议员参选资格，并且没有在提名前最近一次大选中参选落败。获任者须先宣誓才可履职。",
+      "en": "The President establishes ministerial and deputy ministerial offices, and Parliament must approve nominations. Sitting MPs may not be appointed. An appointee must be qualified for election to Parliament and must not have stood and lost in the general election immediately before nomination. The oath must be taken before performing the duties.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 56(1),(2)(a)–(c), 57"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-10",
+      "s": "pres",
+      "v": "dismisses",
+      "o": "minister",
+      "mode": "power",
+      "layer": "law",
+      "path": "exit",
+      "zh": "总统可撤销部长或副部长的任命。副总统继任总统时，部长和副部长随之离任。总统任期届满或议长在第58条第2款所指情形接任时，部长和副部长留任到选出新总统、副总统。卸任部长也失去内阁席位。",
+      "en": "The President may revoke ministerial and deputy ministerial appointments. They leave office when the Vice-President succeeds to the presidency. At term expiry or when the Speaker assumes the presidency as specified in section 58(2), ministers and deputies continue until the new President and Vice-President are elected. Loss of ministerial office also ends Cabinet membership.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 56(4), 58(1),(2), 59(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-11",
+      "s": "cabinet",
+      "v": "accountableTo",
+      "o": "house",
+      "mode": "duty",
+      "layer": "law",
+      "path": "role",
+      "zh": "内阁就向总统提供的建议及部长职权内的行为集体向议会负责。部长任免和分工、赦免及第66条列明的检控职权除外。议会或其委员会可传召部长说明。",
+      "en": "Cabinet collectively answers to Parliament for advice to the President and ministerial acts. Ministerial appointments, removals and assignments, mercy and specified prosecution powers are excluded. Parliament or its committees may summon ministers.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 60(1),(2), 107(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-12",
+      "s": "members",
+      "v": "serveIn",
+      "o": "house",
+      "mode": "fact",
+      "layer": "law",
+      "path": "context",
+      "zh": "立法机关由总统、议长和议员组成，议员在同一院议事。第74条规定议员合计至少60人，投票不得泄露选民的选择。",
+      "en": "Parliament comprises the President, Speaker and MPs sitting in one chamber. Section 74 sets a minimum of 60 MPs and requires ballot secrecy.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 73(1)–(3), 74(1)–(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-13",
+      "s": "members",
+      "v": "serveIn",
+      "o": "house",
+      "mode": "fact",
+      "layer": "law",
+      "path": "term",
+      "zh": "议会自大选后首次开会起满五年自动解散，议员随之离席。发生宪法规定的紧急状态且总统认为无法举行选举时，议会可决议延长，每次不超过六个月。大选通常在解散后30至90天内举行。议员退出当选时所属的政党，并由本人或党领袖告知议长的，也须离席。",
+      "en": "Parliament dissolves automatically five years after its first post-election sitting and MPs vacate their seats. During a constitutional emergency when the President considers elections impracticable, Parliament may vote extensions of up to six months each. A general election normally follows between 30 and 90 days after dissolution. An MP who leaves the party they belonged to when elected also vacates the seat once they or the party leader inform the Speaker.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 77(a),(k), 85(1),(2), 87(1),(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-14",
+      "s": "minister",
+      "v": "submitsBillsTo",
+      "o": "house",
+      "mode": "power",
+      "layer": "law",
+      "path": "role",
+      "zh": "部长可向议会提出法案并参加对该案的审议，但不得投票。",
+      "en": "A minister may introduce a bill in Parliament and participate in deliberations on that bill without a vote.",
+      "refs": [
+        [
+          "constitution",
+          "Section 107(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-15",
+      "s": "pres",
+      "v": "vetoes",
+      "o": "bill",
+      "mode": "option",
+      "layer": "law",
+      "path": "role",
+      "zh": "总统拒绝签署法案，须在送签后14天内附理由退回。议会再以至少三分之二议员赞成通过，该案立即成为法律。",
+      "en": "On refusing signature the President must return the bill with reasons within 14 days of presentation. Repassage by at least two thirds of MPs makes it law immediately.",
+      "refs": [
+        [
+          "constitution",
+          "Section 106(7),(8)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-16",
+      "s": "pres",
+      "v": "promulgates",
+      "o": "bill",
+      "mode": "duty",
+      "layer": "law",
+      "path": "role",
+      "zh": "总统签署经议会通过的法案后，须安排在公报刊登。法律通常自刊登之日起施行，也可另定施行日。",
+      "en": "After signing a passed bill the President must cause its publication in the Gazette. Commencement normally falls on publication unless legislation provides another date.",
+      "refs": [
+        [
+          "constitution",
+          "Section 106(1)–(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-17",
+      "s": "speaker",
+      "v": "promulgates",
+      "o": "bill",
+      "mode": "duty",
+      "layer": "law",
+      "path": "role",
+      "zh": "退回的法案经议会以至少三分之二议员赞成再次通过后，由议长安排在公报刊登。",
+      "en": "When at least two thirds of MPs pass a returned bill again, the Speaker must arrange publication in the Gazette.",
+      "refs": [
+        [
+          "constitution",
+          "Section 106(8)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "after": [
+        "SL-15"
+      ]
+    },
+    {
+      "id": "SL-18",
+      "s": "electors",
+      "v": "elects",
+      "o": "members",
+      "mode": "fact",
+      "layer": "law",
+      "path": "context",
+      "zh": "除大酋长议员外，议席按选区选举，一区一席，选区由选举委员会划定并经议会决议批准。已定大选日而未按要求划定选区时，总统咨询选举委员会后可指示改按现有各区选举，政党按得票比例分席，议员从政党名单中产生。",
+      "en": "Except for the Paramount Chief members, seats are filled by constituency, one member each, with boundaries set by the Electoral Commission and approved by resolution of Parliament. If a general election date is fixed but constituencies have not been established as required, the President may, after consulting the Commission, direct an election by existing districts, with seats shared among parties in proportion to votes and filled from party lists.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 38(1),(2), 74(1)(b),(3)"
+        ],
+        [
+          "districtAct",
+          "Paragraph (a), inserting section 38A(1)–(3)"
+        ],
+        [
+          "ministry",
+          "Constitutional Review"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "single-pass",
+      "when": [
+        "总检察长2026年9月24日说明，修宪案拟把总统当选门槛由55%改为过半数，把议员选举由最高票当选改为比例代表，并准许双重国籍者参选议员，当时仍待总统签署。没有查到签署、刊登公报或施行日期，这里按修宪前的条文写。",
+        "On 24 September 2026 the Attorney General said the amendment bill would lower the presidential threshold from 55% to 50% plus one, move parliamentary elections from first-past-the-post to proportional representation and let dual citizens stand for Parliament. It was then awaiting assent. No signature, Gazette publication or commencement date was found, so the text before that bill is followed."
+      ]
+    },
+    {
+      "id": "SL-19",
+      "s": "electors",
+      "v": "voteFor",
+      "o": "pres",
+      "mode": "power",
+      "layer": "law",
+      "path": "context",
+      "zh": "年满18岁且心智健全的公民有权投票并登记参加公共选举和公投。登记参加议会选举的选民可投总统票。",
+      "en": "Citizens aged at least 18 and of sound mind have the right to vote and register for public elections and referendums. Registered parliamentary voters may vote for President.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 31, 42(2)(a),(b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-20",
+      "s": "high",
+      "v": "determines",
+      "o": "validity",
+      "mode": "power",
+      "layer": "law",
+      "path": "role",
+      "zh": "议员当选是否有效、议席是否出缺，由高等法院在起诉后四个月内裁判。不服可上诉，上诉法院在上诉后四个月内作出终审判决。",
+      "en": "The High Court decides within four months of filing whether an MP was validly elected or a seat has become vacant. An appeal lies to the Court of Appeal, whose judgment within four months of the appeal is final.",
+      "refs": [
+        [
+          "constitution",
+          "Section 78(1)–(5)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-21",
+      "s": "court",
+      "v": "reviewsLegality",
+      "o": "review",
+      "mode": "power",
+      "layer": "law",
+      "path": "role",
+      "zh": "除第122条另有规定外，最高法院专属初审宪法解释、执行和立法越权问题。其他法院遇到此类问题须暂停审理并移送最高法院。任何人认为法律或依法律作出的行为违宪，可随时向最高法院起诉，请求宣告。",
+      "en": "Subject to section 122, the Supreme Court has exclusive original jurisdiction over constitutional interpretation, enforcement and excess of legislative power. Other courts must stay proceedings and refer these questions. Anyone alleging that an enactment, or something done under it, is unconstitutional may at any time ask the Supreme Court for a declaration.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 124(1),(2), 127(1),(2)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-22",
+      "s": "pres",
+      "v": "formallyAppoints",
+      "o": "chief",
+      "mode": "duty",
+      "layer": "law",
+      "path": "role",
+      "zh": "总统须依司法与法律服务委员会建议、经议会批准，以亲签任命状任命首席大法官和其他最高法院法官。任职须具备条文指定的律师执业资格至少20年。法官满65岁须离职。",
+      "en": "The President appoints the Chief Justice and other Supreme Court judges by signed warrant on the Judicial and Legal Service Commission’s advice and with parliamentary approval. At least 20 years of the specified entitlement to practise as counsel are required. Judges must leave office at 65.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 121(1), 135(1)–(4), 137(2)(b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-23",
+      "s": "council",
+      "v": "exercises",
+      "o": "local",
+      "mode": "power",
+      "layer": "law",
+      "path": "role",
+      "zh": "地方议会行使地方立法和行政权，批准预算与发展战略，促进地方经济发展，监督地方行政和承接下放职能的机构。",
+      "en": "Local councils exercise legislative and executive powers, approve budgets and development strategies, promote economic development and monitor local administration and devolved agencies.",
+      "refs": [
+        [
+          "localAct",
+          "Section 21(1)(a)–(c),(2)(a)–(c)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-24",
+      "s": "house",
+      "v": "votesOn",
+      "o": "amend",
+      "mode": "power",
+      "layer": "law",
+      "path": "context",
+      "zh": "修宪案一读前须在至少两期公报刊登，前两次相隔至少九天。二读和三读各须至少三分之二议员支持。新宪法或修改指定条款还须公投，赞成票须同时达到合资格选民一半及有效票三分之二。须公投的条款包括基本权利一章、总统任期、部长、议会任期、最高法院和本条等。第108条没写由谁提出。",
+      "en": "Before first reading the bill must appear in at least two Gazette issues at least nine days apart. At least two thirds of MPs must support it at both second and third readings. A new Constitution or amendment of protected provisions also requires a referendum with support from at least half the eligible electorate and two thirds of valid votes. Provisions needing a referendum include the fundamental rights chapter, presidential tenure, ministers, the life of Parliament, the Supreme Court and section 108 itself. Section 108 does not say who may propose.",
+      "refs": [
+        [
+          "constitution",
+          "Section 108(1)–(6)"
+        ],
+        [
+          "ministry",
+          "Constitutional Review"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "threshold": "twoThirdsOfAllMembers",
+      "when": [
+        "总检察长2026年9月24日说明，修宪案拟把总统当选门槛由55%改为过半数，把议员选举由最高票当选改为比例代表，并准许双重国籍者参选议员，当时仍待总统签署。没有查到签署、刊登公报或施行日期，这里按修宪前的条文写。",
+        "On 24 September 2026 the Attorney General said the amendment bill would lower the presidential threshold from 55% to 50% plus one, move parliamentary elections from first-past-the-post to proportional representation and let dual citizens stand for Parliament. It was then awaiting assent. No signature, Gazette publication or commencement date was found, so the text before that bill is followed."
+      ]
+    },
+    {
+      "id": "SL-25",
+      "s": "electors",
+      "v": "voteInRunoffFor",
+      "o": "pres",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "after": [
+        "SL-02"
+      ],
+      "zh": "没有候选人得到至少55%的有效票时，得票最多的两人进入第二轮。第二轮在上次结果公布后14天内举行，得票较多者当选。",
+      "en": "If no candidate reaches 55% of the valid votes, the two with the most votes go to a second election held within 14 days of the announcement of the previous result. The one with more votes becomes President.",
+      "refs": [
+        [
+          "constitution",
+          "Section 42(2)(e)–(f)"
+        ],
+        [
+          "ministry",
+          "Constitutional Review"
+        ]
+      ],
+      "when": [
+        "总检察长2026年9月24日说明，修宪案拟把总统当选门槛由55%改为过半数，把议员选举由最高票当选改为比例代表，并准许双重国籍者参选议员，当时仍待总统签署。没有查到签署、刊登公报或施行日期，这里按修宪前的条文写。",
+        "On 24 September 2026 the Attorney General said the amendment bill would lower the presidential threshold from 55% to 50% plus one, move parliamentary elections from first-past-the-post to proportional representation and let dual citizens stand for Parliament. It was then awaiting assent. No signature, Gazette publication or commencement date was found, so the text before that bill is followed."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-26",
+      "s": "cabinet",
+      "v": "votesOn",
+      "o": "pres",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "内阁决议认为须调查总统的身心能力并告知议长后，议长会同国家医疗主管任命至少五名医生组成委员会。调查期间由副总统代行职权。委员会认定总统不能履职的，议长书面确认，总统随即离任，由副总统继任。",
+      "en": "When the Cabinet resolves that the President’s mental or physical capacity should be investigated and informs the Speaker, the Speaker, consulting the head of the medical service, appoints a board of at least five doctors. The Vice-President performs the functions meanwhile. If the board finds the President incapable, the Speaker certifies this, the President ceases to hold office and the Vice-President succeeds.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 49(4), 50(1)–(4), 52(1)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-27",
+      "s": "speaker",
+      "v": "succeedsTo",
+      "o": "pres",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统和副总统都死亡、辞职或被免职时，由议长就任总统，90天内举行总统选举。两人都不能履职时，议长宣誓后代行职权，直到其中一人恢复。",
+      "en": "If both President and Vice-President die, resign or are removed, the Speaker assumes the presidency and a presidential election is held within 90 days. If both are unable to perform the functions, the Speaker takes the oath and performs them until one of them can resume.",
+      "refs": [
+        [
+          "constitution",
+          "Section 54(6)–(7)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-28",
+      "s": "members",
+      "v": "serveIn",
+      "o": "house",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员候选人须是非归化取得的塞拉利昂公民，年满21岁，登记为选民，能说、读英语到足以参加议事。自愿取得外国国籍或向外国声明效忠的人不得参选。公职人员、军人和公营机构雇员须离任满12个月。总统、副总统、部长和副部长在任时不得参选。",
+      "en": "A parliamentary candidate must be a citizen other than by naturalisation, at least 21, a registered voter and able to speak and read English well enough to take part in proceedings. Anyone who voluntarily acquired another citizenship or is under a declaration of allegiance to another country is disqualified. Public officers, members of the armed forces and employees of public corporations must have left 12 months earlier. A serving President, Vice-President, minister or deputy minister may not stand.",
+      "refs": [
+        [
+          "constitution",
+          "Sections 75(a)–(d), 76(1)(a),(b),(h)"
+        ],
+        [
+          "ministry",
+          "Constitutional Review"
+        ]
+      ],
+      "when": [
+        "总检察长2026年9月24日说明，修宪案拟把总统当选门槛由55%改为过半数，把议员选举由最高票当选改为比例代表，并准许双重国籍者参选议员，当时仍待总统签署。没有查到签署、刊登公报或施行日期，这里按修宪前的条文写。",
+        "On 24 September 2026 the Attorney General said the amendment bill would lower the presidential threshold from 55% to 50% plus one, move parliamentary elections from first-past-the-post to proportional representation and let dual citizens stand for Parliament. It was then awaiting assent. No signature, Gazette publication or commencement date was found, so the text before that bill is followed."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "SL-29",
+      "s": "chiefMembers",
+      "v": "serveIn",
+      "o": "house",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "每个区有一名大酋长议员，从当时在任的大酋长中选出。由谁投票、怎样选，宪法交给法律规定。",
+      "en": "Each district has one Paramount Chief member, elected from among those who are Paramount Chiefs at the time. The Constitution leaves it to the law to say who votes and how.",
+      "refs": [
+        [
+          "constitution",
+          "Section 74(1)(a)"
+        ]
+      ],
+      "when": [
+        "规定选举办法的法律没有读到。",
+        "The law that sets the election method was not read."
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "single-pass"
+    }
+  ]
+}

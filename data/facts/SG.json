@@ -1,0 +1,1870 @@
+{
+ "country": "SG",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "新加坡",
+   "en": "Singapore"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "国会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "smcSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "单选区席位",
+   "en": "Single-member constituency seats"
+  },
+  {
+   "id": "grcSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "集选区席位",
+   "en": "Group representation constituency seats"
+  },
+  {
+   "id": "nonConstituencySeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "非选区议员席位",
+   "en": "Non-constituency seats"
+  },
+  {
+   "id": "nominatedSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "官委议员席位",
+   "en": "Nominated seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making law",
+   "entity": "legislation"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律",
+   "en": "Review of laws by the courts",
+   "entity": "supremeCourt"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionalAmendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款",
+   "en": "Ordinary provisions"
+  },
+  {
+   "id": "amendmentSovereignty",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "宪法第三部分",
+   "en": "Part 3 of the Constitution"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "市镇（市镇理事会）",
+   "en": "Towns (Town Councils)",
+   "entity": "townCouncil"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "Singapore shall be a sovereign republic to be known as the Republic of Singapore.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称联邦、单一制或地方分权。",
+    "en": "The full text was searched. The country calls itself neither federal, unitary nor decentralised."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "Singapore shall be a sovereign republic to be known as the Republic of Singapore.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "SG-09"
+   ],
+   "note": {
+    "zh": "可由总统、内阁或内阁授权的部长行使。除宪法另有规定外，总统须照内阁的建议行事。",
+    "en": "Exercisable by the President, the Cabinet or an authorised Minister. Unless the Constitution provides otherwise, the President must follow Cabinet advice."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "SG-21",
+    "SG-39"
+   ],
+   "note": {
+    "zh": "第14条只写公民有权结社，没有写可以自由组党。",
+    "en": "Article 14 covers the right to form associations, not a specific freedom to found parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "judgment",
+   "claims": [
+    "SG-36"
+   ],
+   "cite": {
+    "article": "Lim Meng Suang v Attorney-General [2014] SGCA 53, [16]",
+    "quote": "In both judgments, the Judge held that s 377A did not violate the Singapore Constitution.",
+    "source": "limMengSuang2014"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法没有写由哪级法院审查。判例中由高等法院法官先审，再上诉到上诉法院。下级法院能不能自己认定，手上没有条文。",
+    "en": "The Constitution names no reviewing court. In the case read, a High Court judge ruled first and the Court of Appeal heard the appeal. No text held locally says whether lower courts may rule."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 9(2)",
+    "quote": "Where a complaint is made to the General Division of the High Court or any Judge sitting in the General Division of the High Court that a person is being unlawfully detained",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "写明的只有对非法拘禁的申诉。",
+    "en": "The express remedy covers unlawful detention only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148F(3)",
+    "quote": "It is the duty of the Auditor-General to audit and report on the",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "另有司法服务委员会管司法服务官员的任免，但条文没有写这些官员是不是法官，没有填参与法官任免。",
+    "en": "A Judicial Service Commission appoints and dismisses Judicial Service officers, but the text does not say whether they are judges, so that role is not recorded."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [
+    "SG-09"
+   ],
+   "note": {
+    "zh": "宪法条文（第21条第1款）。宪法列明可以自行决定的事除外，例如任命总理、不同意解散国会、不批准动用往届储备金的预算。",
+    "en": "Written in Article 21(1). Matters the Constitution leaves to the President's discretion are excepted, such as appointing the Prime Minister, refusing a dissolution, and withholding assent to budgets drawing on past reserves."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ],
+   "note": {
+    "zh": "只有一人获提名的，不投票直接当选。得票相同的，抽签决定。",
+    "en": "If only one person is nominated, that person is elected without a poll. Ties are settled by lot."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Presidential Elections Act 1991 s 25(1)",
+    "quote": "Each voter entitled to vote must be given one ballot paper and has one vote.",
+    "source": "presidentialAct"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 19(2)(b)",
+    "quote": "is not less than 45 years of age",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-30"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20(1)",
+    "quote": "The President shall hold office for a term of 6 years from the date on which he assumes office.",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第17至22M条，没有写届数或年数限制。第19B条的保留选举按族群限制参选资格，不按个人任期。",
+    "en": "Articles 17 to 22M state no limit on terms or years. Reserved elections under Article 19B restrict candidates by community, not by terms served."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20(1)",
+    "quote": "The President shall hold office for a term of 6 years from the date on which he assumes office.",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第17至22M条，没有写届数或年数限制。第19B条的保留选举按族群限制参选资格，不按个人任期。",
+    "en": "Articles 17 to 22M state no limit on terms or years. Reserved elections under Article 19B restrict candidates by community, not by terms served."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20(1)",
+    "quote": "The President shall hold office for a term of 6 years from the date on which he assumes office.",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第17至22M条，没有写届数或年数限制。第19B条的保留选举按族群限制参选资格，不按个人任期。",
+    "en": "Articles 17 to 22M state no limit on terms or years. Reserved elections under Article 19B restrict candidates by community, not by terms served."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-24"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第22L条，只有国会能罢免总统。",
+    "en": "Under Article 22L only Parliament can remove the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SG-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先由首席大法官委任的审裁庭认定，再由全体议员四分之三通过，官委议员不计。",
+    "en": "A tribunal appointed by the Chief Justice must first find against the President. Three-quarters of all Members, not counting nominated Members, must then agree."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SG-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是新加坡公民的，职位空出。",
+    "en": "The office falls vacant if the President ceases to be a citizen."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22L(1)(d)",
+    "quote": "if the Election Judge in the exercise of his powers under Article 93A determines that the election of the President was void",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举法官判定选举无效的。",
+    "en": "When the Election Judge finds the election void."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "SG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Presidential Elections Act 1991 s 25(1)",
+    "quote": "Each voter entitled to vote must be given one ballot paper and has one vote.",
+    "source": "presidentialAct"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SG-24"
+   ],
+   "note": {
+    "zh": "首席大法官委任的审裁庭，至少五名最高法院法官。它认定指控成立以后，国会才能表决罢免。",
+    "en": "A tribunal of at least five Supreme Court Judges appointed by the Chief Justice. Parliament may vote on removal only after it finds the allegation made out."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 24(1)",
+    "quote": "a Cabinet which shall consist of the Prime Minister and such other Ministers as may be appointed in accordance with Article 25",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "部长由总统照总理的建议任命。",
+    "en": "Ministers are appointed on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SG-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SG-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第25、26条，没有写年数。",
+    "en": "Articles 25 and 26 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "SG-05",
+    "SG-06"
+   ],
+   "note": {
+    "zh": "须是总统认为很可能得到过半数议员信任的国会议员。由总统自行判断。",
+    "en": "Must be a Member whom the President judges likely to command the confidence of a majority of Members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ],
+   "note": {
+    "zh": "只在总统自行认定总理已失去过半数议员信任时。须先告知总理。",
+    "en": "Only when the President, at the President’s own discretion, is satisfied that majority confidence is lost. The Prime Minister must be told first."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ],
+   "note": {
+    "zh": "条文没有写须先在国会表决。",
+    "en": "The text does not require a vote in Parliament first."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第25条，没有要求国会表决。",
+    "en": "Article 25 was read. It requires no vote in Parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "SG-14",
+    "SG-15",
+    "SG-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文提到不信任表决，没有写通过后自动离任。总统认定失去多数信任后，宣布总理职位空出；总理请求的，也可以改为解散国会。",
+    "en": "The text mentions a no-confidence vote but no automatic departure. Once satisfied that majority confidence is lost, the President declares the office vacant or, if the Prime Minister asks, may dissolve Parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第26条，没有要求先选出接任人。",
+    "en": "Article 26 does not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "SG-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-19"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "SG-19"
+   ],
+   "note": {
+    "zh": "总统和国会合称立法机关，总统不是国会的一部分。",
+    "en": "The President and Parliament together form the Legislature. The President is not part of Parliament."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 97,
+    "max": 118
+   },
+   "basis": "law",
+   "claims": [
+    "SG-19",
+    "SG-E01",
+    "SG-E04"
+   ],
+   "note": {
+    "zh": "民选97席，非选区议员最多12席，官委议员最多九席。",
+    "en": "97 elected seats, up to 12 non-constituency seats and up to nine nominated seats."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "SG-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统确信总理得到过半数议员信任的，须照总理的建议解散。",
+    "en": "The President must follow the Prime Minister’s advice if satisfied that the Prime Minister has majority confidence."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SG-15",
+    "SG-17",
+    "SG-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理没有多数信任时，总统可以不同意解散。总理职位空出又无人能得到多数信任的，由总统认定后解散。",
+    "en": "The President may refuse when the Prime Minister lacks majority confidence, and must dissolve once satisfied that the office is vacant and nobody can command a majority."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 65(4)",
+    "quote": "Parliament, unless sooner dissolved, shall continue for 5 years from the date of its first sitting and shall then stand dissolved.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "SG-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "SG-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "SG-18"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SG-20"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-E01"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SG-20",
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "SG-E04"
+   ],
+   "note": {
+    "zh": "一名选民只属于一个选区，只投单选区或集选区。",
+    "en": "A voter belongs to one division, either single-member or group."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "SG-E01"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-31"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-30"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 65(4)",
+    "quote": "Parliament, unless sooner dissolved, shall continue for 5 years from the date of its first sitting and shall then stand dissolved.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-20"
+   ]
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "shall be determined by Parliament whose decision shall be final",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至48条，没有哪个人能单独免去议员。",
+    "en": "Articles 46 to 48 let no single person dismiss a Member."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)(f)",
+    "quote": "if he is expelled from Parliament in the exercise of its power of expulsion",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国会可以开除议员，席位是否空出也由国会决定（第48条）。",
+    "en": "Parliament may expel a Member and decides whether a seat has been vacated (Art. 48)."
+   }
+  },
+  {
+   "obj": "smcSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SG-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "离开参选时所属的政党，或失去公民身份、失去资格的，席位空出；有争议的由国会决定。",
+    "en": "The seat falls vacant if the Member leaves the party they stood for, or loses citizenship or qualification. Parliament decides disputes."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SG-20"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 4,
+    "max": 5
+   },
+   "basis": "law",
+   "claims": [
+    "SG-E01"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [
+    "SG-20",
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "SG-E04"
+   ],
+   "note": {
+    "zh": "一名选民只属于一个选区，只投单选区或集选区。",
+    "en": "A voter belongs to one division, either single-member or group."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SG-E02"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 82,
+   "basis": "law",
+   "claims": [
+    "SG-E01"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-31"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-30"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 65(4)",
+    "quote": "Parliament, unless sooner dissolved, shall continue for 5 years from the date of its first sitting and shall then stand dissolved.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-20"
+   ]
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "shall be determined by Parliament whose decision shall be final",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至48条，没有哪个人能单独免去议员。",
+    "en": "Articles 46 to 48 let no single person dismiss a Member."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)(f)",
+    "quote": "if he is expelled from Parliament in the exercise of its power of expulsion",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国会可以开除议员，席位是否空出也由国会决定（第48条）。",
+    "en": "Parliament may expel a Member and decides whether a seat has been vacated (Art. 48)."
+   }
+  },
+  {
+   "obj": "grcSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SG-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "离开参选时所属的政党，或失去公民身份、失去资格的，席位空出；有争议的由国会决定。",
+    "en": "The seat falls vacant if the Member leaves the party they stood for, or loses citizenship or qualification. Parliament decides disputes."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "fromLosers",
+   "basis": "law",
+   "claims": [
+    "SG-39",
+    "SG-E04"
+   ],
+   "note": {
+    "zh": "由落选候选人按本区得票率从高到低补入，不另投票。",
+    "en": "Filled by losing candidates in order of their vote share, with no separate vote."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-39"
+   ],
+   "note": {
+    "zh": "全国统一排名，同一集选区最多两人，其他选区最多一人。",
+    "en": "Ranked nationally, with at most two from one group constituency and one from any other division."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SG-39",
+    "SG-E04"
+   ],
+   "note": {
+    "zh": "按候选人在本选区的得票率从高到低补入。得票不到15%的不能当选。",
+    "en": "Filled in order of the candidates’ vote percentages in their own divisions. Those below 15% cannot be elected."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-E04"
+   ]
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "triggeredByOther",
+   "basis": "law",
+   "claims": [
+    "SG-39"
+   ],
+   "note": {
+    "zh": "席位数是12减去当选的反对党议员人数。",
+    "en": "The number is 12 minus the opposition Members elected."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "SG-39",
+    "SG-E04"
+   ]
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-31"
+   ]
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-30"
+   ],
+   "note": {
+    "zh": "没有单独一票，按大选选票。",
+    "en": "There is no separate vote; general election votes are used."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 65(4)",
+    "quote": "Parliament, unless sooner dissolved, shall continue for 5 years from the date of its first sitting and shall then stand dissolved.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-20"
+   ]
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "shall be determined by Parliament whose decision shall be final",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至48条，没有哪个人能单独免去议员。",
+    "en": "Articles 46 to 48 let no single person dismiss a Member."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)(f)",
+    "quote": "if he is expelled from Parliament in the exercise of its power of expulsion",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国会可以开除议员，席位是否空出也由国会决定（第48条）。",
+    "en": "Parliament may expel a Member and decides whether a seat has been vacated (Art. 48)."
+   }
+  },
+  {
+   "obj": "nonConstituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SG-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "离开参选时所属的政党，或失去公民身份、失去资格的，席位空出；有争议的由国会决定。",
+    "en": "The seat falls vacant if the Member leaves the party they stood for, or loses citizenship or qualification. Parliament decides disputes."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 9
+   },
+   "basis": "law",
+   "claims": [
+    "SG-19",
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SG-31"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 2.5,
+   "basis": "law",
+   "claims": [
+    "SG-40"
+   ]
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "may, if qualified, again be elected or appointed as a Member of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第39至49条，没有写届数或年数限制。第46条第3款写离任的议员符合资格的可以再次当选或受任。",
+    "en": "Articles 39 to 49 state no limit on terms or years. Article 46(3) lets a former Member who qualifies be elected or appointed again."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Fourth Sch. para. 1(2)",
+    "quote": "appoint as nominated Members of Parliament the persons nominated by a Special Select Committee of Parliament",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "人选由国会特别遴选委员会提名，条文写总统“应当”任命。",
+    "en": "A Special Select Committee of Parliament nominates them, and the text says the President shall appoint them."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "shall be determined by Parliament whose decision shall be final",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至48条，没有哪个人能单独免去议员。",
+    "en": "Articles 46 to 48 let no single person dismiss a Member."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)(f)",
+    "quote": "if he is expelled from Parliament in the exercise of its power of expulsion",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国会可以开除议员，席位是否空出也由国会决定（第48条）。",
+    "en": "Parliament may expel a Member and decides whether a seat has been vacated (Art. 48)."
+   }
+  },
+  {
+   "obj": "nominatedSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)",
+    "quote": "The seat of a Member of Parliament shall become vacant",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "例如不再是公民、失去资格或连续两个月缺席；有争议的由国会决定。",
+    "en": "For example on loss of citizenship, disqualification or two months’ absence. Parliament decides disputes."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "SG-11",
+    "SG-34"
+   ],
+   "note": {
+    "zh": "只限两类：可能动用往届储备金的预算案，以及削弱总统自行决定权的法案。其他法案照内阁的建议签署。",
+    "en": "Only for budget bills likely to draw on past reserves and bills curtailing the President’s discretionary powers. Other bills are assented to on Cabinet advice."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SG-23"
+   ],
+   "note": {
+    "zh": "不计官委议员。只在总统的决定违背总统顾问理事会的建议时，国会才能推翻。",
+    "en": "Nominated Members are not counted. Parliament may overrule only a decision made against the recommendation of the Council of Presidential Advisers."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4",
+    "quote": "any law enacted by the Legislature after the commencement of this Constitution which is inconsistent with this Constitution shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SG-25"
+   ],
+   "note": {
+    "zh": "二读和三读都要达到，不计官委议员。",
+    "en": "Needed at both second and third readings. Nominated Members are not counted."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SG-25"
+   ]
+  },
+  {
+   "obj": "amendmentSovereignty",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SG-25",
+    "SG-26"
+   ],
+   "note": {
+    "zh": "国会内不计官委议员；另须在全国公投中得到所投票数的三分之二。",
+    "en": "Nominated Members are not counted. Two-thirds of the votes cast in a national referendum are also needed."
+   }
+  },
+  {
+   "obj": "amendmentSovereignty",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "SG-26"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SG-28"
+   ],
+   "cite": {
+    "article": "Town Councils (Amendment) Bill 2017 cl. 15 (s. 24(1C))",
+    "quote": "A Town Council for a Town may make additional by‑laws or change any model by‑laws",
+    "source": "townCouncilsBill"
+   },
+   "note": {
+    "zh": "只管公共组屋的公用部分。依据2017年修正法案，现行合并文本没有读到。宪法没有地方政府一章。",
+    "en": "Limited to the common property of public housing. Based on the 2017 amendment Bill; the current consolidated Act was not available. The Constitution has no part on local government."
+   }
+  }
+ ]
+}

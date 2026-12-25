@@ -1,0 +1,1592 @@
+{
+ "country": "EC",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "厄瓜多尔",
+   "en": "Ecuador"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "ministers",
+   "zh": "总统和部长",
+   "en": "President and ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "国民议会全院",
+   "en": "Plenary of the National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "nationalMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国席位",
+   "en": "National seats"
+  },
+  {
+   "id": "provincialMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "省席位",
+   "en": "Provincial seats"
+  },
+  {
+   "id": "overseasMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "海外席位",
+   "en": "Overseas seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修正：国民议会两次辩论",
+   "en": "Enmienda: two debates in the Assembly"
+  },
+  {
+   "id": "amendmentByInitiative",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修正：总统或选民要求公投",
+   "en": "Enmienda: referendum requested by the President or voters"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "部分改革：国民议会通过后公投",
+   "en": "Partial reform: Assembly approval, then a referendum"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "制宪会议：先征询全民，再公投",
+   "en": "Constituent assembly: popular vote to call it, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "县（市镇）",
+   "en": "Cantons (municipalities)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "unitario, intercultural, plurinacional y laico",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Se organiza en forma de república y se gobierna de manera descentralizada.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Se organiza en forma de república",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "EC-05"
+   ],
+   "cite": {
+    "article": "Art. 141",
+    "quote": "La Presidenta o Presidente de la República ejerce la Función Ejecutiva, es el Jefe del Estado y de Gobierno y responsable de la administración pública.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "EC-23"
+   ],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "Conformar partidos y movimientos políticos, afiliarse o desafiliarse libremente de ellos y participar en todas las decisiones que éstos adopten.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第108条另规定内部选举和男女各半的领导层。",
+    "en": "Article 108 also requires internal elections and parity in party leadership."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "EC-19"
+   ],
+   "cite": {
+    "article": "Art. 428",
+    "quote": "suspenderá la tramitación de la causa y remitirá en consulta el expediente a la Corte Constitucional",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法官认为法律违宪的，要停下案件送宪法法院，不能自己决定不适用。",
+    "en": "A judge who doubts a rule must stop the case and refer it to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 88",
+    "quote": "La acción de protección tendrá por objeto el amparo directo y eficaz de los derechos reconocidos en la Constitución",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由行为发生地的专门法官审理（第86条）。",
+    "en": "Heard by a specialised judge where the act took place (Article 86)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94",
+    "quote": "La acción extraordinaria de protección procederá contra sentencias o autos definitivos en los que se haya violado por acción u omisión derechos reconocidos en la Constitución, y se interpondrá ante la Corte Constitucional.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 428",
+    "quote": "Cuando una jueza o juez, de oficio o a petición de parte, considere que una norma jurídica es contraria a la Constitución",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 215",
+    "quote": "El patrocinio, de oficio o a petición de parte, de las acciones de protección",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官可以应当事人请求代为提起保护之诉。",
+    "en": "The Ombudsman may bring protection actions at a person’s request."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 211",
+    "quote": "La Contraloría General del Estado es un organismo técnico encargado del control de la utilización de los recursos estatales",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 215",
+    "quote": "La Defensoría del Pueblo tendrá como funciones la protección y tutela de los derechos de los habitantes del Ecuador",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 208",
+    "quote": "Investigar denuncias sobre actos u omisiones que afecten a la participación ciudadana o generen corrupción.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公民参与和社会监督委员会。",
+    "en": "The Council for Citizen Participation and Social Control."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "EC-01"
+   ],
+   "cite": {
+    "article": "Art. 217",
+    "quote": "La Función Electoral estará conformada por el Consejo Nacional Electoral y el Tribunal Contencioso Electoral.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 178",
+    "quote": "El Consejo de la Judicatura es el órgano de gobierno, administración, vigilancia y disciplina de la Función Judicial.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "EC-05"
+   ],
+   "cite": {
+    "article": "Art. 141",
+    "quote": "La Presidenta o Presidente de la República ejerce la Función Ejecutiva, es el Jefe del Estado y de Gobierno y responsable de la administración pública.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "EC-05"
+   ],
+   "cite": {
+    "article": "Art. 141",
+    "quote": "La Presidenta o Presidente de la República ejerce la Función Ejecutiva, es el Jefe del Estado y de Gobierno y responsable de la administración pública.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "EC-02",
+    "EC-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "alternativeWin",
+   "state": "stated",
+   "value": {
+    "zh": "至少得有效票40%，并领先第二名超过10个百分点",
+    "en": "At least 40% of valid votes and a lead of more than 10 points over the runner-up"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "EC-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "EC-15"
+   ],
+   "cite": {
+    "article": "Art. 62",
+    "quote": "El voto será facultativo para las personas entre dieciséis y dieciocho años de edad",
+    "source": "const"
+   },
+   "note": {
+    "zh": "十六岁起可以自愿投票，十八岁起必须投票。",
+    "en": "Voting is optional from 16 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "EC-04"
+   ],
+   "cite": {
+    "article": "Art. 144",
+    "quote": "permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola vez",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-04"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-04"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第105、106、129、130、145条，离任只有列明的几条路，没有写谁可以自行免职。",
+    "en": "Articles 105, 106, 129, 130 and 145 were read: only listed procedures end the term; nobody may simply dismiss."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "EC-08",
+    "EC-09"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "Para proceder a la destitución se requerirá el voto favorable de las dos terceras partes de los miembros de la Asamblea Nacional.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EC-10"
+   ],
+   "cite": {
+    "article": "Art. 106",
+    "quote": "salvo la revocatoria de la Presidenta o Presidente de la República en cuyo caso se requerirá la mayoría absoluta de los sufragantes",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "罢免公投，须由15%登记选民联署提出。",
+    "en": "A recall vote, requested by 15% of registered voters."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "EC-08",
+    "EC-09"
+   ],
+   "note": {
+    "zh": "政治审判须宪法法院先准许；以越权为由免职也须它先出具意见。以严重政治危机为由免职的，第130条没有写这一步；选民罢免也不用。",
+    "en": "The Constitutional Court must first admit an impeachment, or give a favourable opinion when the ground is usurping powers. Article 130 does not require this for a grave political crisis, and a recall does not need it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-08",
+    "EC-09"
+   ],
+   "note": {
+    "zh": "国民议会的票数。选民罢免须得参加投票者的绝对多数。",
+    "en": "The vote in the Assembly. A recall needs an absolute majority of those voting."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-05",
+    "EC-06"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，自由任免部长，不需要国民议会同意。",
+    "en": "The President is head of government and freely appoints ministers without any Assembly vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "EC-12"
+   ],
+   "cite": {
+    "article": "Art. 131",
+    "quote": "La censura producirá la inmediata destitución de la autoridad.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "针对个别部长。免去总统另填在总统名下。",
+    "en": "Aimed at individual ministers. Removal of the President is recorded under the President."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-12"
+   ],
+   "cite": {
+    "article": "Art. 131",
+    "quote": "con excepción de las ministras o ministros de Estado y los miembros de la Función Electoral y del Consejo de la Judicatura, en cuyo caso se requerirá las dos terceras partes",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "EC-06"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 118",
+    "quote": "La Asamblea Nacional es unicameral y tendrá su sede en Quito.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "EC-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "La Presidenta o Presidente de la República podrá disolver la Asamblea Nacional",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能在任期头三年用一次，总统自己也要同时改选。",
+    "en": "Only once, in the first three years; the President must face election at the same time."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "EC-09"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "el Consejo Nacional Electoral convocará para una misma fecha a elecciones legislativas y presidenciales anticipadas para el resto de los respectivos periodos",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民议会依第130条免去总统，自己也要提前改选。",
+    "en": "If the Assembly removes the President under Article 130, it must face an early election too."
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第116、118条、选举法典第150、164条和2025年7月对第164条的修改：按各名单票数的商数分席，没有写得票门槛。",
+    "en": "Constitution arts. 116 and 118, Electoral Code arts. 150 and 164 and the July 2025 change to art. 164 read: seats go by quotients of list votes, with no threshold written."
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "EC-15"
+   ],
+   "cite": {
+    "article": "Art. 62",
+    "quote": "El voto será facultativo para las personas entre dieciséis y dieciocho años de edad",
+    "source": "const"
+   },
+   "note": {
+    "zh": "十六岁起可以自愿投票，十八岁起必须投票。",
+    "en": "Voting is optional from 16 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第105、127、128条，没有写谁可以自行免去议员。",
+    "en": "Articles 105, 127 and 128 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "nationalMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "Las personas en goce de los derechos políticos podrán revocar el mandato a las autoridades de elección popular.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "罢免投票。违反第127条禁令的也会失去席位，由谁决定要看立法机关组织法，手上没有。",
+    "en": "By a recall vote. Breach of Article 127 also costs the seat; who decides is in the organic law on the legislature, which is not at hand."
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "EC-14",
+    "EC-E03"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第116、118条、选举法典第150、164条和2025年7月对第164条的修改：按各名单票数的商数分席，没有写得票门槛。",
+    "en": "Constitution arts. 116 and 118, Electoral Code arts. 150 and 164 and the July 2025 change to art. 164 read: seats go by quotients of list votes, with no threshold written."
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 130,
+   "basis": "law",
+   "claims": [
+    "EC-14",
+    "EC-E04"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "EC-15"
+   ],
+   "cite": {
+    "article": "Art. 62",
+    "quote": "El voto será facultativo para las personas entre dieciséis y dieciocho años de edad",
+    "source": "const"
+   },
+   "note": {
+    "zh": "十六岁起可以自愿投票，十八岁起必须投票。",
+    "en": "Voting is optional from 16 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第105、127、128条，没有写谁可以自行免去议员。",
+    "en": "Articles 105, 127 and 128 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "provincialMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "Las personas en goce de los derechos políticos podrán revocar el mandato a las autoridades de elección popular.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "罢免投票。违反第127条禁令的也会失去席位，由谁决定要看立法机关组织法，手上没有。",
+    "en": "By a recall vote. Breach of Article 127 also costs the seat; who decides is in the organic law on the legislature, which is not at hand."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-E04"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第116、118条、选举法典第150、164条和2025年7月对第164条的修改：按各名单票数的商数分席，没有写得票门槛。",
+    "en": "Constitution arts. 116 and 118, Electoral Code arts. 150 and 164 and the July 2025 change to art. 164 read: seats go by quotients of list votes, with no threshold written."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "EC-E02"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "EC-E01"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "EC-E04"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "EC-15"
+   ],
+   "cite": {
+    "article": "Art. 62",
+    "quote": "El voto será facultativo para las personas entre dieciséis y dieciocho años de edad",
+    "source": "const"
+   },
+   "note": {
+    "zh": "十六岁起可以自愿投票，十八岁起必须投票。",
+    "en": "Voting is optional from 16 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "Las autoridades de elección popular podrán reelegirse por una sola vez, consecutiva o no, para el mismo cargo.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第105、127、128条，没有写谁可以自行免去议员。",
+    "en": "Articles 105, 127 and 128 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "EC-14"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "Las personas en goce de los derechos políticos podrán revocar el mandato a las autoridades de elección popular.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "罢免投票。违反第127条禁令的也会失去席位，由谁决定要看立法机关组织法，手上没有。",
+    "en": "By a recall vote. Breach of Article 127 also costs the seat; who decides is in the organic law on the legislature, which is not at hand."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "EC-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-17"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "la Asamblea podrá ratificarlo en un solo debate, con el voto favorable de las dos terceras partes de sus miembros",
+    "source": "const"
+   },
+   "note": {
+    "zh": "这是全部反对时的票数，还要等满一年。只反对一部分的，三十天内以全体成员过半数维持原文。",
+    "en": "This is for a total objection, after waiting one year. After a partial objection an absolute majority of members can keep the original text within thirty days."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "EC-19"
+   ],
+   "cite": {
+    "article": "Art. 436.2",
+    "quote": "La declaratoria de inconstitucionalidad tendrá como efecto la invalidez del acto normativo impugnado.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "cite": {
+    "article": "Art. 441.2",
+    "quote": "La reforma sólo se aprobará si obtiene el respaldo de las dos terceras partes de los miembros de la Asamblea Nacional.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "两次辩论之间须隔一年。",
+    "en": "The two debates must be a year apart."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "note": {
+    "zh": "只用于不改变基本结构、不限制权利、不改修宪程序的修正。",
+    "en": "Only for changes that leave the basic structure, rights and the amendment procedure untouched."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "note": {
+    "zh": "这条路没有国民议会表决。",
+    "en": "The Assembly does not vote on this route."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "cite": {
+    "article": "Art. 441.1",
+    "quote": "Mediante referéndum solicitado por la Presidenta o Presidente de la República, o por la ciudadanía con el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "cite": {
+    "article": "Art. 442",
+    "quote": "El proyecto de reforma se aprobará por la Asamblea Nacional.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第442条只写由国民议会通过，没有写票数。由国民议会自己发起的，发起决议须全体成员过半数。",
+    "en": "Article 442 only says the Assembly approves, without a majority. If the Assembly itself starts the reform, that resolution needs a majority of its members."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "EC-24"
+   ],
+   "cite": {
+    "article": "Art. 442",
+    "quote": "Una vez aprobado el proyecto de reforma constitucional se convocará a referéndum dentro de los cuarenta y cinco días siguientes.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EC-27"
+   ],
+   "cite": {
+    "article": "Art. 444",
+    "quote": "Esta consulta podrá ser solicitada por la Presidenta o Presidente de la República, por las dos terceras partes de la Asamblea Nacional, o por el doce por ciento de las personas inscritas en el registro electoral.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "这是国民议会要求征询全民的票数。改由总统或12%选民提出时，没有议会表决。",
+    "en": "This is the vote by which the Assembly may ask for the popular vote. If the President or 12% of voters ask, the Assembly does not vote."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "EC-27"
+   ],
+   "cite": {
+    "article": "Art. 444",
+    "quote": "La nueva Constitución, para su entrada en vigencia, requerirá ser aprobada mediante referéndum con la mitad más uno de los votos válidos.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "召集时和通过后各一次。",
+    "en": "Once to call it and once to approve the text."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "EC-27"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 263",
+    "quote": "En el ámbito de sus competencias y territorio, y en uso de sus facultades, expedirán ordenanzas provinciales.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第240条写省和县有“立法权限”（同一条只给乡委会“规章权限”），第262至264条列出专有权限。第425条把省、县的条例排在法律和法令之下，又写要考虑专有权限的归属。这里按排位低于法律归类。",
+    "en": "Art. 240 gives provinces and cantons “legislative powers” (the same article gives rural parish boards only “regulatory powers”), and arts. 262–264 list exclusive powers. Art. 425 ranks their ordinances below statutes and decrees, while requiring exclusive powers to be taken into account. Classified here by rank below statute."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "EC-22"
+   ],
+   "cite": {
+    "article": "Art. 264",
+    "quote": "En el ámbito de sus competencias y territorio, y en uso de sus facultades, expedirán ordenanzas cantonales.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第240条写省和县有“立法权限”（同一条只给乡委会“规章权限”），第262至264条列出专有权限。第425条把省、县的条例排在法律和法令之下，又写要考虑专有权限的归属。这里按排位低于法律归类。",
+    "en": "Art. 240 gives provinces and cantons “legislative powers” (the same article gives rural parish boards only “regulatory powers”), and arts. 262–264 list exclusive powers. Art. 425 ranks their ordinances below statutes and decrees, while requiring exclusive powers to be taken into account. Classified here by rank below statute."
+   }
+  }
+ ]
+}

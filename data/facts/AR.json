@@ -1,0 +1,1390 @@
+{
+ "country": "AR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "阿根廷",
+   "en": "Argentina"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统、内阁首长和各部部长",
+   "en": "President, Chief of Cabinet and ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "国会",
+   "en": "Congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "deputiesChamber",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "Seats of deputies"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Seats of senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "法院审查法律是否合宪",
+   "en": "Court review of laws under the constitution"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会宣布有必要，制宪会议修改",
+   "en": "Need declared by Congress, change made by a convention"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "provinces",
+   "zh": "各省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "zh": "布宜诺斯艾利斯市",
+   "en": "City of Buenos Aires"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [
+    "AR-24"
+   ],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La Nación Argentina adopta para su gobierno la forma representativa republicana federal, según la establece la presente Constitución.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La Nación Argentina adopta para su gobierno la forma representativa republicana federal",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "AR-08"
+   ],
+   "cite": {
+    "article": "Art. 87",
+    "quote": "El Poder Ejecutivo de la Nación será desempeñado por un ciudadano con el título de 'Presidente de la Nación Argentina'.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "总统签发的文件须由内阁首长和部长副署（第100条）。",
+    "en": "Presidential acts need countersignature by the Chief of Cabinet and ministers (Article 100)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "AR-29"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "AR-23"
+   ],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "En el caso, el juez podrá declarar la inconstitucionalidad de la norma en que se funde el acto u omisión lesiva.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第116条把涉及宪法的案件交给最高法院和下级法院，没有另设专门机关。",
+    "en": "Article 116 gives constitutional cases to the Supreme Court and the lower courts; no separate body is set up."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "AR-23"
+   ],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "Toda persona puede interponer acción expedita y rápida de amparo, siempre que no exista otro medio judicial más idóneo",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "保护令（amparo）和人身保护令。第86条另设护民官保护人权，但没有写它受理个人申诉。",
+    "en": "The writ of amparo and habeas corpus. Article 86 also sets up a Defender of the People for human rights but does not say it takes individual complaints."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "Tendrá a su cargo el control de legalidad, gestión y auditoría de toda la actividad de la administración pública centralizada y descentralizada",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家审计总署，协助国会。",
+    "en": "The General Audit Office, which assists Congress."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 86",
+    "quote": "Su misión es la defensa y protección de los derechos humanos y demás derechos, garantías e intereses tutelados en esta Constitución y las leyes, ante hechos, actos u omisiones de la Administración; y el control del ejercicio de las funciones administrativas públicas.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官。条文同时写它监督行政职能的行使。",
+    "en": "The Defender of the People. The text also has it oversee the exercise of administrative functions."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "tendrá a su cargo la selección de los magistrados y la administración del Poder Judicial",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法委员会，只管下级法院法官，不管最高法院法官。",
+    "en": "The Council of the Magistracy, for lower-court judges only, not the Supreme Court."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "AR-08"
+   ],
+   "cite": {
+    "article": "Art. 99 inc. 1",
+    "quote": "Es el jefe supremo de la Nación, jefe del gobierno y responsable político de la administración general del país.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文是“国家的最高首长”（jefe supremo de la Nación）。",
+    "en": "The original words are supreme head of the Nation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "AR-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "原文是 jefe del gobierno。",
+    "en": "The original words are head of the government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "AR-08"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "note": {
+    "zh": "全国是一个选区。",
+    "en": "The whole country is one district."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "note": {
+    "zh": "超过45%，或满40%并领先第二名超过10个百分点。",
+    "en": "More than 45%, or at least 40% with a lead of more than 10 points."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AR-01",
+    "AR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 45,
+    "den": 100,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "note": {
+    "zh": "有效的正面选票，空白票不算。",
+    "en": "Valid affirmative votes; blank ballots do not count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "alternativeWin",
+   "state": "stated",
+   "value": {
+    "zh": "至少得40%，并领先第二名超过10个百分点",
+    "en": "At least 40% and a lead of more than 10 points over the runner-up"
+   },
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "AR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "AR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "AR-06"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "note": {
+    "zh": "归化公民满18岁。",
+    "en": "Eighteen for naturalised citizens."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "AR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AR-04"
+   ],
+   "note": {
+    "zh": "和副总统互换职位接着当，也算一次。",
+    "en": "Swapping posts with the Vice-President counts as re-election."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第90条写隔一届以后可以再参选，没有写一生最多几届。",
+    "en": "Article 90 allows another candidacy after one term’s gap and gives no lifetime total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第90、91条只写任期和连任，没有累计年数。",
+    "en": "Articles 90 and 91 deal with the term and re-election; no total in years is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53、59、60、88、90、91条，没有人能以决定免去总统，只能弹劾。",
+    "en": "Articles 53, 59, 60, 88, 90 and 91 were read. Nobody can dismiss the President by decision; only impeachment applies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "AR-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "AR-11"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "AR-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-08",
+    "AR-09"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，内阁首长和部长由总统一人任命。",
+    "en": "The President is head of government and alone appoints the Chief of Cabinet and ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "AR-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只对内阁首长。两院各以全体成员过半数免去他，总统和其他部长不因此离任。",
+    "en": "Only the Chief of Cabinet, removed by an absolute majority of each chamber. The President and other ministers stay."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "AR-09"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "cite": {
+    "article": "Art. 44",
+    "quote": "Un Congreso compuesto de dos Cámaras, una de Diputados de la Nación y otra de Senadores de las provincias y de la ciudad de Buenos Aires",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法第1至129条和过渡条款通读过，没有写谁可以解散国会或其中一院。",
+    "en": "Articles 1 to 129 and the transitional provisions of the constitution were read through; nobody is given the power to dissolve Congress or either chamber."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "cite": {
+    "article": "CEN Art. 163",
+    "quote": "Cuando se elijan 2 titulares: 2 suplentes",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "各省和首都各是一个选区，总数至少五席，每两年改选一半，所以一次最少选两席。最多几席条文没有写。",
+    "en": "Each province and the capital is a district with at least five seats, half of them renewed every two years, so at least two are filled at a time. No maximum is written."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "AR-18"
+   ],
+   "cite": {
+    "article": "CEN Art. 161",
+    "quote": "será dividido por uno (1), por dos (2), por tres (3) y así sucesivamente hasta llegar al número igual al de los cargos a cubrir",
+    "source": "cen"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AR-18"
+   ],
+   "note": {
+    "zh": "选举法典第158至163条按一次投票分完席位，没有第二轮。",
+    "en": "Articles 158 to 163 of the electoral code share out all seats from one vote; there is no second round."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "registeredVoters"
+   },
+   "basis": "law",
+   "claims": [
+    "AR-18"
+   ],
+   "note": {
+    "zh": "分母是本选区的选民名册。",
+    "en": "The base is the voter roll of the district."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "CEN Art. 158",
+    "quote": "Cada elector votará solamente por una lista de candidatos oficializada",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "计票时不理会选民在名单上的划改（第159条）。",
+    "en": "Marks or changes made by voters on the list are ignored (Article 159)."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "CEN Art. 158",
+    "quote": "Cada elector votará solamente por una lista de candidatos oficializada",
+    "source": "cen"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 120
+   },
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "cite": {
+    "article": "CEN Art. 164 bis",
+    "quote": "un parlamentario por cada una de las 23 provincias y un parlamentario por la Ciudad Autónoma de Buenos Aires",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "下限是算出来的：24个选区，每区至少五席。手上的条文没有写现在一共几席。",
+    "en": "The minimum is calculated: 24 districts with at least five seats each. The texts at hand do not give the current total."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "AR-30"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "cite": {
+    "article": "CEN Art. 1",
+    "quote": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "归化公民满18岁。",
+    "en": "Eighteen for naturalised citizens."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "cite": {
+    "article": "Art. 50",
+    "quote": "Los diputados durarán en su representación por cuatro años, y son reelegibles",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第50条只写可以连选，没有写上限，也没有写不限。",
+    "en": "Article 50 only says deputies may be re-elected; it neither sets a limit nor says there is none."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45至51条，没有写。",
+    "en": "Articles 45 to 51 were read; nothing is said."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45至51条，没有写。",
+    "en": "Articles 45 to 51 were read; nothing is said."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "o removerlo por inhabilidad física o moral sobreviniente a su incorporación, y hasta excluirle de su seno",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独免去议员，只有本院表决。",
+    "en": "Nobody can dismiss a member alone; only the chamber may, by vote."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "Cada Cámara hará su reglamento y podrá con dos tercios de votos, corregir a cualquiera de sus miembros por desorden de conducta en el ejercicio de sus funciones, o removerlo por inhabilidad física o moral sobreviniente a su incorporación, y hasta excluirle de su seno",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由众议院以三分之二的票数决定。",
+    "en": "By the Chamber of Deputies with two thirds of votes."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "AR-16"
+   ],
+   "note": {
+    "zh": "每两年改选一半。",
+    "en": "Half every two years."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法第1至129条和过渡条款通读过，没有写谁可以解散国会或其中一院。",
+    "en": "Articles 1 to 129 and the transitional provisions of the constitution were read through; nobody is given the power to dissolve Congress or either chamber."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListBonus",
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "cite": {
+    "article": "CEN Art. 157",
+    "quote": "Resultarán electos los dos (2) titulares correspondientes a la lista del partido o alianza electoral que obtuviere la mayoría de los votos emitidos y el/la primero/a de la lista siguiente en cantidad de votos.",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "第一名名单固定得两席，第二名得一席，不按得票比例算。",
+    "en": "The first list always gets two seats and the second list one, with no proportional calculation."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "note": {
+    "zh": "选举法典第156、157条按一次投票定下三席。",
+    "en": "Articles 156 and 157 of the electoral code settle all three seats from one vote."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第54条和选举法典第156、157条，没有门槛。",
+    "en": "Article 54 of the constitution and articles 156 and 157 of the code were read; no threshold is set."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "CEN Art. 156",
+    "quote": "Cada elector votará por una lista oficializada con dos candidatos titulares y dos suplentes.",
+    "source": "cen"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 72,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "cite": {
+    "article": "CEN Art. 164 bis",
+    "quote": "un parlamentario por cada una de las 23 provincias y un parlamentario por la Ciudad Autónoma de Buenos Aires",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "算出来的：23个省和布宜诺斯艾利斯市各三席。",
+    "en": "Calculated: three seats for each of the 23 provinces and the City of Buenos Aires."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "AR-31"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "AR-01"
+   ],
+   "cite": {
+    "article": "CEN Art. 1",
+    "quote": "Son electores los argentinos nativos y por opción, desde los dieciséis (16) años de edad",
+    "source": "cen"
+   },
+   "note": {
+    "zh": "归化公民满18岁。",
+    "en": "Eighteen for naturalised citizens."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "cite": {
+    "article": "Art. 56",
+    "quote": "Los senadores duran seis años en el ejercicio de su mandato, y son reelegibles indefinidamente",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "原文写可以无限次连选。",
+    "en": "The text says senators may be re-elected indefinitely."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "cite": {
+    "article": "Art. 56",
+    "quote": "Los senadores duran seis años en el ejercicio de su mandato, y son reelegibles indefinidamente",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "原文写可以无限次连选。",
+    "en": "The text says senators may be re-elected indefinitely."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "cite": {
+    "article": "Art. 56",
+    "quote": "Los senadores duran seis años en el ejercicio de su mandato, y son reelegibles indefinidamente",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "原文写可以无限次连选。",
+    "en": "The text says senators may be re-elected indefinitely."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "o removerlo por inhabilidad física o moral sobreviniente a su incorporación, y hasta excluirle de su seno",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独免去议员，只有本院表决。",
+    "en": "Nobody can dismiss a member alone; only the chamber may, by vote."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "Cada Cámara hará su reglamento y podrá con dos tercios de votos, corregir a cualquiera de sus miembros por desorden de conducta en el ejercicio de sus funciones, o removerlo por inhabilidad física o moral sobreviniente a su incorporación, y hasta excluirle de su seno",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由参议院以三分之二的票数决定。",
+    "en": "By the Senate with two thirds of votes."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "AR-17"
+   ],
+   "note": {
+    "zh": "每两年三分之一的选区改选。",
+    "en": "A third of districts every two years."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "AR-20"
+   ],
+   "note": {
+    "zh": "可以全部或部分退回。",
+    "en": "In whole or in part."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "AR-20"
+   ],
+   "cite": {
+    "article": "Art. 83",
+    "quote": "si lo confirma por mayoría de dos tercios de votos, pasa otra vez a la Cámara de revisión",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "两院分别达到。原文写“票数的三分之二”，没有写全体成员。",
+    "en": "In each chamber. The text says two thirds of votes, not of all members."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AR-23"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第43条只写法官可以在案件里宣布规定违宪，第116条只分配管辖，都没有写以后这条规定怎样。",
+    "en": "Article 43 only lets the judge declare a rule unconstitutional in the case and Article 116 only assigns jurisdiction; neither says what then happens to the rule."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AR-10"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "La necesidad de reforma debe ser declarada por el Congreso con el voto de dos terceras partes, al menos, de sus miembros",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "这是宣布有必要修改的票数。原文写“成员的三分之二”，没有说清是全体还是出席；具体修改由制宪会议决定。",
+    "en": "This is the vote declaring the need. The text says two thirds of its members without saying all or present; the convention then decides the change."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "AR-10"
+   ],
+   "note": {
+    "zh": "第30条列出国会宣布和制宪会议两步，没有公投。",
+    "en": "Article 30 lists two steps, the declaration by Congress and the convention, and no popular vote."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AR-10"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "AR-24"
+   ],
+   "cite": {
+    "article": "Art. 121",
+    "quote": "Las provincias conservan todo el poder no delegado por esta Constitución al Gobierno federal",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "AR-24",
+    "AR-10"
+   ],
+   "note": {
+    "zh": "权限写在宪法里。宣布修宪须国会成员三分之二，参议院由各省选出；第75条第2项还写移交权限须经有关省同意。",
+    "en": "Powers are in the constitution. Declaring an amendment needs two thirds of Congress, whose Senate is elected by province, and Article 75(2) makes any transfer of powers subject to the province’s approval."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "basis": "law",
+   "claims": [
+    "AR-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 123",
+    "quote": "Cada provincia dicta su propia constitución, conforme a lo dispuesto por el Artículo 5°",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "各省权限相同。首都另建对象。",
+    "en": "All provinces have the same powers. The capital has its own object."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "AR-24"
+   ],
+   "cite": {
+    "article": "Art. 129",
+    "quote": "La ciudad de Buenos Aires tendrá un régimen de Gobierno autónomo con facultades propias de legislación y jurisdicción",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 129",
+    "quote": "La ciudad de Buenos Aires tendrá un régimen de Gobierno autónomo con facultades propias de legislación y jurisdicción",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "自治写在宪法里，改动要走修宪程序。在它作为首都期间，保障国家利益的事项由普通法律规定。",
+    "en": "Its autonomy is in the constitution and changing it means amending the constitution. While it is the capital, an ordinary law protects the interests of the national state."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 129",
+    "quote": "Una ley garantizará los intereses del Estado nacional mientras la ciudad de Buenos Aires sea capital de la Nación.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "宪法有专条，不是省。",
+    "en": "It has its own article and is not a province."
+   }
+  }
+ ]
+}

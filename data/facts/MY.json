@@ -1,0 +1,1757 @@
+{
+ "country": "MY",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "马来西亚",
+   "en": "Malaysia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "最高元首",
+   "en": "Yang di-Pertuan Agong (Supreme Head of the Federation)",
+   "entity": "king"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "首相",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "dewanRakyat",
+   "zh": "下议院",
+   "en": "House of Representatives (Dewan Rakyat)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "houseSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "下议院选区席位",
+   "en": "House of Representatives constituency seats",
+   "entity": "representatives"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "dewanNegara",
+   "zh": "上议院",
+   "en": "Senate (Dewan Negara)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "stateSenators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "各州选出的上议员",
+   "en": "Senators elected by the States",
+   "entity": "stateSenators"
+  },
+  {
+   "id": "appointedSenators",
+   "class": "seatGroup",
+   "entity": "appointedSenators",
+   "partOf": "secondChamber",
+   "zh": "任命的上议员",
+   "en": "Appointed Senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making federal law",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审理宪法问题",
+   "en": "Constitutional questions before the courts",
+   "entity": "federalCourt"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionalAmendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款",
+   "en": "Ordinary provisions"
+  },
+  {
+   "id": "amendmentExcepted",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第159条第4款列出的例外事项",
+   "en": "Exceptions listed in Article 159(4)"
+  },
+  {
+   "id": "amendmentRulers",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "须经统治者会议同意的条款",
+   "en": "Provisions needing the consent of the Conference of Rulers"
+  },
+  {
+   "id": "amendmentBorneo",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "涉及沙巴、砂拉越特别保障的修改",
+   "en": "Changes to the safeguards for Sabah and Sarawak"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "马来亚各州",
+   "en": "States of Malaya",
+   "entity": "stateAssemblies"
+  },
+  {
+   "id": "unitsBorneo",
+   "class": "territorialUnit",
+   "zh": "沙巴和砂拉越",
+   "en": "Sabah and Sarawak"
+  },
+  {
+   "id": "unitsLocal",
+   "class": "territorialUnit",
+   "zh": "地方议会",
+   "en": "Local authorities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "The Federation shall be known, in Malay and in English, by the name Malaysia.",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(1)",
+    "quote": "There shall be a Supreme Head of the Federation, to be called the Yang di-Pertuan Agong",
+    "source": "fc"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称君主国或共和国。",
+    "en": "The full text was searched. The country calls itself neither a monarchy nor a republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MY-06"
+   ],
+   "note": {
+    "zh": "条文写归最高元首，可由他本人、内阁或内阁授权的部长行使。除另有规定外，他须照内阁的建议行事。",
+    "en": "Vested in the Yang di-Pertuan Agong and exercisable by him, the Cabinet or an authorised Minister. Unless otherwise provided, he must follow Cabinet advice."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 49A(1)(a)(i)",
+    "quote": "he resigns as a member of the political party",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "第160条第2款给“政党”下了定义。第10条只写公民有权结社。",
+    "en": "Article 160(2) defines political party. Article 10 protects only the right to form associations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "law",
+   "claims": [
+    "MY-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "立法机关越权的问题专属联邦法院。别的法院遇到其他宪法问题，可以由联邦法院决定后发回。那些法院能不能自己认定法律违宪，条文没有写明。",
+    "en": "Questions of legislative competence belong exclusively to the Federal Court. It may also decide other constitutional questions arising elsewhere and send the case back. Whether other courts may themselves hold a law invalid is not spelled out."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5(2)",
+    "quote": "Where complaint is made to a High Court or any judge thereof that a person is being unlawfully detained the court shall inquire into the complaint",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "写明的只有对非法拘禁的申诉。",
+    "en": "The express remedy covers unlawful detention only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105(1)",
+    "quote": "There shall be an Auditor General",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "MY-21"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 40(1)",
+    "quote": "shall act in accordance with the advice of the Cabinet or of a Minister acting under the general authority of the Cabinet, except as otherwise provided by this Constitution",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "宪法条文。第40条第1a款再写明必须接受并照办。任命首相、不同意解散国会等列明的事由他自行决定。",
+    "en": "Written in the Constitution; Article 40(1a) adds that he must accept and follow the advice. Listed matters, such as appointing the Prime Minister and refusing a dissolution, are at his discretion."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(1)",
+    "quote": "There shall be a Supreme Head of the Federation, to be called the Yang di-Pertuan Agong",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文是“联邦最高元首”。",
+    "en": "The text says Supreme Head of the Federation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "peerVote",
+   "basis": "law",
+   "claims": [
+    "MY-01",
+    "MY-05"
+   ],
+   "note": {
+    "zh": "九个州的统治者在统治者会议上从自己当中选出。没有统治者的州，州元首不参加。",
+    "en": "The Rulers of the States choose one of themselves at the Conference of Rulers. Heads of States without a Ruler take no part."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "otherWinningRule",
+   "basis": "law",
+   "claims": [
+    "MY-02"
+   ],
+   "note": {
+    "zh": "不比票数。按名单次序向合格的统治者征询，第一位接受的当选。会议可以秘密投票认定某人不适任，至少要五票。",
+    "en": "Votes are not compared. The office is offered to qualified Rulers in list order, and the first to accept is elected. The Conference may find a Ruler unsuitable by secret ballot with at least five votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-02"
+   ],
+   "note": {
+    "zh": "按名单征询，不分轮。",
+    "en": "The office is offered down a list, not in rounds."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Third Sch. s. 4(2)(a)",
+    "quote": "the State whose Ruler was elected shall be omitted",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32条和附表三，没有写届数或年数限制。当选过的统治者所属的州从名单上移走，轮完一遍后再排。",
+    "en": "Article 32 and the Third Schedule state no limit on terms or years. After an election the State leaves the list until all have had a turn."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Third Sch. s. 4(2)(a)",
+    "quote": "the State whose Ruler was elected shall be omitted",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32条和附表三，没有写届数或年数限制。当选过的统治者所属的州从名单上移走，轮完一遍后再排。",
+    "en": "Article 32 and the Third Schedule state no limit on terms or years. After an election the State leaves the list until all have had a turn."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Third Sch. s. 4(2)(a)",
+    "quote": "the State whose Ruler was elected shall be omitted",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32条和附表三，没有写届数或年数限制。当选过的统治者所属的州从名单上移走，轮完一遍后再排。",
+    "en": "Article 32 and the Third Schedule state no limit on terms or years. After an election the State leaves the list until all have had a turn."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-01",
+    "MY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32条和附表三，没有哪个人能单独免去最高元首。",
+    "en": "Article 32 and the Third Schedule let no single person dismiss the Yang di-Pertuan Agong."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "MY-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "统治者会议，至少五名成员赞成。",
+    "en": "The Conference of Rulers, with at least five members in favour."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "MY-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是本州统治者的，职务终止。",
+    "en": "The office ends when the holder ceases to be a Ruler."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "MY-01"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 43(2)(a)",
+    "quote": "shall first appoint as Perdana Menteri (Prime Minister) to preside over the Cabinet",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43条，没有写年数。",
+    "en": "Article 43 gives no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ],
+   "note": {
+    "zh": "须是他认为很可能得到下议院过半议员信任的下议员。由他自己判断。",
+    "en": "Must be a House member who, in his judgment, is likely to command the confidence of a majority there."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-11",
+    "MY-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第43条只写失去过半信任时首相须提出内阁辞职。第5款“按最高元首意愿任职”只写其他部长。",
+    "en": "Article 43 says only that the Prime Minister must tender the Cabinet’s resignation on losing majority confidence. Clause (5), on holding office during pleasure, covers other Ministers only."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "MY-11",
+    "MY-12"
+   ],
+   "note": {
+    "zh": "失去下议院过半议员信任的，必须提出内阁辞职。条文没有写怎样认定失去信任，是否要在院内表决。",
+    "en": "On losing the confidence of a majority of the House, the Prime Minister must tender the Cabinet’s resignation. The text does not say how this is established or whether the House must vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MY-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43条，没有要求议会表决。",
+    "en": "Article 43 was read. It requires no vote in parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "MY-11",
+    "MY-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相可以请求解散国会；最高元首不同意的，内阁必须提出辞职。",
+    "en": "The Prime Minister may ask for Parliament to be dissolved. If that is refused, the Cabinet’s resignation must be tendered."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43条第4款，没有要求先选出接任人。",
+    "en": "Article 43(4) does not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "MY-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MY-29"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "MY-29"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 222,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MY-13",
+    "MY-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相提出请求，最高元首可以不同意。",
+    "en": "The Prime Minister makes the request and the Yang di-Pertuan Agong may refuse it."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(3)",
+    "quote": "shall continue for five years from the date of its first meeting and shall then stand dissolved",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(2)",
+    "quote": "The Yang di-Pertuan Agong may prorogue or dissolve Parliament.",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "MY-11",
+    "MY-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Peraturan-Peraturan Pilihan Raya 1981, arahan 13(2)",
+    "quote": "Pengundi boleh mengundi sekali sahaja dan untuk SEORANG calon sahaja.",
+    "source": "regulations"
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 222,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MY-31"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MY-30"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-15",
+    "MY-31"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55条，没有届数或累计年数限制。",
+    "en": "Articles 46 to 55 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-15",
+    "MY-31"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55条，没有届数或累计年数限制。",
+    "en": "Articles 46 to 55 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-15",
+    "MY-31"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55条，没有届数或累计年数限制。",
+    "en": "Articles 46 to 55 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-15"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(1)",
+    "quote": "the decision of that House shall be taken and shall be final",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48至54条，没有人能单凭决定免去议员。",
+    "en": "Articles 48 to 54 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(1)",
+    "quote": "the decision of that House shall be taken and shall be final",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否失去资格由本院决定。缺席六个月的，本院也可以宣布席位空出（第52条）。",
+    "en": "The House decides whether a member is disqualified. It may also declare a seat vacant after six months’ absence (Art. 52)."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [
+    "MY-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "退出所属政党，或无党籍当选后加入政党的，由议长确认席位空出。",
+    "en": "If a member leaves the party they were elected for, or joins one after election without a party, the Speaker establishes the vacancy."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(2)",
+    "quote": "his seat shall become vacant, immediately upon his disqualification taking effect",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因判刑或法律规定的选举违法行为失去资格的，不经本院决定。",
+    "en": "Applies without a House decision to disqualification by conviction or for election offences set by law."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Peraturan-Peraturan Pilihan Raya 1981, arahan 13(2)",
+    "quote": "Pengundi boleh mengundi sekali sahaja dan untuk SEORANG calon sahaja.",
+    "source": "regulations"
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [
+    "MY-17",
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 45(3)",
+    "quote": "shall not be affected by a dissolution of Parliament",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "国会解散不影响上议员的任期。",
+    "en": "A dissolution of Parliament does not affect Senators’ terms."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "note": {
+    "zh": "每州两名。",
+    "en": "Two for each State."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "note": {
+    "zh": "得票相同的，抽签决定。",
+    "en": "Ties are settled by lot."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MY-17",
+    "MY-18"
+   ],
+   "note": {
+    "zh": "另一组是任命的席位，不参与计算。",
+    "en": "The other group is appointed and does not enter the count."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Seventh Sch. s. 2(3)",
+    "quote": "Each member present shall be entitled to vote for as many candidates as there are vacancies to be filled, and the names of the members voting for each candidate shall be recorded",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "逐一点名候选人，记名表决。",
+    "en": "Candidates are put to the vote one by one, and voters’ names are recorded."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Seventh Sch. s. 2(3)",
+    "quote": "entitled to vote for as many candidates as there are vacancies to be filled",
+    "source": "fc"
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 26,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "MY-31"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17",
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第45条限制的是总届数，不论是否连续。",
+    "en": "Article 45 limits total terms, whether consecutive or not."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45条，只限届数，没有另写年数。",
+    "en": "Article 45 limits terms, not total years."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 45(3)",
+    "quote": "The term of office of a member of the Senate shall be three years",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45至54条，没有人能单凭决定免去上议员。",
+    "en": "Articles 45 to 54 give nobody power to dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(1)",
+    "quote": "the decision of that House shall be taken and shall be final",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否失去资格由上议院决定，缺席六个月的也可以宣布席位空出。",
+    "en": "The Senate decides on disqualification and may declare a seat vacant after six months’ absence."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(2)",
+    "quote": "his seat shall become vacant, immediately upon his disqualification taking effect",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因判刑或法律规定的选举违法行为失去资格的。",
+    "en": "For disqualification by conviction or for election offences set by law."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 44,
+   "basis": "law",
+   "claims": [
+    "MY-18"
+   ],
+   "note": {
+    "zh": "吉隆坡两名，纳闽和布城各一名，另有四十名。",
+    "en": "Two for Kuala Lumpur, one each for Labuan and Putrajaya, and forty others."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "MY-31"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17",
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MY-18"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第45条限制的是总届数，不论是否连续。",
+    "en": "Article 45 limits total terms, whether consecutive or not."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ]
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45条，只限届数，没有另写年数。",
+    "en": "Article 45 limits terms, not total years."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "MY-18"
+   ],
+   "cite": {
+    "article": "Art. 40(1)",
+    "quote": "shall act in accordance with the advice of the Cabinet or of a Minister acting under the general authority of the Cabinet, except as otherwise provided by this Constitution",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "按第40条的一般规则，须照内阁的建议任命。第45条第2款写人选须在“他看来”符合资格，但第40条没有把这项任命列为可自行决定的事项。",
+    "en": "Under the general rule in Article 40 he must follow Cabinet advice. Article 45(2) refers to his opinion on qualifications, but Article 40 does not list these appointments among his discretionary acts."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 45(3)",
+    "quote": "The term of office of a member of the Senate shall be three years",
+    "source": "fc"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第45至54条，没有人能单凭决定免去上议员。",
+    "en": "Articles 45 to 54 give nobody power to dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(1)",
+    "quote": "the decision of that House shall be taken and shall be final",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否失去资格由上议院决定，缺席六个月的也可以宣布席位空出。",
+    "en": "The Senate decides on disqualification and may declare a seat vacant after six months’ absence."
+   }
+  },
+  {
+   "obj": "appointedSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 53(2)",
+    "quote": "his seat shall become vacant, immediately upon his disqualification taking effect",
+    "source": "fc"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因判刑或法律规定的选举违法行为失去资格的。",
+    "en": "For disqualification by conviction or for election offences set by law."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-20"
+   ],
+   "note": {
+    "zh": "30天内必须同意；到期没有同意的，法案照样成为法律。",
+    "en": "Assent must be given within 30 days. If not, the bill becomes law anyway."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MY-20"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [
+    "MY-19"
+   ],
+   "note": {
+    "zh": "财政法案等一个月；其他法案须在下一会期、至少一年后由下议院再次通过。多数宪法修正案不适用。",
+    "en": "Money bills wait one month. Other bills must be passed again by the House in the next session, at least a year later. Most constitutional amendments are excluded."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4(1)",
+    "quote": "any law passed after Merdeka Day which is inconsistent with this Constitution shall, to the extent of the inconsistency, be void",
+    "source": "fc"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MY-27"
+   ],
+   "note": {
+    "zh": "两院各自都要达到，二读和三读都算。",
+    "en": "Each House must reach it, at both second and third readings."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ]
+  },
+  {
+   "obj": "amendmentExcepted",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MY-27"
+   ],
+   "cite": {
+    "article": "Art. 62(3)",
+    "quote": "each House shall, if not unanimous, take its decision by a simple majority of members voting",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "例如修改附表六、附表七，按普通法律表决。",
+    "en": "For example, changes to the Sixth or Seventh Schedule pass like ordinary law."
+   }
+  },
+  {
+   "obj": "amendmentExcepted",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ]
+  },
+  {
+   "obj": "amendmentRulers",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ],
+   "note": {
+    "zh": "另须统治者会议同意。",
+    "en": "The consent of the Conference of Rulers is also needed."
+   }
+  },
+  {
+   "obj": "amendmentRulers",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ]
+  },
+  {
+   "obj": "amendmentBorneo",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ],
+   "note": {
+    "zh": "另须有关州的州元首同意。",
+    "en": "The concurrence of the head of the State concerned is also needed."
+   }
+  },
+  {
+   "obj": "amendmentBorneo",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MY-27",
+    "MY-28"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "MY-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 159(3)",
+    "quote": "by the votes of not less than two-thirds of the total number of members of that House",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "修改须经上议院全体三分之二通过，但上议院只有26名议员由各州选出，44名是任命的。不需要州议会同意。",
+    "en": "A change needs two-thirds of the Senate, where 26 members are elected by the States and 44 are appointed. State assemblies need not agree."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 74(2)",
+    "quote": "the Legislature of a State may make laws with respect to any of the matters enumerated in the State List",
+    "source": "fc"
+   }
+  },
+  {
+   "obj": "unitsBorneo",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "MY-24"
+   ]
+  },
+  {
+   "obj": "unitsBorneo",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161E(2)",
+    "quote": "No amendment shall be made to the Constitution without the concurrence of the Yang di-Pertua Negeri of the State of Sabah or Sarawak",
+    "source": "fc"
+   }
+  },
+  {
+   "obj": "unitsBorneo",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161E(2)(c)",
+    "quote": "the matters with respect to which the Legislature of the State may (or Parliament may not) make laws",
+    "source": "fc"
+   },
+   "note": {
+    "zh": "第76条第4款的统一立法权不适用于两州，两州另有补充的立法事项（第95B、95D条）。",
+    "en": "Parliament’s power under Article 76(4) does not reach them, and they have extra legislative subjects (Arts. 95B, 95D)."
+   }
+  },
+  {
+   "obj": "unitsLocal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Local Government Act 1976 s 103",
+    "quote": "Every by-law, rule or regulation shall not have effect until it is confirmed by the State Authority",
+    "source": "lga"
+   },
+   "note": {
+    "zh": "附则须经州政府批准。1976年法只适用于马来半岛，沙巴、砂拉越的地方政府法没有查。",
+    "en": "By-laws need confirmation by the State. The 1976 Act covers Peninsular Malaysia only; the laws of Sabah and Sarawak were not checked."
+   }
+  }
+ ]
+}

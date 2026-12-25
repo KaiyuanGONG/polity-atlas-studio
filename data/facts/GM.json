@@ -1,0 +1,1148 @@
+{
+ "country": "GM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "冈比亚",
+   "en": "Gambia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会（立法机关）",
+   "en": "National Assembly as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblyConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "assemblyNominated",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "总统提名的席位",
+   "en": "Seats nominated by the President"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "普通法案的制定",
+   "en": "Making of ordinary laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supreme",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Alteration of the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款：议会通过，总统批准",
+   "en": "Ordinary provisions: Assembly and assent"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第226条第7款列举的条款：再经公投",
+   "en": "Provisions listed in section 226(7): a referendum as well"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "councils",
+   "zh": "市议会、市镇和地区议会",
+   "en": "City, municipal and area councils"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "公共紧急状态",
+   "en": "State of public emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 214(3)",
+    "quote": "The State shall be guided by the principles of decentralisation and devolution of governmental functions and powers to the people at appropriate levels of control to facilitate democratic governance.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在国家政策指导原则一章。全文没有 federal 或 unitary。",
+    "en": "This stands in the chapter of directive principles. The full text uses neither federal nor unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 1(1)",
+    "quote": "The Gambia is a Sovereign Secular Republic",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "GM-04"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 25(1)(e)",
+    "quote": "freedom of association, which shall include freedom to form and join associations and unions, including political parties and trade unions;",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第60条另写只有登记的政党才能支持候选人。",
+    "en": "Section 60 adds that only a registered party may sponsor candidates."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "GM-18"
+   ],
+   "cite": {
+    "article": "Section 132(1)(b)",
+    "quote": "to interpret and enforce the fundamental rights and freedoms as provided in section 18 to 33 and section 36 (5)",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "立法是否越权和宪法解释由最高法院专属审理。第18至33条等基本权利条款由高等法院解释和执行。第5条写可向有管辖权的法院请求宣告法律违宪。",
+    "en": "The Supreme Court alone decides excess of legislative power and constitutional interpretation. The High Court interprets and enforces the fundamental rights in sections 18 to 33. Section 5 lets a person ask a court of competent jurisdiction to declare an Act unconstitutional."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 37(1)",
+    "quote": "he or she may apply to the High Court for redress.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 37(4)",
+    "quote": "that court may, and shall if any party so requests, refer the question to the High Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "下级法院审案时遇到权利问题，当事人要求的移送高等法院。",
+    "en": "A subordinate court must refer a rights question to the High Court if a party asks."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 163(1)(a)",
+    "quote": "on a complaint by a member of the public who claims he or she has suffered injustice in consequence of mal-administration or mismanagement, or discrimination on any ground set out in Chapter IV",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "监察专员，受理对行政不当和歧视的申诉。",
+    "en": "The Ombudsman takes complaints of maladministration and discrimination."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 158(1)",
+    "quote": "There shall be an Auditor-General whose office shall be an office in the public service.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "GM-14"
+   ],
+   "cite": {
+    "article": "Section 42(1)",
+    "quote": "there shall be an Independent Electoral Commission for The Gambia which shall be part of the public service",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 163(1)(a)",
+    "quote": "on a complaint by a member of the public who claims he or she has suffered injustice in consequence of mal-administration or mismanagement",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，由议会立法设立。",
+    "en": "The Ombudsman, set up by Act of the Assembly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "GM-19",
+    "GM-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法服务委员会，就法官任命提出意见和推荐。中央银行受财政部指示（第162条第11款），没有算进来。",
+    "en": "The Judicial Service Commission advises on and recommends judges. The Central Bank is subject to direction by the Ministry of Finance under section 162(11) and is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第61条明写总统兼任政府首脑。",
+    "en": "Section 61 expressly names the President head of government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GM-01",
+    "GM-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GM-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GM-25"
+   ],
+   "note": {
+    "zh": "2003年修正法取消了过半数的要求。那部法律的原件没有拿到，依据是两份官方文件的说明。",
+    "en": "A 2003 amendment removed the majority requirement. The Act itself was not obtained, so this rests on two official documents describing it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GM-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "GM-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62、63条，没有届数或年数上限。宪法审查委员会2020年的说明也这样写。",
+    "en": "Sections 62 and 63 were read and set no limit on terms or years. The Constitutional Review Commission said the same in 2020."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62、63条，没有届数或年数上限。宪法审查委员会2020年的说明也这样写。",
+    "en": "Sections 62 and 63 were read and set no limit on terms or years. The Constitutional Review Commission said the same in 2020."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62、63条，没有届数或年数上限。宪法审查委员会2020年的说明也这样写。",
+    "en": "Sections 62 and 63 were read and set no limit on terms or years. The Constitutional Review Commission said the same in 2020."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-07",
+    "GM-09",
+    "GM-27"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第63至67条，没有人能以一纸决定免去总统。",
+    "en": "Sections 63 to 67 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "GM-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会三分之二通过不信任案后，由公投确认。",
+    "en": "After two thirds of members pass a no-confidence motion, a referendum must endorse it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GM-09",
+    "GM-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "调查庭认定指控成立，或医疗委员会认定不能履职以后，由议会三分之二表决。",
+    "en": "After a tribunal upholds the charge or a medical board finds incapacity, two thirds of the Assembly decide."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "GM-08",
+    "GM-27"
+   ],
+   "note": {
+    "zh": "调查庭或医疗委员会，只用于议会表决的两条路。",
+    "en": "The tribunal or medical board, only for the two routes decided by the Assembly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-03",
+    "GM-05"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，部长由总统任命，没有这一步。",
+    "en": "The President is head of government and appoints ministers, so there is no such step."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "referendumAfterVote",
+   "basis": "law",
+   "claims": [
+    "GM-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任案针对总统本人。公投确认后总统离任，新总统就任时部长职位出缺。",
+    "en": "The motion is against the President. If a referendum endorses it the President leaves, and ministerial offices fall vacant when a successor takes over."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "GM-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "谴责副总统或部长，三分之二通过后总统须撤销任命。",
+    "en": "A censure of the Vice-President or a minister by two thirds of members obliges the President to revoke the appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-07",
+    "GM-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第63、65、75条，没有要求先定接任人。总统出缺由副总统接任。",
+    "en": "Sections 63, 65 and 75 were read. No successor has to be chosen first, and the Vice-President fills a vacancy."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GM-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GM-11"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GM-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "没有写“解散”权。第96条第2款准许总统为公共利益以公报命令另定大选日，议会在下届首次会期前一天解散。",
+    "en": "No power to dissolve is stated as such. Section 96(2) lets the President set another general election date in the public interest by Gazette order, and the Assembly ends the day before the next one first meets."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-E02"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-E02"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GM-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GM-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "otherBallot",
+   "basis": "law",
+   "claims": [
+    "GM-E03"
+   ],
+   "note": {
+    "zh": "1996年法令规定不用选票纸，把一枚代币投进所选候选人的票箱。2025年新法对议员选举怎么写没有拿到。",
+    "en": "A 1996 decree uses no paper: the voter drops a token into the chosen candidate’s drum. What the 2025 Act says for Assembly elections was not obtained."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GM-E03"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 53,
+   "basis": "law",
+   "claims": [
+    "GM-E02"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GM-01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-13",
+    "GM-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数。大选在总统选举之后举行，议会在下届首次会期前一天解散（第96、99条）。",
+    "en": "No number of years. A general election follows each presidential election, and the Assembly ends the day before the next one first meets (sections 96 and 99)."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至92条，没有写谁能以一纸决定免去议员。",
+    "en": "Sections 88 to 92 were read. They do not say that anyone can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 91(1)(h)",
+    "quote": "if he or she is found in contempt of the National Assembly and is expelled on a resolution supported by not less than three quarters of all the members of the National Assembly.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "藐视议会的，全体四分之三可以开除。",
+    "en": "For contempt, three quarters of all members may expel."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GM-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "出现第91条列明的情形即须离席，例如连续缺席。有争议的由最高法院裁定。",
+    "en": "A seat is vacated when a case listed in section 91 arises, such as repeated absence. Disputes go to the Supreme Court."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 92(a)",
+    "quote": "require that a petition for recall shall be supported by at least one-third of the registered voters in the constituency",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第91条第1款(f)项写议员被选民罢免即须离席，第92条要求法律规定，罢免请愿须有选区登记选民三分之一支持。那部法律没有查到。",
+    "en": "Section 91(1)(f) says a member recalled by the electorate vacates the seat. Under section 92 the recall statute must require a petition backed by one third of the registered voters in the constituency. That statute was not found."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GM-11"
+   ]
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GM-11"
+   ]
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GM-11"
+   ]
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-13",
+    "GM-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数。大选在总统选举之后举行，议会在下届首次会期前一天解散（第96、99条）。",
+    "en": "No number of years. A general election follows each presidential election, and the Assembly ends the day before the next one first meets (sections 96 and 99)."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-12",
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至91条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 88 to 91 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "GM-11"
+   ],
+   "note": {
+    "zh": "由总统提名五人，条文没有写要谁同意，也没有写标准。",
+    "en": "The President nominates five members. The text requires no consent and sets no criterion."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第88至92条，没有写谁能以一纸决定免去议员。",
+    "en": "Sections 88 to 92 were read. They do not say that anyone can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 91(1)(h)",
+    "quote": "if he or she is found in contempt of the National Assembly and is expelled on a resolution supported by not less than three quarters of all the members of the National Assembly.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "藐视议会的，全体四分之三可以开除。",
+    "en": "For contempt, three quarters of all members may expel."
+   }
+  },
+  {
+   "obj": "assemblyNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GM-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "出现第91条列明的情形即须离席，例如连续缺席。有争议的由最高法院裁定。",
+    "en": "A seat is vacated when a case listed in section 91 arises, such as repeated absence. Disputes go to the Supreme Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GM-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GM-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 4",
+    "quote": "This constitution is the supreme Law of The Gambia and any other law found to be inconsistent with any provision of this Constitution shall, to the extent of the inconsistency, be void.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GM-23"
+   ],
+   "note": {
+    "zh": "二读和三读都要达到。",
+    "en": "Required at both second and third readings."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "GM-24"
+   ],
+   "note": {
+    "zh": "总统三十天内没有批准的，才转交公投。",
+    "en": "A referendum is held only if the President has not assented within thirty days."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GM-23"
+   ],
+   "note": {
+    "zh": "二读和三读都要达到。",
+    "en": "Required at both second and third readings."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "GM-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "GM-21"
+   ],
+   "cite": {
+    "article": "Section 193(3)(g)",
+    "quote": "(g) the making of by-laws;",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法要求议会立法时写明地方可以制定附例。",
+    "en": "The Constitution requires the Act on local government to provide for by-laws."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 34(1)",
+    "quote": "The President may, at any time, by Proclamation published in the Gazette, declare that-",
+    "source": "constitution"
+   }
+  }
+ ]
+}

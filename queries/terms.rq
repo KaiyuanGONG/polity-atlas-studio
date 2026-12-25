@@ -1,0 +1,10 @@
+PREFIX pa: <urn:polity-atlas:vocab:>
+PREFIX d: <urn:polity-atlas:data:>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?day ?id ?actor ?years WHERE {
+  VALUES ?day {"1960-01-01"^^xsd:date "1999-01-01"^^xsd:date "2000-10-03"^^xsd:date "2009-01-01"^^xsd:date}
+  ?id a pa:LawClaim ; pa:object d:entity.FR.president ; pa:subject ?actor ;
+      pa:years ?years ; pa:validFrom ?from ; pa:observedOn ?seen .
+  OPTIONAL { ?id pa:validTo ?to }
+  FILTER (?day >= ?from && ?day <= ?seen && (!BOUND(?to) || ?day < ?to))
+} ORDER BY ?day

@@ -1,0 +1,1377 @@
+{
+ "country": "PA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "巴拿马",
+   "en": "Panama"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "行政机关（总统和国务部长）",
+   "en": "Executive Organ (President and Ministers of State)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法机关",
+   "en": "Legislative Organ",
+   "entity": "legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesSingle",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "单席选区席位",
+   "en": "Single-member circuit seats"
+  },
+  {
+   "id": "deputiesMulti",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "多席选区席位",
+   "en": "Multi-member circuit seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation",
+   "entity": "bill"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court of Justice"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws",
+   "entity": "review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Changing the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentTwoAssemblies",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "前后两届议会通过",
+   "en": "Passage by two successive Assemblies"
+  },
+  {
+   "id": "amendmentReferendumRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "连续两个会期通过再公投",
+   "en": "Passage in two successive sessions, then a referendum"
+  },
+  {
+   "id": "amendmentParallelAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "平行制宪会议",
+   "en": "Parallel Constituent Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipality",
+   "zh": "市",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Su Gobierno es unitario, republicano, democrático y representativo.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Su Gobierno es unitario, republicano, democrático y representativo.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "PA-05"
+   ],
+   "cite": {
+    "article": "Art. 175",
+    "quote": "El Órgano Ejecutivo está constituido por el Presidente de la República y los Ministros de Estado, según las normas de esta Constitución.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "PA-23"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "Los partidos políticos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "不得以性别、种族、宗教为基础组党，第139条还列有另一类禁止组建的政党。",
+    "en": "Parties may not be based on sex, race or religion; Article 139 also bars one further kind."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "PA-20"
+   ],
+   "cite": {
+    "article": "Art. 206, num. 1",
+    "quote": "la Corte en pleno conocerá y decidirá, con audiencia del Procurador General de la Nación o del Procurador de la Administración, sobre la inconstitucionalidad de las Leyes",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审案官员发现适用的条文违宪时，须提交最高法院全院。",
+    "en": "A judge who finds the applicable rule unconstitutional must refer it to the full Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 54",
+    "quote": "tendrá derecho a que la orden sea revocada a petición suya o de cualquier persona",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 129",
+    "quote": "La Defensoría del Pueblo velará por la protección de los derechos y las garantías fundamentales consagradas en esta Constitución",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官，不作裁判。",
+    "en": "The Ombudsman, who does not adjudicate."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 279",
+    "quote": "Habrá un organismo estatal independiente, denominado Contraloría General de la República",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "se establece un tribunal autónomo e independiente, denominado Tribunal Electoral",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 129",
+    "quote": "La Defensoría del Pueblo velará por la protección de los derechos y las garantías fundamentales consagradas en esta Constitución",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "PA-05",
+    "PA-06",
+    "PA-18"
+   ],
+   "cite": {
+    "article": "Art. 184",
+    "quote": "Dirigir las relaciones exteriores; celebrar tratados y convenios internacionales, los cuales serán sometidos a la consideración del Órgano Legislativo y acreditar y recibir agentes diplomáticos y consulares.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。总统接受使节，批准并公布法律，任命部长。",
+    "en": "The words head of state do not appear. The President receives envoys, signs and promulgates laws and appoints ministers."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "PA-05"
+   ],
+   "cite": {
+    "article": "Art. 199",
+    "quote": "El Consejo de Gabinete es la reunión del Presidente de la República, quien lo presidirá",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有总理。",
+    "en": "There is no prime minister."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "PA-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "cite": {
+    "article": "Art. 177",
+    "quote": "será elegido por sufragio popular directo y por la mayoría de votos, para un periodo de cinco años",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "note": {
+    "zh": "全国是一个选区，副总统同一组当选。",
+    "en": "The whole country is one district; the Vice-President is elected on the same ticket."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "note": {
+    "zh": "宪法写“多数票”，选举法第447条写明得票最多的一组当选。",
+    "en": "The constitution says a majority of votes; Article 447 of the Electoral Code declares the ticket with the most votes elected."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "PA-01"
+   ],
+   "cite": {
+    "article": "Art. 179",
+    "quote": "Haber cumplido treinta y cinco años de edad.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PA-19"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "cite": {
+    "article": "Art. 177",
+    "quote": "para un periodo de cinco años",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "cite": {
+    "article": "Art. 178",
+    "quote": "no podrán ser reelegidos para el mismo cargo en los dos períodos presidenciales inmediatamente siguientes",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "卸任后要隔两个总统任期才能再当选。",
+    "en": "Two presidential terms must pass before election to the office again."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "cite": {
+    "article": "Art. 178",
+    "quote": "no podrán ser reelegidos para el mismo cargo en los dos períodos presidenciales inmediatamente siguientes",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第178条只限制紧接的两个任期，没有写一生的上限。",
+    "en": "Article 178 only bars the next two terms and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ],
+   "cite": {
+    "article": "Art. 178",
+    "quote": "no podrán ser reelegidos para el mismo cargo en los dos períodos presidenciales inmediatamente siguientes",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第178条只限制紧接的两个任期，没有写一生的上限。",
+    "en": "Article 178 only bars the next two terms and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-09",
+    "PA-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第160、161、177至193条，没有人能以决定免去总统。",
+    "en": "Articles 160, 161 and 177 to 193 were read; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "PA-09",
+    "PA-10"
+   ],
+   "cite": {
+    "article": "Art. 191",
+    "quote": "En los dos primeros casos, la pena será de destitución y de inhabilitación para ejercer cargo público por el término que fije la Ley.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由国民议会审判（第160条），宪法没有写要多少票。第三种情形是犯罪，适用普通法律。",
+    "en": "The Assembly tries the case (Article 160); the constitution gives no majority. The third case, criminal offences, follows ordinary law."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-05",
+    "PA-06"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，部长由总统自行任命，不经议会表决。",
+    "en": "The President leads the government and appoints ministers alone, without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-15"
+   ],
+   "cite": {
+    "article": "Art. 161, num. 7",
+    "quote": "La Ley establecerá la sanción que corresponda.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "议会可以全体三分之二谴责部长。部长要不要离任，宪法没有写，只写“相应的制裁由法律规定”。通读了议会内部组织规则（1984年第49号法，2024年版统一文本），附件九只列出谴责须三分之二，没有写后果；别的法律没有查到。部长由总统自由任免（第183条第1项）。对总统的行为不得投谴责票（第163条第10项）。",
+    "en": "Two thirds of the Assembly may censure a minister. The constitution does not say whether the minister must leave; it only says a law sets the sanction. The Assembly’s organic rules (Law 49 of 1984, consolidated text, 2024 edition) were read in full: Annex IX lists the two-thirds majority but no consequence is given, and no other law was found. The President appoints and removes ministers freely (Article 183(1)). The Assembly may not censure acts of the President (Article 163(10))."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PA-15"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PA-06"
+   ],
+   "cite": {
+    "article": "Art. 183",
+    "quote": "Nombrar y separar libremente a los Ministros de Estado.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-12"
+   ],
+   "cite": {
+    "article": "Art. 146",
+    "quote": "El Órgano Legislativo estará constituido por una corporación denominada Asamblea Nacional",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 71,
+   "basis": "law",
+   "claims": [
+    "PA-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“disol”“disuel”，全文只见于工会和婚姻，没有提前解散议会的规定。",
+    "en": "A search for “disol” and “disuel” finds only trade unions and marriage; there is no provision for early dissolution."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PA-13",
+    "PA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PA-13",
+    "PA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "PA-E02",
+    "PA-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "PA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PA-E02"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 26,
+   "basis": "law",
+   "claims": [
+    "PA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PA-19"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ]
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "Los partidos políticos podrán revocar el mandato de los Diputados Principales o Suplentes que hayan postulado",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第146至163条，没有人能以决定免去议员。政党和选民撤回资格填在“谁能让其提前离任”。",
+    "en": "Articles 146 to 163 were read; nobody can dismiss a deputy by decision. Revocation by parties or voters is recorded under who can end the term early."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "Los partidos políticos podrán revocar el mandato de los Diputados Principales o Suplentes que hayan postulado",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "提名他的政党，按章程列明的事由。可以向选举法院上诉，上诉期间暂不生效。",
+    "en": "The party that nominated the deputy, on grounds in its statutes. An appeal to the Electoral Tribunal suspends the effect."
+   }
+  },
+  {
+   "obj": "deputiesSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, art. 497",
+    "quote": "Se revocará el mandato del diputado principal o suplente por libre postulación, si en el referendo la mayoría de los votos válidos resultan afirmativos",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只适用于独立参选的议员。选区30%选民联署后，由选举法院召集罢免公投，至少半数登记选民投票才有效（选举法第493、496、497条；宪法第151条）。迁出选区和被判刑的也会被撤回资格（第492条），条文没有写由谁作决定。",
+    "en": "Only for independent deputies. After 30% of the circuit’s voters sign, the Electoral Tribunal calls a recall vote, valid if at least half of registered voters take part (Electoral Code, Articles 493, 496, 497; Constitution, Article 151). Moving out of the circuit or a conviction also ends the mandate (Article 492); the text does not say who decides."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PA-13",
+    "PA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 7
+   },
+   "basis": "law",
+   "claims": [
+    "PA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "PA-13",
+    "PA-E04"
+   ],
+   "note": {
+    "zh": "先按满商数，再按半个商数给名单，最后的空席给得票最多的候选人，不同于现有的几种公式。",
+    "en": "Full quotas first, then half quotas, and any last seats go to the candidates with most votes; this matches none of the listed formulas."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PA-E04"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "PA-E02",
+    "PA-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PA-E03"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PA-E03"
+   ],
+   "note": {
+    "zh": "只能选一份名单，可以投名单上全部候选人，也可以只投几人。",
+    "en": "A voter picks one list and may mark all or only some of its candidates."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [
+    "PA-E01"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PA-19"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Los Diputados serán elegidos por un período de cinco años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，全文只有总统、副总统和分区代表两处，没有写议员。",
+    "en": "A search for “reelec” and “reelegi” finds only the President and Vice-President and the corregimiento representatives, not deputies."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PA-13"
+   ]
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "Los partidos políticos podrán revocar el mandato de los Diputados Principales o Suplentes que hayan postulado",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第146至163条，没有人能以决定免去议员。政党和选民撤回资格填在“谁能让其提前离任”。",
+    "en": "Articles 146 to 163 were read; nobody can dismiss a deputy by decision. Revocation by parties or voters is recorded under who can end the term early."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "Los partidos políticos podrán revocar el mandato de los Diputados Principales o Suplentes que hayan postulado",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "提名他的政党，按章程列明的事由。可以向选举法院上诉，上诉期间暂不生效。",
+    "en": "The party that nominated the deputy, on grounds in its statutes. An appeal to the Electoral Tribunal suspends the effect."
+   }
+  },
+  {
+   "obj": "deputiesMulti",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, art. 497",
+    "quote": "Se revocará el mandato del diputado principal o suplente por libre postulación, si en el referendo la mayoría de los votos válidos resultan afirmativos",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只适用于独立参选的议员。选区30%选民联署后，由选举法院召集罢免公投，至少半数登记选民投票才有效（选举法第493、496、497条；宪法第151条）。迁出选区和被判刑的也会被撤回资格（第492条），条文没有写由谁作决定。",
+    "en": "Only for independent deputies. After 30% of the circuit’s voters sign, the Electoral Tribunal calls a recall vote, valid if at least half of registered voters take part (Electoral Code, Articles 493, 496, 497; Constitution, Article 151). Moving out of the circuit or a conviction also ends the mandate (Article 492); the text does not say who decides."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "PA-17"
+   ],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "El Ejecutivo dispondrá de un término máximo de treinta días hábiles para devolver con objeciones cualquier proyecto.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PA-17"
+   ],
+   "cite": {
+    "article": "Art. 170",
+    "quote": "fuere aprobado por los dos tercios de los Diputados que componen la Asamblea Nacional",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "以违宪为由退回的，议会坚持通过后还要送最高法院裁决（第171条）。",
+    "en": "If the objection is unconstitutionality, the bill then goes to the Supreme Court (Article 171)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PA-17"
+   ],
+   "cite": {
+    "article": "Art. 170",
+    "quote": "Si lo fuera solo en parte, volverá a segundo",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "PA-20"
+   ],
+   "cite": {
+    "article": "Art. 206",
+    "quote": "son finales, definitivas, obligatorias y deben publicarse en la Gaceta Oficial",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文写裁决终局、确定、有约束力，须在公报公布，没有用“失效”一词。",
+    "en": "The text calls the ruling final, definitive and binding and requires publication in the gazette; it does not use the word void."
+   }
+  },
+  {
+   "obj": "amendmentTwoAssemblies",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "cite": {
+    "article": "Art. 313, num. 1",
+    "quote": "Por un Acto Constitucional aprobado en tres debates por la mayoría absoluta de los miembros de la Asamblea Nacional",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "选举后的新一届议会再以同样多数通过一次，不得改动。",
+    "en": "The Assembly elected next must pass it again by the same majority without change."
+   }
+  },
+  {
+   "obj": "amendmentTwoAssemblies",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "note": {
+    "zh": "这条路只要前后两届议会各通过一次。",
+    "en": "This route only needs passage by two successive Assemblies."
+   }
+  },
+  {
+   "obj": "amendmentTwoAssemblies",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ]
+  },
+  {
+   "obj": "amendmentReferendumRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "cite": {
+    "article": "Art. 313, num. 2",
+    "quote": "por mayoría absoluta de los miembros de la mencionada Asamblea, en la legislatura inmediatamente siguiente",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "同一届议会连续两个会期各通过一次。",
+    "en": "Passed in two consecutive sessions of the same Assembly."
+   }
+  },
+  {
+   "obj": "amendmentReferendumRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "cite": {
+    "article": "Art. 313, num. 2",
+    "quote": "sometido a consulta popular directa mediante referéndum",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentReferendumRoute",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ]
+  },
+  {
+   "obj": "amendmentParallelAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "note": {
+    "zh": "这是议会自己决定召集时的票数。行政机关决定召集的，议会以全体过半数批准；由20%登记选民提出的，没有议会表决。文本由60人的平行制宪会议通过，它的票数没有写。",
+    "en": "This is the vote for the Assembly to convene it on its own motion. If the executive decides, an absolute majority of the Assembly ratifies; if 20% of registered voters ask, there is no vote in the Assembly. The 60-member Parallel Constituent Assembly adopts the text; its majority is not stated."
+   },
+   "cite": {
+    "article": "Art. 314",
+    "quote": "por el Órgano Legislativo con el voto favorable de dos terceras partes de sus miembros",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentParallelAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ],
+   "cite": {
+    "article": "Art. 314",
+    "quote": "El nuevo Acto Constitucional aprobado con arreglo a este método será sometido a referéndum convocado por el Tribunal Electoral",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentParallelAssembly",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PA-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 255",
+    "quote": "Actuar como órgano de consulta del Gobernador de la Provincia, de las autoridades provinciales y de las autoridades nacionales en general.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "省长由行政机关自由任免（第252条）。省议会由各分区代表组成，只管咨询、监督和提建议。",
+    "en": "The governor is freely appointed and removed by the Executive (Article 252). The provincial council, made up of corregimiento representatives, only advises, supervises and recommends."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PA-22"
+   ],
+   "cite": {
+    "article": "Art. 242",
+    "quote": "expedir, modificar, reformar y derogar acuerdos y resoluciones municipales",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "条文写市议会的决议在本市“有法律效力”，但事项由法律规定，市机关须遵守全国法律（第234条），按规章记。",
+    "en": "The text gives municipal acts the force of law within the municipality, but their subjects are set by law and municipal authorities must obey national laws (Article 234), so they are recorded as rules below statute."
+   }
+  }
+ ]
+}

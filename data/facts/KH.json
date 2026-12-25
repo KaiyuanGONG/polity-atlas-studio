@@ -1,0 +1,2055 @@
+{
+ "country": "KH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "柬埔寨",
+   "en": "Cambodia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "王国政府（内阁）",
+   "en": "Royal Government (Council of Ministers)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会和参议院",
+   "en": "National Assembly and Senate"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "partOf": "parliament",
+   "zh": "国会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "assembly",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "deputies",
+   "zh": "国会席位",
+   "en": "National Assembly seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "partOf": "parliament",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senateIndirect",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "参议院选举产生的席位",
+   "en": "Elected Senate seats"
+  },
+  {
+   "id": "senateAssembly",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "国会选出的参议员",
+   "en": "Senators elected by the National Assembly"
+  },
+  {
+   "id": "senateRoyal",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "国王指定的参议员",
+   "en": "Senators appointed by the King"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "首都和省",
+   "en": "The capital and the provinces"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCouncil",
+   "zh": "宪法委员会",
+   "en": "Constitutional Council"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "unitsCommune",
+   "class": "territorialUnit",
+   "entity": "communes",
+   "zh": "乡和分区",
+   "en": "Communes and sangkats"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态（第22、86条）",
+   "en": "State of emergency (Articles 22 and 86)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៣",
+    "quote": "ព្រះរាជាណាចក្រកម្ពុជា ជារដ្ឋដែលមិនអាចបំបែកបាន",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文写国家不可分割，没有用单一制一词。",
+    "en": "The text says the state is indivisible; it does not use the word unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១",
+    "quote": "ប្រទេសកម្ពុជា ជាព្រះរាជាណាចក្រ ដែលព្រះមហាក្សត្រ ទ្រង់ ប្រតិបត្តិតាមរដ្ឋធម្មនុញ្ញ",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-02",
+    "KH-07"
+   ],
+   "cite": {
+    "article": "មាត្រា ៥១ ថ្មី",
+    "quote": "តាមរយៈរដ្ឋសភា ព្រឹទ្ធសភា រាជរដ្ឋាភិបាល និងសាលាជំរះក្តី",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了第7、9、51、52、96条和第118至125条，没有“行政权属于”这样一句，也没有哪一条写由谁决定并执行国家总政策。第51条只写人民经由两院、王国政府和法院行使权力，三权分开；第7条写国王不掌权。",
+    "en": "Articles 7, 9, 51, 52, 96 and 118 to 125 were read. No clause says executive power is vested in anyone, or who decides and carries out general national policy. Article 51 only has the people act through the two houses, the Royal Government and the courts, with the three powers separate; Article 7 says the King does not govern."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "KH-22"
+   ],
+   "cite": {
+    "article": "មាត្រា ៤២",
+    "quote": "ប្រជាពលរដ្ឋខ្មែរមានសិទ្ធិបង្កើតសមាគមនិងគណបក្សនយោ- បាយ",
+    "source": "const"
+   },
+   "note": {
+    "zh": "2018年修改后仍写公民有权成立政党，并加了义务和限制。政党要登记，最高法院可以停止其活动或解散。",
+    "en": "The 2018 amendment kept the right to form parties and added duties and limits. Parties must register, and the Supreme Court may suspend or dissolve them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "KH-18"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៣៩",
+    "quote": "ប្រជាពលរដ្ឋខ្មែរមានសិទ្ធិប្តឹងបរិហារ",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "可以控告国家机关、社会组织和它们的人员违法，要求赔偿，由法院处理。",
+    "en": "People may complain of or claim for unlawful acts by state bodies, social organisations and their staff; the courts decide."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "KH-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法律公布后，法院可以请宪法委员会审查。",
+    "en": "Once a law is in force, the courts may ask the Constitutional Council to review it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៣៥",
+    "quote": "សេចក្តីស្នើទាំងឡាយរបស់ប្រជាពលរដ្ឋ ត្រូវបានទទួលការ",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家机关须认真审查和解决公民的请求。",
+    "en": "State bodies must give citizens’ requests full consideration."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "otherRemedy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១៤១ ថ្មី",
+    "quote": "ប្រជារាស្ត្រមានសិទ្ធិប្តឹងអំពីធម្មនុញ្ញភាព នៃច្បាប់បានតាម",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公民认为法律违宪的，可以经国会议员、参议员或两院议长提请宪法委员会审查，不能自己直接提。",
+    "en": "A citizen may challenge a law before the Constitutional Council only through members or presidents of the two houses, not directly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១៥០ ថ្មី (ពីរ)",
+    "quote": "ប្រកបដោយ ឯករាជ្យ និងអព្យាក្រឹត",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家选举委员会，九人，任期五年。检索宪法全文，没有审计、监察专员、人权委员会或中央银行的条文。",
+    "en": "National Election Committee, nine members, five-year terms. A search of the whole constitution finds nothing on audit, an ombudsman, a rights commission or a central bank."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "KH-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高司法官委员会，由国王主持。",
+    "en": "Supreme Council of Magistracy, presided over by the King."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៥; ច្បាប់បោះឆ្នោត មាត្រា ១៣៩",
+    "quote": "តាមល័ក្ខខ័ណ្ឌកំណត់ ក្នុងបទបញ្ជាផ្ទៃក្នុងរដ្ឋសភា និងក្នុងច្បាប់បោះឆ្នោត",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法第95条交给选举法。国会选举法第139条和参议院选举法第29条写，不再是本党党员的就失去席位。这两条是扫描件，引文取自宪法第95条。",
+    "en": "Article 95 leaves this to the election law. Article 139 of the assembly election law and Article 29 of the Senate election law say a member who stops being a member of their party loses the seat. Both are scans, so the quote is from Article 95."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៧",
+    "quote": "ព្រះមហាក្សត្រ ទ្រង់ជាព្រះប្រមុខរដ្ឋមួយជីវិត",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "specialBodyVote",
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ],
+   "note": {
+    "zh": "王位委员会从三位先王的王室后代里选。",
+    "en": "The Throne Council picks from the royal descendants of three former kings."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ច្បាប់ក្រុមប្រឹក្សារាជសម្បត្តិ ២០០៤ មាត្រា ៩",
+    "quote": "ត្រូវយកតាមមតិភាគច្រើនដាច់ខាតគឺប្រាំសម្លេងឡើង តាមរយៈការបោះឆ្នោតដោយសម្ងាត់",
+    "source": "throneLaw"
+   },
+   "note": {
+    "zh": "王位委员会九人，秘密投票，至少五票才通过。引的是2004年的王位委员会组织法，后来有没有改过没有查到。",
+    "en": "The Throne Council has nine members and decides by secret ballot; at least five votes are needed. From the 2004 law on the Council; whether it was amended later was not established."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ច្បាប់ក្រុមប្រឹក្សារាជសម្បត្តិ ២០០៤ មាត្រា ៩",
+    "quote": "ត្រូវយកតាមមតិភាគច្រើនដាច់ខាតគឺប្រាំសម្លេងឡើង តាមរយៈការបោះឆ្នោតដោយសម្ងាត់",
+    "source": "throneLaw"
+   },
+   "note": {
+    "zh": "读了2004年王位委员会组织法全部18条，只写须五票以上，没有写不够五票时怎么办。",
+    "en": "All 18 articles of the 2004 Throne Council law were read. They require five votes and do not say what happens if no one reaches five."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第7、10至14条，写的是终身，没有年数。",
+    "en": "Read Articles 7 and 10–14: the office is for life, with no number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第二章并检索宪法全文，没有写谁能免去国王，也没有写退位。",
+    "en": "Read chapter II and searched the whole constitution: nobody is given power to remove the King, and abdication is not mentioned."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第二章并检索宪法全文，没有写谁能免去国王，也没有写退位。",
+    "en": "Read chapter II and searched the whole constitution: nobody is given power to remove the King, and abdication is not mentioned."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១២ ថ្មី",
+    "quote": "នៅពេលព្រះមហាក្សត្រទ្រង់ចូលទីវង្គត ប្រធានព្រឹទ្ធសភាទទួល ភារកិច្ចជាប្រមុខរដ្ឋស្តីទី",
+    "source": "const"
+   },
+   "note": {
+    "zh": "先由参议院议长代行，不行再由国会议长。",
+    "en": "The president of the Senate first, then the president of the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "KH-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KH-03",
+    "KH-04",
+    "KH-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KH-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "KH-03",
+    "KH-04"
+   ],
+   "note": {
+    "zh": "席位最多的党提出人选，国王照此指定。组好的政府还要得到国会信任，国王才签令任命。",
+    "en": "The party with most seats proposes and the King designates accordingly. The King appoints only after the National Assembly gives the new government its confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-07",
+    "KH-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第118至125条，没有写首相任期几年。国会一届结束后，政府只处理日常事务，直到新政府上任。",
+    "en": "Read Articles 118–125: no number of years is given. After an assembly’s term ends the government only handles daily business until a new one takes office."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "KH-08",
+    "KH-09",
+    "KH-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第19、21、98、119、125条，没有写国王能免去首相。",
+    "en": "Read Articles 19, 21, 98, 119 and 125: nothing lets the King dismiss the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "KH-05",
+    "KH-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KH-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "note": {
+    "zh": "针对整个政府的才写了这个门槛。",
+    "en": "Stated only for a motion against the whole government."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第98条，没有要求同时选出继任人。",
+    "en": "Read Article 98: it does not require naming a successor."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KH-13",
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 125,
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "KH-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只有政府十二个月内两次被拉下台时才行。首相提议，还要国会议长同意，国王必须照办。紧急状态期间不能解散。",
+    "en": "Only if governments have been voted out twice within twelve months. The Prime Minister proposes, the president of the assembly must agree, and the King must then act. Not possible in a state of emergency."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "KH-E01"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "KH-E03"
+   ],
+   "note": {
+    "zh": "条文先按每席票数给整席，剩下的席位逐席给“票数÷（已得席数＋1）”最大的党。结果和洪德法相同，这里按条文的写法归类。",
+    "en": "The statute first gives whole seats by quota, then each remaining seat to the party with the highest votes ÷ (seats + 1). The result equals D’Hondt; it is classed here by the wording of the statute."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KH-E03"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "assembly",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "KH-E02"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "KH-E02"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 125,
+   "basis": "law",
+   "claims": [
+    "KH-13",
+    "KH-E01"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KH-20"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "KH-21"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៧៦ ថ្មី",
+    "quote": "តំណាងរាស្ត្រអាចឈរឈ្មោះបោះឆ្នោតសាជាថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76、78条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 76 and 78: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៧៦ ថ្មី",
+    "quote": "តំណាងរាស្ត្រអាចឈរឈ្មោះបោះឆ្នោតសាជាថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76、78条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 76 and 78: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៧៦ ថ្មី",
+    "quote": "តំណាងរាស្ត្រអាចឈរឈ្មោះបោះឆ្នោតសាជាថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76、78条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 76 and 78: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ]
+  },
+  {
+   "obj": "assembly",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第80、95条和选举法失去席位的一章，没有写谁能以一纸决定免去议员。",
+    "en": "Read Articles 80 and 95 of the constitution and the election-law chapter on loss of seats: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៥; ច្បាប់បោះឆ្នោត មាត្រា ១៣៩",
+    "quote": "តាមល័ក្ខខ័ណ្ឌកំណត់ ក្នុងបទបញ្ជាផ្ទៃក្នុងរដ្ឋសភា និងក្នុងច្បាប់បោះឆ្នោត",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形写在国会选举法第138、139条：丧失行为能力并有主管机关证明、因重罪或轻罪被判监禁、不再是本党党员。本党解散、被除名或放弃席位的，也一并失去席位。该条是扫描件，引文取自宪法。",
+    "en": "The grounds are in Articles 138 and 139 of the assembly election law: incapacity certified by the competent body, a prison sentence for any felony or misdemeanour, and no longer being a member of one’s party. Seats are also lost if the party is dissolved, struck off or gives them up. Those articles are scans, so the quote is from the constitution."
+   }
+  },
+  {
+   "obj": "assembly",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "KH-13"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 62,
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E04",
+    "KH-E05"
+   ],
+   "note": {
+    "zh": "58席由选举人选出，国会选2名，国王指定2名。",
+    "en": "58 filled by electors, two chosen by the National Assembly and two named by the King."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，解散只写了国会，没有写参议院。",
+    "en": "A search of the whole constitution finds dissolution only for the National Assembly, not for the Senate."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E04"
+   ],
+   "note": {
+    "zh": "由乡和分区议员投票选出，国会议员也参加投票。",
+    "en": "Elected by commune councillors; members of the National Assembly also vote."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [
+    "KH-E04"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "KH-E03",
+    "KH-E04"
+   ],
+   "note": {
+    "zh": "条文先按每席票数给整席，剩下的席位逐席给“票数÷（已得席数＋1）”最大的党。结果和洪德法相同，这里按条文的写法归类。",
+    "en": "The statute first gives whole seats by quota, then each remaining seat to the party with the highest votes ÷ (seats + 1). The result equals D’Hondt; it is classed here by the wording of the statute."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KH-E04"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E03",
+    "KH-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KH-E04",
+    "KH-E05"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "KH-E04"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "KH-E02",
+    "KH-E04"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 58,
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E04"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E04"
+   ],
+   "note": {
+    "zh": "投票的是在任国会议员和乡、分区议员。",
+    "en": "The electors are sitting assembly members and commune councillors."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "មានអាយុយា៉ងតិច ៤០ឆ្នាំ មានសញ្ជាតិខ្មែរតាំងពីកំណើត",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第103、115条和选举法失去席位的一章，没有写谁能以一纸决定免去议员。",
+    "en": "Read Articles 103 and 115 of the constitution and the election-law chapter on loss of seats: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១១៥ ថ្មី; ច្បាប់បោះឆ្នោតព្រឹទ្ធសភា មាត្រា ២៩",
+    "quote": "តាមល័ក្ខខ័ណ្ឌ កំណត់ក្នុងបទបញ្ជាផ្ទៃក្នុងនៃព្រឹទ្ធសភា និងក្នុងច្បាប់",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形写在参议院选举法第28、29条：丧失行为能力并有主管机关证明、因重罪或轻罪被判监禁、不再是本党党员。本党解散、被除名或放弃席位的，也一并失去席位。该条是扫描件，引文取自宪法。",
+    "en": "The grounds are in Articles 28 and 29 of the Senate election law: incapacity certified by the competent body, a prison sentence for any felony or misdemeanour, and no longer being a member of one’s party. Seats are also lost if the party is dissolved, struck off or gives them up. Those articles are scans, so the quote is from the constitution."
+   }
+  },
+  {
+   "obj": "senateIndirect",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E05"
+   ],
+   "note": {
+    "zh": "由国会选出。",
+    "en": "Elected by the National Assembly."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KH-E05"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "ballotForm",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "votesPerVoter",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KH-14",
+    "KH-E05"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "មានអាយុយា៉ងតិច ៤០ឆ្នាំ មានសញ្ជាតិខ្មែរតាំងពីកំណើត",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-E05"
+   ]
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第103、115条和选举法失去席位的一章，没有写谁能以一纸决定免去议员。",
+    "en": "Read Articles 103 and 115 of the constitution and the election-law chapter on loss of seats: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១១៥ ថ្មី; ច្បាប់បោះឆ្នោតព្រឹទ្ធសភា មាត្រា ២៩",
+    "quote": "តាមល័ក្ខខ័ណ្ឌ កំណត់ក្នុងបទបញ្ជាផ្ទៃក្នុងនៃព្រឹទ្ធសភា និងក្នុងច្បាប់",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形写在参议院选举法第28、29条：丧失行为能力并有主管机关证明、因重罪或轻罪被判监禁、不再是本党党员。本党解散、被除名或放弃席位的，也一并失去席位。该条是扫描件，引文取自宪法。",
+    "en": "The grounds are in Articles 28 and 29 of the Senate election law: incapacity certified by the competent body, a prison sentence for any felony or misdemeanour, and no longer being a member of one’s party. Seats are also lost if the party is dissolved, struck off or gives them up. Those articles are scans, so the quote is from the constitution."
+   }
+  },
+  {
+   "obj": "senateAssembly",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "មានអាយុយា៉ងតិច ៤០ឆ្នាំ មានសញ្ជាតិខ្មែរតាំងពីកំណើត",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៩៩ ថ្មី",
+    "quote": "សមាជិកព្រឹទ្ធសភាអាចត្រូវបានចាត់តាំង និងជ្រើសតាំងសាជា ថ្មីបាន",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、102条，写可以再次当选或任命，没有限制届数。",
+    "en": "Read Articles 99 and 102: members may be chosen again, and no limit on terms is given."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ],
+   "note": {
+    "zh": "条文只写由国王指定两人，没有写要听取谁的意见。",
+    "en": "The text only says the King names two; it mentions no advice."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第103、115条和选举法失去席位的一章，没有写谁能以一纸决定免去议员。",
+    "en": "Read Articles 103 and 115 of the constitution and the election-law chapter on loss of seats: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ១១៥ ថ្មី; ច្បាប់បោះឆ្នោតព្រឹទ្ធសភា មាត្រា ២៩",
+    "quote": "តាមល័ក្ខខ័ណ្ឌ កំណត់ក្នុងបទបញ្ជាផ្ទៃក្នុងនៃព្រឹទ្ធសភា និងក្នុងច្បាប់",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形写在参议院选举法第28、29条：丧失行为能力并有主管机关证明、因重罪或轻罪被判监禁、不再是本党党员。本党解散、被除名或放弃席位的，也一并失去席位。该条是扫描件，引文取自宪法。",
+    "en": "The grounds are in Articles 28 and 29 of the Senate election law: incapacity certified by the competent body, a prison sentence for any felony or misdemeanour, and no longer being a member of one’s party. Seats are also lost if the party is dissolved, struck off or gives them up. Those articles are scans, so the quote is from the constitution."
+   }
+  },
+  {
+   "obj": "senateRoyal",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "KH-14"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28、93、113条，只写由国王签署公布，没有写能不能拒绝。第140条让国王在公布前送宪法委员会审查，不算退回。",
+    "en": "Read Articles 28, 93 and 113: they only say the King signs, not whether he may refuse. Article 140 lets the King send a law to the Constitutional Council first, which is not a return."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KH-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KH-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "KH-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两院议员都可以。",
+    "en": "Members of either house."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "KH-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由首相提出。",
+    "en": "Through the Prime Minister."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "KH-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "公布前送审的不能公布，已经公布的不能再适用。",
+    "en": "Before promulgation the provision cannot be promulgated; after it, it cannot be applied."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "basis": "law",
+   "claims": [
+    "KH-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不能触动君主立宪制。国王不掌权这一条也不能改。",
+    "en": "The constitutional monarchy may not be touched, nor the rule that the King does not govern."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [
+    "KH-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不能触动宪法写明的多党制度。",
+    "en": "The multi-party system named in the constitution may not be touched."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KH-24"
+   ],
+   "note": {
+    "zh": "只算国会。参议院没有写要达到多少票。",
+    "en": "National Assembly only. No majority is given for the Senate."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "KH-24"
+   ],
+   "note": {
+    "zh": "条文写到国会通过为止，没有提到公投。",
+    "en": "The text ends with adoption by the National Assembly and mentions no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ច្បាប់គ្រប់គ្រងរដ្ឋបាលរាជធានី ខេត្ត ២០០៨ មាត្រា ៣២",
+    "quote": "ប្រើប្រាស់សិទ្ធិអំណាចបញ្ញត្តិរបស់ខ្លួនដោយការធ្វើដីកា",
+    "source": "organicLaw"
+   },
+   "note": {
+    "zh": "首都、省、市、县、区的议会可以发布决定（deika）。和宪法、法律、王令、次法令抵触的无效（第57条）。授权来自2008年的组织法，宪法只写交给组织法。",
+    "en": "Councils of the capital, provinces, municipalities, districts and khans issue by-laws (deika). Those contrary to the constitution, laws, royal decrees or sub-decrees are invalid (article 57). The power comes from the 2008 organic law; the constitution only refers to an organic law."
+   }
+  },
+  {
+   "obj": "unitsCommune",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "KH-23"
+   ],
+   "note": {
+    "zh": "出自2001年乡和分区管理法，宪法只写交给组织法。决定不能和法律抵触。",
+    "en": "From the 2001 commune administration law; the constitution only refers to an organic law. Decisions may not conflict with statute."
+   }
+  },
+  {
+   "obj": "unitsCommune",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KH-23"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ២២ ថ្មី",
+    "quote": "ដាក់ប្រទេសជាតិស្ថិតនៅក្នុង ភាពអាសន្ន ក្រោយពីបានមតិឯកភាពពីនាយករដ្ឋមន្ត្រី ប្រធានរដ្ឋសភា",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由国王宣布，但首相和两院议长须先一致同意。",
+    "en": "Proclaimed by the King, but only after the Prime Minister and the presidents of both houses all agree."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "មាត្រា ៨៦",
+    "quote": "រដ្ឋសភាមានសិទ្ធិសម្រេចបញ្ចប់កាលៈទេសៈ ពិសេសខាងលើនេះ",
+    "source": "const"
+   }
+  }
+ ]
+}

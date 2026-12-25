@@ -1,0 +1,1545 @@
+{
+ "country": "DM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "多米尼克",
+   "en": "Dominica"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "议院",
+   "en": "House of Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "mps",
+   "partOf": "soleChamber",
+   "zh": "选区代表",
+   "en": "Constituency representatives"
+  },
+  {
+   "id": "soleChamberSeatsSenatorsPm",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "soleChamber",
+   "zh": "总理建议任命的参议员",
+   "en": "Senators appointed on the Prime Minister’s advice"
+  },
+  {
+   "id": "soleChamberSeatsSenatorsOpposition",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "soleChamber",
+   "zh": "反对党领袖建议任命的参议员",
+   "en": "Senators appointed on the Opposition Leader’s advice"
+  },
+  {
+   "id": "soleChamberSeatsExOfficio",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "因职议员（院外议长、总检察长）",
+   "en": "Ex officio seats (outside Speaker, Attorney General)"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款的路径",
+   "en": "Route for ordinary provisions"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第42条和附表一所列条款的路径",
+   "en": "Route for section 42 and provisions listed in Schedule 1"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "city",
+   "zh": "罗索市（市议会）",
+   "en": "Roseau (City Council)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 116",
+    "quote": "Dominica shall be a sovereign democratic republic.",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有自称单一制或联邦的用词。第116条只写独立自主的共和国。",
+    "en": "A search of the full Constitution finds no wording calling the state unitary or federal. Section 116 only calls it a sovereign republic."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 116",
+    "quote": "Dominica shall be a sovereign democratic republic.",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "写在第十章第116条。国名“多米尼克国”（Commonwealth of Dominica）没有这个词。",
+    "en": "Stated in section 116, in Chapter X. The name Commonwealth of Dominica does not contain the word."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "DM-10"
+   ],
+   "note": {
+    "zh": "写在总统名下，一般须照内阁的建议行使。",
+    "en": "Vested in the President, who as a rule must act on the advice of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 66(2)",
+    "quote": "was elected at a general election in which he stood as a supporter of a political party",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "只在反对党领袖的任命条件里提到政党。结社自由一条没有提政党。",
+    "en": "Parties are mentioned only in the rule on appointing the Leader of the Opposition. The section on freedom of association does not mention them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "DM-21"
+   ],
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院和加勒比法院。下级法院遇到宪法问题，移送高等法院。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and the Caribbean Court of Justice. Lower courts refer constitutional questions to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "DM-21"
+   ],
+   "cite": {
+    "article": "s. 16(1)",
+    "quote": "may apply to the High Court for redress",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "向高等法院申请。",
+    "en": "By application to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 83(1)–(2)",
+    "quote": "There shall be a Director of Audit whose office shall be a public office.",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "审计长每年至少审计一次公共账目。",
+    "en": "The Director of Audit audits public accounts at least once a year."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 108(1), 110(1)",
+    "quote": "There shall be a Parliamentary Commissioner for Dominica",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "议会专员，调查政府部门的行政行为。",
+    "en": "The Parliamentary Commissioner investigates administrative action by government departments."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 38(1), 56(1)",
+    "quote": "The Electoral Commission shall be responsible for the registration",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "选举委员会管选民登记、选举和公投。选区划界另有委员会。东加勒比各国共用的司法和法律服务委员会由《最高法院令》设立，宪法没有设立的专条，所以没有填。",
+    "en": "The Electoral Commission handles registration, elections and referendums. A separate commission reviews constituency boundaries. The Judicial and Legal Services Commission shared by Eastern Caribbean states is set up by the Supreme Court Order, not by a section of the Constitution, so it is not entered."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "DM-01",
+    "DM-10"
+   ],
+   "note": {
+    "zh": "宪法没有写“国家元首”一词。行政权归总统，法案由总统同意，所以总统是元首。",
+    "en": "The Constitution does not use the words head of state. Executive authority is vested in the President, who also assents to bills, so the President is the head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "DM-01",
+    "DM-02"
+   ],
+   "note": {
+    "zh": "总理和反对党领袖联合提名时，议长直接宣布当选，不投票；谈不拢时由议院秘密投票。",
+    "en": "A joint nominee of the Prime Minister and the Leader of the Opposition is declared elected without a vote. If they cannot agree, the House votes by secret ballot."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "DM-02"
+   ],
+   "note": {
+    "zh": "须全体议员过半数，从议员以外选出的议长不计入。联合提名不用投票。",
+    "en": "A majority of all members, not counting a Speaker elected from outside. A joint nominee needs no vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 19(5A)",
+    "quote": "and a new election shall be held to which the provisions of subsections (4)",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "只有一名候选人而没有得到过半数时，重新提名再选，没有写最多几次。候选人不止一名而都没有过半数时怎么办，条文没写。",
+    "en": "If the only candidate falls short of a majority, a new election is held, with no maximum stated. The text does not say what happens if none of several candidates gets a majority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "DM-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DM-03"
+   ],
+   "note": {
+    "zh": "补选的总统只做完前任剩下的任期。议会可以延长最多六个月，以避开解散和大选期间。",
+    "en": "A replacement serves only the rest of the term. Parliament may extend a term by up to six months to avoid an election around a dissolution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DM-26"
+   ],
+   "note": {
+    "zh": "条文不分是否连续，一共最多两届。",
+    "en": "The limit is two terms in all, whether or not they are consecutive."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DM-26"
+   ],
+   "note": {
+    "zh": "已经任满两届的，不能再当选。",
+    "en": "A person who has already held the office for two terms cannot be elected again."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-04"
+   ],
+   "note": {
+    "zh": "没有人能以决定免去总统，只能走第25条的程序。",
+    "en": "Nobody can dismiss the President by decision; only the procedure in section 25 applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "DM-04"
+   ],
+   "note": {
+    "zh": "议院先后两次以全体议员的三分之二通过决议。",
+    "en": "The House must pass two resolutions, each by two thirds of all members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 25(1)(b)",
+    "quote": "investigates the complaint and makes a report on the facts thereof to the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "首席大法官和两名法官组成的专门法庭先调查并报告。",
+    "en": "A tribunal of the Chief Justice and two other judges first investigates and reports."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "DM-06",
+    "DM-14"
+   ],
+   "note": {
+    "zh": "内阁由总理和其他部长组成，负责向总统提出治理国家的建议，对议会集体负责。",
+    "en": "The Cabinet, made up of the Prime Minister and other ministers, advises the President on governing and is collectively responsible to Parliament."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DM-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-08",
+    "DM-09",
+    "DM-28"
+   ],
+   "note": {
+    "zh": "第59条没有写年数。",
+    "en": "Section 59 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-08",
+    "DM-28"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-08",
+    "DM-28"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DM-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "DM-05"
+   ],
+   "note": {
+    "zh": "总统自行判断哪位民选议员可能得到多数民选议员支持。",
+    "en": "The President judges which elected member is likely to command a majority of the elected members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "DM-08",
+    "DM-09"
+   ],
+   "note": {
+    "zh": "列明两种情形。不信任决议后三天内既不辞职也不建议解散的，必须免职。大选后议院首次开会前，总统认为总理得不到多数民选议员支持的，可以免职。",
+    "en": "Two cases are listed. The Prime Minister must be removed on neither resigning nor advising dissolution within three days of a no-confidence resolution. Between a general election and the first sitting, removal is allowed if the President judges that the Prime Minister cannot command a majority of the elected members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "DM-07",
+    "DM-08"
+   ],
+   "note": {
+    "zh": "不信任决议须全体民选议员过半数。总理可以在三天内改为建议解散议会。",
+    "en": "The resolution needs a majority of all elected members. Within three days the Prime Minister may advise dissolution instead."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "DM-09"
+   ],
+   "note": {
+    "zh": "只限大选后、议院首次开会前，由总统自己判断。",
+    "en": "Only between a general election and the first sitting, on the President’s own judgment."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DM-28"
+   ],
+   "note": {
+    "zh": "不因解散而失去议席，或大选后首次开会时不是民选议员的，总理职位随之空缺。",
+    "en": "The office falls vacant on loss of the seat other than by dissolution, or if the holder is not an elected member when the House first meets after a dissolution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "DM-08",
+    "DM-28"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-05",
+    "DM-06",
+    "DM-14"
+   ],
+   "note": {
+    "zh": "第59、60条没有要求议会表决。",
+    "en": "Sections 59 and 60 require no vote in Parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "DM-07",
+    "DM-08",
+    "DM-27"
+   ],
+   "note": {
+    "zh": "总理三天内可以辞职，也可以建议解散；都不做的，总统必须免去总理。总理因此辞职或被免时，其他部长同时离任。",
+    "en": "Within three days the Prime Minister may resign or advise dissolution. Failing both, the President must remove the Prime Minister. The other ministers leave when the Prime Minister resigns or is removed for this reason."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-07",
+    "DM-08"
+   ],
+   "note": {
+    "zh": "第59条第6款没有要求先选定接任人。",
+    "en": "Section 59(6) does not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "note": {
+    "zh": "议会由总统和一个议院组成，选区代表和参议员同院开会。",
+    "en": "Parliament consists of the President and one House, in which constituency representatives and senators sit together."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "DM-15"
+   ],
+   "note": {
+    "zh": "总统照总理的建议解散议会。",
+    "en": "The President dissolves Parliament on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "DM-15"
+   ],
+   "note": {
+    "zh": "总理职位空缺，总统认为短期内没有人能得到多数民选议员支持时，须解散议会，由总统自己判断。",
+    "en": "If the office of Prime Minister is vacant and the President sees no prospect of finding someone with majority support, the President must dissolve Parliament on their own judgment."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DM-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DM-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "DM-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DM-19"
+   ],
+   "note": {
+    "zh": "一轮。得票相同时当场决定，不再投票。",
+    "en": "One round. A tie is settled at once, without another vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Assembly (Elections) Act 2025, s. 33",
+    "quote": "a cross within the space containing the name of the candidate for whom he or she intends to vote",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Assembly (Elections) Act 2025, s. 33",
+    "quote": "a cross within the space containing the name of the candidate for whom he or she intends to vote",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Assembly (Elections) Act 2025, s. 2(1), “constituency”",
+    "quote": "one of the twenty-one constituencies into which Dominica is divided by the Boundaries Commission Order, 1989",
+    "source": "elections"
+   },
+   "note": {
+    "zh": "宪法写席数等于选区数。选举法写现有21个选区，另有命令调整的从其规定。",
+    "en": "The Constitution sets one seat per constituency. The elections law refers to 21 constituencies, or others set up by a later Order."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DM-31"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DM-13"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第30至35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 30 to 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第30至35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 30 to 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第30至35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 30 to 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-31"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "第35条列出代表失去席位的情形，没有让任何人决定免去代表。",
+    "en": "Section 35 lists how a representative’s seat is lost and gives nobody a power to dismiss one."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DM-13"
+   ],
+   "note": {
+    "zh": "出现第35条列明的情形即失去席位，例如失去公民身份、长期缺席或当选总统。有争议时由高等法院裁判。",
+    "en": "The seat is lost when a case listed in section 35 arises, such as loss of citizenship, prolonged absence or election as President. Disputes go to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ],
+   "note": {
+    "zh": "议会可以立法改为由选举代表的同一批选民选举。手上没有这样的法律。",
+    "en": "Parliament may by law have them elected by the voters who elect representatives. No such law is on hand."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DM-11",
+    "DM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DM-30"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ],
+   "note": {
+    "zh": "总统须照总理的建议任命。",
+    "en": "The President must follow the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "DM-29"
+   ],
+   "note": {
+    "zh": "总统照总理的建议撤销任命。",
+    "en": "The President revokes the appointment on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "DM-29"
+   ],
+   "note": {
+    "zh": "由总理决定，总统撤销。",
+    "en": "The Prime Minister decides and the President makes the revocation."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DM-30"
+   ],
+   "note": {
+    "zh": "出现第35条列明的情形，例如失去英联邦公民身份、长期缺席。",
+    "en": "When a case listed in section 35 arises, such as loss of Commonwealth citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ],
+   "note": {
+    "zh": "议会可以立法改为由选举代表的同一批选民选举。手上没有这样的法律。",
+    "en": "Parliament may by law have them elected by the voters who elect representatives. No such law is on hand."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "DM-11",
+    "DM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DM-30"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(3)–(4)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "读了第34、35条，没有届数或年数上限。检索宪法全文，届数限制只写给总统（第21条）。",
+    "en": "Read: sections 34 and 35. They set no limit on terms or years. In the rest of the Constitution, a limit is set only for the President (section 21)."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "DM-12"
+   ],
+   "note": {
+    "zh": "总统须照反对党领袖的建议任命。反对党领袖职位空缺或来不及征得意见时，总统可以自行判断。",
+    "en": "The President must follow the Leader of the Opposition’s advice. The President may decide personally if that office is vacant or its advice cannot be obtained in time."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "DM-29"
+   ],
+   "note": {
+    "zh": "总统照反对党领袖的建议撤销任命。",
+    "en": "The President revokes the appointment on the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "DM-29"
+   ],
+   "note": {
+    "zh": "由反对党领袖决定，总统撤销。",
+    "en": "The Leader of the Opposition decides and the President makes the revocation."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsSenatorsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DM-30"
+   ],
+   "note": {
+    "zh": "出现第35条列明的情形，例如失去英联邦公民身份、长期缺席。",
+    "en": "When a case listed in section 35 arises, such as loss of Commonwealth citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "两席都不一定有：议院从议员以外选出议长时有一席，总检察长一职是公务员职位时有一席。院外议长没有表决权，做到解散后议院首次开会时为止。",
+    "en": "Neither seat always exists. One arises when the House elects a Speaker from outside its membership, the other while the office of Attorney General is a public office. An outside Speaker has no vote and stays until the House first meets after a dissolution."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第30、36条没有写年数。",
+    "en": "The seat goes with the office; sections 30 and 36 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "第30、36条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Sections 30 and 36 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeatsExOfficio",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "DM-11"
+   ],
+   "cite": {
+    "article": "ss. 30(2)–(3), 36(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-17"
+   ],
+   "cite": {
+    "article": "s. 49(2)",
+    "quote": "he shall signify that he assents",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "条文只写总统须表示同意，没有给不同意的选择。",
+    "en": "The text says only that the President shall signify assent and offers no choice to withhold it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 117",
+    "quote": "the other law shall, to the extent of the inconsistency, be void",
+    "source": "lex"
+   },
+   "note": {
+    "zh": "只在抵触的范围内无效。",
+    "en": "Void only to the extent of the inconsistency."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DM-24"
+   ],
+   "note": {
+    "zh": "只数民选议员：须全体民选议员的三分之二。提出和二读之间至少隔90天。",
+    "en": "Only elected members count: two thirds of all of them. At least 90 days must pass between introduction and second reading."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "DM-24"
+   ],
+   "note": {
+    "zh": "第42条只要求附表一所列条款经公投。",
+    "en": "Section 42 requires a referendum only for the provisions listed in Schedule 1."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DM-24"
+   ],
+   "note": {
+    "zh": "只数民选议员：须全体民选议员的四分之三。提出和二读之间至少隔90天。",
+    "en": "Only elected members count: three quarters of all of them. At least 90 days must pass between introduction and second reading."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "DM-24"
+   ],
+   "note": {
+    "zh": "公投须得所投票数过半数。为履行有关加勒比法院或共用法院的国际协定而修改的，不用公投。",
+    "en": "Needs a majority of the votes cast. No referendum is needed for changes that give effect to agreements on the Caribbean Court of Justice or on shared courts."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "DM-23"
+   ],
+   "note": {
+    "zh": "宪法没有设立地方单位，只顺带提到“地方政府机构”。普通法律准许罗索市议会制定附例，须经部长批准并刊登公报。其他镇和村的法律手上没有。",
+    "en": "The Constitution creates no local units and only mentions a local government authority in passing. An ordinary law lets Roseau City Council make by-laws, which need ministerial approval and gazetting. The laws on other towns and villages are not on hand."
+   }
+  }
+ ]
+}

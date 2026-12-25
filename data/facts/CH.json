@@ -1,0 +1,1530 @@
+{
+ "country": "CH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "瑞士",
+   "en": "Switzerland"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "federalCouncil",
+   "zh": "联邦委员会（集体承担国家元首职能）",
+   "en": "Federal Council, acting collectively as head of state"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "federalCouncil",
+   "zh": "联邦委员会",
+   "en": "Federal Council"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "federalAssembly",
+   "zh": "联邦议会",
+   "en": "Federal Assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalCouncil",
+   "zh": "国民院",
+   "en": "National Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "nationalList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "多席州的名单席位",
+   "en": "List seats in cantons with several seats"
+  },
+  {
+   "id": "nationalSingle",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "单席州的席位",
+   "en": "Seats in single-seat cantons"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "councilOfStates",
+   "zh": "联邦院",
+   "en": "Council of States",
+   "partOf": "parliament"
+  },
+  {
+   "id": "states",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "联邦院席位",
+   "en": "Council of States seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "constitutionalRevision",
+   "zh": "修改联邦宪法",
+   "en": "Amending the Federal Constitution"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "联邦议会决定的部分修宪",
+   "en": "Partial revision decided by the Federal Assembly"
+  },
+  {
+   "id": "amendmentByInitiative",
+   "class": "amendmentRoute",
+   "entity": "popularInitiative",
+   "partOf": "amendment",
+   "zh": "公民倡议的部分修宪",
+   "en": "Partial revision by popular initiative"
+  },
+  {
+   "id": "amendmentTotal",
+   "class": "amendmentRoute",
+   "entity": "totalRevision",
+   "partOf": "amendment",
+   "zh": "全面修宪",
+   "en": "Total revision"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "cantons",
+   "zh": "各州",
+   "en": "Cantons"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "communes",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "联邦委员会的紧急命令",
+   "en": "Emergency ordinances of the Federal Council"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [
+    "CH-49"
+   ],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "bilden die Schweizerische Eidgenossenschaft.",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国名是“瑞士联邦”（德语原词意为盟约共同体），宪法名为“联邦宪法”，第3条把中央一级称为“联邦”（Bund）。",
+    "en": "The state is named the Swiss Confederation (Eidgenossenschaft, a sworn union); the text is the “federal constitution” and Article 3 calls the central level the Bund."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "bilden die Schweizerische Eidgenossenschaft.",
+    "source": "bv"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“共和国”和“共和”，没有这类用词。国名是“瑞士联邦”。",
+    "en": "A search of the constitution for republic finds no such wording. The name is Swiss Confederation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "CH-09"
+   ],
+   "note": {
+    "zh": "第174条称联邦委员会是联邦最高的领导和执行机关。",
+    "en": "Article 174 calls the Federal Council the supreme governing and executive authority of the Confederation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "governmentHeadExists",
+   "state": "stated",
+   "value": false,
+   "basis": "practice",
+   "claims": [
+    "CH-40"
+   ],
+   "note": {
+    "zh": "联邦主席只主持会议、任期一年，同其他委员地位相同。",
+    "en": "The President of the Confederation chairs meetings for one year and ranks equally with the other members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "CH-53"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "judgment",
+   "claims": [
+    "CH-47"
+   ],
+   "cite": {
+    "article": "Art. 190",
+    "quote": "Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只说联邦法律：按判例，联邦最高法院可以在个案里指出违宪，但仍须适用，第190条不禁止审查。判例没有写下级法院能不能这样做，所以不填到哪一级。州的法令可以被它撤销，不算在这里。",
+    "en": "This concerns federal laws: by case law the Federal Supreme Court may note a breach in a case but must still apply the law, and Article 190 does not forbid the examination. The case law does not say whether lower courts may do the same, so no court level is given. Cantonal acts can be set aside, which is not counted here."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "CH-48"
+   ],
+   "cite": {
+    "article": "Art. 29a",
+    "quote": "Jede Person hat bei Rechtsstreitigkeiten Anspruch auf Beurteilung durch eine richterliche Behörde.",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第189条写联邦最高法院审理违反联邦法、州宪法权利等争议。",
+    "en": "Article 189 has the Federal Supreme Court hear disputes over breaches of federal law and of constitutional rights of the cantons."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99 Abs. 2",
+    "quote": "Die Schweizerische Nationalbank führt als unabhängige Zentralbank eine Geld- und Währungspolitik, die dem Gesamtinteresse des Landes dient",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家银行。全文检索过审计、监察专员，没有专条；第93条第5款另写广播节目申诉可以交独立的申诉机构。",
+    "en": "The National Bank. A search finds no article on audit or an ombudsman; Article 93(5) separately lets complaints about broadcasts go to an independent authority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "practice",
+   "claims": [
+    "CH-03",
+    "CH-41"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法没有写国家元首。联邦外交部说明由七人组成的联邦委员会整体承担；第184条写它对外代表瑞士。联邦主席不是元首。",
+    "en": "The constitution names no head of state. The foreign ministry explains that the seven-member Federal Council as a whole performs the role; Article 184 has it represent Switzerland abroad. The President of the Confederation is not head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "bodyHolder",
+   "basis": "practice",
+   "claims": [
+    "CH-03",
+    "CH-25"
+   ],
+   "note": {
+    "zh": "七名委员集体担任。两院联席会议每年另从中选一人任联邦主席，主持会议。",
+    "en": "Seven members act together. Each year the two chambers in joint session elect one of them President of the Confederation to chair meetings."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "CH-01"
+   ],
+   "note": {
+    "zh": "两院联席会议逐席选出。",
+    "en": "Elected seat by seat by both chambers in joint session."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CH-16"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CH-39"
+   ],
+   "note": {
+    "zh": "没有写最多几轮。第二轮起淘汰得票少的人，投到有人过半为止。",
+    "en": "No maximum is written. Candidates with few votes drop out from the second round on until someone has a majority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CH-16"
+   ],
+   "note": {
+    "zh": "空白票不算。",
+    "en": "Blank ballots are not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-01",
+    "CH-05"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法和《议会法》“连任”，只有联邦主席和议长不得连任下一年，对联邦委员没有限制。",
+    "en": "A search of the constitution and the Parliament Act for re-election finds a bar only for the President of the Confederation and the presidents of the chambers for the next year, none for Federal Councillors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-01",
+    "CH-05"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法和《议会法》“连任”，只有联邦主席和议长不得连任下一年，对联邦委员没有限制。",
+    "en": "A search of the constitution and the Parliament Act for re-election finds a bar only for the President of the Confederation and the presidents of the chambers for the next year, none for Federal Councillors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-01",
+    "CH-05"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法和《议会法》“连任”，只有联邦主席和议长不得连任下一年，对联邦委员没有限制。",
+    "en": "A search of the constitution and the Parliament Act for re-election finds a bar only for the President of the Confederation and the presidents of the chambers for the next year, none for Federal Councillors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-56"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第145、175条和议会的说明，没有人能以一纸决定免去委员。",
+    "en": "Read Articles 145 and 175 and the parliament’s explanation; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "CH-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限认定某一委员长期无力履职。不能因失去信任罢免；启动全面修宪公投通过时，两院和联邦委员会都要重选。",
+    "en": "Only to find a member permanently unable to serve. Members cannot be removed for lack of confidence; if voters approve a total revision, both chambers and the Federal Council are elected anew."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "CH-01"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文没有不信任条款；议会说明，不能以撤回信任罢免联邦委员会。",
+    "en": "A search of the constitution finds no confidence clause; the parliament explains that the Federal Council cannot be removed by withdrawing confidence."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CH-23",
+    "CH-24"
+   ],
+   "note": {
+    "zh": "两院都不能让政府离任。国民院全部由选民直选、按人口分席，所以作第一院。",
+    "en": "Neither chamber can remove the government. The National Council is wholly elected by voters with seats by population, so it is listed as the first chamber."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "CH-28"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "CH-37",
+    "CH-38"
+   ],
+   "cite": {
+    "article": "Art. 193 Abs. 3",
+    "quote": "Stimmt das Volk der Totalrevision zu, so werden die beiden Räte neu gewählt.",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只有这一种情形：人民同意启动全面修宪。联邦委员会不能解散议会。",
+    "en": "The only case: voters approve starting a total revision. The Federal Council cannot dissolve parliament."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 36
+   },
+   "basis": "law",
+   "claims": [
+    "CH-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "CH-E02"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "《政治权利法》分席的第40至43条没有规定得票门槛。",
+    "en": "Articles 40 to 43 of the Political Rights Act on sharing seats set no threshold."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ],
+   "note": {
+    "zh": "一个州要么一席，要么多席，选民只参加其中一种。",
+    "en": "A canton has either one seat or several, so a voter takes part in only one kind."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "crossListMarks",
+   "basis": "law",
+   "claims": [
+    "CH-E01"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CH-E01"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 194,
+   "basis": "law",
+   "claims": [
+    "CH-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CH-31"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和《议会法》，没有人能以一纸决定免去议员。",
+    "en": "A search of the constitution and the Parliament Act finds nobody who can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ParlG Art. 15 Abs. 2",
+    "quote": "so scheidet die betroffene Person sechs Monate nach Feststellen der Unvereinbarkeit aus der Bundesversammlung aus, sofern sie die andere Funktion bis dahin nicht aufgegeben hat",
+    "source": "parl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "兼任不相容的职务、六个月内没有放弃的，自动离开议会。检索过罢免，没有别的途径。",
+    "en": "A member who holds an incompatible post and does not give it up within six months leaves automatically. A search for recall finds no other route."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CH-E04"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ],
+   "note": {
+    "zh": "一个州要么一席，要么多席，选民只参加其中一种。",
+    "en": "A canton has either one seat or several, so a voter takes part in only one kind."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "CH-E04"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CH-31"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索联邦宪法、《议会法》和《政治权利法》“连任”，没有对议员的限制。",
+    "en": "A search of the constitution, the Parliament Act and the Political Rights Act for re-election finds no limit for members."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-27"
+   ]
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和《议会法》，没有人能以一纸决定免去议员。",
+    "en": "A search of the constitution and the Parliament Act finds nobody who can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "nationalSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ParlG Art. 15 Abs. 2",
+    "quote": "so scheidet die betroffene Person sechs Monate nach Feststellen der Unvereinbarkeit aus der Bundesversammlung aus, sofern sie die andere Funktion bis dahin nicht aufgegeben hat",
+    "source": "parl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "兼任不相容的职务、六个月内没有放弃的，自动离开议会。检索过罢免，没有别的途径。",
+    "en": "A member who holds an incompatible post and does not give it up within six months leaves automatically. A search for recall finds no other route."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 46,
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "CH-37",
+    "CH-38"
+   ],
+   "cite": {
+    "article": "Art. 193 Abs. 3",
+    "quote": "Stimmt das Volk der Totalrevision zu, so werden die beiden Räte neu gewählt.",
+    "source": "bv"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只有这一种情形：人民同意启动全面修宪。联邦委员会不能解散议会。",
+    "en": "The only case: voters approve starting a total revision. The Federal Council cannot dissolve parliament."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CH-30",
+    "CH-61"
+   ],
+   "note": {
+    "zh": "联邦宪法让各州自己定办法。联邦的说明材料写了各州现在的做法：24个州用多数制，汝拉和纳沙泰尔用比例制，内阿彭策尔在州民大会上选，都由州内选民投票。",
+    "en": "The constitution leaves the method to the cantons. Federal guidance describes current practice: 24 cantons use majority voting, Jura and Neuchâtel proportional voting, and Appenzell Innerrhoden votes at an assembly. In every canton the voters choose."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "listThreshold",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ],
+   "note": {
+    "zh": "全院只有一组席位，各州分别选。",
+    "en": "The chamber has a single group of seats, elected canton by canton."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "votesPerVoter",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 46,
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "votingAge",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ],
+   "note": {
+    "zh": "第150条第3款交给各州规定。",
+    "en": "Article 150(3) leaves it to the cantons."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "equalPerUnit",
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ],
+   "note": {
+    "zh": "二十州各两席，六州各一席。",
+    "en": "Two seats each for 20 cantons and one each for six."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "practice",
+   "claims": [
+    "CH-61"
+   ],
+   "note": {
+    "zh": "联邦宪法没有写。官方手册说各州目前都是四年一选。",
+    "en": "Not written in the federal constitution. The official handbook says all cantons currently elect every four years."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "maxConsecutiveTerms",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ],
+   "note": {
+    "zh": "第150条第3款把选举办法交给各州，二十六州的法律没有逐一查。",
+    "en": "Article 150(3) leaves the election to the cantons; the laws of the 26 cantons were not checked one by one."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "maxTotalTerms",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ],
+   "note": {
+    "zh": "第150条第3款把选举办法交给各州，二十六州的法律没有逐一查。",
+    "en": "Article 150(3) leaves the election to the cantons; the laws of the 26 cantons were not checked one by one."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "maxTotalYears",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-30"
+   ],
+   "note": {
+    "zh": "第150条第3款把选举办法交给各州，二十六州的法律没有逐一查。",
+    "en": "Article 150(3) leaves the election to the cantons; the laws of the 26 cantons were not checked one by one."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-61"
+   ]
+  },
+  {
+   "obj": "states",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和《议会法》，没有人能以一纸决定免去议员。",
+    "en": "A search of the constitution and the Parliament Act finds nobody who can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "states",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ParlG Art. 15 Abs. 2",
+    "quote": "so scheidet die betroffene Person sechs Monate nach Feststellen der Unvereinbarkeit aus der Bundesversammlung aus, sofern sie die andere Funktion bis dahin nicht aufgegeben hat",
+    "source": "parl"
+   },
+   "complete": true,
+   "note": {
+    "zh": "兼任不相容的职务、六个月内没有放弃的，自动离开议会。检索过罢免，没有别的途径。",
+    "en": "A member who holds an incompatible post and does not give it up within six months leaves automatically. A search for recall finds no other route."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-58",
+    "CH-59"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第141、156、163条和《议会法》终表决以后的程序，联邦委员会对已通过的法律没有退回或拒绝的环节，由联邦秘书处公布。",
+    "en": "Read Articles 141, 156 and 163 and the Parliament Act on the steps after the final vote; the Federal Council has no power to return or refuse an adopted act, which the Federal Chancellery publishes."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "CH-57"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "CH-57"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "localPropose",
+   "basis": "law",
+   "claims": [
+    "CH-57"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "CH-57"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "bothMustAgree",
+   "basis": "law",
+   "claims": [
+    "CH-26",
+    "CH-58"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "judgment",
+   "claims": [
+    "CH-47"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "statementOnly",
+   "basis": "judgment",
+   "claims": [
+    "CH-47"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "联邦法律认定违宪后仍须适用，法院可以请立法机关修改。州的法令另算。",
+    "en": "A federal law found unconstitutional must still be applied; the court may ask parliament to change it. Cantonal acts are treated separately."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CH-35"
+   ],
+   "cite": {
+    "article": "Art. 159 Abs. 2",
+    "quote": "In beiden Räten und in der Vereinigten Bundesversammlung entscheidet die Mehrheit der Stimmenden.",
+    "source": "bv"
+   },
+   "note": {
+    "zh": "两院各自过半。",
+    "en": "A majority in each chamber."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CH-36"
+   ],
+   "note": {
+    "zh": "全国多数和过半数州都要赞成。",
+    "en": "Needs both a national majority and a majority of the cantons."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "部分修改",
+    "en": "Partial revision"
+   },
+   "basis": "law",
+   "claims": [
+    "CH-35"
+   ]
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-33",
+    "CH-34"
+   ],
+   "note": {
+    "zh": "议会只审查倡议是否有效、提出建议或反案，倡议不需要议会同意就交公投。",
+    "en": "Parliament only rules on validity and may recommend or propose a counter-draft; the initiative goes to the vote without needing its consent."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CH-36",
+    "CH-64"
+   ]
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "十万名选民提出的部分修改",
+    "en": "Partial revision proposed by 100,000 voters"
+   },
+   "basis": "law",
+   "claims": [
+    "CH-33"
+   ]
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CH-35"
+   ],
+   "cite": {
+    "article": "Art. 159 Abs. 2",
+    "quote": "In beiden Räten und in der Vereinigten Bundesversammlung entscheidet die Mehrheit der Stimmenden.",
+    "source": "bv"
+   },
+   "note": {
+    "zh": "由公民提议或两院意见不一时，先由人民决定是否启动，再重选两院。",
+    "en": "If voters propose it or the chambers disagree, the people first decide whether to start, and both chambers are then elected anew."
+   }
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CH-36",
+    "CH-37"
+   ]
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "全面修改",
+    "en": "Total revision"
+   },
+   "basis": "law",
+   "claims": [
+    "CH-35",
+    "CH-37"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "CH-49"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CH-49",
+    "CH-36"
+   ],
+   "note": {
+    "zh": "权限写在宪法里，修宪须过半数州赞成。",
+    "en": "Powers are set in the constitution, and an amendment needs a majority of the cantons."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "basis": "law",
+   "claims": [
+    "CH-49"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 26,
+   "basis": "law",
+   "claims": [
+    "CH-29"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CH-49"
+   ],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Das Schweizervolk und die Kantone Zürich, Bern, Luzern, Uri, Schwyz, Obwalden und Nidwalden",
+    "source": "bv"
+   },
+   "note": {
+    "zh": "各州权限相同。六个州在联邦院只有一席、州票只算半票。",
+    "en": "All cantons have the same powers. Six of them have one seat in the Council of States and half a cantonal vote."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CH-52"
+   ],
+   "note": {
+    "zh": "第50条第1款把市镇自治的范围交给州法。",
+    "en": "Article 50(1) leaves the scope of communal autonomy to cantonal law."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 185 Abs. 3",
+    "quote": "Er kann, unmittelbar gestützt auf diesen Artikel, Verordnungen und Verfügungen erlassen, um eingetretenen oder unmittelbar drohenden schweren Störungen der öffentlichen Ordnung oder der inneren oder äusseren Sicherheit zu begegnen. Solche Verordnungen sind zu befristen.",
+    "source": "bv"
+   },
+   "note": {
+    "zh": "没有须先宣布某种状态的条文。联邦议会在特殊情况下也可以发布命令（第173条第1款c项）。",
+    "en": "No formal state has to be declared. In extraordinary circumstances the Federal Assembly may also issue ordinances (Article 173(1)(c))."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeUnrest",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 185 Abs. 3",
+    "quote": "Er kann, unmittelbar gestützt auf diesen Artikel, Verordnungen und Verfügungen erlassen, um eingetretenen oder unmittelbar drohenden schweren Störungen der öffentlichen Ordnung oder der inneren oder äusseren Sicherheit zu begegnen. Solche Verordnungen sind zu befristen.",
+    "source": "bv"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 185 Abs. 3",
+    "quote": "Er kann, unmittelbar gestützt auf diesen Artikel, Verordnungen und Verfügungen erlassen, um eingetretenen oder unmittelbar drohenden schweren Störungen der öffentlichen Ordnung oder der inneren oder äusseren Sicherheit zu begegnen. Solche Verordnungen sind zu befristen.",
+    "source": "bv"
+   }
+  }
+ ]
+}

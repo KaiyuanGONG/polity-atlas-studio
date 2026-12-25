@@ -1,0 +1,1828 @@
+{
+ "country": "AU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "澳大利亚",
+   "en": "Australia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "君主",
+   "en": "The Sovereign",
+   "entity": "sovereign"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "governorGeneral",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "澳大利亚政府",
+   "en": "Australian Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "联邦议会",
+   "en": "Federal Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "houseSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "Seats of the House of Representatives",
+   "entity": "houseMembers"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "stateSenators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "各州参议员",
+   "en": "Senators for the States",
+   "entity": "senators"
+  },
+  {
+   "id": "territorySenators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "首都领地和北领地参议员",
+   "en": "Senators for the ACT and the Northern Territory"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "联邦立法程序",
+   "en": "Making federal laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "highCourt",
+   "zh": "澳大利亚高等法院",
+   "en": "High Court of Australia"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查联邦法律",
+   "en": "Judicial review of federal laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Altering the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByBothHouses",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院通过后公投",
+   "en": "Passage by both Houses, then referendum"
+  },
+  {
+   "id": "amendmentByOneHouse",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一院两次通过后公投",
+   "en": "Passage twice by one House, then referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各州",
+   "en": "States"
+  },
+  {
+   "id": "unitsTerritories",
+   "class": "territorialUnit",
+   "zh": "领地",
+   "en": "Territories"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Preamble",
+    "quote": "have agreed to unite in one indissoluble Federal Commonwealth under the Crown",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文写“不可解散的联邦”。宪法第1条也写“联邦议会”。",
+    "en": "The preamble speaks of one indissoluble Federal Commonwealth; section 1 also speaks of a Federal Parliament."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Preamble; covering clause 6",
+    "quote": "“The Commonwealth” shall mean the Commonwealth of Australia as established under this Act.",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有“共和国”“君主国”一类对国家的称呼。序言只写在王权之下联合。",
+    "en": "The full text was searched. It has no words calling the country a republic or a monarchy; the preamble only speaks of uniting under the Crown."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "AU-03"
+   ],
+   "note": {
+    "zh": "第61条写行政权属于君主，由总督作为代表行使。",
+    "en": "Section 61 vests executive power in the Sovereign and has the Governor-General exercise it as representative."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 15",
+    "quote": "he was publicly recognized by a particular political party as being an endorsed candidate of that party",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只在补参议员空缺时提到政党，没有写组党自由。",
+    "en": "Parties are mentioned only for filling Senate vacancies; nothing is said about freedom to form them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Judiciary Act 1903 s 78B(1)",
+    "quote": "Where a cause pending in a federal court including the High Court or in a court of a State or Territory involves a matter arising under the Constitution or involving its interpretation",
+    "source": "judAct"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法没有明写。第76条第1项和《司法法》第30条a项给高等法院宪法案件的管辖权；第78B条写各级法院遇到宪法问题怎样通知，案件可以移送高等法院。最后由高等法院决定（AU-23）。",
+    "en": "The Constitution does not say so expressly. Section 76(i) and Judiciary Act s 30(a) give the High Court jurisdiction in constitutional matters. Section 78B deals with constitutional matters arising in any court, which may be removed to the High Court. The High Court has the last word (AU-23)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 75(v)",
+    "quote": "In which a writ of Mandamus or prohibition or an injunction is sought against an officer of the Commonwealth:……the High Court shall have original jurisdiction.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法没有权利法案，也没有专门的权利诉讼。第75条第5项只写可以向高等法院请求对联邦官员发出令状或禁制令。",
+    "en": "The Constitution has no bill of rights and no separate action for rights. Section 75(v) only lets the High Court hear claims for writs or injunctions against federal officers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 97; s 101",
+    "quote": "Until the Parliament otherwise provides, the laws in force in any Colony which has become or becomes a State with respect to the receipt of revenue and the expenditure of money",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文。第97条只写审计沿用旧法，没有设审计机关；第101条的州际委员会只管贸易条款。审计长、选举委员会等由普通法律设立。",
+    "en": "The full text was searched. Section 97 only continues existing audit laws and sets up no body; the Inter-State Commission in section 101 deals with trade. The auditor-general, the electoral commission and others are set up by ordinary law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "practice",
+   "claims": [
+    "AU-06"
+   ],
+   "note": {
+    "zh": "惯例：总督照总理和部长的建议办事，只有任免总理、拒绝提前选举等少数保留权力例外。宪法只写“总督会同行政委员会”的事须听该委员会建议（第63条）。",
+    "en": "Convention: the Governor-General acts on the advice of the Prime Minister and ministers, apart from a few reserve powers such as appointing or dismissing a Prime Minister or refusing an election. The Constitution only ties acts of the Governor-General in Council to that Council’s advice (s 63)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "AU-01",
+    "AU-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法没有用“国家元首”一词。第2、61条写总督代表君主行使职权。议会教育办公室的说明写君主是国家元首。",
+    "en": "The Constitution does not use the words head of state. Sections 2 and 61 have the Governor-General represent the Sovereign. The Parliamentary Education Office says the King is head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ],
+   "note": {
+    "zh": "2011年10月28日以后出生的人，不因性别排序。",
+    "en": "For people born after 28 October 2011, sex does not affect the order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "AU-01",
+    "AU-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-29"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和2015年《王位继承法》没有写年数。",
+    "en": "The Constitution and the Succession to the Crown Act 2015 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-29"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文并读了2015年《王位继承法》，没有写谁可以免去君主。",
+    "en": "The full Constitution and the Succession to the Crown Act 2015 give nobody power to dismiss the Sovereign."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-01",
+    "AU-29"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文并读了2015年《王位继承法》，没有写谁可以让君主离任。英国《权利法案》《王位继承法》里因信奉天主教失位的规则，2015年法只说“在属于澳大利亚法律的范围内”修改其中结婚一项，没有写其余部分是否适用。",
+    "en": "The Constitution was searched in full and the Succession to the Crown Act 2015 read; neither says who may remove the Sovereign. The English rules on losing the Crown by becoming Roman Catholic are only amended, on marriage, “so far as” they are part of Australian law; the Act does not say whether the rest applies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "practice",
+   "claims": [
+    "AU-29"
+   ],
+   "note": {
+    "zh": "议会教育办公室说明写前任去世或退位后继承。",
+    "en": "The Parliamentary Education Office describes succession on death or abdication."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-01",
+    "AU-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第2条和2008年敕书第2条只写按君主意愿任职。惯常五年，没有成文规定。",
+    "en": "Section 2 of the Constitution and clause II of the 2008 Letters Patent only say during the Sovereign’s pleasure. Five years is usual but unwritten."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "practice",
+   "claims": [
+    "AU-02"
+   ],
+   "note": {
+    "zh": "惯例：由总理选定人选，君主照此任命。宪法第2条只写由君主任命。",
+    "en": "Convention: the Prime Minister chooses and the Sovereign appoints on that advice. Section 2 only says appointed by the Queen."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ],
+   "note": {
+    "zh": "宪法第2条写在君主愿意期间任职，没有列理由。",
+    "en": "Section 2 says during the Queen’s pleasure and lists no grounds."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "AU-01"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "PEO, Prime Minister",
+    "quote": "The Prime Minister of Australia is the leader of the Australian Government.",
+    "source": "peoPm"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例：宪法全文没有写总理。",
+    "en": "Convention: the Constitution never mentions the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "practice",
+   "claims": [
+    "AU-04",
+    "AU-08"
+   ],
+   "note": {
+    "zh": "惯例：由总督任命，议会不先投票。宪法第64条只写总督任命国务部长，没有写总理；任命总理用的也是这一条。",
+    "en": "Convention: appointed by the Governor-General with no prior vote in Parliament. Section 64 only speaks of Ministers of State, not of a Prime Minister, though the appointment is made under it."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "practice",
+   "claims": [
+    "AU-04"
+   ],
+   "note": {
+    "zh": "惯例：总理和部长一样由总督任命。第64条没有写总理。",
+    "en": "Convention: the Governor-General appoints the Prime Minister like other ministers. Section 64 does not mention a Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-04",
+    "AU-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第64条只写在总督愿意期间任职。",
+    "en": "Section 64 only says during the pleasure of the Governor-General."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-18"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-18"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "AU-08",
+    "AU-09"
+   ],
+   "note": {
+    "zh": "惯例：须任命众议院多数党或多数联盟的领袖。结果不明时，总督可以动用保留权力。",
+    "en": "Convention: the Governor-General must appoint the leader of the party or coalition with a majority in the House. If the result is inconclusive, a reserve power may be used."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "AU-18",
+    "AU-06"
+   ],
+   "note": {
+    "zh": "条文：第64条写部长在总督愿意期间任职，没有写理由，也没有单写总理。惯例：这是保留权力，只在少见情形下使用；1975年使用过一次，是否合乎惯例有争论。",
+    "en": "Text: section 64 says ministers hold office during the Governor-General’s pleasure, with no grounds and no separate mention of a Prime Minister. Convention: it is a reserve power for rare cases; it was used once, in 1975, and whether that fitted convention is disputed."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "AU-18",
+    "AU-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第64条；按惯例只在少见情形下使用。",
+    "en": "Section 64; by convention only in rare cases."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "practice",
+   "claims": [
+    "AU-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：众议院不信任表决获得通过的，总理代表政府辞职，或者建议举行选举。",
+    "en": "Convention: if the House passes a vote of no confidence, the Prime Minister resigns on behalf of the government or advises an election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "AU-18"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "practice",
+   "claims": [
+    "AU-19",
+    "AU-31"
+   ],
+   "note": {
+    "zh": "惯例：须有众议院多数支持。",
+    "en": "Convention: must have majority support in the House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-04",
+    "AU-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第61至66条没有上任表决。惯例只看有没有众议院多数支持。",
+    "en": "Sections 61 to 66 contain no vote on taking office. By convention only majority support in the House matters."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "University of Sydney, What happens next if there is a hung parliament (2016)",
+    "quote": "the Prime Minister is obliged by convention to resign on behalf of the government or advise an election",
+    "source": "sydneyHung"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例：宪法没有写不信任表决。悉尼大学宪法学者的说明写，总理须代表政府辞职，或者建议举行选举。议会教育办公室的简短说明只写辞职（AU-19）。",
+    "en": "Convention: the Constitution has no vote of no confidence. A constitutional scholar’s explanation published by the University of Sydney says the Prime Minister must resign on behalf of the government or advise an election. The Parliamentary Education Office’s short answer mentions only resignation (AU-19)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "AU-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有这种表决。议会教育办公室的说明也没有要求先选出接任人。",
+    "en": "The Constitution has no such vote and the Parliamentary Education Office’s explanation does not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "practice",
+   "claims": [
+    "AU-31"
+   ],
+   "note": {
+    "zh": "惯例：部长向议会负责，政府须有众议院多数支持。",
+    "en": "Convention: ministers are responsible to Parliament and the government needs majority support in the House."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AU-30"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AU-30"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "PEO, From election to a new Parliament",
+    "quote": "The Prime Minister chooses the date for a federal election . This could be at any time during the 3-year term.",
+    "source": "peoElection"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例：由总理选定并向总督提出。宪法第5、28条只写由总督解散（AU-15）。拒绝总理的请求属于总督的保留权力（AU-06）。",
+    "en": "Convention: the Prime Minister chooses and advises the Governor-General. Sections 5 and 28 only say the Governor-General dissolves (AU-15). Refusing a request is one of the reserve powers (AU-06)."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "rankedElimination",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "须过有效票半数，不够时淘汰得票少的候选人并转票。",
+    "en": "A majority of formal votes is needed; otherwise trailing candidates are excluded and their votes transferred."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "排序选票一次投完。",
+    "en": "Preferences are marked on one ballot."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "rankCandidates",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-35"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "AU-07"
+   ],
+   "note": {
+    "zh": "最长三年，可以提前解散。",
+    "en": "At most three years; the House may be dissolved sooner."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-07",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第24至48条和《联邦选举法》第163、170条，没有届数或累计年数限制。",
+    "en": "Sections 24 to 48 of the Constitution and sections 163 and 170 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-07",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第24至48条和《联邦选举法》第163、170条，没有届数或累计年数限制。",
+    "en": "Sections 24 to 48 of the Constitution and sections 163 and 170 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-07",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第24至48条和《联邦选举法》第163、170条，没有届数或累计年数限制。",
+    "en": "Sections 24 to 48 of the Constitution and sections 163 and 170 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-07",
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第13至15、20、24至48条，没有人能以决定免去议员。",
+    "en": "Sections 13 to 15, 20 and 24 to 48 of the Constitution give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 45",
+    "quote": "his place shall thereupon become vacant.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "出现第44、45条的失格情形，或未经准许连续两个月缺席（第20、38条），席位自动空出。",
+    "en": "The place falls vacant automatically on disqualification under sections 44 and 45, or after two consecutive months of absence without leave (sections 20 and 38)."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "note": {
+    "zh": "资格有争议时，两院可以决议送高等法院裁定。",
+    "en": "Either House may refer a disputed qualification to the High Court."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 76,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "practice",
+   "claims": [
+    "AU-16",
+    "AU-06"
+   ],
+   "cite": {
+    "article": "s 57",
+    "quote": "the Governor-General may dissolve the Senate and the House of Representatives simultaneously",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例：由总理向总督提出。宪法第57条只写总督可以在两院僵局时同时解散两院，参议院不能单独解散。拒绝总理的请求属于总督的保留权力。",
+    "en": "Convention: the Prime Minister recommends it to the Governor-General. Section 57 only says the Governor-General may dissolve both Houses together after a deadlock; the Senate cannot be dissolved alone. Refusing the request is a reserve power."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "otherCase",
+   "basis": "law",
+   "claims": [
+    "AU-16"
+   ],
+   "note": {
+    "zh": "参议院两次不通过众议院的同一法案，中间隔三个月。",
+    "en": "The Senate twice fails to pass the same House bill, three months apart."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 6,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "note": {
+    "zh": "每州12席。通常每三年改选一半，选六名；两院同时解散后全部改选，选十二名。",
+    "en": "Each State has 12. Normally half are elected every three years; after both Houses are dissolved all 12 are elected."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaTransfer",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "排序选票一次投完。",
+    "en": "Preferences are marked on one ballot."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "按候选人排序计票，没有名单门槛。",
+    "en": "Votes are counted by ranking candidates; there is no list threshold."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "note": {
+    "zh": "各州和两个领地各选自己的参议员。",
+    "en": "Each State and Territory elects its own senators."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "rankCandidates",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "可以在线上给政党组排序，也可以在线下给候选人排序。",
+    "en": "Voters may rank groups above the line or candidates below it."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 72,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-35"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "note": {
+    "zh": "参议院解散后重新分两批，分别任三年和六年。",
+    "en": "After a dissolution of the Senate, two classes serve three and six years."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第13至15、20、24至48条，没有人能以决定免去议员。",
+    "en": "Sections 13 to 15, 20 and 24 to 48 of the Constitution give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 45",
+    "quote": "his place shall thereupon become vacant.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "出现第44、45条的失格情形，或未经准许连续两个月缺席（第20、38条），席位自动空出。",
+    "en": "The place falls vacant automatically on disqualification under sections 44 and 45, or after two consecutive months of absence without leave (sections 20 and 38)."
+   }
+  },
+  {
+   "obj": "stateSenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "note": {
+    "zh": "资格有争议时，两院可以决议送高等法院裁定。",
+    "en": "Either House may refer a disputed qualification to the High Court."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaTransfer",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "排序选票一次投完。",
+    "en": "Preferences are marked on one ballot."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ],
+   "note": {
+    "zh": "按候选人排序计票，没有名单门槛。",
+    "en": "Votes are counted by ranking candidates; there is no list threshold."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "note": {
+    "zh": "各州和两个领地各选自己的参议员。",
+    "en": "Each State and Territory elects its own senators."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "rankCandidates",
+   "basis": "law",
+   "claims": [
+    "AU-13"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AU-35"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《联邦选举法》第42条写任到下次大选投票日前一天，没有年数。",
+    "en": "Section 42 of the Electoral Act has them serve until the day before polling at the next general election, with no number of years."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第7至23、43至45条和《联邦选举法》第40至43、163条，没有届数或累计年数限制。",
+    "en": "Sections 7 to 23 and 43 to 45 of the Constitution and sections 40 to 43 and 163 of the Electoral Act were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-11",
+    "AU-36"
+   ]
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第13至15、20、24至48条，没有人能以决定免去议员。",
+    "en": "Sections 13 to 15, 20 and 24 to 48 of the Constitution give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 45",
+    "quote": "his place shall thereupon become vacant.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "出现第44、45条的失格情形，或未经准许连续两个月缺席（第20、38条），席位自动空出。",
+    "en": "The place falls vacant automatically on disqualification under sections 44 and 45, or after two consecutive months of absence without leave (sections 20 and 38)."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "AU-36"
+   ],
+   "note": {
+    "zh": "资格有争议时，两院可以决议送高等法院裁定。",
+    "en": "Either House may refer a disputed qualification to the High Court."
+   }
+  },
+  {
+   "obj": "territorySenators",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "AU-11"
+   ],
+   "note": {
+    "zh": "随众议院大选改选。",
+    "en": "They are elected afresh at each general election of the House."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "AU-33"
+   ],
+   "cite": {
+    "article": "PEO, Governor-General",
+    "quote": "No Governor-General has ever refused to give Royal Assent to a bill",
+    "source": "peoGg"
+   },
+   "note": {
+    "zh": "条文：第58条写总督“依其裁量”御准、不予御准或保留给君主，也可以附修改建议退回；第59条写君主一年内可以废止已御准的法律。惯例：总督照政府建议办（AU-06），从来没有拒绝过御准。",
+    "en": "Text: under section 58 the Governor-General “according to his discretion” assents, withholds assent or reserves the bill, and may return it with amendments; under section 59 the Sovereign may disallow a law within a year. Convention: the Governor-General acts on government advice (AU-06) and assent has never been refused."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AU-33"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第58至60条没有写不予御准以后怎样再通过；退回时只写两院可以处理修改建议。",
+    "en": "Sections 58 to 60 do not say how a bill could pass after assent is withheld; on return they only let the Houses deal with the recommendation."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "votersSettle",
+   "basis": "law",
+   "claims": [
+    "AU-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两院同时解散。",
+    "en": "Both Houses are dissolved."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "jointVote",
+   "basis": "law",
+   "claims": [
+    "AU-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "解散后仍不能一致的，可以开联席会议，须两院议员总数过半。",
+    "en": "If they still disagree, a joint sitting may be held; an absolute majority of all members is needed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "AGS Overview, p. vii",
+    "quote": "the High Court declared invalid a Commonwealth law which attempted to restrict the broadcasting of political advertising",
+    "source": "ags"
+   },
+   "complete": true,
+   "note": {
+    "zh": "判例：1992年高等法院宣告一部联邦法律无效。政府法律署概述写违反宪法的议会法律无效。",
+    "en": "Case law: in 1992 the High Court declared a federal law invalid. The Government Solicitor’s overview says an Act contrary to the Constitution is invalid."
+   }
+  },
+  {
+   "obj": "amendmentByBothHouses",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AU-27"
+   ],
+   "note": {
+    "zh": "每院都要全体成员过半。",
+    "en": "An absolute majority in each House."
+   }
+  },
+  {
+   "obj": "amendmentByBothHouses",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AU-27",
+    "AU-28"
+   ]
+  },
+  {
+   "obj": "amendmentByBothHouses",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "unitsCounted",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AU-28"
+   ],
+   "note": {
+    "zh": "由选民投票：全国投票者过半，并且过半数的州（六州中至少四州）投票者过半。减少某州代表或改变州界的，还须该州过半。",
+    "en": "By vote of the electors: a national majority and majorities in a majority of States (at least four of six). Changes reducing a State’s representation or altering its limits also need a majority in that State."
+   }
+  },
+  {
+   "obj": "amendmentByOneHouse",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AU-27"
+   ],
+   "note": {
+    "zh": "同一院隔三个月两次以全体成员过半通过。",
+    "en": "The same House passes it twice by an absolute majority, three months apart."
+   }
+  },
+  {
+   "obj": "amendmentByOneHouse",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AU-27",
+    "AU-28"
+   ],
+   "note": {
+    "zh": "总督可以把提案交公投。",
+    "en": "The Governor-General may submit the proposal to the electors."
+   }
+  },
+  {
+   "obj": "amendmentByOneHouse",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "unitsCounted",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AU-28"
+   ],
+   "note": {
+    "zh": "由选民投票：全国投票者过半，并且过半数的州（六州中至少四州）投票者过半。减少某州代表或改变州界的，还须该州过半。",
+    "en": "By vote of the electors: a national majority and majorities in a majority of States (at least four of six). Changes reducing a State’s representation or altering its limits also need a majority in that State."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "AU-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "AU-24",
+    "AU-28"
+   ],
+   "note": {
+    "zh": "各州权力由宪法第106、107条保留，改宪法须过半数的州同意。",
+    "en": "State powers are preserved by sections 106 and 107, and altering the Constitution needs a majority of States."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "AU-24"
+   ],
+   "note": {
+    "zh": "第106、107条对各州一样适用。",
+    "en": "Sections 106 and 107 apply to all States alike."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Australian Capital Territory (Self-Government) Act 1988, s 22(1)",
+    "quote": "the Assembly has power to make laws for the peace, order and good government of the Territory",
+    "source": "actSelfGov"
+   },
+   "note": {
+    "zh": "只指首都领地和北领地，它们有自己的议会制定领地法律，授权来自联邦议会的法律：1988年《澳大利亚首都领地（自治）法》第22条，1978年《北领地（自治）法》第6条（须经行政长官或总督御准）。其他领地由联邦立法（宪法第122条）。",
+    "en": "Only the Australian Capital Territory and the Northern Territory, whose own assemblies make territory laws under Commonwealth Acts: section 22 of the Australian Capital Territory (Self-Government) Act 1988 and section 6 of the Northern Territory (Self-Government) Act 1978 (with the assent of the Administrator or the Governor-General). Other territories are legislated for by the Commonwealth (section 122)."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 122",
+    "quote": "The Parliament may make laws for the government of any territory surrendered by any State to and accepted by the Commonwealth",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法第122条让联邦议会就领地的任何事项立法，自治权来自普通法律。",
+    "en": "Section 122 lets the Commonwealth Parliament legislate on any subject for the territories; self-government rests on ordinary Acts."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 122",
+    "quote": "The Parliament may make laws for the government of any territory surrendered by any State to and accepted by the Commonwealth",
+    "source": "const"
+   },
+   "note": {
+    "zh": "领地另有专条，地位和各州不同。",
+    "en": "Territories have their own section and a different position from the States."
+   }
+  }
+ ]
+}

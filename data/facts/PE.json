@@ -1,0 +1,2103 @@
+{
+ "country": "PE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "秘鲁",
+   "en": "Peru"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "councilOfMinisters",
+   "zh": "总统和部长会议",
+   "en": "President and Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "共和国国会",
+   "en": "Congress of the Republic"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "chamberOfDeputies",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesDistrict",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "Seats in the Chamber of Deputies"
+  },
+  {
+   "id": "senateSingle",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院单席选区席位",
+   "en": "Senate seats in single-seat districts"
+  },
+  {
+   "id": "senateLima",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院利马选区席位",
+   "en": "Senate seats for Metropolitan Lima"
+  },
+  {
+   "id": "senateNational",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院全国选区席位",
+   "en": "Senate seats elected nationwide"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院绝对多数加公投",
+   "en": "Absolute majority in both chambers and a referendum"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院连续两个常会会期各超过三分之二",
+   "en": "Over two thirds of both chambers in two successive ordinary sessions"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "subnationalGovernments",
+   "zh": "大区",
+   "en": "Regions"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市（省市和区市）",
+   "en": "Provincial and district municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [
+    "PE-22"
+   ],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "Su gobierno es unitario, representativo y descentralizado",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [
+    "PE-22"
+   ],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "Su gobierno es unitario, representativo y descentralizado",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "La República del Perú es democrática, social, independiente y soberana.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-04"
+   ],
+   "cite": {
+    "article": "Art. 118.3",
+    "quote": "Dirigir la política general del Gobierno.",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有“行政权属于谁”这样一句。总统领导政府总政策（第118条第3项），公共服务由部长会议和各部长管理（第119条）。",
+    "en": "The full text was searched: no sentence says who holds executive power. The President directs general government policy (Article 118(3)); the Council of Ministers and each minister run public services (Article 119)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "PE-23"
+   ],
+   "cite": {
+    "article": "Art. 35",
+    "quote": "Los ciudadanos pueden ejercer sus derechos individualmente o a través de organizaciones políticas como partidos, movimientos o alianzas, conforme a ley.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "写公民可以通过政党行使权利，没有写自由组党。",
+    "en": "It says citizens may act through parties but does not speak of free formation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "PE-20"
+   ],
+   "cite": {
+    "article": "Art. 202.1",
+    "quote": "Conocer, en instancia única, la acción de inconstitucionalidad.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "PE-20"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "En todo proceso, de existir incompatibilidad entre una norma constitucional y una norma legal, los jueces",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法官优先适用宪法。",
+    "en": "Judges apply the constitution in preference."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 200.2",
+    "quote": "La Acción de Amparo, que procede contra el hecho u omisión, por parte de cualquier autoridad, funcionario o persona, que vulnera o amenaza los demás derechos reconocidos por la Constitución",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人身自由和个人数据另有专门的诉讼（第200条第1、3项）。先由法院审理。",
+    "en": "Liberty and personal data have their own actions (Article 200(1) and (3)). Courts hear them first."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 202.2",
+    "quote": "resoluciones denegatorias de hábeas corpus, amparo, hábeas data, y acción de cumplimiento",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院驳回以后，本人可以上诉到宪法法院，由它终审。",
+    "en": "After courts refuse, the claimant may appeal to the Constitutional Court, which decides last."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 82",
+    "quote": "La Contraloría General de la República es una entidad descentralizada de Derecho Público que goza de autonomía conforme a su ley orgánica.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 162",
+    "quote": "Corresponde a la Defensoría del Pueblo defender los derechos constitucionales y fundamentales de la persona y de la comunidad",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "PE-19",
+    "PE-23"
+   ],
+   "cite": {
+    "article": "Art. 178.1",
+    "quote": "Fiscalizar la legalidad del ejercicio del sufragio y de la realización de los procesos electorales",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家选举委员会。组织选举的是另一个机构（第182条）。",
+    "en": "The National Jury of Elections. A separate office runs elections (Article 182)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 84",
+    "quote": "El Banco Central es persona jurídica de derecho público. Tiene autonomía dentro del marco de su Ley Orgánica.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "PE-21"
+   ],
+   "cite": {
+    "article": "Art. 150",
+    "quote": "La Junta Nacional de Justicia es independiente y se rige por su Ley Orgánica.",
+    "source": "l31988"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "PE-04"
+   ],
+   "cite": {
+    "article": "Art. 110",
+    "quote": "El Presidente de la República es el Jefe",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "PE-04"
+   ],
+   "cite": {
+    "article": "Art. 118.3",
+    "quote": "Dirigir la política general del Gobierno.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "部长会议另有主席，由总统任免，负责协调各部长（第122、123条）。总统到会时由总统主持（第121条）。",
+    "en": "The Council of Ministers has its own president, appointed and removed by the President, who coordinates ministers (Articles 122 and 123). The President chairs when present (Article 121)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ],
+   "cite": {
+    "article": "Art. 111",
+    "quote": "Es elegido el candidato que obtiene más de la mitad de los votos. Los votos viciados o en blanco no se computan.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PE-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "PE-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PE-18"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "Son ciudadanos los peruanos mayores de dieciocho años.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-03"
+   ],
+   "cite": {
+    "article": "Art. 112",
+    "quote": "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-03"
+   ],
+   "cite": {
+    "article": "Art. 112",
+    "quote": "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones.",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第112条只写不能紧接着连任，隔一届可以再选，没有写一生最多几届。",
+    "en": "Article 112 only bars immediate re-election and lets a former President stand again after one term; it sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-03"
+   ],
+   "cite": {
+    "article": "Art. 112",
+    "quote": "El mandato presidencial es de cinco años, no hay reelección inmediata. Transcurrido otro período constitucional, como mínimo, el ex presidente puede volver a postular, sujeto a las mismas condiciones.",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第112条只写不能紧接着连任，隔一届可以再选，没有写一生最多几届。",
+    "en": "Article 112 only bars immediate re-election and lets a former President stand again after one term; it sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-10",
+    "PE-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第99、100、110至117条，没有写谁可以自行免去总统。",
+    "en": "Articles 99, 100 and 110 to 117 were read; nobody may simply dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "PE-10",
+    "PE-11"
+   ],
+   "cite": {
+    "article": "Reglamento del Senado, Art. 193 d)",
+    "quote": "Culminado el debate, se procede a votar.",
+    "source": "regsen"
+   },
+   "from": "2026-07-27",
+   "complete": true,
+   "note": {
+    "zh": "两条路都由参议院作最后决定：审理众议院的控告并免职（宪法第100条），或宣布总统丧失道德或身体能力、职位空缺（宪法第113条）。",
+    "en": "The Senate decides last on both paths: trying charges brought by the Deputies (Article 100), or declaring the office vacant for moral or physical incapacity (Article 113)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PE-09",
+    "PE-11"
+   ],
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PE-10",
+    "PE-11"
+   ],
+   "cite": {
+    "article": "Reglamento del Senado, Art. 194 c)",
+    "quote": "tercios del número legal de miembros del Senado",
+    "source": "regsen"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "这是控告成立和道德无能力的票数。身体无能力和擅自出国，一半加一票就够。",
+    "en": "This is the vote for charges and for moral incapacity. Half plus one is enough for physical incapacity or unauthorised travel."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 130 (texto anterior)",
+    "quote": "Dentro de los treinta días de haber asumido sus funciones, el Presidente del Consejo concurre al Congreso, en compañía de los demás ministros, para exponer y debatir la política general del gobierno",
+    "source": "cp"
+   },
+   "until": "2026-07-27",
+   "note": {
+    "zh": "一院制时期，部长会议主席上任三十天内要向国会提出信任问题。",
+    "en": "Under the single-chamber Congress, the council’s president had to put a question of confidence within thirty days."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-25"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "Esta exposición no da lugar al planteamiento de cuestión de confianza.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "新条文写明，内阁到众议院说明施政方针，不提信任问题。",
+    "en": "The new text says the cabinet’s presentation to the Deputies does not involve a question of confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "allMinistersLeave",
+   "basis": "law",
+   "claims": [
+    "PE-07",
+    "PE-06"
+   ],
+   "cite": {
+    "article": "Art. 133",
+    "quote": "Si la confianza le es rehusada, o si es censurado, o si renuncia o es removido por el presidente de la República, se produce la crisis total del gabinete.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "complete": true,
+   "note": {
+    "zh": "总统不因此离任。",
+    "en": "The President stays in office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "PE-07"
+   ],
+   "cite": {
+    "article": "Art. 132",
+    "quote": "La Cámara de Diputados hace efectiva la responsabilidad política del Consejo de Ministros, o de los ministros por separado, mediante el voto de censura o el rechazo de la cuestión de confianza.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PE-07"
+   ],
+   "cite": {
+    "article": "Art. 132",
+    "quote": "Su aprobación requiere del voto de más de la mitad del número legal de sus miembros.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PE-05"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 90 (texto anterior)",
+    "quote": "El Poder Legislativo reside en el Congreso de la República, el cual consta de cámara única.",
+    "source": "cp"
+   },
+   "until": "2026-07-27"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PE-13",
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "El Poder Legislativo reside en el Congreso de la República, el cual está conformado por el Senado y la Cámara de Diputados.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "修宪法律规定从2026年大选起生效；这里按新国会就任的日子记。",
+    "en": "The amending law applies from the 2026 general election; the date here is when the new Congress took office."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "PE-08"
+   ],
+   "cite": {
+    "article": "Art. 134",
+    "quote": "El presidente de la República está facultado para disolver la Cámara de Diputados si ésta ha censurado o negado su confianza a dos Consejos de Ministros.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-08"
+   ],
+   "cite": {
+    "article": "Art. 134",
+    "quote": "Disuelta la cámara, se mantiene en funciones el Senado, el cual no puede ser disuelto.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "La elección de los diputados se realiza por distrito electoral múltiple aplicando el sistema de representación proporcional",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 32
+   },
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "ESTABLECER la distribución de los 130 escaños para la elección de candidatos a la Cámara de Diputados en las Elecciones Generales 2026",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 20,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 20",
+    "quote": "se requiere haber alcanzado al menos el cinco por ciento del número legal de miembros y al menos el cinco por ciento de los votos válidos a nivel nacional en la respectiva cámara",
+    "source": "loe"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "还要同时得到全院法定席位的5%。",
+    "en": "A party must also win 5% of the chamber’s seats."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Es de aplicación el doble voto preferencial opcional, excepto en los distritos electorales donde se elige menos de dos diputados",
+    "source": "loe"
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Es de aplicación el doble voto preferencial opcional, excepto en los distritos electorales donde se elige menos de dos diputados",
+    "source": "loe"
+   },
+   "note": {
+    "zh": "每个选民在这组有一票，可以另外圈选名单里的候选人。",
+    "en": "Each voter has one vote in this group and may also mark candidates on the chosen list."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 130,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "ESTABLECER la distribución de los 130 escaños para la elección de candidatos a la Cámara de Diputados en las Elecciones Generales 2026",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PE-18"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "Son ciudadanos los peruanos mayores de dieciocho años.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ]
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第90至95、99、100、134条，没有写谁可以自行免去议员。",
+    "en": "Articles 90 to 95, 99, 100 and 134 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "deputiesDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100",
+    "quote": "Corresponde al Senado, de acuerdo con su reglamento, suspender o no al funcionario acusado o inhabilitarlo para el ejercicio de la función pública hasta por diez años, o destituirlo de su función",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "众议院控告，参议院审理（第99条列有参议员和众议员）。刑事定罪后是否失去席位，要看各院规则，没有逐条核对。",
+    "en": "The Deputies accuse and the Senate tries; Article 99 lists senators and deputies. Whether a criminal conviction costs the seat depends on each chamber’s rules, which were not checked in full."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "La elección de los senadores por distrito electoral múltiple se realiza aplicando el sistema mayoritario",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "se hace una primera distribución de 30 escaños, para una elección por distrito electoral múltiple: se otorga 1 escaño a cada circunscripción, con excepción de Lima Metropolitana, a la que se le asignan directamente 4 escaños",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "La elección de los senadores por distrito electoral múltiple se realiza aplicando el sistema mayoritario",
+    "source": "loe"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "选举委员会2026年把全院5%的门槛用在全部60席上，单席选区也算。没过门槛的政党不参加分席。",
+    "en": "In 2026 the electoral board applied the chamber-wide 5% threshold to all sixty seats, single-seat districts included. Parties below it take no part in the distribution."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "La elección de los senadores por distrito electoral múltiple se realiza aplicando el sistema mayoritario",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "note": {
+    "zh": "选区席位和全国席位分开计算，不互相扣减。门槛按两种选票合计。",
+    "en": "District and nationwide seats are counted separately with no deduction. The threshold uses both ballots together."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Para la elección de los senadores por distrito electoral múltiple es de aplicación el voto preferencial opcional.",
+    "source": "loe"
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Para la elección de los senadores por distrito electoral múltiple es de aplicación el voto preferencial opcional.",
+    "source": "loe"
+   },
+   "note": {
+    "zh": "每个选民在这组有一票，可以另外圈选名单里的候选人。",
+    "en": "Each voter has one vote in this group and may also mark candidates on the chosen list."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 26,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "se hace una primera distribución de 30 escaños, para una elección por distrito electoral múltiple: se otorga 1 escaño a cada circunscripción, con excepción de Lima Metropolitana, a la que se le asignan directamente 4 escaños",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PE-18"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "Son ciudadanos los peruanos mayores de dieciocho años.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ]
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第90至95、99、100、134条，没有写谁可以自行免去议员。",
+    "en": "Articles 90 to 95, 99, 100 and 134 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "senateSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100",
+    "quote": "Corresponde al Senado, de acuerdo con su reglamento, suspender o no al funcionario acusado o inhabilitarlo para el ejercicio de la función pública hasta por diez años, o destituirlo de su función",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "众议院控告，参议院审理（第99条列有参议员和众议员）。刑事定罪后是否失去席位，要看各院规则，没有逐条核对。",
+    "en": "The Deputies accuse and the Senate tries; Article 99 lists senators and deputies. Whether a criminal conviction costs the seat depends on each chamber’s rules, which were not checked in full."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Se asigna un escaño a cada circunscripción electoral con excepción de Lima Metropolitana a la que se le asigna cuatro escaños aplicando a esta el sistema de elección proporcional.",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "se hace una primera distribución de 30 escaños, para una elección por distrito electoral múltiple: se otorga 1 escaño a cada circunscripción, con excepción de Lima Metropolitana, a la que se le asignan directamente 4 escaños",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 20,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 20",
+    "quote": "se requiere haber alcanzado al menos el cinco por ciento del número legal de miembros y al menos el cinco por ciento de los votos válidos a nivel nacional en la respectiva cámara",
+    "source": "loe"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "按全院两种选票合计。还要同时得到全院法定席位的5%，60席时是3席。",
+    "en": "Counted over both Senate ballots together. A party must also win 5% of the chamber’s seats, three out of sixty."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "note": {
+    "zh": "选区席位和全国席位分开计算，不互相扣减。门槛按两种选票合计。",
+    "en": "District and nationwide seats are counted separately with no deduction. The threshold uses both ballots together."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Para la elección de los senadores por distrito electoral múltiple es de aplicación el voto preferencial opcional.",
+    "source": "loe"
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Para la elección de los senadores por distrito electoral múltiple es de aplicación el voto preferencial opcional.",
+    "source": "loe"
+   },
+   "note": {
+    "zh": "每个选民在这组有一票，可以另外圈选名单里的候选人。",
+    "en": "Each voter has one vote in this group and may also mark candidates on the chosen list."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "se hace una primera distribución de 30 escaños, para una elección por distrito electoral múltiple: se otorga 1 escaño a cada circunscripción, con excepción de Lima Metropolitana, a la que se le asignan directamente 4 escaños",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PE-18"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "Son ciudadanos los peruanos mayores de dieciocho años.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateLima",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ]
+  },
+  {
+   "obj": "senateLima",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第90至95、99、100、134条，没有写谁可以自行免去议员。",
+    "en": "Articles 90 to 95, 99, 100 and 134 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "senateLima",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100",
+    "quote": "Corresponde al Senado, de acuerdo con su reglamento, suspender o no al funcionario acusado o inhabilitarlo para el ejercicio de la función pública hasta por diez años, o destituirlo de su función",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "众议院控告，参议院审理（第99条列有参议员和众议员）。刑事定罪后是否失去席位，要看各院规则，没有逐条核对。",
+    "en": "The Deputies accuse and the Senate tries; Article 99 lists senators and deputies. Whether a criminal conviction costs the seat depends on each chamber’s rules, which were not checked in full."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Los miembros restantes del Senado son elegidos por distrito electoral único nacional aplicando el sistema de representación proporcional. Es de aplicación el doble voto preferencial opcional.",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "Los otros 30 escaños del Senado no se asignan a ninguna de las 27 circunscripciones, sino que se eligen con el voto de los electores que comprenden todo el padrón electoral en distrito electoral único nacional.",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 30",
+    "quote": "Para la elección de diputados y senadores, la cifra repartidora se aplica en los casos en que se elija a más de un representante",
+    "source": "loe"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 20,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "PE-14"
+   ],
+   "cite": {
+    "article": "LOE Art. 20",
+    "quote": "se requiere haber alcanzado al menos el cinco por ciento del número legal de miembros y al menos el cinco por ciento de los votos válidos a nivel nacional en la respectiva cámara",
+    "source": "loe"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "按全院两种选票合计。还要同时得到全院法定席位的5%，60席时是3席。",
+    "en": "Counted over both Senate ballots together. A party must also win 5% of the chamber’s seats, three out of sixty."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "note": {
+    "zh": "选区席位和全国席位分开计算，不互相扣减。门槛按两种选票合计。",
+    "en": "District and nationwide seats are counted separately with no deduction. The threshold uses both ballots together."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Los miembros restantes del Senado son elegidos por distrito electoral único nacional aplicando el sistema de representación proporcional. Es de aplicación el doble voto preferencial opcional.",
+    "source": "loe"
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "LOE Art. 21",
+    "quote": "Los miembros restantes del Senado son elegidos por distrito electoral único nacional aplicando el sistema de representación proporcional. Es de aplicación el doble voto preferencial opcional.",
+    "source": "loe"
+   },
+   "note": {
+    "zh": "每个选民在这组有一票，可以另外圈选名单里的候选人。",
+    "en": "Each voter has one vote in this group and may also mark candidates on the chosen list."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Resolución 0053-2025-JNE",
+    "quote": "Los otros 30 escaños del Senado no se asignan a ninguna de las 27 circunscripciones, sino que se eligen con el voto de los electores que comprenden todo el padrón electoral en distrito electoral único nacional.",
+    "source": "jne53"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PE-18"
+   ],
+   "cite": {
+    "article": "Art. 30",
+    "quote": "Son ciudadanos los peruanos mayores de dieciocho años.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "senateNational",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Los senadores y diputados pueden ser reelegidos de manera inmediata en el mismo cargo.",
+    "source": "l31988"
+   },
+   "searched": "clause",
+   "from": "2026-07-27",
+   "note": {
+    "zh": "第90条只写可以立即连选，没有写最多几届。从前的连任禁令（第90-A条）已废止。",
+    "en": "Article 90 only says immediate re-election is allowed and gives no limit. The former ban in Article 90-A has been repealed."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PE-13"
+   ]
+  },
+  {
+   "obj": "senateNational",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第90至95、99、100、134条，没有写谁可以自行免去议员。",
+    "en": "Articles 90 to 95, 99, 100 and 134 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "senateNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 100",
+    "quote": "Corresponde al Senado, de acuerdo con su reglamento, suspender o no al funcionario acusado o inhabilitarlo para el ejercicio de la función pública hasta por diez años, o destituirlo de su función",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "众议院控告，参议院审理（第99条列有参议员和众议员）。刑事定罪后是否失去席位，要看各院规则，没有逐条核对。",
+    "en": "The Deputies accuse and the Senate tries; Article 99 lists senators and deputies. Whether a criminal conviction costs the seat depends on each chamber’s rules, which were not checked in full."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "PE-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PE-16"
+   ],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "Reconsiderada la ley con el voto de la mitad más uno del número legal de miembros de cada cámara, el presidente del Congreso de la República la promulga.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27",
+   "note": {
+    "zh": "两院都要达到。",
+    "en": "Required in both chambers."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "PE-20"
+   ],
+   "cite": {
+    "article": "Art. 204",
+    "quote": "norma queda sin efecto",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "PE-20"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "En todo proceso, de existir incompatibilidad entre una norma constitucional y una norma legal, los jueces",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法官只在本案里不适用。",
+    "en": "Ordinary judges only decline to apply the law in the case."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PE-24"
+   ],
+   "cite": {
+    "article": "Art. 206",
+    "quote": "Toda reforma constitucional debe ser aprobada con mayoría absoluta del número legal de miembros de cada cámara, y ratificada mediante referéndum.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PE-24"
+   ],
+   "cite": {
+    "article": "Art. 206",
+    "quote": "Puede omitirse el referéndum cuando el acuerdo de cada cámara se obtiene en dos legislaturas ordinarias sucesivas con una votación favorable, en cada caso, superior a los dos tercios del número legal de miembros de cada cámara.",
+    "source": "l31988"
+   },
+   "from": "2026-07-27"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "PE-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PE-22"
+   ],
+   "cite": {
+    "article": "Art. 192.6",
+    "quote": "Dictar las normas inherentes a la gestión regional.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "权限和自治都要“依法”行使。第200条第4项又把大区的一般规范和市条例列为“具有法律位阶”的规范，可以向宪法法院起诉。",
+    "en": "These powers and this autonomy are exercised under statute. Article 200(4), however, lists regional norms and municipal ordinances among rules ranking as law that can be challenged before the Constitutional Court."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PE-22"
+   ],
+   "cite": {
+    "article": "Art. 195.5",
+    "quote": "Organizar, reglamentar y administrar los servicios públicos locales de su responsabilidad.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "权限和自治都要“依法”行使。第200条第4项又把大区的一般规范和市条例列为“具有法律位阶”的规范，可以向宪法法院起诉。",
+    "en": "These powers and this autonomy are exercised under statute. Article 200(4), however, lists regional norms and municipal ordinances among rules ranking as law that can be challenged before the Constitutional Court."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1550 @@
+{
+ "country": "NI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "尼加拉瓜",
+   "en": "Nicaragua"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国共同总统",
+   "en": "Co-Presidents of the Republic",
+   "entity": "pres"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府（共同总统、部长和副部长）",
+   "en": "Government (Co-Presidents, ministers and deputy ministers)",
+   "entity": "gov"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国家立法机关",
+   "en": "National legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesNational",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "deputiesDepartmental",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "省和自治区名单席位",
+   "en": "Departmental and regional list seats"
+  },
+  {
+   "id": "deputiesFormerCoPresidents",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "卸任共同总统和第二名候选人",
+   "en": "Former Co-Presidents and runners-up"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation",
+   "entity": "bill"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court of Justice"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws",
+   "entity": "review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Changing the constitution"
+  },
+  {
+   "id": "amendmentPartial",
+   "class": "amendmentRoute",
+   "entity": "partial",
+   "partOf": "amendment",
+   "zh": "部分修改",
+   "en": "Partial amendment"
+  },
+  {
+   "id": "amendmentTotal",
+   "class": "amendmentRoute",
+   "entity": "total",
+   "partOf": "amendment",
+   "zh": "全面修改",
+   "en": "Total revision"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "市",
+   "en": "Municipalities",
+   "entity": "municipal"
+  },
+  {
+   "id": "unitsAutonomousRegions",
+   "class": "territorialUnit",
+   "entity": "regional",
+   "zh": "加勒比海岸自治区",
+   "en": "Autonomous Regions of the Caribbean Coast"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 3–9",
+    "quote": "dentro de un estado unitario e indivisible",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公报文字版把第3至9条的条号和正文分开排，具体是哪一条按正文顺序推断不准，写成区间。",
+    "en": "In the text layer the numbers of Articles 3 to 9 are set apart from the text, so the range is given instead of one article."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 121",
+    "quote": "La Presidencia de la República está integrada por un Co-Presidente y una Co-Presidenta",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "条文通篇称“共和国”，没有专门一条写政体。",
+    "en": "The text uses the word republic throughout; no article is devoted to the form of state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "NI-04"
+   ],
+   "cite": {
+    "article": "Art. 117",
+    "quote": "La Presidencia de la República ejerce la Jefatura de Estado y de Gobierno.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "全文没有“行政权”一词，第120条写共和国总统职位领导政府。这个职位由两人共同担任。",
+    "en": "The words executive power do not appear; Article 120 says the Presidency directs the Government. Two people hold that office."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "NI-21"
+   ],
+   "cite": {
+    "article": "Art. 49",
+    "quote": "Las y los ciudadanos nicaragüenses tienen derecho de organizar o afiliarse a partidos políticos",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "章程须采纳宪法的基本原则（第49条第2款），最高选举委员会在法定情形下可以取消法人资格（第152条）。",
+    "en": "Party statutes must adopt the constitution’s fundamental principles (Article 49), and the electoral council may cancel legal status in cases set by law (Article 152)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "NI-18"
+   ],
+   "cite": {
+    "article": "Ley n.º 983, art. 77",
+    "quote": "Decidirá en su sentencia si existe o no inconstitucionalidad de la norma que se está aplicando en ese proceso.",
+    "source": "justConst"
+   },
+   "note": {
+    "zh": "审案的法院可以在本案里认定法律违宪，判决生效后送最高法院全体会议确认。直接请求宣布法律违宪的，只归最高法院（宪法第144条第1项、本法第66条）。引的是2018年公布的文本，之后有没有改过没有查到。",
+    "en": "The court hearing a case may find a rule unconstitutional in that case; the final judgment then goes to the full Supreme Court for confirmation. Direct challenges go only to the Supreme Court (Constitution, article 144(1); article 66 of this law). The text cited is the one published in 2018; whether it was amended later was not established."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 174",
+    "quote": "Se establece el Recurso de Amparo en contra de toda disposición, acto o resolución",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "由最高法院审理（第144条第3项）。",
+    "en": "Decided by the Supreme Court (Article 144(3))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 155",
+    "quote": "La Contraloría General de la República es el órgano de Control de la Administración Pública y Fiscalización de los Bienes y Recursos del Estado.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "NI-09",
+    "NI-14"
+   ],
+   "cite": {
+    "article": "Art. 152, num. 1",
+    "quote": "Organizar y dirigir las elecciones, plebiscitos o referendos",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "El Banco Central es el ente estatal regulador del sistema monetario.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有写它独立。",
+    "en": "The text does not call it independent."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 145",
+    "quote": "El Sistema Judicial cuenta con el Consejo Nacional de Administración y Carrera Judicial",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "成员由共同总统任命，管理法官职业和纪律。",
+    "en": "Its members are appointed by the Co-Presidents. It runs judicial careers and discipline."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NI-04"
+   ],
+   "cite": {
+    "article": "Art. 117",
+    "quote": "La Presidencia de la República ejerce la Jefatura de Estado y de Gobierno.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "NI-04"
+   ],
+   "cite": {
+    "article": "Art. 117",
+    "quote": "La Presidencia de la República ejerce la Jefatura de Estado y de Gobierno.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有总理。",
+    "en": "There is no prime minister."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "jointHolders",
+   "basis": "law",
+   "claims": [
+    "NI-02",
+    "NI-04"
+   ],
+   "cite": {
+    "article": "Art. 121",
+    "quote": "está integrada por un Co-Presidente y una Co-Presidenta",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "一男一女两人共同担任，按同一组候选人选出。",
+    "en": "A man and a woman hold the office together, elected on one ticket."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NI-02"
+   ],
+   "note": {
+    "zh": "全国是一个选区。两名共同总统作为一组候选人一起当选，按一个职位记。",
+    "en": "The whole country is one district. The two Co-Presidents are elected together as one ticket, counted here as one post."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NI-02"
+   ],
+   "cite": {
+    "article": "Art. 121",
+    "quote": "resultando electos quienes obtengan la mayoría relativa de votos",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "NI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "NI-13"
+   ],
+   "cite": {
+    "article": "Art. 43",
+    "quote": "Son ciudadanos o ciudadanas los y las nicaragüenses que hubieran cumplido dieciséis años de edad",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "NI-03"
+   ],
+   "cite": {
+    "article": "Art. 123",
+    "quote": "ejercerán sus funciones por un período de seis años",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "2026年9月第一次通过的修宪案要改成七年，还须下一个立法年度再通过一次，没有生效。",
+    "en": "An amendment first approved in September 2026 would make this seven years. It needs a second approval in the next legislative year and is not in force."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-03"
+   ],
+   "cite": {
+    "article": "Art. 123",
+    "quote": "ejercerán sus funciones por un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法全文没有出现，第121至124条只写任期六年。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 text; Articles 121 to 124 only set a six-year term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-03"
+   ],
+   "cite": {
+    "article": "Art. 123",
+    "quote": "ejercerán sus funciones por un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法全文没有出现，第121至124条只写任期六年。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 text; Articles 121 to 124 only set a six-year term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-03"
+   ],
+   "cite": {
+    "article": "Art. 123",
+    "quote": "ejercerán sus funciones por un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法全文没有出现，第121至124条只写任期六年。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 text; Articles 121 to 124 only set a six-year term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-07",
+    "NI-24"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117至125、132、144条，没有人能以决定免去共同总统。",
+    "en": "Articles 117 to 125, 132 and 144 were read; nobody can dismiss a Co-President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-07",
+    "NI-24"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Son faltas definitivas del Co-Presidente o la Co-Presidenta de la República: 1) La muerte. 2) La renuncia presentada al Pueblo, a través de la Asamblea Nacional.",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "永久缺位只列死亡和辞职两种（第124条）。议会三分之二可以取消豁免权，之后由最高法院审理（第132、144条），没有写判决是否使人离任。第118条写违反基本原则是免职事由，没有写由谁决定。",
+    "en": "Article 124 lists only death and resignation as permanent vacancies. Two thirds of the Assembly may lift immunity and the Supreme Court then tries the case (Articles 132 and 144), but no effect on tenure is stated. Article 118 makes breach of fundamental principles a ground for removal without saying who decides."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-04",
+    "NI-05"
+   ],
+   "note": {
+    "zh": "共同总统自己领导政府，部长由其任命，不经议会表决。",
+    "en": "The Co-Presidents lead the government and appoint ministers without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "NI-25"
+   ],
+   "cite": {
+    "article": "Ley 606, Art. 163",
+    "quote": "no apto para el ejercicio del cargo, con mayoría calificada del sesenta por ciento de los Diputados y Diputadas, lo destituirá",
+    "source": "lo"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在《立法机关组织法》2022年合订本里：质询（第163条）或到会说明（第161条）后，60%议员认定不适任，议会将其免职，总统在三天内办理。只针对单个部长或副部长。2025年宪法只写部长须提交报告（第132条第4项），没有写这个程序；和它不冲突的旧法继续有效（第182条）。",
+    "en": "Set out in the 2022 consolidated Organic Law of the Legislature: after questioning (Article 163) or an appearance (Article 161), 60% of deputies may find a minister or deputy minister unfit; the Assembly removes them and the head of state carries it out within three days. The 2025 constitution only requires ministers to report (Article 132(4)); earlier laws that do not conflict with it stay in force (Article 182)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NI-25"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "NI-05"
+   ],
+   "cite": {
+    "article": "Art. 125, num. 8",
+    "quote": "Nombrar y remover a las y los ministros y viceministros",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 128",
+    "quote": "La Asamblea Nacional ejerce la función legislativa por delegación y mandato del Pueblo.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 90,
+    "max": 94
+   },
+   "basis": "law",
+   "claims": [
+    "NI-11",
+    "NI-12"
+   ],
+   "note": {
+    "zh": "直选90席，另加最多4席当然议员。",
+    "en": "Ninety elected seats plus up to four held by right."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-23"
+   ],
+   "cite": {
+    "article": "Art. 179",
+    "quote": "La Asamblea Nacional conservará su mandato hasta la instalación de la nueva Asamblea Nacional Constituyente.",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法和《立法机关组织法》全文，没有提前解散议会的规定。第179条写启动全面修宪时，议会留任至制宪议会成立。",
+    "en": "The constitution and the Organic Law of the Legislature were searched in full; neither allows early dissolution. Article 179 keeps the Assembly in office until a constituent assembly is installed."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NI-11",
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ],
+   "note": {
+    "zh": "先按商数给整席，余席逐席给平均得票最高的党。",
+    "en": "Full quotas first, then highest averages for the rest."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "NI-E01",
+    "NI-E03"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "NI-E02",
+    "NI-11"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "NI-E02"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "NI-11",
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "NI-13"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años, que se contará a partir de su instalación",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ]
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第118、119、128至133条，没有人能以决定免去议员。",
+    "en": "Articles 118, 119 and 128 to 133 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 132, num. 9",
+    "quote": "Conocer, admitir y decidir sobre las faltas definitivas de las y los diputados ante la Asamblea Nacional",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "《立法机关组织法》（2022年合订本）第24、25条列出缺席60天、兼职取酬等事由，由全体议员过半数决定。",
+    "en": "Articles 24 and 25 of the 2022 Organic Law list grounds such as sixty days’ absence or holding paid office; an absolute majority decides."
+   }
+  },
+  {
+   "obj": "deputiesNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 606, Art. 25",
+    "quote": "recibida la resolución del Consejo Supremo Electoral declarando la pérdida de la condición de electo",
+    "source": "lo"
+   },
+   "note": {
+    "zh": "任内改变政治选择的，失去当选资格（宪法第119条）。",
+    "en": "Deputies who change political option lose their elected status (Article 119 of the constitution)."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NI-11",
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 19
+   },
+   "basis": "law",
+   "claims": [
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ],
+   "note": {
+    "zh": "先按商数给整席，余席逐席给平均得票最高的党。",
+    "en": "Full quotas first, then highest averages for the rest."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "NI-E01",
+    "NI-E03"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "NI-E02",
+    "NI-11"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "NI-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [
+    "NI-11",
+    "NI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "NI-13"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años, que se contará a partir de su instalación",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelec”“reelegi”，2025年宪法和选举法全文都没有出现。",
+    "en": "A search for “reelec” and “reelegi” finds nothing in the 2025 constitution or the elections law."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ]
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第118、119、128至133条，没有人能以决定免去议员。",
+    "en": "Articles 118, 119 and 128 to 133 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 132, num. 9",
+    "quote": "Conocer, admitir y decidir sobre las faltas definitivas de las y los diputados ante la Asamblea Nacional",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "《立法机关组织法》（2022年合订本）第24、25条列出缺席60天、兼职取酬等事由，由全体议员过半数决定。",
+    "en": "Articles 24 and 25 of the 2022 Organic Law list grounds such as sixty days’ absence or holding paid office; an absolute majority decides."
+   }
+  },
+  {
+   "obj": "deputiesDepartmental",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 606, Art. 25",
+    "quote": "recibida la resolución del Consejo Supremo Electoral declarando la pérdida de la condición de electo",
+    "source": "lo"
+   },
+   "note": {
+    "zh": "任内改变政治选择的，失去当选资格（宪法第119条）。",
+    "en": "Deputies who change political option lose their elected status (Article 119 of the constitution)."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ],
+   "note": {
+    "zh": "上届两名民选共同总统，和本次共同总统选举第二名的两名候选人。",
+    "en": "The two popularly elected Co-Presidents of the previous term and the two runners-up in the current election."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ],
+   "note": {
+    "zh": "最多4人，在90个直选席位之外。",
+    "en": "Up to 4, in addition to the 90 directly elected seats."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "serán elegidos para un período de seis años, que se contará a partir de su instalación",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "条文没有给当然议员另写任期，按本届议会的任期记。",
+    "en": "No separate term is given for these members; the term of the Assembly is recorded."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ],
+   "note": {
+    "zh": "因担任过共同总统或参选而取得席位，没有连任问题。",
+    "en": "The seat follows from having been Co-President or a candidate, so re-election does not arise."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ]
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "maxTotalYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ]
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ]
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第118、119、128至133条，没有人能以决定免去议员。",
+    "en": "Articles 118, 119 and 128 to 133 were read; nobody can dismiss a deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 132, num. 9",
+    "quote": "Conocer, admitir y decidir sobre las faltas definitivas de las y los diputados ante la Asamblea Nacional",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "《立法机关组织法》（2022年合订本）第24、25条列出缺席60天、兼职取酬等事由，由全体议员过半数决定。",
+    "en": "Articles 24 and 25 of the 2022 Organic Law list grounds such as sixty days’ absence or holding paid office; an absolute majority decides."
+   }
+  },
+  {
+   "obj": "deputiesFormerCoPresidents",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ley 606, Art. 25",
+    "quote": "recibida la resolución del Consejo Supremo Electoral declarando la pérdida de la condición de electo",
+    "source": "lo"
+   },
+   "note": {
+    "zh": "任内改变政治选择的，失去当选资格（宪法第119条）。",
+    "en": "Deputies who change political option lose their elected status (Article 119 of the constitution)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "NI-16"
+   ],
+   "cite": {
+    "article": "Art. 136",
+    "quote": "podrá vetar total o parcialmente un proyecto de Ley dentro de los quince días siguientes de haberlo recibido",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NI-16"
+   ],
+   "cite": {
+    "article": "Ley 606, Art. 126",
+    "quote": "podrá rechazar el veto total mediante mayoría absoluta",
+    "source": "lo"
+   },
+   "note": {
+    "zh": "宪法第137条把推翻否决的程序交给《立法机关组织法》，这里用2022年合订本。",
+    "en": "Article 137 leaves the procedure to the Organic Law of the Legislature; the 2022 consolidated text is used."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NI-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "NI-18"
+   ],
+   "cite": {
+    "article": "Ley n.º 983, art. 74",
+    "quote": "la anulabilidad de la norma con efectos generales, cuando ésta fuere total, o del artículo o artículos de la norma, si fuere parcial",
+    "source": "justConst"
+   },
+   "note": {
+    "zh": "最高法院全体会议作出的宣告从判决通知时起普遍有效。引的是2018年公布的文本，之后有没有改过没有查到。",
+    "en": "A declaration by the full Supreme Court has general effect from notification of the judgment. The text cited is the one published in 2018; whether it was amended later was not established."
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "NI-18"
+   ],
+   "cite": {
+    "article": "Ley n.º 983, art. 78",
+    "quote": "tendrá por efecto la inaplicabilidad de la norma para ese caso",
+    "source": "justConst"
+   },
+   "note": {
+    "zh": "审案法院的认定只管本案；最高法院全体会议确认以后普遍有效。引的是2018年公布的文本，之后有没有改过没有查到。",
+    "en": "A finding by the court hearing the case applies to that case only; once the full Supreme Court confirms it, it has general effect. The text cited is the one published in 2018; whether it was amended later was not established."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NI-22"
+   ],
+   "cite": {
+    "article": "Art. 180",
+    "quote": "La aprobación de la reforma parcial requerirá del voto favorable del sesenta por ciento de los diputados.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "须在两个立法年度讨论（第178条）。",
+    "en": "It must be debated in two legislative years (Article 178)."
+   }
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NI-22"
+   ],
+   "note": {
+    "zh": "第177、178、180条写了提案、审议、通过和颁布，没有公投。",
+    "en": "Articles 177, 178 and 180 set out proposal, debate, approval and promulgation, with no referendum."
+   }
+  },
+  {
+   "obj": "amendmentPartial",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "NI-22"
+   ]
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NI-23"
+   ],
+   "cite": {
+    "article": "Art. 180",
+    "quote": "se requerirá los dos tercios del total de diputados",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "这一票只批准启动。新宪法由选出的制宪议会通过，制宪议会的票数没有写。",
+    "en": "This vote only approves the initiative. An elected constituent assembly adopts the new constitution; its majority is not stated."
+   }
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NI-23"
+   ],
+   "cite": {
+    "article": "Art. 179",
+    "quote": "Mientras no se apruebe por la Asamblea Nacional Constituyente la nueva Constitución, seguirá en vigencia la presente Constitución.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "由制宪议会通过，没有写公投。",
+    "en": "Adopted by the constituent assembly; no referendum is mentioned."
+   }
+  },
+  {
+   "obj": "amendmentTotal",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NI-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "NI-20"
+   ],
+   "cite": {
+    "article": "Art. 163",
+    "quote": "Los gobiernos municipales tienen competencia en materia que incida en el desarrollo socioeconómico de su circunscripción.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "市政机关由直选产生（第164条）。宪法只写它们管理本市、对影响本地经济社会发展的事务有权处理，没有写制定规章的权力，其余由法律规定。市政法手上没有。",
+    "en": "Municipal authorities are directly elected (Article 164). The constitution only has them run the municipality and act on matters affecting local development; it does not mention a power to make rules and leaves the rest to law. The municipal law is not held."
+   }
+  },
+  {
+   "obj": "unitsAutonomousRegions",
+   "attr": "unitRulePower",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NI-26"
+   ],
+   "cite": {
+    "article": "Art. 167",
+    "quote": "El Estado organizará, por medio de una ley de carácter constitucional, el Régimen de Autonomía para las Regiones de la Costa Caribe de Nicaragua",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "自治机关的职权由宪法性法律规定，手上没有那部法律。",
+    "en": "The powers of the autonomous bodies are left to a law of constitutional rank, which is not held."
+   }
+  },
+  {
+   "obj": "unitsAutonomousRegions",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NI-26"
+   ],
+   "cite": {
+    "article": "Art. 166",
+    "quote": "tienen el derecho inalienable de vivir y desarrollarse bajo la forma de organización político-administrativa, social y cultural que corresponde a sus tradiciones históricas y culturales",
+    "source": "cn"
+   }
+  }
+ ]
+}

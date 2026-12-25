@@ -1,0 +1,1047 @@
+{
+ "country": "MW",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "马拉维",
+   "en": "Malawi"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁（总统、副总统、部长和副部长）",
+   "en": "Cabinet (President, Vice-Presidents, Ministers and Deputy Ministers)",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "马拉维议会",
+   "en": "Parliament of Malawi",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区议员席位",
+   "en": "Constituency seats",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国民议会立法程序",
+   "en": "Law-making in the National Assembly",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "高等法院审查法律是否合宪",
+   "en": "High Court review of laws",
+   "entity": "review"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "zh": "最高上诉法院",
+   "en": "Supreme Court of Appeal"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改附表所列条款和修宪章",
+   "en": "Amending the amendment chapter and scheduled provisions"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改其他条款",
+   "en": "Amending other provisions"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各地方政府机关",
+   "en": "Local government authorities",
+   "entity": "local"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "The Republic of Malawi is a sovereign State with rights and obligations under the Law of Nations.",
+    "source": "c"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“unitary”“federal”“decentrali”“indivisib”，都没有。地方政府一章写了地方机关的职责，没有给国家结构下定义。",
+    "en": "A search of the whole text for unitary, federal, decentralised and indivisible finds nothing. The local government chapter lists duties but does not describe the form of the State."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "The Republic of Malawi is a sovereign State",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MW-04"
+   ],
+   "cite": {
+    "article": "s. 88(2)",
+    "quote": "The President shall provide executive leadership in the interest of national unity in accordance with this Constitution and the laws of the Republic.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "没有“行政权属于”这一句。第78条写总统是国家和政府首脑，第88条第2款写由总统领导行政；内阁负责向总统提政策建议（第92条第2款）。",
+    "en": "There is no clause vesting executive power. Section 78 makes the President head of State and Government, section 88(2) gives executive leadership to the President, and the Cabinet advises on policy (section 92(2))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "MW-23"
+   ],
+   "cite": {
+    "article": "s. 40(1)(a)",
+    "quote": "to form, to join, to participate in the activities of, and to recruit members for, a political party;",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "MW-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "高等法院有初审权，可上诉至最高上诉法院。总统也可把宪法争议交给高等法院（第89条第1款h项）。",
+    "en": "The High Court has original jurisdiction, with appeal to the Supreme Court of Appeal. The President may also refer constitutional disputes to the High Court (section 89(1)(h))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 46(2)(a)",
+    "quote": "to make application to a competent court to enforce or protect such a right or freedom;",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 46(2)(b)",
+    "quote": "to make application to the Ombudsman or the Human Rights Commission in order to secure such assistance or advice as he or she may reasonably require.",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员或人权委员会，给予协助或意见。",
+    "en": "The Ombudsman or the Human Rights Commission gives assistance or advice."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 184(1)",
+    "quote": "There shall be the office of the Auditor General who shall audit and report on the public accounts of Malawi",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 123(1)",
+    "quote": "The office of the Ombudsman may investigate any and all cases where it is alleged that a person has suffered injustice",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员。",
+    "en": "Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 129",
+    "quote": "There shall be a Human Rights Commission the primary functions of which shall be the protection and investigation of violations of the rights accorded by this Constitution or any other law.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 76(4)",
+    "quote": "The Malawi Electoral Commission shall exercise its powers, functions and duties under this section independent of any direction or interference by other authority or any person.",
+    "source": "m"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "MW-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法服务委员会推荐首席大法官以外的法官。2025年修宪后组成有变，没有取得新条文（MW-28）。",
+    "en": "The Judicial Service Commission recommends judges other than the Chief Justice. Its composition changed in 2025; the new text was not obtained (MW-28)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MW-02"
+   ],
+   "note": {
+    "zh": "第二轮在公布结果后60天内举行。条文没有写第三轮。",
+    "en": "The second poll is held within 60 days of the result. No third poll is written."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "MW-02"
+   ],
+   "note": {
+    "zh": "第一轮并列第一的，由并列者进入。",
+    "en": "If candidates tie for first place, those tied enter instead."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Presidential, Parliamentary and Local Government Elections Act, s. 95(6)(a)",
+    "quote": "who obtains a majority of more than fifty percent of the valid votes cast at the poll",
+    "source": "m"
+   },
+   "note": {
+    "zh": "宪法第80条没有写第二轮怎样算当选。选举法的这一款适用于每一次投票。",
+    "en": "Section 80 of the Constitution does not say how the second poll is won. This provision of the Elections Act applies to every poll."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 80(6)(b)",
+    "quote": "has attained the age of thirty-five years.",
+    "source": "m"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MW-18"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MW-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MW-03"
+   ],
+   "note": {
+    "zh": "补缺期间不算一届。",
+    "en": "Time spent filling a vacancy does not count as a term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 83(3)",
+    "quote": "may serve in their respective capacities a maximum of two consecutive terms",
+    "source": "m"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第83条只限连续两届，没有写总数。",
+    "en": "Section 83 limits consecutive terms to two and sets no overall limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 83(3)",
+    "quote": "may serve in their respective capacities a maximum of two consecutive terms",
+    "source": "m"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第83条只限连续两届，没有写总数。",
+    "en": "Section 83 limits consecutive terms to two and sets no overall limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只能依第86条弹劾，或依第87条认定失能。",
+    "en": "Nobody can dismiss the President by decision. The routes are impeachment under section 86 and incapacity under section 87."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MW-06",
+    "MW-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失能满12个月未认定可以复职的，职位视为出缺。",
+    "en": "The office is also deemed vacant when incapacity is not ended within 12 months."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "MW-05"
+   ],
+   "note": {
+    "zh": "三分之一议员签署通知，再由全体议员三分之二决定起诉。",
+    "en": "One third of members sign the notice, then two thirds of all members vote the indictment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MW-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-01"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，没有这一步。",
+    "en": "The President heads the government, so there is no such step."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-11"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“confidence”和议事规则，没有不信任表决。部长只须到议会答询，由总统免职（第95条第2款）。",
+    "en": "A search of the whole Constitution for confidence, and of the Standing Orders, finds no no-confidence vote. Ministers answer questions in Parliament and are removed by the President (section 95(2))."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "MW-09"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MW-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“dissol”，只写选举后第五年7月23日自行解散（第67条），没有写谁能提前解散。",
+    "en": "A search of the whole text for dissolution finds only the automatic end on 23 July of the fifth year (section 67). It gives no one a power of early dissolution."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group of seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(1)",
+    "quote": "The National Assembly shall consist of such number of seats, representing every constituency in Malawi, as shall be determined by the Electoral Commission.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "席数由选举委员会划定选区时定，手上没有那份文件。",
+    "en": "The number is set by the Electoral Commission’s division into constituencies. That instrument is not at hand."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "MW-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MW-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MW-14"
+   ],
+   "note": {
+    "zh": "选举后第五年7月23日任满，实际略短于五年。",
+    "en": "The term ends on 23 July of the fifth year after the election, so it is slightly under five years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 51(1)",
+    "quote": "A person shall not be qualified to be nominated or elected as a member of the Parliament unless that person—",
+    "source": "c"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第51、62、63、67条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 51, 62, 63 and 67 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 51(1)",
+    "quote": "A person shall not be qualified to be nominated or elected as a member of the Parliament unless that person—",
+    "source": "c"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第51、62、63、67条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 51, 62, 63 and 67 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 51(1)",
+    "quote": "A person shall not be qualified to be nominated or elected as a member of the Parliament unless that person—",
+    "source": "c"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第51、62、63、67条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 51, 62, 63 and 67 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MW-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 63(1)",
+    "quote": "The seat of a member of the National Assembly shall become vacant—",
+    "source": "c"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第63条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Section 63 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 63(1)(f)",
+    "quote": "if the National Assembly declares a member’s seat vacant in accordance with such Standing Orders as may permit or prescribe the removal of a member for good and sufficient reason",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [
+    "MW-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议员退党或改投其他党派时，由议长宣布出缺。",
+    "en": "The Speaker declares the seat vacant when a member leaves the party or joins another."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 63(1)(e)",
+    "quote": "would cause that member to be disqualified for election under this Constitution or any other Act of Parliament; or",
+    "source": "c"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去参选资格、丧失国籍或就任总统、副总统的，席位出缺。",
+    "en": "The seat falls vacant on disqualification, loss of citizenship or becoming President or Vice-President."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MW-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 73(3), 48(3)",
+    "quote": "Any question proposed for decision by the National Assembly shall be decided by a majority of the votes of the members present and voting",
+    "source": "c"
+   },
+   "note": {
+    "zh": "第73条第3款只写“国民议会多数”，按第48条第3款取出席并投票者过半。退回21天后才能再议，须在其后三个月内通过。",
+    "en": "Section 73(3) only says a majority of the National Assembly; section 48(3) makes that a majority of those present and voting. Debate may resume after 21 days and the bill must pass within the next three months."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 21,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "MW-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 5",
+    "quote": "Any act of Government or any law that is inconsistent with the provisions of this Constitution shall, to the extent of such inconsistency, be invalid.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MW-24"
+   ],
+   "note": {
+    "zh": "公投通过并经选举委员会证明后，议会以简单多数通过。",
+    "en": "After approval by referendum, certified by the Electoral Commission, Parliament passes the bill by a simple majority."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MW-24"
+   ],
+   "note": {
+    "zh": "投票者过半赞成。议长证明不影响宪法实质或效力的，可以不公投，但须全体有表决权议员三分之二赞成。",
+    "en": "A majority of those voting must approve. If the Speaker certifies that substance and effect are unchanged, no referendum is needed but two thirds of all voting members must agree."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MW-24"
+   ],
+   "note": {
+    "zh": "分母是有表决权的议员总数。",
+    "en": "The base is the total number of members entitled to vote."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MW-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "MW-22"
+   ],
+   "note": {
+    "zh": "宪法只写制定和执行发展规划、提供地方服务等职责，权力由议会法律给，没有写制定规章。《地方政府法》不在手上。",
+    "en": "The Constitution lists duties such as development plans and local services, with powers given by Act of Parliament, and does not mention making rules. The Local Government Act is not at hand."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 45(3)",
+    "quote": "The President may declare a state of emergency—",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只限战争、战争威胁、内战或大范围自然灾害。",
+    "en": "Only in war, threat of war, civil war or widespread natural disaster."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentBefore",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 45(3)(b)",
+    "quote": "only with the approval of the Defence and Security Committee of the National Assembly;",
+    "source": "c"
+   },
+   "note": {
+    "zh": "事先同意的是议会的国防和安全委员会，不是全院。延长须全体议员三分之二赞成。",
+    "en": "Prior approval comes from the Assembly’s Defence and Security Committee, not the full house. Extension needs two thirds of all members."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 21,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 45(5)",
+    "quote": "shall be in force for a period of not more than twenty-one days, unless it is extended for a period of not longer than three months",
+    "source": "c"
+   }
+  }
+ ]
+}

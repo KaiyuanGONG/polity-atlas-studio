@@ -1,0 +1,910 @@
+{
+  "country": "AO",
+  "entities": {
+    "president": [
+      "Office",
+      "共和国总统",
+      "President of the Republic",
+      "Presidente da República"
+    ],
+    "vp": [
+      "Office",
+      "副总统",
+      "Vice-President",
+      "Vice-Presidente"
+    ],
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Eleitores"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Partidos políticos"
+    ],
+    "lists": [
+      "Group",
+      "政党及政党联盟",
+      "Parties and coalitions",
+      "Partidos políticos e coligações de partidos políticos"
+    ],
+    "candidates": [
+      "Group",
+      "总统和议员候选人",
+      "Presidential and parliamentary candidates",
+      "Candidatos a Presidente da República e a Deputados"
+    ],
+    "ministers": [
+      "Group",
+      "国务部长和部长",
+      "Ministers of State and ministers",
+      "Ministros de Estado e Ministros"
+    ],
+    "executive": [
+      "Function",
+      "行政权",
+      "Executive power",
+      "Poder Executivo"
+    ],
+    "assembly": [
+      "Chamber",
+      "国民议会",
+      "National Assembly",
+      "Assembleia Nacional"
+    ],
+    "deputies": [
+      "Group",
+      "国民议会议员",
+      "Deputies",
+      "Deputados à Assembleia Nacional"
+    ],
+    "people": [
+      "Group",
+      "全体安哥拉人",
+      "All Angolans",
+      "Todos os angolanos"
+    ],
+    "tc": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Tribunal Constitucional"
+    ],
+    "ts": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Tribunal Supremo"
+    ],
+    "tcJudges": [
+      "Group",
+      "宪法法院法官",
+      "Constitutional Court judges",
+      "Juízes Conselheiros do Tribunal Constitucional"
+    ],
+    "tsJudges": [
+      "Group",
+      "最高法院法官",
+      "Supreme Court judges",
+      "Juízes Conselheiros do Tribunal Supremo"
+    ],
+    "laws": [
+      "Procedure",
+      "议会法律的公布",
+      "Promulgation of parliamentary laws",
+      "Promulgação de leis da Assembleia Nacional"
+    ],
+    "review": [
+      "Function",
+      "合宪性审查",
+      "Constitutional review",
+      "Fiscalização da constitucionalidade"
+    ],
+    "councils": [
+      "Group",
+      "地方自治团体",
+      "Local authorities",
+      "Autarquias Locais"
+    ],
+    "politics": [
+      "Function",
+      "表达公民意愿",
+      "Expression of the citizens’ will",
+      "Expressão da vontade dos cidadãos"
+    ],
+    "amendment": [
+      "Procedure",
+      "修宪",
+      "Constitutional amendment",
+      "Revisão da Constituição"
+    ],
+    "presidency": [
+      "Function",
+      "总统的行政日常事务",
+      "Day-to-day executive functions",
+      "Gestão corrente da função executiva"
+    ],
+    "governors": [
+      "Group",
+      "省长和副省长",
+      "Provincial governors and vice-governors",
+      "Governadores e Vice-Governadores Provinciais"
+    ]
+  },
+  "sources": {
+    "cra": {
+      "title": "Tribunal Constitucional · Constituição da República de Angola",
+      "url": "https://tribunalconstitucional.ao/media/3nypgra0/edicao-especial-actualizada-2022.pdf",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Edição Especial Actualizada, fevereiro de 2022, com a Lei n.º 18/21, de 16 de Agosto",
+      "accessed": "2026-12-23"
+    },
+    "lotc": {
+      "title": "Diário da República, I Série, n.º 229 · Lei n.º 24/10, de 3 de Dezembro",
+      "url": "https://tribunalconstitucional.ao/media/ji0fzedd/lei-n-º-24-10-de-3-de-dezembro-lei-de-alteração-à-lei-n-º-2-08-de-17-de-junho.pdf",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Alteração à Lei Orgânica do Tribunal Constitucional, Lei n.º 2/08, p. 3776",
+      "accessed": "2026-12-23"
+    },
+    "lei36": {
+      "title": "Comissão Nacional Eleitoral · Republicação da Lei n.º 36/11, de 21 de Dezembro, Lei Orgânica sobre as Eleições Gerais",
+      "url": "https://cne.ao/storage/legislations/CNE-Legisla%C3%A7%C3%A3o-4627285be90d12.pdf",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Texto republicado em 2021 com as alterações da Lei n.º 30/21, de 30 de Novembro。2025年又有修正，官方文本没有取得；民间网站的副本显示这里引的条文没有改",
+      "accessed": "2026-12-24"
+    },
+    "mat": {
+      "title": "Ministério da Administração do Território · Divisão Político-Administrativa de Angola",
+      "url": "https://mat.gov.ao/",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Página inicial, consultada em 24.12.2026",
+      "accessed": "2026-12-24"
+    }
+  },
+  "claims": [
+    {
+      "id": "AO-01",
+      "s": "lists",
+      "v": "proposesCandidateFor",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "政党或政党联盟提名总统候选人，可以提名非本党或联盟成员。候选人须具有安哥拉原始国籍、年满35岁，在国内通常居住至少10年，充分享有公民和政治权利，身心具备履职能力。持有后天取得的国籍、已任满两届、被判处超过3年监禁或法定无行为能力的，不得参选。曾被免职、辞职、弃职或在第二任期内政治辞职的前总统也不得参选。现职法官、检察官、军人等在职期间不得参选。",
+      "en": "A party or coalition may nominate a non-member. A presidential candidate must be Angolan by origin, at least 35, habitually resident in Angola for at least ten years, in full enjoyment of civil and political rights and physically and mentally capable. People may not stand if they hold an acquired nationality, have served two terms, have been sentenced to more than three years in prison or are legally incapable. Nor may former presidents who were removed, resigned, abandoned office or stepped down under Article 128 in a second term. Judges, prosecutors and members of the armed forces, among others, may not stand while in active service.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 110.º, n.os 1–3, 111.º, n.os 1–2, e 128.º"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-02",
+      "s": "tc",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "宪法法院依选举法审查并确认总统和国民议会议员候选人的参选资格。",
+      "en": "The Constitutional Court verifies and declares the eligibility of presidential and parliamentary candidates under electoral law.",
+      "refs": [
+        [
+          "cra",
+          "Art. 181.º, n.º 2, al. c)"
+        ],
+        [
+          "lotc",
+          "Art. 2.º, nova redacção do art. 16.º, al. k), da Lei n.º 2/08, p. 3776"
+        ]
+      ],
+      "after": [
+        "AO-01"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-03",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "大选中得票最多的政党或联盟，其全国选区名单第一人当选总统兼行政首脑，第二人当选副总统。总统任期5年，从就职到新当选总统就职，最多两届。",
+      "en": "In the direct general election, the head of the national list of the party or coalition with the most votes becomes President and chief executive. The second candidate becomes Vice-President. The five-year presidential term runs from inauguration until the next elected President takes office. The limit is two terms.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 106.º, 109.º, n.os 1–2, 113.º, n.os 1–2, e 131.º, n.º 2"
+        ]
+      ],
+      "after": [
+        "AO-02"
+      ],
+      "years": 5,
+      "threshold": "mostVotes",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-04",
+      "s": "president",
+      "v": "exercises",
+      "o": "executive",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统是国家元首，行使行政权。副总统、国务部长和部长协助总统。部长会议由总统主持，协助制定和执行政策。",
+      "en": "The President is head of state and exercises executive power with the assistance of the Vice-President, Ministers of State and ministers. The President chairs the Council of Ministers, which assists in formulating and implementing policy.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 108.º, n.os 1–2, e 134.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-05",
+      "s": "president",
+      "v": "appoints",
+      "o": "ministers",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统确定行政机构的组成以及部长职数和职称，任免国务部长、部长、国务秘书和副部长。",
+      "en": "The President determines the composition of the executive and the number and titles of ministerial posts, and appoints and dismisses Ministers of State, ministers, secretaries of state and deputy ministers.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 119.º, al. d), e 120.º, als. e)–f)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-06",
+      "s": "vp",
+      "v": "accountableTo",
+      "o": "president",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "副总统、国务部长和部长在政治上和履职上向总统负责。",
+      "en": "The Vice-President, Ministers of State and ministers are politically and institutionally responsible to the President.",
+      "refs": [
+        [
+          "cra",
+          "Art. 139.º"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-07",
+      "s": "assembly",
+      "v": "withdrawsConfidenceFrom",
+      "o": "ministers",
+      "mode": "bar",
+      "path": "exit",
+      "layer": "law",
+      "zh": "国民议会可经事先向总统提出请求，在专门委员会听取和质询部长。议会不得借这些监督手段追究行政部门的政治责任或决定其去留。",
+      "en": "After a prior request to the President, specialised parliamentary committees may hear and question ministers. The Assembly’s oversight powers do not allow it to hold the executive politically responsible or call its continuance in office into question.",
+      "refs": [
+        [
+          "cra",
+          "Art. 162.º, n.º 1, al. g), e n.º 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-08",
+      "s": "tc",
+      "v": "determinesGroundsForRemoval",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统可向国民议会发文辞职，知会宪法法院。辞职、死亡、免职、永久性身体或精神失能、擅离职守造成的职位空缺，由宪法法院核实并宣布。",
+      "en": "The President may resign by message to the National Assembly, notifying the Constitutional Court. That Court verifies and declares a vacancy upon resignation, death, removal, permanent physical or mental incapacity, or abandonment of office.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 116.º e 130.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-09",
+      "s": "vp",
+      "v": "succeedsTo",
+      "o": "president",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "当选总统在任时出缺，副总统以全部职权接任至届满，这段时间不计入总统任期。正副总统同时永久不能履职时，议长代理，自确认之日起120天内大选。副总统出缺时，由原提名政党或联盟听取总统意见后，从同一全国名单的当选议员中指定继任者，经宪法法院核准。",
+      "en": "If the elected presidency falls vacant in office, the Vice-President assumes full powers for the remainder of the term, which does not count as a presidential term. If both are permanently unable to serve, the Assembly President acts until a general election within 120 days of that finding. When the vice-presidency falls vacant, the party or coalition that nominated the holder names a replacement from the deputies elected on the same national list after hearing the President. The Constitutional Court approves the choice.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 132.º, n.os 1, 3 e 6, e 132.º-A, n.os 1 e 3"
+        ]
+      ],
+      "after": [
+        "AO-08"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-10",
+      "s": "president",
+      "v": "dissolves",
+      "o": "assembly",
+      "mode": "option",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统与国民议会关系严重失常或陷入无法化解的危机时，总统可向议会发文政治辞职并知会宪法法院。议会随之解散，90天内大选。总统仅处理日常事务至继任者就职，不能以此规避免职程序。",
+      "en": "In a serious breakdown or irreconcilable crisis with the Assembly, the President may step down by message to it, notifying the Constitutional Court. This dissolves the Assembly and triggers a general election within 90 days. The President handles only routine business until the successor takes office. This route cannot avert removal proceedings.",
+      "refs": [
+        [
+          "cra",
+          "Art. 128.º, n.os 1–4"
+        ]
+      ],
+      "days": 90,
+      "when": [
+        "与国民议会关系严重失常或危机无法化解，总统依第128条政治辞职",
+        "The President steps down under Article 128 following a serious institutional breakdown or irreconcilable crisis with the Assembly"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-11",
+      "s": "assembly",
+      "v": "authorizesProceedingsAgainst",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "对总统追究刑责或启动免职程序，须由在任议员三分之一提出，列明理由。在任议员三分之二批准后，国民议会按案由送交最高法院或宪法法院。",
+      "en": "One third of serving deputies must propose reasoned criminal or removal proceedings against the President. With approval by two thirds of serving deputies, the Assembly refers the case to the Supreme Court or the Constitutional Court according to the grounds.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 129.º, n.º 5, als. a)–c), e 161.º, al. m)"
+        ]
+      ],
+      "threshold": "twoThirdsServingDeputiesAO",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-12",
+      "s": "tc",
+      "v": "removesFromOffice",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统永久身心失能、持有后天取得的国籍，或涉嫌严重危害民主法治国家、国家安全或机构正常运作的违宪犯罪，免职案由宪法法院自收到申请起120天内裁决。",
+      "en": "The Constitutional Court decides removal cases involving permanent physical and mental incapacity, acquired nationality or a constitutional offence that seriously threatens the democratic state governed by law, state security or the regular functioning of institutions. It must decide within 120 days of receiving the petition.",
+      "refs": [
+        [
+          "cra",
+          "Art. 129.º, n.º 1, als. c)–d), n.os 2, 4 e 6"
+        ]
+      ],
+      "days": 120,
+      "after": [
+        "AO-11"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-13",
+      "s": "ts",
+      "v": "determinesGroundsForRemoval",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统被控叛国、间谍、贿赂、侵吞公款、腐败，或宪法界定的重大暴力犯罪，由最高法院在收到申请后120天内审理并裁决。总统因第127条所列职务犯罪被定罪即免职，且不得再参选。履职以外的犯罪，在任期结束五年后由最高法院审理。",
+      "en": "The Supreme Court decides cases of treason, espionage, bribery, embezzlement, corruption and the heinous or violent crimes defined in the Constitution, within 120 days of receiving the petition. Conviction for an offence in office under Article 127 entails removal and bars a further candidacy. Crimes unrelated to the office are tried by the Supreme Court five years after the term ends.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 127.º, n.os 1–3, e 129.º, n.º 1, als. a), b) e e), n.os 3 e 6"
+        ]
+      ],
+      "days": 120,
+      "after": [
+        "AO-11"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-14",
+      "s": "assembly",
+      "v": "represents",
+      "o": "people",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "国民议会是一院制议会，代表全体安哥拉人，行使国家立法权。",
+      "en": "The unicameral National Assembly represents all Angolans and exercises legislative power.",
+      "refs": [
+        [
+          "cra",
+          "Art. 141.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-15",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "年满18岁的本国公民在国内外均可投票。选民登记由主管机关依职权办理，是强制和常设的。议员按比例代表制直选，任期5年，到下次选举后的首次会议为止。全国选区选130人，计入国内外全部有效票，每省另选5人。",
+      "en": "Citizens aged 18 or over at home and abroad may vote. Voter registration is carried out by the competent authorities on their own initiative and is compulsory and permanent. Deputies are directly elected by proportional representation for five years, until the first sitting after the next election. A national constituency counting all valid votes at home and abroad elects 130 deputies, and each province elects five more.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 54.º, n.º 1, 107.º-A, n.os 1–2, 143.º, n.os 1–2, 144.º, n.os 1–2, e 148.º, n.º 1"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-16",
+      "s": "president",
+      "v": "submitsBillsTo",
+      "o": "assembly",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统、议员、议会党团均有立法提案权。公民团体和代表性组织可向国民议会提交立法建议。除预算修订法外，提案不得增加本财政年度的支出或减少收入。",
+      "en": "The President, deputies and parliamentary groups may initiate legislation. Organised groups of citizens and representative organisations may submit suggestions for legislative initiatives to the Assembly. Except for budget revision laws, bills may not raise spending or cut revenue in the current fiscal year.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 120.º, al. j), e 167.º, n.os 1 e 3–6"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-17",
+      "s": "president",
+      "v": "vetoes",
+      "o": "laws",
+      "mode": "option",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统可在收到法律后30天内说明理由，请国民议会复议全部或部分条款。",
+      "en": "Within 30 days of receipt, the President may give reasons and request reconsideration of all or part of a law.",
+      "refs": [
+        [
+          "cra",
+          "Art. 124.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-18",
+      "s": "president",
+      "v": "promulgates",
+      "o": "laws",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统通常在收到议会法律后30天内公布。复议后获三分之二议员通过的，须在再次收到后15天内公布。已请求事前审查的，在宪法法院裁决前不得公布。",
+      "en": "The President normally promulgates within 30 days of receipt. If two thirds of deputies approve on reconsideration, promulgation is due within 15 days of renewed receipt. A pending request for prior constitutional review precludes promulgation.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 119.º, al. r), 124.º, n.os 1, 3–4, e 229.º, n.º 1"
+        ]
+      ],
+      "days": 30,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-19",
+      "s": "tc",
+      "v": "exercises",
+      "o": "review",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院可事前审查送请公布的法律。总统或在任议员十分之一可在收到法律后20天内申请，法院通常须在45天内答复。公布后，总统、在任议员十分之一、议会党团、总检察长、监察专员和律师公会可申请抽象审查，违宪宣告普遍有约束力。其他法院涉及违宪问题的裁判也可上诉至宪法法院。",
+      "en": "The President or one tenth of serving deputies may request prior review of a law within 20 days of receipt. The Constitutional Court normally rules within 45 days. Afterwards the President, one tenth of serving deputies, parliamentary groups, the Prosecutor-General, the Ombudsman and the Bar Association may seek abstract review, and declarations of unconstitutionality are generally binding. Other courts’ rulings on constitutional questions may also be appealed to the Court.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 181.º, n.º 2, als. a)–b) e d)–e), 228.º, n.os 1–4, e 230.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-20",
+      "s": "president",
+      "v": "appoints",
+      "o": "tcJudges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统任命11名宪法法院法官。总统指定4人含院长，国民议会以在任议员三分之二选出4人含副院长，最高司法委员会选2人，另1人经公开履历评选产生。任期7年，不得连任。",
+      "en": "The President appoints the 11 Constitutional Court judges. The President names four including the court president, the Assembly elects four including the vice-president by two thirds of serving deputies, the Superior Council of the Judiciary elects two and one is selected by open competition on qualifications. Each serves a single seven-year term.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 119.º, al. e), e 181.º, n.os 3–4"
+        ]
+      ],
+      "years": 7,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-21",
+      "s": "president",
+      "v": "appoints",
+      "o": "tsJudges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "普通司法系统最高审级是最高法院。法官经履历评选，由最高司法委员会提名、总统任命。院长和副院长由总统从在任法官三分之二选出的3名候选人中任命，任期7年，不得连任。",
+      "en": "The Supreme Court heads the ordinary courts. After a competition on qualifications, the Superior Council of the Judiciary proposes judges for presidential appointment. The President appoints the court president and vice-president from three candidates selected by two thirds of serving justices, for one non-renewable seven-year term.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 119.º, al. f), e 180.º, n.os 1–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-22",
+      "s": "state",
+      "v": "decentralizesTo",
+      "o": "councils",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "宪法规定，地方自治团体管理地方公共事务，可以制定规章，职责包括教育、卫生、供水和交通。自治团体应设民选议会、合议执行机关和主席，议会得票最多名单的首位候选人任主席。自治团体何时实际设立、权限怎样扩大，由法律规定。",
+      "en": "Under the Constitution, local authorities manage local public affairs and may make regulations, with responsibilities that include education, health, water and transport. Each is to have an elected assembly, a collegiate executive and a president, who is the head of the list with the most votes for the assembly. Legislation determines when local authorities are actually set up and how their powers expand.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 213.º, n.os 1–2, 214.º, n.os 1–2, 217.º, n.º 4, 219.º, 220.º, n.os 1–4, e 242.º, n.º 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-23",
+      "s": "parties",
+      "v": "contributesTo",
+      "o": "politics",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "政党可自由成立，须有全国性，以和平方式表达公民意愿，不得建立或使用军事、准军事组织。党员只能加入一个党。政党不得接受外国政府或其机构的金钱或经济资助。",
+      "en": "Parties may form freely and must have national scope and use peaceful means to express the will of citizens. They may not create or use military or paramilitary organisations. Membership is limited to one party. Parties may not receive money or economic contributions from foreign governments or their agencies.",
+      "refs": [
+        [
+          "cra",
+          "Art. 17.º, n.º 1 e n.º 2, als. a)–b), d)–e) e h)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-24",
+      "s": "assembly",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统或在任议员三分之一可提修宪案，在任议员三分之二通过。通常须距宪法生效或上次普通修宪满5年，同一多数可随时决定特别修宪。禁止修宪公投。总统可请求事前审查，不能拒绝公布。修宪须尊重共和政体、单一制、普选、法院独立和地方自治等。战争、戒严或紧急状态期间不得修宪。",
+      "en": "The President or one third of serving deputies may initiate amendments. Two thirds of serving deputies must approve. Normally five years must elapse after entry into force or the last ordinary revision. The same majority can assume extraordinary revision powers at any time. Constitutional referendums are prohibited. The President may seek prior review but cannot refuse promulgation. Amendments must respect the republican form, the unitary state, universal suffrage, independent courts and local autonomy, among others. None may be made during a state of war, siege or emergency.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 168.º, n.º 3, 233.º, 234.º, n.os 1–2, 235.º, n.os 1–2, 236.º e 237.º"
+        ]
+      ],
+      "threshold": "twoThirdsServingDeputiesAO",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-25",
+      "s": "lists",
+      "v": "submitsListsFor",
+      "o": "deputies",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员候选人由政党或政党联盟提名，名单可以包括非党员。全国选区名单须有5000至5500名选民联署，每个省选区须有500至550名。被判处超过3年监禁、曾辞去议员职务或法定无行为能力的，不得参选。现职法官、检察官、军人等在职期间不得参选。归化公民须满七年才能参选。",
+      "en": "Parties or coalitions nominate parliamentary candidates and may include non-members. A national list needs the signatures of 5,000 to 5,500 voters and each provincial list 500 to 550. People sentenced to more than three years, former deputies who resigned their seats and the legally incapable may not stand. Judges, prosecutors and members of the armed forces, among others, may not stand while in active service. Naturalised citizens become eligible after seven years.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 145.º, n.os 1–3, e 146.º, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-26",
+      "s": "president",
+      "v": "vetoes",
+      "o": "laws",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "公布前，宪法法院认定法律条款违宪的，总统必须否决，并退回通过它的机关。删除违宪条款后才可以公布。",
+      "en": "If the Constitutional Court finds a provision unconstitutional before promulgation, the President must veto the law and return it to the body that approved it. It can be promulgated only once the provision is removed.",
+      "refs": [
+        [
+          "cra",
+          "Art. 229.º, n.os 2–3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-27",
+      "s": "vp",
+      "v": "temporarilyPerforms",
+      "o": "presidency",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统在国外、不能履职或暂时受阻时，由副总统代理，处理行政日常事务。",
+      "en": "The Vice-President stands in when the President is abroad, unable to act or temporarily impeded, and handles the day-to-day running of the executive.",
+      "refs": [
+        [
+          "cra",
+          "Art. 131.º, n.º 3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-28",
+      "s": "president",
+      "v": "supervises",
+      "o": "councils",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统领导的行政部门依法监督地方自治团体，监督内容是检查其机关是否守法。自治机关只有因严重违法的作为或不作为才能被解散。自治团体可以就监督中的违法行为起诉。",
+      "en": "The executive headed by the President supervises local authorities under the law by checking that their organs comply with it. Those organs may be dissolved only for serious unlawful acts or omissions. Local authorities may challenge unlawful supervision in court.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 120.º, al. d), e 221.º, n.os 1–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-29",
+      "s": "president",
+      "v": "appoints",
+      "o": "governors",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统任命和免职省长、副省长。省长在本省代表中央行政机关，主持全省治理，在政治上和履职上向总统负责。",
+      "en": "The President appoints and dismisses provincial governors and vice-governors. A governor represents the central administration, conducts the government of the province and is politically and institutionally responsible to the President.",
+      "refs": [
+        [
+          "cra",
+          "Arts. 119.º, al. k), e 201.º, n.os 2–3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-30",
+      "s": "tc",
+      "v": "ordersDissolutionOf",
+      "o": "parties",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "宪法法院审查政党和政党联盟的组建是否合法，并可依政党法宣告其解散。",
+      "en": "The Constitutional Court checks the legality of the formation of parties and coalitions and may declare their dissolution under the law on political parties.",
+      "refs": [
+        [
+          "lotc",
+          "Art. 2.º, nova redacção do art. 16.º, al. i), da Lei n.º 2/08, p. 3776"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-31",
+      "s": "president",
+      "v": "temporarilyPerforms",
+      "o": "presidency",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "从竞选开始到新当选总统就职，在任总统只处理行政日常事务，不得作出约束新总统施政的行为。确有必要、情况紧急并充分说明理由的除外。",
+      "en": "From the election campaign until the elected President takes office, the outgoing President handles only day-to-day executive business and may not take steps that bind the incoming President’s government. Duly justified necessity and urgency are an exception.",
+      "refs": [
+        [
+          "cra",
+          "Art. 116.º-A, n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-E01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "每名选民只有一票，在选票上选一个政党或联盟。同一票同时计入总统、全国选区和本省选区的选举。",
+      "en": "Each voter has a single vote and marks one party or coalition on the ballot. The same vote counts for the presidency, the national constituency and the province.",
+      "refs": [
+        [
+          "lei36",
+          "Arts. 16.º, 17.º, n.os 2–3, 24.º e 25.º, n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-E02",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "每省是一个选区，各选5人。各名单票数依次除以1至5，商数最大的5个得席，即顿特法。安哥拉现有21个省。",
+      "en": "Each province is a constituency electing five deputies. List votes are divided by one to five and the five highest quotients win seats, which is the D’Hondt method. Angola now has 21 provinces.",
+      "refs": [
+        [
+          "lei36",
+          "Arts. 24.º, n.º 3, e 27.º, n.º 2"
+        ],
+        [
+          "mat",
+          "Divisão Político-Administrativa de Angola"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-E03",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "全国选区选130人。国内外有效票总数除以130得出配额，各名单先按满额得席，余下席位按剩余票数从多到少分。只有已得至少一席的名单能分余下席位。",
+      "en": "The national constituency elects 130 deputies. All valid votes at home and abroad are divided by 130 to give a quota. Lists first win a seat per full quota, then the largest remainders take what is left. Only lists that already hold at least one seat share in the remainder.",
+      "refs": [
+        [
+          "lei36",
+          "Arts. 24.º, n.º 2, e 27.º, n.os 3–4"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "AO-E04",
+      "s": "lists",
+      "v": "submitsListsFor",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员按名单上的先后次序当选，选民不能改变次序。",
+      "en": "Seats go to candidates in the order of the list. Voters cannot change that order.",
+      "refs": [
+        [
+          "lei36",
+          "Arts. 25.º, n.º 1, e 26.º, n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    }
+  ]
+}

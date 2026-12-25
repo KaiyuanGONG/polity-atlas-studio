@@ -1,0 +1,1295 @@
+{
+ "country": "GE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "格鲁吉亚",
+   "en": "Georgia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President of Georgia",
+   "entity": "president"
+  },
+  {
+   "id": "electoralAssembly",
+   "class": "electoralAssembly",
+   "entity": "electoralCollege",
+   "zh": "总统选举团",
+   "en": "Electoral College"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government of Georgia",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament of Georgia"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament of Georgia",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "按政党名单分配的席位",
+   "en": "Seats allotted to party lists",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Revision of the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByTwoParliaments",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "三分之二通过，下一届议会再批准",
+   "en": "Two-thirds, then confirmation by the next Parliament"
+  },
+  {
+   "id": "amendmentByThreeQuarters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一次达到四分之三",
+   "en": "Three-quarters at once"
+  },
+  {
+   "id": "amendmentTerritorial",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第七十七条第五款所列情形",
+   "en": "Cases under article 77(5)"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "自治单位（市镇）",
+   "en": "Self-governing units (municipalities)",
+   "entity": "municipalities"
+  },
+  {
+   "id": "unitsAutonomous",
+   "class": "territorialUnit",
+   "zh": "自治共和国",
+   "en": "Autonomous republics"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "Martial law"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第1款",
+    "quote": "საქართველო არის დამოუკიდებელი, ერთიანი და განუყოფელი სახელმწიფო",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "原文是统一的、不可分割的国家。",
+    "en": "The wording is a unified and indivisible state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条第4款",
+    "quote": "საქართველოს მოქალაქეები ადგილობრივი მნიშვნელობის საქმეებს აწესრიგებენ ადგილობრივი თვითმმართველობის მეშვეობით",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "写在第一章总则里。",
+    "en": "In chapter 1, general provisions."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第3条第1款",
+    "quote": "საქართველო არის დემოკრატიული რესპუბლიკა.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "GE-07"
+   ],
+   "note": {
+    "zh": "条文写政府是行政权的最高机关。",
+    "en": "The text calls the Government the highest body of executive power."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GE-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "GE-19"
+   ],
+   "note": {
+    "zh": "普通法院认为要适用的规范可能违宪的，移送宪法法院。",
+    "en": "Ordinary courts that think a norm may be unconstitutional refer it to the Constitutional Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "GE-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第31条第1款",
+    "quote": "ყოველ ადამიანს აქვს უფლება თავის უფლებათა დასაცავად მიმართოს სასამართლოს.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第35条第1款",
+    "quote": "საქართველოს ტერიტორიაზე ადამიანის უფლებების დაცვას ზედამხედველობს საქართველოს სახალხო დამცველი",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "人权保护官。",
+    "en": "Public Defender."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第69条第1款",
+    "quote": "საბიუჯეტო სახსრებისა და სხვა საჯარო რესურსების გამოყენებასა და ხარჯვას ზედამხედველობს სახელმწიფო აუდიტის სამსახური",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第68条第3款",
+    "quote": "ეროვნული ბანკი თავის საქმიანობაში დამოუკიდებელია.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第64条第1款",
+    "quote": "მოსამართლეთა დანიშვნისა და გათავისუფლების და სხვა ამოცანების შესრულების მიზნით იქმნება საერთო სასამართლოების სისტემის ორგანო − საქართველოს იუსტიციის უმაღლესი საბჭო",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第17条",
+    "quote": "ეროვნული მარეგულირებელი ორგანოს ინსტიტუციური და ფინანსური დამოუკიდებლობა გარანტირებულია კანონით",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "管理广播和电子通信的国家机构。中央选举委员会只在别的条文里提到，没有专条，不计入。",
+    "en": "National regulator for broadcasting and electronic communications. The Central Election Commission is mentioned only in passing and has no article of its own, so it is not counted."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GE-07"
+   ],
+   "note": {
+    "zh": "第49条第1款写总统是国家元首。",
+    "en": "Art. 49(1) calls the President head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ],
+   "note": {
+    "zh": "两轮都没选出的，三十天内重新选举。",
+    "en": "If both rounds fail, a new election is held within 30 days."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ],
+   "note": {
+    "zh": "分母是选举团全体三百人。",
+    "en": "The base is all 300 members of the Electoral College."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ],
+   "note": {
+    "zh": "条文只限制当选总次数。",
+    "en": "The text limits only the total number of elections."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-02"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GE-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "GE-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GE-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "GE-03",
+    "GE-04",
+    "GE-05"
+   ],
+   "note": {
+    "zh": "人选由议会选举成绩最好的政党提出，议会对他的政府表决信任，通过后总统两天内任命，不能另选。",
+    "en": "The party with the best election result names the candidate. Parliament votes confidence in the candidate's Government, and the President must then appoint within two days."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "GE-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GE-04"
+   ],
+   "note": {
+    "zh": "第一次没通过，两周内可以另提人选再表决。再不通过，议会解散。",
+    "en": "If the first vote fails, another candidate may be put within two weeks. If that fails too, Parliament is dissolved."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GE-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-09"
+   ],
+   "note": {
+    "zh": "没有写年数。新一届议会取得完整权力时，政府交出职权。",
+    "en": "No number of years. The Government lays down its powers when a new Parliament takes office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GE-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "GE-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-09",
+    "GE-10",
+    "GE-25"
+   ],
+   "note": {
+    "zh": "读了第56至58条和第48条，没有人能以一纸决定免去总理。",
+    "en": "Arts. 48 and 56 to 58 give no one the power to dismiss the Prime Minister by decision alone."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GE-10",
+    "GE-25"
+   ],
+   "note": {
+    "zh": "不信任须同时选出新总理；弹劾须先有宪法法院的结论。",
+    "en": "No confidence must come with a new Prime Minister; impeachment needs the Constitutional Court's conclusion first."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "GE-09",
+    "GE-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "GE-04",
+    "GE-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GE-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "GE-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GE-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GE-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "GE-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "GE-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ],
+   "note": {
+    "zh": "第37条第1款写条件成就以后设两院，现在是一院。",
+    "en": "Art. 37(1) provides for two chambers once its condition is met; for now there is one."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GE-12"
+   ],
+   "note": {
+    "zh": "议会没有按期信任新政府，或总理请求信任没通过、又没另选出政府的，总统必须解散，不能自己决定。",
+    "en": "The President must dissolve if Parliament fails in time to back a new Government, or refuses confidence requested by the Prime Minister without choosing another Government. The President has no choice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ],
+   "cite": {
+    "article": "第125条第5款",
+    "quote": "გაუნაწილებელ მანდატებს თანამიმდევრობით მიიღებენ უკეთესი შედეგის მქონე პოლიტიკური პარტიები",
+    "source": "electionCode"
+   },
+   "note": {
+    "zh": "得票乘一百五十再除以过线政党的总票数，取整数。余席依次给成绩较好的政党，不看余数。",
+    "en": "Votes times 150, divided by the total for parties over the threshold, whole numbers only. Leftover seats go in turn to the better-placed parties, not by remainders."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第125条第11款",
+    "quote": "პარტიული სიით არჩეულად ჩაითვლებიან საქართველოს პარლამენტის წევრობის ის კანდიდატები, რომელთა რიგითი ნომრებიც ამ სიაში ნაკლებია ან ტოლია სიის მიერ მიღებული მანდატების რაოდენობისა",
+    "source": "electionCode"
+   },
+   "note": {
+    "zh": "按名单顺序当选，没有圈人的规定。",
+    "en": "Seats follow the order of the list; there is no provision for marking candidates."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "GE-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第37、39条",
+    "quote": "პარლამენტის წევრი არის სრულიად საქართველოს წარმომადგენელი, სარგებლობს თავისუფალი მანდატით და მისი გაწვევა დაუშვებელია.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第37、39条",
+    "quote": "პარლამენტის წევრი არის სრულიად საქართველოს წარმომადგენელი, სარგებლობს თავისუფალი მანდატით და მისი გაწვევა დაუშვებელია.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第37、39条",
+    "quote": "პარლამენტის წევრი არის სრულიად საქართველოს წარმომადგენელი, სარგებლობს თავისუფალი მანდატით და მისი გაწვევა დაუშვებელია.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GE-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第37、39条",
+    "quote": "პარლამენტის წევრი არის სრულიად საქართველოს წარმომადგენელი, სარგებლობს თავისუფალი მანდატით და მისი გაწვევა დაუშვებელია.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第39条第5款",
+    "quote": "პარლამენტის წევრის უფლებამოსილების ცნობის ან ვადამდე შეწყვეტის საკითხს წყვეტს პარლამენტი.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只限条文列明的情形，对决定可以向宪法法院申诉。",
+    "en": "Only in the listed cases; the decision can be challenged in the Constitutional Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GE-17"
+   ],
+   "note": {
+    "zh": "议会以全体至少三分之二通过的修宪法律不能退回。",
+    "en": "Constitutional amendments passed by at least two-thirds of all members cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GE-17"
+   ],
+   "note": {
+    "zh": "宪法性法律要四分之三，部分组织法要三分之二。",
+    "en": "Constitutional laws need three-quarters and some organic laws two-thirds."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "GE-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ],
+   "note": {
+    "zh": "下一届议会还要以全体至少三分之二原样批准。",
+    "en": "The next Parliament must confirm the text unchanged by at least two-thirds of all members."
+   }
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "amendmentTerritorial",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "amendmentTerritorial",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GE-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第76条第5款",
+    "quote": "ადგილობრივი თვითმმართველობის ორგანოს მიერ მისი უფლებამოსილების ფარგლებში მიღებული გადაწყვეტილება შესაბამისი თვითმმართველი ერთეულის ტერიტორიაზე შესასრულებლად სავალდებულოა.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "《地方自治法典》写地方议会的决议是规范性文件。",
+    "en": "Resolutions of the local council are normative acts under the Local Self-Government Code."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第17条",
+    "quote": "უფლებამოსილებების დელეგირება შეიძლება შესაბამისად საქართველოს საკანონმდებლო აქტით ან ავტონომიური რესპუბლიკის კანონით",
+    "source": "localCode"
+   },
+   "note": {
+    "zh": "宪法第7条第2款把权限交给宪法性法律。那部法律没有读，这里只凭《地方自治法典》写到“自治共和国的法律”，立法范围没有核实。",
+    "en": "Art. 7(2) leaves its powers to constitutional laws that have not been read. This rests only on the Local Self-Government Code's mention of laws of the autonomous republic; the scope has not been checked."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条第2款",
+    "quote": "ავტონომიური რესპუბლიკის უფლებამოსილებები და მათი განხორციელების წესი განისაზღვრება საქართველოს კონსტიტუციური კანონებით",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "权限由全国议会通过的宪法性法律规定，没有写要自治共和国同意。",
+    "en": "Its powers are set by constitutional laws passed by the national Parliament; no consent of the autonomous republic is required."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条第2款",
+    "quote": "ავტონომიური რესპუბლიკის უფლებამოსილებები და მათი განხორციელების წესი განისაზღვრება საქართველოს კონსტიტუციური კანონებით",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第71条第1款",
+    "quote": "საქართველოს პრეზიდენტი პრემიერ-მინისტრის წარდგინებით აცხადებს საომარ მდგომარეობას",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由总理提请。",
+    "en": "On the Prime Minister's submission."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第71条第1款",
+    "quote": "თუ პარლამენტი გადაწყვეტილებას არ დაამტკიცებს, იგი კენჭისყრისთანავე კარგავს იურიდიულ ძალას.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第71条第2款",
+    "quote": "საქართველოს პრეზიდენტი პრემიერ-მინისტრის წარდგინებით აცხადებს საგანგებო მდგომარეობას ქვეყნის მთელ ტერიტორიაზე ან მის რომელიმე ნაწილში",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由总理提请。",
+    "en": "On the Prime Minister's submission."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第71条第2款",
+    "quote": "ამ გადაწყვეტილებას დაუყოვნებლივ წარუდგენს პარლამენტს დასამტკიცებლად",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "议会不批准的，立即失效。",
+    "en": "If Parliament does not approve, it lapses at once."
+   }
+  }
+ ],
+ "noObjects": []
+}

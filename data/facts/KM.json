@@ -1,0 +1,1384 @@
+{
+ "country": "KM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "科摩罗",
+   "en": "Comoros"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "联盟总统",
+   "en": "President of the Union",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "联盟议会",
+   "en": "Assembly of the Union",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "联盟议会议员",
+   "en": "Deputies",
+   "entity": "deputies"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "laws"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "公民投票",
+   "en": "Referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "岛",
+   "en": "Islands",
+   "entity": "islands"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会四分之三通过",
+   "en": "Three-quarters vote in the Assembly"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "communes",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergencyExceptional",
+   "class": "emergencyRegime",
+   "zh": "非常措施（第55条）",
+   "en": "Exceptional measures (Article 55)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "une République souveraine, unitaire et démocratique",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "总则没有写地方分权。各岛的自主管理写在第99条。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The general principles do not mention decentralisation; the islands’ self-administration is in Article 99. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "une République souveraine, unitaire et démocratique",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "KM-05"
+   ],
+   "cite": {
+    "article": "Art. 54",
+    "quote": "A ce titre, il détermine et conduit la politique de la Nation",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "没有单独写行政权属于谁，按这一条填。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "No clause says who holds executive power; this follows Article 54. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "KM-23"
+   ],
+   "note": {
+    "zh": "不得组建以岛屿、地区或地方为界的政党。",
+    "en": "Parties confined to one island, region or locality are banned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "由最高法院宪法庭审查。下级法院须中止审理。",
+    "en": "The constitutional chamber of the Supreme Court decides; lower courts must stay the case."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "只写在最高法院法令里，宪法没有写。",
+    "en": "Set out in the ordinance on the Supreme Court, not in the constitution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 95",
+    "quote": "Il est assisté par le Conseil Supérieur de la Magistrature.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "账目由最高法院审查。选举委员会只写在选举法里。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "Accounts are examined by the Supreme Court. The electoral commission is set up only by the electoral code. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "KM-05",
+    "KM-16"
+   ],
+   "cite": {
+    "article": "Art. 54",
+    "quote": "la plus haute représentation de l’Union dans les relations internationales.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "条文没有用“国家元首”一词。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The text does not use the term head of state. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "KM-05",
+    "KM-16"
+   ],
+   "cite": {
+    "article": "Art. 54",
+    "quote": "la plus haute représentation de l’Union dans les relations internationales.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "条文没有用“国家元首”一词。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The text does not use the term head of state. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "KM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "KM-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KM-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forOtherGroup",
+   "basis": "law",
+   "claims": [
+    "KM-01"
+   ],
+   "note": {
+    "zh": "总统职位在各岛之间轮值，轮到的岛的人才能参选。",
+    "en": "The presidency rotates among the islands; only candidates tied to the island whose turn it is may stand."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "KM-01"
+   ],
+   "note": {
+    "zh": "总统职位在各岛之间轮值。候选人须来自轮到的岛，或在该岛实际住满10年。",
+    "en": "The presidency rotates among the islands. Candidates must come from the island whose turn it is, or have lived there for ten years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KM-21"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KM-03",
+    "KM-01"
+   ],
+   "note": {
+    "zh": "同一个岛最多连任两届。",
+    "en": "No island may hold more than two terms in a row."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ],
+   "cite": {
+    "article": "Art. 52",
+    "quote": "un mandat de cinq (5) ans renouvelable une fois.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "第23-003号组织法第4条写“在轮到的岛内可续任一次”，没有写以后能不能再参选。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "Article 4 of Organic Law 23-003 says renewable once within the island whose turn it is; it does not address running again later. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 52 à 65, 96",
+    "quote": "Elle juge le Président de l’Union en cas de haute trahison.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "通读全文，没有人能以一纸决定免去总统。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The full text gives nobody the power to dismiss the President by decision. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "KM-07"
+   ],
+   "note": {
+    "zh": "永久不能履职的，由政府提请最高法院认定。总统叛国由最高法院审判，条文没有写定罪后是否离任。",
+    "en": "The Supreme Court establishes permanent incapacity on a request from the Government. It also tries the President for high treason, but the text does not say a conviction ends the term."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "otherStandIn",
+   "basis": "law",
+   "claims": [
+    "KM-08"
+   ],
+   "note": {
+    "zh": "任命文书中排名第一的部长。就职满900天后出缺的，由轮值岛的行政长官接任。",
+    "en": "The minister named first in the act of appointment. After 900 days in office, the Governor of the island holding the presidency takes over."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "earlyElection",
+   "basis": "law",
+   "claims": [
+    "KM-08",
+    "KM-09"
+   ],
+   "note": {
+    "zh": "就职后900天内出缺的重新选举，其后由轮值岛的行政长官做完任期。",
+    "en": "An early election is held if the vacancy occurs within 900 days of taking office; after that the Governor of the island holding the presidency completes the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-06"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑。",
+    "en": "The President is the head of the Government."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-13"
+   ],
+   "cite": {
+    "article": "Arts. 60 à 93",
+    "quote": "les propositions de résolutions qui contiennent des injonctions à l’égard du Gouvernement.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有针对政府的不信任表决。第75条的不信任只针对议会议长。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The full text contains no vote of no confidence in the Government. The motion in Article 75 concerns only the Speaker. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 60 à 65, 93",
+    "quote": "adopte le budget et contrôle l’action du Gouvernement.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "全文没有写政府向谁负责。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The full text does not say to whom the Government answers. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "KM-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministerMembership",
+   "state": "stated",
+   "value": "mustLeaveSeat",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 62",
+    "quote": "Les fonctions de Ministres sont incompatibles avec l’exercice de tout mandat électif national",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KM-11"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 54 à 93",
+    "quote": "se renouvelle intégralement.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有解散议会的条文。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The full text has no clause on dissolving the Assembly. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ],
+   "note": {
+    "zh": "本院只有这一组席位。",
+    "en": "This is the chamber’s only group of seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-11"
+   ],
+   "note": {
+    "zh": "宪法说席数由法律规定。选举法典和第23-004号组织法都没有写总数。宪法第66条还写有代表海外科摩罗人的议员，第23-004号组织法没有写他们有几席、怎样选出。",
+    "en": "The constitution leaves the number to a law. Neither the electoral code nor Organic Law No. 23-004 gives a total. Article 66 of the constitution also provides for deputies representing Comorians abroad; Organic Law No. 23-004 does not say how many there are or how they are elected."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "KM-22"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KM-21"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5",
+    "quote": "majoritaire uninominal à deux tours pour un mandat de cinq ans.",
+    "source": "lo4"
+   },
+   "note": {
+    "zh": "宪法第66至73条和第23-004号组织法没有写届数上限。",
+    "en": "Articles 66 to 73 and Organic Law 23-004 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5",
+    "quote": "majoritaire uninominal à deux tours pour un mandat de cinq ans.",
+    "source": "lo4"
+   },
+   "note": {
+    "zh": "宪法第66至73条和第23-004号组织法没有写届数上限。",
+    "en": "Articles 66 to 73 and Organic Law 23-004 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5",
+    "quote": "majoritaire uninominal à deux tours pour un mandat de cinq ans.",
+    "source": "lo4"
+   },
+   "note": {
+    "zh": "宪法第66至73条和第23-004号组织法没有写届数上限。",
+    "en": "Articles 66 to 73 and Organic Law 23-004 set no limit on terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 66 à 82",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "The text gives nobody the power to dismiss a member by decision. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 69",
+    "quote": "ou change de formation politique perd automatiquement son siège",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "任内退党或改换政治团体的，自动失去席位。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "A deputy who leaves the party or changes group during the term loses the seat automatically. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 10",
+    "quote": "La déchéance est prononcée par la Chambre électorale",
+    "source": "lo4"
+   },
+   "note": {
+    "zh": "不符合参选条件的，由最高法院选举庭宣布失去资格。",
+    "en": "The electoral chamber of the Supreme Court removes a deputy found ineligible."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "KM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "judgment",
+   "claims": [
+    "KM-15"
+   ],
+   "note": {
+    "zh": "原文只写“绝对多数”，没有写按什么计算。这里按全体议员算。",
+    "en": "The text says only an absolute majority and does not name the base; this counts all deputies."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "KM-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "KM-14"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "KM-14"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KM-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "岛行政长官也能提请。组织法必须送审。",
+    "en": "Island Governors may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "岛行政长官也能提请。组织法必须送审。",
+    "en": "Island Governors may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "岛行政长官也能提请。组织法必须送审。",
+    "en": "Island Governors may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "岛行政长官也能提请。组织法必须送审。",
+    "en": "Island Governors may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ],
+   "note": {
+    "zh": "岛行政长官也能提请。组织法必须送审。",
+    "en": "Island Governors may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 172, 178",
+    "quote": "Constitutionnelle ne peuvent être promulguées.",
+    "source": "ord"
+   },
+   "note": {
+    "zh": "公布前审查的，违宪条文不得公布。",
+    "en": "In review before promulgation, a clause found unconstitutional may not be promulgated."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 185",
+    "quote": "Si la disposition contestée est déclarée contraire à la Constitution, elle est écartée du procès.",
+    "source": "ord"
+   },
+   "note": {
+    "zh": "诉讼中提出的，违宪条文在本案不用。",
+    "en": "When raised in a case, the clause is set aside in that case."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ],
+   "note": {
+    "zh": "议员提案须至少三分之一议员。",
+    "en": "A proposal by deputies needs at least a third of them."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ],
+   "note": {
+    "zh": "议员提案须至少三分之一议员。",
+    "en": "A proposal by deputies needs at least a third of them."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 113 à 115",
+    "quote": "Aucune procédure de révision ne peut être engagée ou poursuivie lorsqu’il est porté atteinte",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "第113至115条没有列出不得修改的内容。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "Articles 113 to 115 list no content that cannot be amended. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendTerritoryHarmed",
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ],
+   "note": {
+    "zh": "条文写由议会通过或者公投通过，走公投的没有写议会先表决。",
+    "en": "The text says approval by the Assembly or by referendum, and mentions no prior vote for the referendum."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "KM-19"
+   ],
+   "note": {
+    "zh": "宪法列出各岛专管的事务，只写行政长官发布决定，没有写岛上可以制定规章。",
+    "en": "The constitution lists matters reserved to the islands but mentions only decisions by the Governor, not rule-making."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "KM-19"
+   ],
+   "note": {
+    "zh": "咨询委员会，每个市镇委员会各派一人。",
+    "en": "A consultative council, with one member from each communal council."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KM-19"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "approvalControl",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106",
+    "quote": "doit être en équilibre et approuvé par l’État.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "只针对各岛预算。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "For the islands’ budgets. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "KM-24"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "KM-20"
+   ],
+   "note": {
+    "zh": "宪法只写市镇委员会就其权限作决定。地方法律没有读到。",
+    "en": "The constitution says only that communal councils take decisions within their powers; the statutes on local bodies were not available."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KM-20"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "KM-25"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [
+    "KM-20"
+   ]
+  },
+  {
+   "obj": "emergencyExceptional",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55",
+    "quote": "prend les mesures exceptionnelles exigées par les circonstances.",
+    "source": "alw"
+   },
+   "note": {
+    "zh": "须先征询部长会议、议长和最高法院。第19条还提到戒严和紧急状态，条文没有写由谁宣布。引文取自2018年7月30日公投前公布的草案全文，正式公布的文本没有找到。",
+    "en": "After consulting the Council of Ministers, the Speaker and the Supreme Court. Article 19 also mentions a state of siege and a state of emergency without saying who declares them. Quoted from the draft published before the referendum of 30 July 2018; the promulgated text was not found."
+   }
+  }
+ ]
+}

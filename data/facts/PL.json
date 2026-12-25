@@ -1,0 +1,2479 @@
+{
+ "country": "PL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "波兰",
+   "en": "Poland"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "councilOfMinisters",
+   "zh": "部长会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会两院",
+   "en": "The two chambers of parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "sejm",
+   "zh": "众议院（色姆）",
+   "en": "Sejm",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "Sejm seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalTribunal",
+   "zh": "宪法法院",
+   "en": "Constitutional Tribunal"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改第一、二、十二章以外的条文",
+   "en": "Amending provisions outside Chapters I, II and XII"
+  },
+  {
+   "id": "amendmentCoreChapters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改第一、二、十二章",
+   "en": "Amending Chapters I, II or XII"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Voivodeships"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "commune",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "Martial law"
+  },
+  {
+   "id": "emergencyMain",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyDisaster",
+   "class": "emergencyRegime",
+   "zh": "自然灾害状态",
+   "en": "State of natural disaster"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 3",
+    "quote": "Rzeczpospolita Polska jest państwem jednolitym.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 15 ust. 1",
+    "quote": "Ustrój terytorialny Rzeczypospolitej Polskiej zapewnia decentralizację władzy publicznej.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1",
+    "quote": "Rzeczpospolita Polska jest dobrem wspólnym wszystkich obywateli.",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "国名就是共和国，条文没有另写政体名称。",
+    "en": "The country’s name is a republic; no separate name for the regime is given."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "PL-30"
+   ],
+   "cite": {
+    "article": "art. 10 ust. 2",
+    "quote": "władzę wykonawczą Prezydent Rzeczypospolitej Polskiej i Rada Ministrów",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "PL-27"
+   ],
+   "cite": {
+    "article": "art. 11 ust. 1",
+    "quote": "Rzeczpospolita Polska zapewnia wolność tworzenia i działania partii politycznych.",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "第13条另外禁止几类政党。",
+    "en": "Article 13 also bans certain kinds of parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "PL-23"
+   ],
+   "cite": {
+    "article": "art. 188, 193",
+    "quote": "Każdy sąd może przedstawić Trybunałowi Konstytucyjnemu pytanie prawne co do zgodności aktu normatywnego z Konstytucją",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法写普通法院可以向宪法法院提问，没有写普通法院能自行不适用违宪法律。",
+    "en": "The constitution lets any court put a question to the Tribunal; it does not say courts may set a law aside themselves."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 79 ust. 1",
+    "quote": "ma prawo, na zasadach określonych w ustawie, wnieść skargę do Trybunału Konstytucyjnego",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须先有法院或行政机关的终局决定，只能针对所依据的法律。",
+    "en": "A final decision is needed first, and only the law it rests on can be challenged."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 45 ust. 1",
+    "quote": "Każdy ma prawo do sprawiedliwego i jawnego rozpatrzenia sprawy bez nieuzasadnionej zwłoki przez właściwy, niezależny, bezstronny i niezawisły sąd.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 80",
+    "quote": "do Rzecznika Praw Obywatelskich z wnioskiem o pomoc w ochronie swoich wolności lub praw naruszonych przez organy władzy publicznej",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 202 ust. 1",
+    "quote": "Najwyższa Izba Kontroli jest naczelnym organem kontroli państwowej.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 80",
+    "quote": "do Rzecznika Praw Obywatelskich z wnioskiem o pomoc w ochronie swoich wolności lub praw naruszonych przez organy władzy publicznej",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 208 ust. 1",
+    "quote": "Rzecznik Praw Obywatelskich stoi na straży wolności i praw człowieka i obywatela",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 213 ust. 1",
+    "quote": "Krajowa Rada Radiofonii i Telewizji stoi na straży wolności słowa, prawa do informacji oraz interesu publicznego w radiofonii i telewizji.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 227 ust. 1",
+    "quote": "Centralnym bankiem państwa jest Narodowy Bank Polski.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "PL-25"
+   ],
+   "cite": {
+    "article": "art. 186 ust. 1",
+    "quote": "Krajowa Rada Sądownictwa stoi na straży niezależności sądów i niezawisłości sędziów.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 126 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej Polskiej jest najwyższym przedstawicielem Rzeczypospolitej Polskiej i gwarantem ciągłości władzy państwowej.",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词，按职能判断：最高代表、任命总理、签署法律。",
+    "en": "The words head of state do not appear. Judged by function: highest representative, appoints the Prime Minister, signs laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ],
+   "note": {
+    "zh": "一人退出或去世的，由下一名补上。",
+    "en": "If one drops out or dies, the next in line takes the place."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ],
+   "cite": {
+    "article": "art. 127 ust. 6",
+    "quote": "wybrany zostaje kandydat, który w ponownym głosowaniu otrzymał więcej głosów",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "PL-38"
+   ],
+   "note": {
+    "zh": "至少十万名选民。",
+    "en": "At least 100,000 voters."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "PL-38"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PL-34"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ],
+   "cite": {
+    "article": "art. 127 ust. 2",
+    "quote": "jest wybierany na pięcioletnią kadencję i może być ponownie wybrany tylko raz",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ],
+   "cite": {
+    "article": "art. 127 ust. 2",
+    "quote": "jest wybierany na pięcioletnią kadencję i może być ponownie wybrany tylko raz",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "写“只能再当选一次”，没有限于连续两届。",
+    "en": "It says re-elected only once, not limited to consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-29"
+   ],
+   "cite": {
+    "article": "art. 145 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej za naruszenie Konstytucji, ustawy lub za popełnienie przestępstwa może być pociągnięty do odpowiedzialności przed Trybunałem Stanu.",
+    "source": "konst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第131、145条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 131 and 145; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "PL-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国家裁判所。",
+    "en": "The Tribunal of State."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "PL-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "因健康永久不能履职的，由两院组成的国民大会认定。",
+    "en": "Permanent incapacity for health reasons is declared by the National Assembly, both chambers sitting together."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "PL-29"
+   ],
+   "note": {
+    "zh": "只针对国家裁判所这条路：国民大会三分之二通过追诉。",
+    "en": "Only for the Tribunal of State route: the National Assembly must indict by two thirds."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "PL-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "PL-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "PL-02",
+    "PL-03"
+   ],
+   "note": {
+    "zh": "这是第一步。任命后须在众议院得到信任。",
+    "en": "This is the first step; the government must then win confidence in the Sejm."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "PL-04"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第二步，由众议院选出。",
+    "en": "Second step: the Sejm elects."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "PL-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第三步，总统再次任命，过半数信任即可。",
+    "en": "Third step: the President appoints again and a simple majority of confidence is enough."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "PL-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-11"
+   ],
+   "cite": {
+    "article": "art. 162 ust. 1",
+    "quote": "Prezes Rady Ministrów składa dymisję Rady Ministrów na pierwszym posiedzeniu nowo wybranego Sejmu.",
+    "source": "konst"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第146至162条，没有写年数。新众议院第一次开会时总理须递交辞呈。",
+    "en": "Read Articles 146 to 162; no number of years. The Prime Minister must resign at the first sitting of a new Sejm."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "PL-02",
+    "PL-03"
+   ],
+   "cite": {
+    "article": "art. 154 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej desygnuje Prezesa Rady Ministrów, który proponuje skład Rady Ministrów.",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "第一步的人选由总统指定，事后须得到众议院信任。众议院自己选出时，总统必须任命。",
+    "en": "In the first step the President designates, subject to a later confidence vote. When the Sejm itself elects, the President must appoint."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "PL-10",
+    "PL-11",
+    "PL-12"
+   ],
+   "note": {
+    "zh": "总统只在总理辞职、信任案失败或不信任通过后接受辞呈，没有别的免职权。总理自己辞职的，总统可以不接受。",
+    "en": "The President only accepts a resignation after the Prime Minister resigns, loses a confidence vote or is voted out, and has no other power to dismiss. A voluntary resignation may be refused."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PL-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 198 ust. 1",
+    "quote": "odpowiedzialność konstytucyjną przed Trybunałem Stanu ponoszą: Prezydent Rzeczypospolitej, Prezes Rady Ministrów oraz członkowie Rady Ministrów",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家裁判所能判哪些处罚由法律规定。",
+    "en": "The penalties the Tribunal of State may impose are set by statute."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "PL-09",
+    "PL-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "PL-03"
+   ],
+   "note": {
+    "zh": "第二步改由众议院先选出再任命。",
+    "en": "In the second step the Sejm elects before appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PL-03"
+   ],
+   "note": {
+    "zh": "至少半数众议员到场。第三步只要赞成多于反对。",
+    "en": "At least half of the deputies must be present. In the third step a simple majority is enough."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "PL-08",
+    "PL-09",
+    "PL-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "PL-36"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PL-08",
+    "PL-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PL-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 46,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 7,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "PL-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "PL-31"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PL-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PL-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PL-20",
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 460,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "PL-15",
+    "PL-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "预算在四个月内没有送他签署时，总统可以决定，须先听取两院议长意见。",
+    "en": "The President may decide when the budget has not reached him for signature within four months, after hearing both speakers."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PL-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "PL-07"
+   ],
+   "cite": {
+    "article": "art. 155 ust. 2",
+    "quote": "Prezydent Rzeczypospolitej skraca kadencję Sejmu i zarządza wybory",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第三次组阁仍得不到众议院信任时，条文写总统缩短众议院任期并下令选举，没有给选择余地。",
+    "en": "If the third attempt to form a government wins no confidence, the text has the President shorten the Sejm’s term and call elections, with no choice left."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "PL-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "PL-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "PL-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院自己以三分之二决议缩短，不需要理由。",
+    "en": "The Sejm may shorten its own term by two thirds without giving a reason."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "PL-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "结束后九十天内也不行。",
+    "en": "Nor within ninety days after it ends."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "basis": "law",
+   "claims": [
+    "PL-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 45,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-07"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 7,
+    "max": 20
+   },
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 201 § 2; załącznik nr 1",
+    "quote": "W okręgu wyborczym wybiera się co najmniej 7 posłów.",
+    "source": "kodeks"
+   },
+   "note": {
+    "zh": "最高20席来自附件一的华沙选区。",
+    "en": "The top figure of 20 is the Warsaw district in Annex 1."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 8,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 227 § 1",
+    "quote": "Wyborca głosuje tylko na jedną listę kandydatów, stawiając na karcie do głosowania znak „x” w kratce",
+    "source": "kodeks"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 460,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "PL-35"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PL-34"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "byPopulation",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 202 § 1",
+    "quote": "według jednolitej normy przedstawicielstwa, obliczonej przez podzielenie liczby mieszkańców kraju przez ogólną liczbę posłów",
+    "source": "kodeks"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-20"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 249 § 1",
+    "quote": "Wygaśnięcie mandatu posła niezwłocznie stwierdza Marszałek Sejmu",
+    "source": "kodeks"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第104、107条和《选举法典》关于议员资格终止的条文，没有人能自行决定免去议员。",
+    "en": "Read Articles 104 and 107 of the constitution and the Electoral Code on loss of seats; nobody can dismiss a member at will."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 107 ust. 2",
+    "quote": "uchwałą Sejmu podjętą na wniosek Marszałka Sejmu, może być pociągnięty do odpowiedzialności przed Trybunałem Stanu, który orzeka w przedmiocie pozbawienia mandatu",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "违反经商禁令时由国家裁判所裁决。",
+    "en": "The Tribunal of State rules on breaches of the business ban."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 249 § 1",
+    "quote": "Wygaśnięcie mandatu posła niezwłocznie stwierdza Marszałek Sejmu",
+    "source": "kodeks"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失参选资格等法定情形，由本院议长认定，可以向最高法院申诉。",
+    "en": "Statutory cases such as losing eligibility are established by the chamber’s speaker, with appeal to the Supreme Court."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "PL-15"
+   ],
+   "cite": {
+    "article": "art. 98 ust. 4",
+    "quote": "Wraz ze skróceniem kadencji Sejmu skrócona zostaje również kadencja Senatu.",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "随众议院一起缩短，不能单独解散参议院。",
+    "en": "Shortened together with the Sejm; the Senate cannot be dissolved alone."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PL-14"
+   ],
+   "cite": {
+    "article": "art. 98 ust. 3",
+    "quote": "Skrócenie kadencji Sejmu oznacza jednoczesne skrócenie kadencji Senatu.",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "PL-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "组不成政府、众议院任期必须缩短时，参议院一起缩短。",
+    "en": "When the Sejm’s term must be shortened because no government can be formed, the Senate’s ends with it."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ],
+   "note": {
+    "zh": "只有一名候选人时须过半。",
+    "en": "A sole candidate needs more than half."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 268 § 1",
+    "quote": "Wyborca głosuje na określonego kandydata, stawiając na karcie do głosowania znak „x”",
+    "source": "kodeks"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "PL-35"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PL-34"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“再次当选”，只对总统和宪法法院法官有限制，没有对议员的限制。",
+    "en": "A search of the constitution for re-election finds limits only for the President and constitutional judges, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PL-21"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 281 § 1",
+    "quote": "Wygaśnięcie mandatu senatora niezwłocznie stwierdza Marszałek Senatu",
+    "source": "kodeks"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第104、107条和《选举法典》关于议员资格终止的条文，没有人能自行决定免去议员。",
+    "en": "Read Articles 104 and 107 of the constitution and the Electoral Code on loss of seats; nobody can dismiss a member at will."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 107 ust. 2",
+    "quote": "uchwałą Sejmu podjętą na wniosek Marszałka Sejmu, może być pociągnięty do odpowiedzialności przed Trybunałem Stanu, który orzeka w przedmiocie pozbawienia mandatu",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "违反经商禁令时由国家裁判所裁决。",
+    "en": "The Tribunal of State rules on breaches of the business ban."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Kodeks wyborczy, art. 281 § 1",
+    "quote": "Wygaśnięcie mandatu senatora niezwłocznie stwierdza Marszałek Senatu",
+    "source": "kodeks"
+   },
+   "complete": true,
+   "note": {
+    "zh": "丧失参选资格等法定情形，由本院议长认定，可以向最高法院申诉。",
+    "en": "Statutory cases such as losing eligibility are established by the chamber’s speaker, with appeal to the Supreme Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "PL-17"
+   ],
+   "note": {
+    "zh": "也可以改为送宪法法院，两者只能选一个。预算法不能退回。",
+    "en": "The President may instead go to the Constitutional Tribunal, but not both. Budget laws cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-18"
+   ],
+   "note": {
+    "zh": "只由众议院表决，至少半数众议员到场。",
+    "en": "Only the Sejm votes, with at least half of the deputies present."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "PL-32"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "PL-33"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 21,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-33"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [
+    "PL-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "PL-33"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "PL-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "50 posłów, 30 senatorów",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 193",
+    "quote": "jeżeli od odpowiedzi na pytanie prawne zależy rozstrzygnięcie sprawy toczącej się przed sądem",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej, Marszałek Sejmu, Marszałek Senatu, Prezes Rady",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej, Marszałek Sejmu, Marszałek Senatu, Prezes Rady",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej, Marszałek Sejmu, Marszałek Senatu, Prezes Rady",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "50 posłów, 30 senatorów, Pierwszy Prezes Sądu Najwyższego, Prezes Naczelnego Sądu Administracyjnego, Prokurator Generalny, Prezes Najwyższej Izby Kontroli, Rzecznik Praw Obywatelskich",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1",
+    "quote": "50 posłów, 30 senatorów, Pierwszy Prezes Sądu Najwyższego, Prezes Naczelnego Sądu Administracyjnego, Prokurator Generalny, Prezes Najwyższej Izby Kontroli, Rzecznik Praw Obywatelskich",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 191 ust. 1 pkt 3",
+    "quote": "organy stanowiące jednostek samorządu terytorialnego",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限本职范围内的规范。",
+    "en": "Only for matters within their remit."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 193",
+    "quote": "Każdy sąd może przedstawić Trybunałowi Konstytucyjnemu pytanie prawne",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 79 ust. 1",
+    "quote": "wnieść skargę do Trybunału Konstytucyjnego",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "PL-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInEmergency",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "note": {
+    "zh": "这是众议院的线，至少半数到场。参议院须过半数赞成。",
+    "en": "This is the Sejm’s mark, with at least half present. The Senate needs more than half of the votes."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "note": {
+    "zh": "列完全部步骤，没有公投。",
+    "en": "All steps are listed and none is a referendum."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "第一、二、十二章以外的条文",
+    "en": "Provisions outside Chapters I, II and XII"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ]
+  },
+  {
+   "obj": "amendmentCoreChapters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "note": {
+    "zh": "这是众议院的线，至少半数到场。参议院须过半数赞成。",
+    "en": "This is the Sejm’s mark, with at least half present. The Senate needs more than half of the votes."
+   }
+  },
+  {
+   "obj": "amendmentCoreChapters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ],
+   "note": {
+    "zh": "五分之一众议员、参议院或总统可以在45天内要求。",
+    "en": "One fifth of deputies, the Senate or the President may ask within 45 days."
+   }
+  },
+  {
+   "obj": "amendmentCoreChapters",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "第一章（共和国）、第二章（权利和自由）、第十二章（修宪）",
+    "en": "Chapter I (the Republic), Chapter II (rights and freedoms) and Chapter XII (amendment)"
+   },
+   "basis": "law",
+   "claims": [
+    "PL-28"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 94",
+    "quote": "ustanawiają akty prawa miejscowego obowiązujące na obszarze działania tych organów",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PL-26"
+   ],
+   "cite": {
+    "article": "art. 94",
+    "quote": "ustanawiają akty prawa miejscowego obowiązujące na obszarze działania tych organów",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 229",
+    "quote": "Prezydent Rzeczypospolitej na wniosek Rady Ministrów może wprowadzić stan wojenny",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须由部长会议提议。",
+    "en": "On a proposal of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 231",
+    "quote": "Sejm może je uchylić bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów.",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "48小时内送众议院，众议院可以撤销。",
+    "en": "Sent to the Sejm within 48 hours; the Sejm may revoke it."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 229",
+    "quote": "W razie zewnętrznego zagrożenia państwa, zbrojnej napaści na terytorium Rzeczypospolitej Polskiej",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 3",
+    "quote": "zakres, w jakim mogą zostać ograniczone wolności i prawa człowieka i obywatela w czasie poszczególnych stanów nadzwyczajnych, określa ustawa",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 7",
+    "quote": "a kadencje tych organów ulegają odpowiedniemu przedłużeniu",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 234 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej na wniosek Rady Ministrów wydaje rozporządzenia z mocą ustawy",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在众议院不能集会时。",
+    "en": "Only when the Sejm cannot meet."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 233 ust. 1",
+    "quote": "w czasie stanu wojennego i wyjątkowego nie może ograniczać wolności i",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 230 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej na wniosek Rady Ministrów może wprowadzić, na czas oznaczony, nie dłuższy niż 90 dni, stan wyjątkowy",
+    "source": "konst"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须由部长会议提议。",
+    "en": "On a proposal of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 231",
+    "quote": "Sejm może je uchylić bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów.",
+    "source": "konst"
+   },
+   "note": {
+    "zh": "48小时内送众议院，众议院可以撤销。延长一次须众议院同意，最多60天。",
+    "en": "Sent to the Sejm within 48 hours; the Sejm may revoke it. One extension of up to 60 days needs the Sejm’s consent."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 90,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 230 ust. 1",
+    "quote": "Prezydent Rzeczypospolitej na wniosek Rady Ministrów może wprowadzić, na czas oznaczony, nie dłuższy niż 90 dni, stan wyjątkowy",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeUnrest",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 230 ust. 1",
+    "quote": "W razie zagrożenia konstytucyjnego ustroju państwa, bezpieczeństwa obywateli lub porządku publicznego",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeInstitutions",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 230 ust. 1",
+    "quote": "W razie zagrożenia konstytucyjnego ustroju państwa, bezpieczeństwa obywateli lub porządku publicznego",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 3",
+    "quote": "zakres, w jakim mogą zostać ograniczone wolności i prawa człowieka i obywatela w czasie poszczególnych stanów nadzwyczajnych, określa ustawa",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 7",
+    "quote": "a kadencje tych organów ulegają odpowiedniemu przedłużeniu",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 233 ust. 1",
+    "quote": "w czasie stanu wojennego i wyjątkowego nie może ograniczać wolności i",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 232",
+    "quote": "Rada Ministrów może wprowadzić na czas oznaczony, nie dłuższy niż 30 dni, stan klęski żywiołowej",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 232",
+    "quote": "Przedłużenie tego stanu może nastąpić za zgodą Sejmu.",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 232",
+    "quote": "Rada Ministrów może wprowadzić na czas oznaczony, nie dłuższy niż 30 dni, stan klęski żywiołowej",
+    "source": "konst"
+   }
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeDisaster",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 232",
+    "quote": "W celu zapobieżenia skutkom katastrof naturalnych lub awarii technicznych noszących znamiona klęski żywiołowej",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 3",
+    "quote": "zakres, w jakim mogą zostać ograniczone wolności i prawa człowieka i obywatela w czasie poszczególnych stanów nadzwyczajnych, określa ustawa",
+    "source": "konst"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 228 ust. 7",
+    "quote": "a kadencje tych organów ulegają odpowiedniemu przedłużeniu",
+    "source": "konst"
+   },
+   "complete": true
+  }
+ ]
+}

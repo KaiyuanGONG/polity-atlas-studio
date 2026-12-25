@@ -1,0 +1,11 @@
+PREFIX pa: <urn:polity-atlas:vocab:>
+PREFIX d: <urn:polity-atlas:data:>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?route ?stepNumber ?actor ?action ?office ?mode ?id WHERE {
+  VALUES ?route {d:route.FR.entry.text d:route.DE.entry.first d:route.JP.entry.agreed}
+  ?route pa:step ?step .
+  ?step pa:position ?stepNumber ; pa:member ?id .
+  ?id a pa:LawClaim ; pa:subject ?actor ; pa:action ?action ; pa:object ?office ; pa:mode ?mode .
+  ?action skos:broader* ?category .
+  VALUES ?category {d:action.nomination d:action.election d:action.designation d:action.appointment}
+} ORDER BY ?route ?stepNumber

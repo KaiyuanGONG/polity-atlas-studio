@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>纸模零件陈列</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/src/ui/fonts.css">
+<style>
+html,body{margin:0;height:100%;background:#14111f;color:#f1eadb;font:15px/1.5 "LXGW WenKai",sans-serif;overflow:hidden}
+#c{position:fixed;inset:52px 0 0;width:100%;height:calc(100% - 52px);touch-action:none}
+#bar{position:fixed;inset:0 0 auto;height:52px;display:flex;gap:14px;align-items:center;padding:0 14px;z-index:2;white-space:nowrap;overflow:auto hidden}
+#bar button{font:inherit;color:inherit;background:#2d2747;border:0;border-radius:6px;min-height:36px;padding:0 12px;cursor:pointer}#bar button[aria-pressed=true]{background:#ecd09a;color:#211d36}
+#names{position:fixed;inset:52px 0 0;pointer-events:none}#names b{position:absolute;transform:translate(-50%,0);font-weight:400;font-size:14px;background:#211d36;padding:1px 8px;border-radius:4px;white-space:nowrap}
+</style>
+<div id="bar"></div><canvas id="c"></canvas><div id="names"></div>
+<script type="module">
+/* 零件一件一格。网址参数：g 第几组，day 昼夜，u 摊开几成，act 活动件走到几成，one 只看这一件，turn 转多少度，lang */
+import { Renderer } from '/src/paper/engine/gl.ts';
+import { palette } from '/src/paper/engine/tone.ts';
+import { box, ink, makeInk } from '/src/paper/engine/geom.ts';
+import { D2R } from '/src/paper/engine/math.ts';
+import { View } from '/src/paper/play/view.ts';
+import * as K from '/src/paper/kit/index.ts';
+import { GROUPS } from './kit-list.js';
+
+const q = new URLSearchParams(location.search), num = (k, d) => (q.has(k) ? +q.get(k) : d);
+const st = { g: num('g', 0), day: num('day', 1), u: num('u', 0), act: num('act', 0.6), turn: num('turn', -26), one: q.get('one') || '', lang: q.get('lang') || 'zh' };
+const cv = document.getElementById('c'), names = document.getElementById('names'), bar = document.getElementById('bar'), R = new Renderer(cv), V = new View(); let cells = [], cam, kit, raf = 0;
+const load = async () => {
+  window.ready = false; const all = Object.entries(GROUPS)[st.g][1].filter(([n]) => !st.one || n === st.one); await K.loadFonts('0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ名牌法律文书选票日历议事厅还没核实不签批准解散提案任命印章卷轴族谱');
+  kit = new K.Kit(st.lang); cells = []; const w = innerWidth, h = innerHeight - 52, n = all.length, cols = st.one ? 1 : Math.max(1, Math.round(Math.sqrt((n * w) / h / 0.95))), rows = Math.ceil(n / cols), S = 6.4;
+  const pad = box(-cols * S, cols * S, -0.1, 0, -rows * S * 1.6, rows * S * 1.6, 'page'); pad.f = [ink(pad.f[5], K.PT.wall)]; pad.ground = true; const only = all[0][0] === 'turntable'; if (!only) kit.desk.sub('pad', pad);
+  all.forEach(([name, make, size = 5, act], i) => { const p = make(kit, K), x = ((i % cols) - (cols - 1) / 2) * S, z = (Math.floor(i / cols) - (rows - 1) / 2) * S * 2.1; kit.place(p, { at: [x, z], turn: st.turn, scale: (S * 0.8) / size }); cells.push({ name, p, x, z, act }); });
+  cam = { el: 30 * D2R, s: Math.min(w / (cols * S), h / (rows * S * 1.05 + 1.2)), cx: w / 2, cy: h / 2 + 70 }; if (only) Object.assign(cam, { s: Math.min(w / 26, h / 16), cy: h / 2 }); const d = Math.min(2, devicePixelRatio || 1); cv.width = w * d; cv.height = h * d;
+  names.replaceChildren(...cells.map((c) => { const b = document.createElement('b'); b.textContent = c.name; const s = cam.s; b.style.left = cam.cx + s * c.x + 'px'; b.style.top = cam.cy + s * (c.z + 3.1) * Math.sin(cam.el) + 'px'; return b; }));
+  const t0 = performance.now(); await R.load(kit.scene, palette(), Math.min(64, cam.s * d * 0.8)); Object.assign(window, { ms: performance.now() - t0, pages: R.atlas.pages, tris: R.n }); draw(); window.ready = true;
+};
+const draw = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => { for (const r of kit.rises) r.fold?.unfold(st.u); for (const l of kit.lifts) l.node.m = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, st.act > 0.99 ? l.up * 0.6 : 0, 0]; for (const c of cells) { c.act?.(c.p, st.act, K); c.p.node.m = K.mul(K.T(c.x, 0, c.z), K.RY(st.turn * D2R), K.S(Math.hypot(c.p.node.m[0], c.p.node.m[3], c.p.node.m[6]))); }
+  R.sync(); const glows = st.day < 0.5 ? kit.glows.map((g) => { const p = g.node.at(g.p), a = Math.cos(cam.el), b = Math.sin(cam.el); return { x: cam.cx + cam.s * p[0], y: cam.cy - cam.s * (p[1] * a - p[2] * b), r: g.r * cam.s * 0.7, a: g.a }; }) : [];
+  R.draw({ w: innerWidth, h: innerHeight - 52, dpr: cv.width / innerWidth, cam, day: st.day, lamp: { x: innerWidth / 2, y: innerHeight / 2, r: innerWidth * 0.55 }, sun: V.sun(st.day), strokes: [], glows }); }); };
+const btn = (t, on, fn) => { const b = document.createElement('button'); b.textContent = t; b.setAttribute('aria-pressed', on()); b.onclick = () => { fn(); [...bar.querySelectorAll('button')].forEach((x) => x.up?.()); }; b.up = () => b.setAttribute('aria-pressed', on()); return b; };
+const range = (t, k, a, b) => { const l = document.createElement('label'), i = document.createElement('input'); i.type = 'range'; i.min = a; i.max = b; i.step = 0.01; i.value = st[k]; i.oninput = () => { st[k] = +i.value; draw(); }; l.append(t + ' ', i); return l; };
+bar.append(...Object.keys(GROUPS).map((g, i) => btn(g, () => st.g === i, () => { st.g = i; st.one = ''; load(); })), range('摊开', 'u', 0, 1), range('活动件', 'act', 0, 1), range('转', 'turn', -180, 180), range('昼夜', 'day', 0, 1));
+let x0 = null; cv.onpointerdown = (e) => { x0 = e.clientX; cv.setPointerCapture(e.pointerId); }; cv.onpointermove = (e) => { if (x0 === null) return; st.turn += (e.clientX - x0) * 0.4; x0 = e.clientX; draw(); }; cv.onpointerup = () => (x0 = null);
+addEventListener('resize', load); Object.assign(window, { st, draw, load, R, get kit() { return kit; } }); load().catch((e) => { window.failed = String(e.stack || e); console.error(e); });
+</script></html>

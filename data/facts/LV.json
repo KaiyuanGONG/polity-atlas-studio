@@ -1,0 +1,1456 @@
+{
+ "country": "LV",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "拉脱维亚",
+   "en": "Latvia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "国家总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "内阁总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（立法机关）",
+   "en": "Saeima as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "saeima",
+   "zh": "议会（萨埃马）",
+   "en": "Saeima",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "members",
+   "partOf": "soleChamber",
+   "zh": "议员席位",
+   "en": "Seats in the Saeima"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "Two-thirds vote of the Saeima"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过，并须公投",
+   "en": "Vote of the Saeima and a referendum"
+  },
+  {
+   "id": "amendmentByInitiative",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "选民提案，议会不照样通过就公投",
+   "en": "Voters’ draft, put to a referendum if not adopted unchanged"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "councils",
+   "zh": "市镇和国家级城市",
+   "en": "Municipalities and state cities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "非常状态",
+   "en": "State of exception"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读全文。第3条列出组成领土的四个地区，序言提到领土统一，第101条写选举地方政府，都没有写国家是联邦、单一、不可分或实行分权。",
+    "en": "Read the whole text. Article 3 lists the four regions that make up the territory, the preamble mentions its unity and Article 101 covers electing local governments; none says the state is federal, unitary, indivisible or decentralised."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "2. pants; nosaukums",
+    "quote": "Latvijas Republikas Satversme",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "国名是拉脱维亚共和国，第1条也称它是独立的共和国。",
+    "en": "The name is the Republic of Latvia, and Article 1 also calls it an independent republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "LV-08"
+   ],
+   "cite": {
+    "article": "58. pants",
+    "quote": "Ministru kabinetam ir padotas valsts pārvaldes iestādes.",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "宪法没有“行政权属于”一句，按国家行政机关都归内阁管认定。《内阁组织法》第2条写内阁行使行政权。",
+    "en": "The Constitution has no clause saying who holds executive power; this rests on all state administrative bodies being under the Cabinet. Section 2 of the Cabinet Structure Law says the Cabinet exercises executive power."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "LV-23"
+   ],
+   "cite": {
+    "article": "102. pants",
+    "quote": "Ikvienam ir tiesības apvienoties biedrībās, politiskās partijās un citās sabiedriskās organizācijās.",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "原文写人人有权结成社团、政党和其他社会组织。",
+    "en": "The text gives everyone the right to join together in associations, political parties and other public organisations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "LV-19"
+   ],
+   "cite": {
+    "article": "85. pants",
+    "quote": "Satversmes tiesa ir tiesīga atzīt par spēkā neesošiem likumus un citus aktus vai to daļas.",
+    "source": "satversme"
+   },
+   "complete": true,
+   "note": {
+    "zh": "通读宪法，没有写普通法院可以自己不适用违宪法律。审案的法院可以向宪法法院提请（《宪法法院法》第17条）。",
+    "en": "Read the whole Constitution; nothing lets ordinary courts set a law aside themselves. A court hearing a case may apply to the Constitutional Court (Section 17 of the Constitutional Court Law)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "92. pants",
+    "quote": "Ikviens var aizstāvēt savas tiesības un likumiskās intereses taisnīgā tiesā.",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "个人向宪法法院申诉的路写在《宪法法院法》第17条，不在宪法里，所以没有计入。",
+    "en": "The individual complaint to the Constitutional Court is in Section 17 of the Constitutional Court Law, not in the Constitution, so it is not counted."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "87. pants",
+    "quote": "Valsts kontrole ir neatkarīga koleģiāla iestāde.",
+    "source": "satversme"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "LV-18"
+   ],
+   "cite": {
+    "article": "41. pants",
+    "quote": "Valsts Prezidents reprezentē valsti starptautiski, ieceļ Latvijas, kā arī pieņem citu valstu diplomātiskos priekšstāvjus.",
+    "source": "satversme"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。他对外代表国家、接受外国使节，并公布法律。",
+    "en": "The text never says head of state. The President represents the state, receives envoys and promulgates laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "note": {
+    "zh": "条文写至少 51 票，议会共 100 人。",
+    "en": "The text requires at least 51 votes; the Saeima has 100 members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "cite": {
+    "article": "Saeimas kārtības rullis 26. pants",
+    "quote": "Vēlēšanas turpina, līdz viens no kandidātiem iegūst ievēlēšanai nepieciešamo balsu skaitu.",
+    "source": "rules"
+   },
+   "note": {
+    "zh": "没有写最多几轮。一直没人够票，就重新提名再选。",
+    "en": "No maximum is given. If nobody reaches the mark, new nominations are made and the election starts again."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 51,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "otherRunoffEntry",
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "note": {
+    "zh": "第二轮所有候选人都参加；从第三轮起，每轮去掉上一轮票最少的一人。",
+    "en": "All candidates enter the second round; from the third on, the one with fewest votes in the last round is dropped."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "note": {
+    "zh": "仍须至少 51 票。",
+    "en": "At least 51 votes are still needed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Saeimas kārtības rullis 25. pants",
+    "quote": "Kandidatūras Prezidija locekļu un Valsts prezidenta amatiem deputāti iesniedz Prezidijam rakstveidā.",
+    "source": "rules"
+   },
+   "note": {
+    "zh": "由议员书面提出，没有写最少几人。",
+    "en": "Submitted in writing by members; no minimum number is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "cite": {
+    "article": "39. pants",
+    "quote": "Viena un tā pati persona nevar būt par Valsts Prezidentu ilgāk kā astoņus gadus no vietas.",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "条文按年数写：连续任职不超过八年，一任四年，合两届。",
+    "en": "The text counts years: no more than eight in a row, which is two four-year terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "cite": {
+    "article": "39. pants",
+    "quote": "Viena un tā pati persona nevar būt par Valsts Prezidentu ilgāk kā astoņus gadus no vietas.",
+    "source": "satversme"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第39条只限制连续八年，没有写一生的总数。",
+    "en": "Article 39 limits only eight years in a row and gives no lifetime total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ],
+   "cite": {
+    "article": "39. pants",
+    "quote": "Viena un tā pati persona nevar būt par Valsts Prezidentu ilgāk kā astoņus gadus no vietas.",
+    "source": "satversme"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第39条的八年只指连续任职，没有累计上限。",
+    "en": "The eight years in Article 39 are consecutive; there is no cumulative limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第50至54条没有写谁能以一人决定免去总统。",
+    "en": "Articles 50 to 54 let no single person dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LV-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体议员三分之二。",
+    "en": "Two thirds of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "LV-11"
+   ],
+   "cite": {
+    "article": "50. pants",
+    "quote": "Ja tautas nobalsošanā vairāk nekā puse no nodotām balsīm izsakās pret Saeimas atlaišanu, tad Valsts Prezidents uzskatāms par atlaistu",
+    "source": "satversme"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统提议解散议会，公投过半反对，总统即离任。",
+    "en": "If the President proposes dissolving the Saeima and more than half vote against it, the President leaves office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "LV-02"
+   ],
+   "note": {
+    "zh": "至少一半议员。",
+    "en": "At least half of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "LV-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "60. pants",
+    "quote": "Ministru kabineta sēdes vada ministru prezidents",
+    "source": "satversme"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LV-03",
+    "LV-04"
+   ],
+   "note": {
+    "zh": "总统请一人组阁，议会对他的内阁表示信任后就上任，没有另外的任命手续。",
+    "en": "The President calls on a person to form the Cabinet, which takes office once the Saeima votes confidence; there is no separate act of appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LV-03"
+   ],
+   "cite": {
+    "article": "56. pants",
+    "quote": "Ministru kabinetu sastāda persona, kuru uz to aicina Valsts Prezidents.",
+    "source": "satversme"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第55至63条、《内阁组织法》第12至21条没有写年数；新一届议会开会时内阁算辞职。",
+    "en": "Articles 55 to 63 and Sections 12 to 21 of the Cabinet Structure Law give no years; the Cabinet is deemed to resign when a new Saeima meets."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "LV-03",
+    "LV-04"
+   ],
+   "note": {
+    "zh": "请谁组阁由总统自己定，没有写标准；内阁要过议会的信任表决。",
+    "en": "The President decides whom to call on and no standard is given; the Cabinet must win a confidence vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第55至63条、《内阁组织法》第19条没有写谁能以一人决定免去总理。",
+    "en": "Neither Articles 55 to 63 nor Section 19 of the Cabinet Structure Law lets a single person dismiss the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "LV-06",
+    "LV-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "LV-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LV-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对总理或内阁表示不信任时。预算案一读或二读被否决也算不信任。",
+    "en": "Where the vote is against the Prime Minister or the Cabinet. Rejecting the budget bill at first or second reading also counts."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第59条和议事规则第29条没有要求同时选出接任人。",
+    "en": "Article 59 and Section 29 of the Rules of Procedure do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-05"
+   ],
+   "note": {
+    "zh": "议会的委员会也可以提出。",
+    "en": "A committee of the Saeima may also propose it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "LV-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LV-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LV-04"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "LV-11",
+    "LV-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两条路都由公投决定：总统提议解散，或十分之一选民提议罢免整个议会。",
+    "en": "Both routes are decided by referendum: a dissolution proposed by the President, or a recall of the whole Saeima proposed by one tenth of voters."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "LV-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "LV-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十分之一选民。",
+    "en": "At least one tenth of voters."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterPopularVote",
+   "basis": "law",
+   "claims": [
+    "LV-10",
+    "LV-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两条路都不限理由，但都要先交选民表决。",
+    "en": "Neither route needs a stated reason, but both go to the voters first."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Saeimas vēlēšanu likums 8. pants",
+    "quote": "Centrālā vēlēšanu komisija nosaka katrā vēlēšanu apgabalā ievēlējamo deputātu skaitu proporcionāli vēlēšanu apgabala vēlētāju skaitam",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "全国五个选区分 100 席，每区席数每次按选民人数算，法律没有写数目。",
+    "en": "Five districts share 100 seats; the number for each is worked out from voter numbers each time and is not in the Law."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "sainteLague",
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ],
+   "cite": {
+    "article": "Saeimas vēlēšanu likums 38. pants",
+    "quote": "par katru kandidātu sarakstu nodoto vēlēšanu zīmju skaitu dala secīgi ar 1, 3, 5, 7 un tā tālāk",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ],
+   "note": {
+    "zh": "选举法只写一次投票。",
+    "en": "The Law provides for one vote only."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ],
+   "cite": {
+    "article": "Saeimas vēlēšanu likums 38. pants",
+    "quote": "kuri kopā pa visu Latviju saņēmuši mazāk par pieciem procentiem no nodoto balsu kopskaita",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "分母是参加投票的人数，即有效选票封套的总数。",
+    "en": "The base is the number of people who voted, meaning the total of valid ballot envelopes."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "openOrder",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Saeimas vēlēšanu likums 39. pants",
+    "quote": "Ievēlēti ir tie kandidāti, kuri saņēmuši lielāko balsu skaitu",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "选民可以给名单上的人加票或减票，按各人得票排次序。",
+    "en": "Voters may mark candidates for or against, and candidates rank by their own totals."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "LV-15"
+   ],
+   "note": {
+    "zh": "原文写超过 21 岁。",
+    "en": "The text says older than 21."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读宪法，并读选举法第4至6条，没有届数或累计年数限制。",
+    "en": "Read the whole Constitution and Sections 4 to 6 of the Election Law; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读宪法，并读选举法第4至6条，没有届数或累计年数限制。",
+    "en": "Read the whole Constitution and Sections 4 to 6 of the Election Law; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读宪法，并读选举法第4至6条，没有届数或累计年数限制。",
+    "en": "Read the whole Constitution and Sections 4 to 6 of the Election Law; there is no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第14、18条和议事规则第4、18条没有写谁能以一人决定免去议员。",
+    "en": "Articles 14 and 18 and Sections 4 and 18 of the Rules of Procedure let no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Saeimas kārtības rullis 18. pants",
+    "quote": "Deputāts, kurš izdarījis noziedzīgu nodarījumu, uzskatāms par izslēgtu no Saeimas sastāva ar dienu, kad stājas spēkā notiesājošs spriedums vai prokurora priekšraksts par sodu.",
+    "source": "rules"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有罪判决或检察官的处罚令生效，即算除名。",
+    "en": "The member is deemed expelled once a conviction or a prosecutor’s penal order takes effect."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Saeimas kārtības rullis 18. pants",
+    "quote": "Deputātu ar Saeimas lēmumu var izslēgt no Saeimas sastāva",
+    "source": "rules"
+   },
+   "complete": true,
+   "note": {
+    "zh": "例如当选违反选举法、任不相容职务、一次常会缺席过半。",
+    "en": "For example, election in breach of the Election Law, holding an incompatible post, or missing over half the sittings of a session."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "LV-17"
+   ],
+   "note": {
+    "zh": "另可把公布推迟两个月，其间十分之一选民要求就交公投。",
+    "en": "The President may also suspend publication for two months, and one tenth of voters may then require a referendum."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第71条只写议会不改法律，总统就不能再次反对，没有写要多少票；第24条的一般规则是到场议员过半数。",
+    "en": "Article 71 only says that if the Saeima does not amend the law the President may not object again; no majority is given. The general rule in Article 24 is a majority of members present."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "LV-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "LV-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "LV-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "LV-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五名议员。",
+    "en": "At least five members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "LV-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十分之一选民。",
+    "en": "At least one tenth of voters."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LV-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "LV-19"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五名议员。",
+    "en": "At least five members."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十分之一选民。",
+    "en": "At least one tenth of voters."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "至少三分之二议员出席，三读。",
+    "en": "At least two thirds of members must attend, with three readings."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "第76条列完步骤没有公投；第77条列出哪些条文才要公投。",
+    "en": "Article 76 lists the steps with no referendum; Article 77 names the articles that need one."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "至少三分之二议员出席，三读。",
+    "en": "At least two thirds of members must attend, with three readings."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "须全体有投票权的人至少一半赞成。",
+    "en": "At least half of all those entitled to vote must agree."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "第一、二、三、四、六、七十七条",
+    "en": "Articles 1, 2, 3, 4, 6 and 77"
+   },
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ]
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "议会不照原样通过，草案才走这条路，所以不靠议会的票数。",
+    "en": "The draft takes this route only when the Saeima has not adopted it unchanged, so no parliamentary majority is needed."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LV-24"
+   ],
+   "note": {
+    "zh": "须全体有投票权的人至少一半赞成。",
+    "en": "At least half of all those entitled to vote must agree."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "LV-22"
+   ],
+   "cite": {
+    "article": "Pašvaldību likums 44. pants",
+    "quote": "Dome atbilstoši likumā vai Ministru kabineta noteikumos ietvertam pilnvarojumam izdod saistošos noteikumus.",
+    "source": "localLaw"
+   },
+   "note": {
+    "zh": "由普通法律授权，宪法没有写规章权。",
+    "en": "The power comes from ordinary law; the Constitution does not mention it."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "62. pants",
+    "quote": "ministru kabinetam ir tiesības izsludināt izņēmuma stāvokli, par to divdesmit četru stundu laikā paziņojot Saeimas prezidijam, kuram šāds ministru kabineta lēmums nekavējoties jāceļ priekšā Saeimai",
+    "source": "satversme"
+   },
+   "note": {
+    "zh": "二十四小时内通知议会主席团，主席团须立即提交议会。",
+    "en": "The Presidium of the Saeima must be told within 24 hours and must put the decision before the Saeima at once."
+   }
+  }
+ ]
+}

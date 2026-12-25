@@ -1,0 +1,1436 @@
+{
+ "country": "KR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "大韩民国",
+   "en": "Republic of Korea"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "国务总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "以总统为首的政府",
+   "en": "Government headed by the President",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "National Assembly",
+   "entity": "assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "地区选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "deputiesList",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "比例代表席位",
+   "en": "Proportional list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "宪法法院",
+   "en": "Constitutional Court",
+   "entity": "constitutionalCourt"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "statutoryReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会通过后公投",
+   "en": "Passed by the Assembly, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "地方自治团体",
+   "en": "Local governments",
+   "entity": "localGovernments"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "戒严",
+   "en": "Martial law"
+  },
+  {
+   "id": "emergencyOrders",
+   "class": "emergencyRegime",
+   "zh": "紧急处分和紧急命令",
+   "en": "Emergency measures and orders"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第117条第1款",
+    "quote": "지방자치단체는 주민의 복리에 관한 사무를 처리하고 재산을 관리하며, 법령의 범위 안에서 자치에 관한 규정을 제정할 수 있다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写单一制、联邦或地方分权。地方自治在第八章。",
+    "en": "A search of the whole Constitution finds no mention of unitary, federal or decentralised. Local autonomy is in chapter 8."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第1款",
+    "quote": "대한민국은 민주공화국이다.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "KR-03"
+   ],
+   "cite": {
+    "article": "第66条第4款",
+    "quote": "행정권은 대통령을 수반으로 하는 정부에 속한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写行政权属于以总统为首的政府。",
+    "en": "The text vests executive power in the Government headed by the President."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "KR-23"
+   ],
+   "cite": {
+    "article": "第8条第1款",
+    "quote": "정당의 설립은 자유이며, 복수정당제는 보장된다.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "公职选举法第192条第4款",
+    "quote": "비례대표국회의원 또는 비례대표지방의회의원이 소속정당의 합당ㆍ해산 또는 제명외의 사유로 당적을 이탈ㆍ변경하거나 2 이상의 당적을 가지고 있는 때에는",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "只限比例代表议员自行退党、换党或同时有两个党籍。政党合并、解散或开除的不算。",
+    "en": "Only for proportional members who leave or change party or hold two memberships, not where the party merges, dissolves or expels them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "KR-35"
+   ],
+   "note": {
+    "zh": "法院遇到法律是否违宪的问题，须提请宪法法院。命令、规则和处分由大法院终审。",
+    "en": "Courts must refer the constitutionality of statutes to the Constitutional Court. The Supreme Court has the last word on decrees, regulations and measures."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "KR-35"
+   ],
+   "cite": {
+    "article": "宪法法院法第68条第1款",
+    "quote": "공권력의 행사 또는……로 인하여 헌법상 보장된 기본권을 침해받은 자는 헌법재판소에 헌법소원심판을 청구할 수 있다.",
+    "source": "courtAct"
+   },
+   "note": {
+    "zh": "宪法第111条写由法律规定。须先用尽其他救济。",
+    "en": "Art. 111 of the Constitution leaves the details to statute. Other remedies must be used up first."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "KR-35"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第27条第1款",
+    "quote": "모든 국민은 헌법과 법률이 정한 법관에 의하여 법률에 의한 재판을 받을 권리를 가진다.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第26条",
+    "quote": "국가는 청원에 대하여 심사할 의무를 진다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "向国家机关书面请愿，国家有审查的义务。",
+    "en": "Written petition to state bodies, which the state must examine."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第97条",
+    "quote": "국가의 세입ㆍ세출의 결산, 국가 및 법률이 정한 단체의 회계검사와 행정기관 및 공무원의 직무에 관한 감찰을 하기 위하여 대통령 소속하에 감사원을 둔다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "监查院，设在总统之下。",
+    "en": "Board of Audit and Inspection, placed under the President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第97条",
+    "quote": "행정기관 및 공무원의 직무에 관한 감찰을 하기 위하여 대통령 소속하에 감사원을 둔다",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "也由监查院监察公务员履职。",
+    "en": "The same board also inspects how officials perform their duties."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第114条第1款",
+    "quote": "선거와 국민투표의 공정한 관리 및 정당에 관한 사무를 처리하기 위하여 선거관리위원회를 둔다.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第66条第1款",
+    "quote": "대통령은 국가의 원수이며, 외국에 대하여 국가를 대표한다.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "KR-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ],
+   "note": {
+    "zh": "只有一名候选人时，要得到全体选民至少三分之一的票。最高票并列的，由国会决定。",
+    "en": "A sole candidate needs the votes of at least one-third of all registered voters. A tie for first place is decided by the Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "KR-34"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KR-33"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-02"
+   ],
+   "note": {
+    "zh": "条文只写不得再任，当过总统的以后都不能再选。",
+    "en": "The text only bars holding the office again, at any time."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-12"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "KR-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "KR-11"
+   ],
+   "note": {
+    "zh": "国会以在任议员至少三分之二通过弹劾。",
+    "en": "The Assembly impeaches by at least two-thirds of its sitting members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 6,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "KR-12"
+   ],
+   "note": {
+    "zh": "九名裁判官里至少六人赞成。",
+    "en": "At least six of the nine justices."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "governmentHeadStandsIn",
+   "basis": "law",
+   "claims": [
+    "KR-13"
+   ],
+   "note": {
+    "zh": "国务总理代行；总理不能代行的，按法律规定的国务委员顺序。",
+    "en": "The Prime Minister acts; failing that, members of the State Council in the order set by law."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "assistingPremier",
+   "basis": "law",
+   "claims": [
+    "KR-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "KR-04",
+    "KR-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-05",
+    "KR-07"
+   ],
+   "note": {
+    "zh": "读了第86条，没有写年数。",
+    "en": "Art. 86 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "KR-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "KR-04",
+    "KR-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "KR-07",
+    "KR-09"
+   ],
+   "note": {
+    "zh": "弹劾决议书送达以后不能免职。",
+    "en": "Not after an impeachment resolution has been served."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "KR-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "KR-10"
+   ],
+   "note": {
+    "zh": "经国会弹劾后由宪法法院裁判。",
+    "en": "By the Constitutional Court after impeachment by the Assembly."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "KR-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "KR-04"
+   ],
+   "note": {
+    "zh": "只就国务总理人选表决。",
+    "en": "The vote concerns the Prime Minister only."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KR-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "KR-08",
+    "KR-09"
+   ],
+   "note": {
+    "zh": "国会可以建议总统免去国务总理或国务委员，没有约束力。",
+    "en": "The Assembly may recommend that the President dismiss the Prime Minister or State Council members; it is not binding."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KR-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "KR-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-06",
+    "KR-29"
+   ],
+   "note": {
+    "zh": "读了第61至63、66、86至89条，没有写政府向谁负责。总理辅佐总统、奉总统之命统管各部；国会可以要求出席答询。",
+    "en": "Arts. 61 to 63, 66 and 86 to 89 do not say to whom the Government answers. The Prime Minister assists the President and directs ministries by the President's order; the Assembly may summon them to answer questions."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-16"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-15"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有解散国会的规定。宪法法院在判决里也说总统没有这项权力。",
+    "en": "A search of the whole Constitution finds nothing on dissolving the Assembly. The Constitutional Court has also said the President has no such power."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KR-E02"
+   ],
+   "note": {
+    "zh": "选区席位只看候选人得票，不受名单影响。",
+    "en": "Constituency seats depend only on votes for candidates."
+   }
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 254,
+   "basis": "law",
+   "claims": [
+    "KR-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KR-34"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KR-33"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "KR-16"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "开除或认定没有资格，都要在任议员至少三分之二。",
+    "en": "Expulsion or a finding of disqualification needs at least two-thirds of sitting members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第136条第2款",
+    "quote": "의원이 법률에 규정된 피선거권이 없게 되었을 때에는 퇴직한다.",
+    "source": "assemblyAct"
+   },
+   "note": {
+    "zh": "失去法律规定的被选资格的，当然离职。",
+    "en": "A member who loses the legal right to stand leaves automatically."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesConstituency",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KR-17",
+    "KR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 46,
+   "basis": "law",
+   "claims": [
+    "KR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "KR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-18"
+   ],
+   "note": {
+    "zh": "原门槛是名单票百分之三或五个选区席位，写在公职选举法第189条第1款。宪法法院2026年1月29日判它违宪，当天失效，到2026年12月24日没有替代条文。",
+    "en": "The former threshold, 3 per cent of list votes or five constituency seats, stood in art. 189(1) of the Public Official Election Act. The Constitutional Court struck it down on 29 January 2026 with immediate effect, and by 24 December 2026 no replacement had been enacted."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "partialSeatOffset",
+   "basis": "law",
+   "claims": [
+    "KR-E02",
+    "KR-E03"
+   ],
+   "note": {
+    "zh": "应得席减去选区席以后只补一半。",
+    "en": "Only half of the gap after deducting constituency seats is filled."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "KR-17",
+    "KR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 46,
+   "basis": "law",
+   "claims": [
+    "KR-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KR-34"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KR-33"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "KR-16"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KR-17"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "开除或认定没有资格，都要在任议员至少三分之二。",
+    "en": "Expulsion or a finding of disqualification needs at least two-thirds of sitting members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "公职选举法第192条第4款",
+    "quote": "비례대표국회의원 또는 비례대표지방의회의원이 소속정당의 합당ㆍ해산 또는 제명외의 사유로 당적을 이탈ㆍ변경하거나 2 이상의 당적을 가지고 있는 때에는",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "自行退党或换党的当然离职；失去被选资格的也一样（国会法第136条）。",
+    "en": "A member who leaves or changes party leaves the seat automatically, as does one who loses the right to stand (art. 136 of the National Assembly Act)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42、64条",
+    "quote": "의원을 제명하려면 국회재적의원 3분의 2 이상의 찬성이 있어야 한다.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "KR-31"
+   ],
+   "note": {
+    "zh": "只能整案退回。",
+    "en": "Only the whole bill may be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "KR-31"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "宪法法院法第47条第2款",
+    "quote": "위헌으로 결정된 법률 또는 법률의 조항은 그 결정이 있는 날부터 효력을 상실한다.",
+    "source": "courtAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "KR-27"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "KR-28"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "KR-24"
+   ],
+   "note": {
+    "zh": "在法令范围内。限制权利、设定义务或罚则的，要有法律授权。",
+    "en": "Within national laws and decrees. Limits on rights, duties or penalties need a basis in statute."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第77条",
+    "quote": "계엄을 선포한 때에는 대통령은 지체없이 국회에 통고하여야 한다.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentNone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第77条",
+    "quote": "계엄을 선포한 때에는 대통령은 지체없이 국회에 통고하여야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只须立即通知国会。国会以在任议员过半数要求解除的，总统必须解除。",
+    "en": "The Assembly need only be notified at once. If a majority of its sitting members demand an end, the President must lift it."
+   }
+  },
+  {
+   "obj": "emergencyOrders",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第76条",
+    "quote": "대통령은 내우ㆍ외환ㆍ천재ㆍ지변 또는 중대한 재정ㆍ경제상의 위기에 있어서",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyOrders",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第76条第3、4款",
+    "quote": "대통령은 제1항과 제2항의 처분 또는 명령을 한 때에는 지체없이 국회에 보고하여 그 승인을 얻어야 한다.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "得不到批准的，从那时起失效。",
+    "en": "Without approval it lapses from that moment."
+   }
+  }
+ ],
+ "noObjects": []
+}

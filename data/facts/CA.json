@@ -1,0 +1,1633 @@
+{
+ "country": "CA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "加拿大",
+   "en": "Canada"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "君主",
+   "en": "The Sovereign",
+   "entity": "crown"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "governorGeneral",
+   "zh": "总督",
+   "en": "Governor General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总理和内阁",
+   "en": "Prime Minister and Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "加拿大议会",
+   "en": "Parliament of Canada",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "houseOfCommons",
+   "zh": "众议院",
+   "en": "House of Commons",
+   "partOf": "parliament"
+  },
+  {
+   "id": "commonsSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院席位",
+   "en": "Seats of the House of Commons",
+   "entity": "commonsMembers"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senateSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位",
+   "en": "Seats of the Senate",
+   "entity": "senator"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "联邦立法程序",
+   "en": "Making federal laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "加拿大最高法院",
+   "en": "Supreme Court of Canada"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律",
+   "en": "Judicial review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般程序：两院和三分之二的省",
+   "en": "General procedure: both Houses and two-thirds of the provinces"
+  },
+  {
+   "id": "amendmentUnanimous",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一致程序：两院和全部省",
+   "en": "Unanimous procedure: both Houses and every province"
+  },
+  {
+   "id": "amendmentAffected",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "只涉及部分省的条款",
+   "en": "Provisions applying to some but not all provinces"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "由联邦议会单独修改",
+   "en": "Amendment by Parliament alone"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各省",
+   "en": "Provinces",
+   "entity": "provincialLegislatures"
+  },
+  {
+   "id": "unitsTerritories",
+   "class": "territorialUnit",
+   "zh": "领地",
+   "en": "Territories"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, preamble",
+    "quote": "federally united into One Dominion under the Crown",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "依据是1867年《宪法法》序言。",
+    "en": "The basis is the preamble of the Constitution Act, 1867."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, preamble",
+    "quote": "federally united into One Dominion under the Crown of the United Kingdom of Great Britain and Ireland",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文，没有称国家为君主国或共和国的用词。序言只写在王权之下联合。",
+    "en": "Both Constitution Acts were searched. Neither calls the country a monarchy or a republic; the preamble only speaks of uniting under the Crown."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 9",
+    "quote": "The Executive Government and Authority of and over Canada is hereby declared to continue and be vested in the Queen.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按惯例由总理和内阁决定怎样行使（CA-04）。",
+    "en": "By convention the Prime Minister and Cabinet decide how it is used (CA-04)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-25"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文，没有提到政党。政党写在《加拿大选举法》里。",
+    "en": "Both Constitution Acts were searched and do not mention parties, which are dealt with in the Canada Elections Act."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "CA-35",
+    "CA-22"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "高等法院可以宣告法律无效；下级法院和有权适用宪章的裁判机构只能在本案不适用。",
+    "en": "Superior courts may declare a law invalid; inferior courts and tribunals with Charter jurisdiction may only decline to apply it in the case before them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1982, s. 24(1)",
+    "quote": "may apply to a court of competent jurisdiction",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 9",
+    "quote": "The Executive Government and Authority of and over Canada is hereby declared to continue and be vested in the Queen.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文，没有设审计、监察、人权或选举机构的条文；这些机构由普通法律设立，例如《加拿大选举法》里的首席选举官。",
+    "en": "Both Constitution Acts were searched and set up no audit, ombudsman, human rights or election body. Such bodies exist under ordinary Acts, such as the Chief Electoral Officer under the Canada Elections Act."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "practice",
+   "claims": [
+    "CA-04"
+   ],
+   "note": {
+    "zh": "惯例：总督的绝大多数权力照总理和内阁的建议行使。",
+    "en": "Convention: nearly all of the Governor General’s powers are used on the advice of the Prime Minister and Cabinet."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "CA-01",
+    "CA-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "《宪法法》没有用“国家元首”一词。第9条把行政权归于君主，1947年敕书授权总督代行。官方说明称君主为国家元首。",
+    "en": "The Constitution Acts do not use the words head of state. Section 9 vests executive authority in the Sovereign and the 1947 Letters Patent authorise the Governor General to exercise it. Official guides call the Sovereign head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "CA-01"
+   ],
+   "note": {
+    "zh": "2013年法同意英国法案的修改，其中包括取消男性优先。",
+    "en": "The 2013 Act assented to the changes in the UK bill, including on gender precedence."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "CA-01",
+    "CA-41"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01",
+    "CA-41"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "两部《宪法法》和2013年《王位继承法》没有写年数。",
+    "en": "The Constitution Acts and the Succession to the Throne Act, 2013 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01",
+    "CA-41"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文并读了2013年《王位继承法》，没有写谁可以免去君主。",
+    "en": "The Constitution Acts and the Succession to the Throne Act, 2013 give nobody power to dismiss the Sovereign."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-01",
+    "CA-41"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文并读了2013年《王位继承法》，没有写谁可以让君主离任。议事手册提到“废黜”，没有写程序。",
+    "en": "Both Constitution Acts were searched in full and the 2013 succession Act read; none says who may remove the Sovereign. The House manual mentions deposition without giving a procedure."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "practice",
+   "claims": [
+    "CA-41"
+   ],
+   "note": {
+    "zh": "议事手册写去世、退位或废黜时换君主。",
+    "en": "The Commons manual speaks of death, abdication or deposition."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "CA-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CA-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Procedure and Practice ¶ 1.4",
+    "quote": "The Sovereign appoints the Governor General by commission under the Great Seal of Canada on the recommendation of the Prime Minister.",
+    "source": "manualSystem"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两部《宪法法》全文，没有写总督任期。惯例一般五年。1947年敕书只有第2条存件。",
+    "en": "The Constitution Acts were searched and give no term. By convention it is generally five years. Only article II of the 1947 Letters Patent is held locally."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "practice",
+   "claims": [
+    "CA-02"
+   ],
+   "note": {
+    "zh": "惯例：由总理推荐，君主任命。",
+    "en": "Convention: the Prime Minister recommends and the Sovereign appoints."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Procedure and Practice ¶ 1.4",
+    "quote": "with the notable exception of the power to appoint or dismiss Governors General",
+    "source": "manualSystem"
+   },
+   "note": {
+    "zh": "据议事手册：免职权仍在君主手里，没有写理由。",
+    "en": "According to the Commons manual the power to dismiss remains with the Sovereign; no grounds are given."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Procedure and Practice ¶ 1.4",
+    "quote": "with the notable exception of the power to appoint or dismiss Governors General",
+    "source": "manualSystem"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Procedure and Practice ¶ 1.4",
+    "quote": "Tenure is “at pleasure” and, by convention, generally five years, although terms have been extended to as long as seven years.",
+    "source": "manualSystem"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "How Canadians Govern Themselves, Constitutional Monarchy",
+    "quote": "the head of government —the Prime Minister, who actually directs the governing of the country",
+    "source": "hereditary"
+   },
+   "complete": true,
+   "note": {
+    "zh": "惯例和官方说明。两部《宪法法》只在宪制会议的条文里提到总理。",
+    "en": "Convention and official guides. The Constitution Acts mention the Prime Minister only in connection with constitutional conferences."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "practice",
+   "claims": [
+    "CA-06",
+    "CA-05"
+   ],
+   "note": {
+    "zh": "惯例：由总督选定并任命。",
+    "en": "Convention: chosen and appointed by the Governor General."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "practice",
+   "claims": [
+    "CA-06"
+   ],
+   "note": {
+    "zh": "惯例：由总督任命。",
+    "en": "Convention: appointed by the Governor General."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "CA-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "两部《宪法法》没有写。议事手册写一届政府没有最长期限。",
+    "en": "The Constitution Acts are silent. The Commons manual says a Ministry has no fixed maximum duration."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-11"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "CA-06",
+    "CA-07"
+   ],
+   "note": {
+    "zh": "惯例：须选最有条件得到众议院信任的人，一般是赢得最多席位的政党的领袖。",
+    "en": "Convention: the person best placed to obtain the confidence of the House, generally the leader of the party with the most seats."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "practice",
+   "claims": [
+    "CA-14"
+   ],
+   "note": {
+    "zh": "惯例和官方说明：议事手册引1947年敕书第5条，把免去总理列为总督的保留权力，没有列情形，联邦一级从未用过。两部《宪法法》没有写；第5条原文没有存件。",
+    "en": "Convention and official account: citing clause V of the Letters Patent 1947, the House manual lists dismissing the Prime Minister as a reserve power of the Governor General, names no cases and says it has never been used federally. The Constitution Acts are silent; clause V itself is not held locally."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "practice",
+   "claims": [
+    "CA-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：众议院信任表决失败后，政府应辞职或请求解散。",
+    "en": "Convention: after defeat on confidence in the House, the government resigns or seeks dissolution."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "practice",
+   "claims": [
+    "CA-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例上的保留权力，联邦一级从未用过。",
+    "en": "A reserve power under convention, never used at the federal level."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "practice",
+   "claims": [
+    "CA-10",
+    "CA-29"
+   ],
+   "note": {
+    "zh": "惯例：须得到众议院多数议员支持。",
+    "en": "Convention: the support of a majority of the House is needed."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "CA-05",
+    "CA-06",
+    "CA-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "两部《宪法法》没有上任表决。惯例只看能不能得到众议院信任。",
+    "en": "The Constitution Acts have no vote on taking office. By convention only the confidence of the House matters."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "practice",
+   "claims": [
+    "CA-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：辞职或请求解散。两部《宪法法》和众议院《议事规则》都没有定义。",
+    "en": "Convention: resign or seek dissolution. Neither the Constitution Acts nor the Standing Orders define it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "CA-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "议事手册讲信任惯例的一节没有要求先选出接任人。",
+    "en": "The section of the Commons manual on the confidence convention does not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "practice",
+   "claims": [
+    "CA-29"
+   ],
+   "note": {
+    "zh": "惯例：总理和内阁须有众议院多数议员的信任。",
+    "en": "Convention: the Prime Minister and Cabinet need the confidence of a majority of the House."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 343,
+   "basis": "law",
+   "claims": [
+    "CA-16"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "practice",
+   "claims": [
+    "CA-13",
+    "CA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：由总理请求。多数政府的请求总督会同意；少数政府的，总督可以自行裁量，1926年拒绝过一次。1867年《宪法法》第50条只写由总督解散。",
+    "en": "Convention: at the Prime Minister’s request. A majority government’s request is granted; with a minority government the Governor General may exercise discretion, and refused once in 1926. Section 50 of the 1867 Act only says the Governor General dissolves."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ],
+   "note": {
+    "zh": "得票最多者当选；最高票相同时另行补选。",
+    "en": "The candidate with the most votes wins; a tie for first leads to a by-election."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-16"
+   ],
+   "note": {
+    "zh": "院里只有一组选举席位。",
+    "en": "There is only one group of elected seats."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Canada Elections Act s. 151",
+    "quote": "mark the ballot with a cross or other mark in the circular space opposite the name of the candidate of his or her choice",
+    "source": "electionsAct"
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 343,
+   "basis": "law",
+   "claims": [
+    "CA-16"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CA-34"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CA-16"
+   ],
+   "note": {
+    "zh": "最长五年，可以提前解散。《选举法》另定第四年十月选举。",
+    "en": "At most five years; the House may be dissolved sooner. The Elections Act sets a polling day in October of the fourth year."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Canada Elections Act s. 65",
+    "quote": "The following persons are not eligible to be a candidate",
+    "source": "electionsAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《加拿大选举法》第65条、《加拿大议会法》第21至35条和1867年《宪法法》第37至52条，没有届数或累计年数限制。",
+    "en": "Section 65 of the Canada Elections Act, sections 21 to 35 of the Parliament of Canada Act and sections 37 to 52 of the Constitution Act, 1867 were read; none limits terms or years."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Canada Elections Act s. 65",
+    "quote": "The following persons are not eligible to be a candidate",
+    "source": "electionsAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《加拿大选举法》第65条、《加拿大议会法》第21至35条和1867年《宪法法》第37至52条，没有届数或累计年数限制。",
+    "en": "Section 65 of the Canada Elections Act, sections 21 to 35 of the Parliament of Canada Act and sections 37 to 52 of the Constitution Act, 1867 were read; none limits terms or years."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Canada Elections Act s. 65",
+    "quote": "The following persons are not eligible to be a candidate",
+    "source": "electionsAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《加拿大选举法》第65条、《加拿大议会法》第21至35条和1867年《宪法法》第37至52条，没有届数或累计年数限制。",
+    "en": "Section 65 of the Canada Elections Act, sections 21 to 35 of the Parliament of Canada Act and sections 37 to 52 of the Constitution Act, 1867 were read; none limits terms or years."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-15"
+   ]
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Parliament of Canada Act s. 35",
+    "quote": "the seat of the member is vacated and the member’s election becomes void",
+    "source": "parliament"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《加拿大议会法》第21至35条，没有人能以决定免去议员。",
+    "en": "Sections 21 to 35 of the Parliament of Canada Act give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Parliament of Canada Act s. 35",
+    "quote": "the seat of the member is vacated and the member’s election becomes void",
+    "source": "parliament"
+   },
+   "note": {
+    "zh": "接受不能兼任的职务，或当选省议员并就任的（第23条），席位自动空出。",
+    "en": "The seat falls vacant if the member accepts an incompatible office or takes a seat in a provincial legislature (s. 23)."
+   }
+  },
+  {
+   "obj": "commonsSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Procedure and Practice, ch. 4, introduction",
+    "quote": "Only the House has the power to expel a member.",
+    "source": "manualSystem",
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/ch04-1-e.html"
+   },
+   "note": {
+    "zh": "议事手册：只有众议院可以把议员除名。",
+    "en": "House manual: only the House may expel a member."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 105,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ],
+   "note": {
+    "zh": "可以经君主指示增加四名或八名，最多113名。",
+    "en": "Four or eight more may be added at the Sovereign’s direction, up to 113."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了1867年《宪法法》第21至36、50条。解散只写众议院，参议员任职到75岁。",
+    "en": "Sections 21 to 36 and 50 of the Constitution Act, 1867 were read. Only the House of Commons can be dissolved; senators serve until 75."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CA-18",
+    "CA-19"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 105,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ],
+   "note": {
+    "zh": "最多113席。",
+    "en": "At most 113."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第29条第2款写任职到75岁，没有年数。",
+    "en": "Section 29(2) has senators serve until the age of 75, with no number of years."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "practice",
+   "claims": [
+    "CA-19"
+   ],
+   "note": {
+    "zh": "惯例：总督按总理推荐任命。1867年《宪法法》第24、32条没有写谁推荐。",
+    "en": "Convention: the Governor General appoints on the Prime Minister’s recommendation. Sections 24 and 32 of the 1867 Act name no recommender."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 31",
+    "quote": "The Place of a Senator shall become vacant in any of the following Cases",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了1867年《宪法法》第21至36条，没有人能以决定免去参议员。",
+    "en": "Sections 21 to 36 of the Constitution Act, 1867 give nobody power to dismiss a senator."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 31",
+    "quote": "The Place of a Senator shall become vacant in any of the following Cases",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "连续两个会期缺席、效忠外国、破产、犯重罪、不再符合财产或居住条件的，席位空出。",
+    "en": "The place falls vacant on absence for two consecutive sessions, foreign allegiance, bankruptcy, conviction of a serious crime, or loss of the property or residence qualification."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "CA-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "资格和空缺有争议时，由参议院裁定（第33条）。",
+    "en": "The Senate decides disputes over qualifications and vacancies (s. 33)."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "toRetirementAge",
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "ageLimit",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "CA-20"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "CA-32"
+   ],
+   "cite": {
+    "article": "Procedure and Practice, ch. 1, n. 33",
+    "quote": "convention dictates a Governor General will always give assent to a bill which has passed both Houses of Parliament",
+    "source": "manualSystem"
+   },
+   "note": {
+    "zh": "条文：1867年《宪法法》第55条写总督“依其裁量”御准、不予御准或保留；第56条写君主会同枢密院两年内可以废止已御准的法律。惯例：两院通过的法案总督一律御准，从来没有拒绝过政府法案。",
+    "en": "Text: under section 55 of the Constitution Act, 1867 the Governor General “according to his Discretion” assents, withholds assent or reserves the bill; under section 56 the Sovereign in Council may disallow an Act within two years. Convention: a bill passed by both Houses always receives assent, and a government bill has never been refused."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CA-32"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了1867年《宪法法》第55至57条，没有写不予御准以后怎样再通过。",
+    "en": "Sections 55 to 57 of the Constitution Act, 1867 were read; they do not say how a bill could pass after assent is withheld."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "CA-22",
+    "CA-35"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "高等法院宣告的，按1982年《宪法法》第52条第1款在抵触范围内无效。",
+    "en": "When declared by a superior court: under section 52(1) of the Constitution Act, 1982 the law is of no force or effect to the extent of the inconsistency."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Charterpedia, s. 52(1), analysis 2(v)",
+    "quote": "When an inferior tribunal finds legislation inconsistent with the Charter, the finding only applies to the matter before it.",
+    "source": "justice52"
+   },
+   "complete": true,
+   "note": {
+    "zh": "下级法院和裁判机构认定的，只对本案有效。",
+    "en": "A finding by an inferior court or tribunal applies only to the matter before it."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 49",
+    "quote": "Questions arising in the House of Commons shall be decided by a Majority of Voices other than that of the Speaker",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "两院各以决议通过；第36、49条写按多数声音决定。减损省的权力的，每院须全体成员过半（第38条第2款）。参议院180天内不通过的，众议院可以再次通过而越过它（第47条）。",
+    "en": "Resolutions of both Houses, decided by a majority of voices under sections 36 and 49. Amendments that derogate from provincial powers need a majority of all members in each House (s. 38(2)). If the Senate does not act within 180 days, the Commons may pass the resolution again without it (s. 47)."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CA-26"
+   ],
+   "note": {
+    "zh": "读了1982年《宪法法》第38至49条，步骤列全而没有公投。",
+    "en": "Sections 38 to 49 of the Constitution Act, 1982 list every step and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "unitsCounted"
+   },
+   "basis": "law",
+   "claims": [
+    "CA-26"
+   ],
+   "note": {
+    "zh": "十个省里至少七个，合计人口至少占各省总人口一半。",
+    "en": "At least seven of the ten provinces, with at least half the population of all the provinces."
+   }
+  },
+  {
+   "obj": "amendmentUnanimous",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CA-27"
+   ],
+   "note": {
+    "zh": "两院各以决议通过。参议院180天内不通过的，众议院可以再次通过而越过它（第47条）。",
+    "en": "Resolutions of both Houses. If the Senate does not act within 180 days, the Commons may pass the resolution again without it (s. 47)."
+   }
+  },
+  {
+   "obj": "amendmentUnanimous",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CA-27"
+   ],
+   "note": {
+    "zh": "读了1982年《宪法法》第38至49条，步骤列全而没有公投。",
+    "en": "Sections 38 to 49 of the Constitution Act, 1982 list every step and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentUnanimous",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "unitsCounted"
+   },
+   "basis": "law",
+   "claims": [
+    "CA-27"
+   ]
+  },
+  {
+   "obj": "amendmentAffected",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CA-39"
+   ],
+   "note": {
+    "zh": "两院各以决议通过。参议院180天内不通过的，众议院可以再次通过而越过它（第47条）。",
+    "en": "Resolutions of both Houses. If the Senate does not act within 180 days, the Commons may pass the resolution again without it (s. 47)."
+   }
+  },
+  {
+   "obj": "amendmentAffected",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CA-39"
+   ],
+   "note": {
+    "zh": "读了1982年《宪法法》第38至49条，步骤列全而没有公投。",
+    "en": "Sections 38 to 49 of the Constitution Act, 1982 list every step and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentAffected",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "unitsCounted"
+   },
+   "basis": "law",
+   "claims": [
+    "CA-39"
+   ],
+   "note": {
+    "zh": "只算修改所涉及的省。",
+    "en": "Counting only the provinces to which the amendment applies."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CA-28"
+   ],
+   "note": {
+    "zh": "按普通法律通过，须两院都通过。只限联邦行政机关和两院的事项，第41、42条列出的除外。",
+    "en": "Passed as an ordinary Act by both Houses. Limited to the federal executive and the two Houses, except matters listed in sections 41 and 42."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CA-28"
+   ],
+   "note": {
+    "zh": "读了1982年《宪法法》第38至49条，步骤列全而没有公投。",
+    "en": "Sections 38 to 49 of the Constitution Act, 1982 list every step and include no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "CA-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CA-26",
+    "CA-37"
+   ],
+   "note": {
+    "zh": "减损省立法权的修改须按一般程序由各省批准，反对的省可以不适用。",
+    "en": "Amendments derogating from provincial legislative powers need provincial approval under the general procedure, and a dissenting province is exempt."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CA-23"
+   ],
+   "cite": {
+    "article": "Constitution Act, 1867, s. 92",
+    "quote": "In each Province the Legislature may exclusively make Laws in relation to Matters coming within the Classes of Subjects next hereinafter enumerated",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第92条列的专有事项各省相同。个别条款因省而异：第93A条让第93条的几款不适用于魁北克，第94条的法律统一条款只写安大略、新斯科舍和新不伦瑞克。这些不改变各省的地位。",
+    "en": "The exclusive subjects in section 92 are the same for every province. A few clauses differ: section 93A disapplies parts of section 93 to Quebec, and section 94 on uniform laws names only Ontario, Nova Scotia and New Brunswick. They do not give a province a different status."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Yukon Act, s 18(1)",
+    "quote": "The Legislature may make laws in relation to the following classes of subjects in respect of Yukon",
+    "source": "yukonAct"
+   },
+   "note": {
+    "zh": "育空、西北地区、努纳武特的议会依联邦法律立法：《育空法》第18条、《西北地区法》第18条、《努纳武特法》第23条。",
+    "en": "The legislatures of Yukon, the Northwest Territories and Nunavut make laws under federal Acts: Yukon Act s 18, Northwest Territories Act s 18, Nunavut Act s 23."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Nunavut Act, s 23(1)",
+    "quote": "Subject to any other Act of Parliament, the Legislature may make laws in relation to the following classes of subjects",
+    "source": "nunavutAct"
+   },
+   "note": {
+    "zh": "权力来自联邦普通法律，联邦议会可以修改，不在宪法里。《努纳武特法》写明领地立法权受其他联邦法律限制。",
+    "en": "The powers come from ordinary federal Acts that Parliament can amend, not from the Constitution. The Nunavut Act makes the territorial power subject to any other Act of Parliament."
+   }
+  },
+  {
+   "obj": "unitsTerritories",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitution Act, 1867 (consolidation), Explanatory Notes, 2",
+    "quote": "provisions of the Constitution Act, 1871 authorizing Parliament to legislate for any territory not included in a province",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "省的权限写在宪法里；领地不属于任何省，由联邦议会依1871年《宪法法》为它们立法，地位和省不同。",
+    "en": "Provincial powers are in the Constitution. Territories lie outside the provinces and Parliament legislates for them under the Constitution Act, 1871, so their status differs."
+   }
+  }
+ ]
+}

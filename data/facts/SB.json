@@ -1,0 +1,1426 @@
+{
+ "country": "SB",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "所罗门群岛",
+   "en": "Solomon Islands"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国王（元首）",
+   "en": "The Sovereign (Head of State)",
+   "entity": "sovereign"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "governorGeneral",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会",
+   "en": "National Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "国民议会",
+   "en": "National Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "constituencySeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats",
+   "entity": "member"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "高等法院审理宪法申请",
+   "en": "Constitutional applications to the High Court",
+   "entity": "constitutionalCase"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Altering the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款：三分之二",
+   "en": "Ordinary provisions: two-thirds"
+  },
+  {
+   "id": "amendmentThreeQuarters",
+   "class": "amendmentRoute",
+   "entity": "entrenchedAmendment",
+   "partOf": "amendment",
+   "zh": "特别保护的条款：四分之三",
+   "en": "Specially protected provisions: three-quarters"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "entity": "draftConstitution",
+   "partOf": "amendment",
+   "zh": "经制宪会议整体改换宪法",
+   "en": "Replacing the Constitution through a Constituent Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各省",
+   "en": "Provinces"
+  },
+  {
+   "id": "unitsHoniara",
+   "class": "territorialUnit",
+   "zh": "霍尼亚拉市",
+   "en": "Honiara city"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Preamble, pledge (e)",
+    "quote": "provide within the framework of our national unity for the decentralisation of power",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在序言的承诺里。全文没有自称联邦或单一制国家。",
+    "en": "This is one of the pledges in the preamble. The text does not call the country federal or unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1(1)–(2)",
+    "quote": "Her Majesty shall be the Head of State of Solomon Islands",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，第1条和国名都没有写君主国或共和国。",
+    "en": "The full text was searched. Neither section 1 nor the name calls the country a monarchy or a republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 30(1)",
+    "quote": "The executive authority of the people of Solomon Islands is vested in the Head of State.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "可以由总督代为行使；总督须照内阁建议行事（第30、31条）。",
+    "en": "It may be exercised by the Governor-General, who must act on the advice of the Cabinet (ss 30, 31)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 13(1)",
+    "quote": "in particular to form or belong to political parties or to form or belong to trade unions or other associations",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "SB-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第83条和第18条写向高等法院申请。第18条第3款写下级法院遇到基本权利问题时移送高等法院。",
+    "en": "Applications go to the High Court under sections 18 and 83. Section 18(3) has lower courts refer questions on fundamental rights to the High Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 18(1)",
+    "quote": "apply to the High Court for redress",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss 96–97",
+    "quote": "There shall be an Ombudsman, whose office shall be a public office.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 108(1)",
+    "quote": "There shall be an Auditor-General whose office shall be a",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 57(1)",
+    "quote": "There shall be an Electoral Commission consisting of",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由议长任主席。",
+    "en": "Chaired by the Speaker."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "SB-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法和法律服务委员会。",
+    "en": "Judicial and Legal Service Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 31(1)",
+    "quote": "the Governor-General shall act in accordance with the advice of the Cabinet or of a Minister acting under the general authority of the Cabinet",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法条文。听别人意见或者由总督自己判断的事除外。",
+    "en": "Written in the Constitution, except where the Governor-General acts on other advice or in deliberate judgment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1(2)",
+    "quote": "Her Majesty shall be the Head of State of Solomon Islands",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ],
+   "note": {
+    "zh": "第144条第2款写君主包括英国王位的继承人。",
+    "en": "Under section 144(2) the Sovereign includes heirs and successors to the throne of the United Kingdom."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第1、27、30条和第144条第2款，没有写年数。",
+    "en": "Sections 1, 27, 30 and 144(2) were read; no number of years is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索“Head of State”的全部条文，没有写谁可以免去君主。",
+    "en": "All provisions on the Head of State were searched; nobody is given power to dismiss the Sovereign."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索“Head of State”的全部条文，没有写提前离任。王位怎样失去按英国法律。",
+    "en": "All provisions on the Head of State were searched; none deals with early departure. How the Crown is lost is a matter of United Kingdom law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "SB-01"
+   ],
+   "note": {
+    "zh": "由继承人接续。",
+    "en": "Succeeded by heirs."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 27(1)",
+    "quote": "who shall be the representative of the Head of State in Solomon Islands",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ],
+   "note": {
+    "zh": "议会通过请求书定下人选，元首照此任命。",
+    "en": "Parliament settles the person in an address and the Head of State appoints accordingly."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Standing Orders, Order 76",
+    "quote": "such election shall be carried out in the manner prescribed by Order 5",
+    "source": "standingOrders"
+   },
+   "note": {
+    "zh": "宪法没有写。议事规则写需要选举时照选总理的办法：全体议员过半；只剩两人时票多者胜。",
+    "en": "The Constitution does not say. Standing Orders use the method for electing the Prime Minister: a majority of all members, or the higher vote once only two remain."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Standing Orders, Order 76",
+    "quote": "such election shall be carried out in the manner prescribed by Order 5",
+    "source": "standingOrders"
+   },
+   "note": {
+    "zh": "每轮淘汰票最少的人，直到有人当选。",
+    "en": "The lowest candidate drops out after each ballot until someone is elected."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SB-02",
+    "SB-13"
+   ],
+   "note": {
+    "zh": "须具备当选议员的资格。",
+    "en": "Must be qualified for election to Parliament."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第27条第4款写总共不超过两任，没有单写连任。",
+    "en": "Section 27(4) limits the total to two terms and has no separate rule on consecutive terms."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "SB-02"
+   ],
+   "note": {
+    "zh": "条文写“应由元首按议会的请求书任命”。",
+    "en": "The text says the Governor-General shall be appointed by the Head of State in accordance with an address from Parliament."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "SB-03"
+   ],
+   "note": {
+    "zh": "须有议会全体三分之二支持的请求书，理由限于行为不当或议会规定的其他原因。",
+    "en": "An address supported by two-thirds of all members is needed, for misbehaviour or another cause prescribed by Parliament."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SB-03"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 144(1)",
+    "quote": "\"absolute majority\" means at least one half of all the members plus one",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按议事规则第5条和第76条，须得全体议员过半。",
+    "en": "Under Standing Orders 5 and 76 a candidate needs an absolute majority of the members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 36(1)–(2)",
+    "quote": "The Cabinet shall be summoned by the Prime Minister.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "召集并主持内阁，提出部长人选。",
+    "en": "Summons and presides over the Cabinet and advises on the appointment of ministers."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ],
+   "note": {
+    "zh": "须全体议员至少一半再加一人；只剩两人时票多者当选。",
+    "en": "At least half of all members plus one; once only two remain, the higher vote wins."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ],
+   "note": {
+    "zh": "每轮淘汰票最少的人，直到只剩两人。",
+    "en": "The lowest candidate drops out after each ballot until two remain."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-08",
+    "SB-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第34条没有写年数。大选后议员开会选总理时职位空出。",
+    "en": "Section 34 gives no number of years. The office falls vacant when members meet to elect a Prime Minister after a general election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ],
+   "note": {
+    "zh": "由议员选出，总督只公布结果，没有任命手续。",
+    "en": "Elected by the members; the Governor-General announces the result and makes no appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "SB-07"
+   ],
+   "note": {
+    "zh": "不信任决议通过后，总督必须免职。没有别的免职权。",
+    "en": "The Governor-General must remove the Prime Minister once the resolution passes and has no other power to dismiss."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SB-06",
+    "SB-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SB-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是议员（因解散除外），或当选议长、副议长的，职位空出。",
+    "en": "The office falls vacant on loss of the seat other than by dissolution, or on election as Speaker or Deputy Speaker."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "SB-07",
+    "SB-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 144(1)",
+    "quote": "\"absolute majority\" means at least one half of all the members plus one",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "SB-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "SB-07",
+    "SB-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总督必须免去总理；选出新总理时其他部长的职位空出（第34条第6款a项）。",
+    "en": "The Governor-General must remove the Prime Minister; other ministers’ offices fall vacant when a new Prime Minister is elected (s 34(6)(a))."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-06",
+    "SB-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第34条，不信任动议不须提名接任人；通过后议员再开会选举。",
+    "en": "Section 34 was read. The motion need not name a successor; members meet afterwards to elect one."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "SB-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46、47条，议会只写由选出的人组成。",
+    "en": "Sections 46 and 47 were read; Parliament consists of elected persons."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SB-14",
+    "SB-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须全体议员过半决定，总督必须照办。四年届满自动解散。",
+    "en": "By decision of an absolute majority of all members, which the Governor-General must carry out. Parliament stands dissolved after four years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act 2018, Schedule, ballot paper",
+    "quote": "PUT A MARK IN THE BOX OF YOUR CHOICE",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SB-13"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12",
+    "SB-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55、73条，没有届数或累计年数限制。",
+    "en": "Sections 46 to 55 and 73 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12",
+    "SB-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55、73条，没有届数或累计年数限制。",
+    "en": "Sections 46 to 55 and 73 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12",
+    "SB-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46至55、73条，没有届数或累计年数限制。",
+    "en": "Sections 46 to 55 and 73 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49至52条，没有人能以决定免去议员。",
+    "en": "Sections 49 to 52 give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 50",
+    "quote": "A member of Parliament shall vacate his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "连续两次会议缺席、失格、被判六个月以上监禁等情形下席位空出。",
+    "en": "The seat is vacated on absence from two consecutive meetings, disqualification, a sentence of six months or more, and other listed grounds."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 52(1)(b)",
+    "quote": "any member of Parliament has vacated his seat therein or is required",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有争议的由高等法院裁定。",
+    "en": "The High Court decides disputed cases."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SB-12"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-17"
+   ],
+   "note": {
+    "zh": "第59条第2款写总督“应立即同意”。",
+    "en": "Section 59(2) says the Governor-General shall assent to it forthwith."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 2",
+    "quote": "that other law shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SB-22"
+   ],
+   "note": {
+    "zh": "两次分别的宣读，每次最后表决都要达到。",
+    "en": "Required at the final vote on each of two separate readings."
+   }
+  },
+  {
+   "obj": "amendmentTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SB-22"
+   ]
+  },
+  {
+   "obj": "amendmentTwoThirds",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SB-22"
+   ]
+  },
+  {
+   "obj": "amendmentThreeQuarters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SB-23"
+   ],
+   "note": {
+    "zh": "两次分别的宣读，每次最后表决都要达到。",
+    "en": "Required at the final vote on each of two separate readings."
+   }
+  },
+  {
+   "obj": "amendmentThreeQuarters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SB-23"
+   ]
+  },
+  {
+   "obj": "amendmentThreeQuarters",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SB-23"
+   ]
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-24"
+   ],
+   "note": {
+    "zh": "今天没有这条路。2023年第18号法加入这一程序，没有找到生效公告，按还没施行处理；法律内容见另一条。",
+    "en": "This route is not available today. Act No. 18 of 2023 adds it, but no commencement notice was found, so it is treated as not yet in force; the other entry gives its content."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Act No. 18 of 2023, s 61(16)",
+    "quote": "if it is supported by a three quarters majority of the votes cast from all members of Parliament",
+    "source": "assemblyAct"
+   },
+   "force": "notYetInForce",
+   "note": {
+    "zh": "原文写“全体议员所投票的四分之三”。先由制宪会议以所投票过半通过。2023年第18号法加入第61条第6至18款。没有找到生效公告；条文写制宪会议应在2024年12月31日前开会。",
+    "en": "The text says a three quarters majority of the votes cast from all members. The Constituent Assembly votes first, by more than half of the votes cast. Inserted as section 61(6) to (18) by Act No. 18 of 2023. No commencement notice was found; the text has the Assembly sit before 31 December 2024."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SB-24"
+   ],
+   "note": {
+    "zh": "今天没有这条路。2023年第18号法加入这一程序，没有找到生效公告，按还没施行处理；法律内容见另一条。",
+    "en": "This route is not available today. Act No. 18 of 2023 adds it, but no commencement notice was found, so it is treated as not yet in force; the other entry gives its content."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SB-24"
+   ],
+   "force": "notYetInForce",
+   "note": {
+    "zh": "2023年第18号法加入第61条第6至18款。没有找到生效公告；条文写制宪会议应在2024年12月31日前开会。",
+    "en": "Inserted as section 61(6) to (18) by Act No. 18 of 2023. No commencement notice was found; the text has the Assembly sit before 31 December 2024."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "SB-20"
+   ],
+   "cite": {
+    "article": "Provincial Government Act 1997 s 31(1)",
+    "quote": "A Provincial Assembly has power to make laws only if",
+    "source": "provincialAct"
+   },
+   "note": {
+    "zh": "立法权来自普通法律，宪法第114条只写由议会规定各省的治理。省议会在法律列出的事项内制定法令，可以修改附表所列的部分法律（第30、31条）。中央部长只有在国民议会否决，或高等法院认为超出权限时，才能不同意（第32条）。",
+    "en": "The power comes from an ordinary Act; section 114 of the Constitution only leaves provincial government to Parliament. Within listed subjects a provincial assembly makes Ordinances, which may amend certain scheduled laws (ss 30, 31). The minister may withhold assent only if Parliament disallows the Ordinance or the High Court finds it outside the assembly’s powers (s 32)."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Provincial Government Act 1997 s 30(6)",
+    "quote": "this Act does not affect the power of Parliament to make laws for any province",
+    "source": "provincialAct"
+   },
+   "note": {
+    "zh": "权限由普通法律规定，国民议会可以修改，也可以就各省立法。",
+    "en": "The powers are set by an ordinary Act that Parliament can amend, and Parliament may still legislate for any province."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Provincial Government Act 1997 s 31(1)",
+    "quote": "A Provincial Assembly has power to make laws only if",
+    "source": "provincialAct"
+   },
+   "note": {
+    "zh": "各省适用同一部法律；霍尼亚拉市另列。",
+    "en": "All provinces come under the same Act; Honiara is listed separately."
+   }
+  },
+  {
+   "obj": "unitsHoniara",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Honiara City (Amendment) (No. 2) Act 2023 s 4, amending s 2",
+    "quote": "means an Ordinance made by the City Council under",
+    "source": "provincialElections",
+    "url": "https://parliament.gov.sb/business/acts/files/2023/Honiara%20City%20(Amendment)%20(No.%202)%20Act%202023.pdf"
+   },
+   "note": {
+    "zh": "1999年《霍尼亚拉市法》第34条写市议会“有权制定法律”，限于它的立法事项；第35条写经部长同意后成为法令，“具有法律效力”。1999年法的存件是扫描件，这两条是看原图读出的，引文改用2023年修正法里能检索到的定义。",
+    "en": "Section 34 of the Honiara City Act 1999 gives the council “power to make laws” within its legislative competence, and section 35 says a bill assented to by the minister becomes an Ordinance with “the force of law”. The 1999 Act is held only as a scan, read by eye, so the quote comes from the searchable 2023 amending Act."
+   }
+  },
+  {
+   "obj": "unitsHoniara",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Honiara City (Amendment) (No. 2) Act 2023",
+    "quote": "PASSED by the National Parliament this 25th day of July 2023",
+    "source": "provincialElections",
+    "url": "https://parliament.gov.sb/business/acts/files/2023/Honiara%20City%20(Amendment)%20(No.%202)%20Act%202023.pdf"
+   },
+   "note": {
+    "zh": "权限由普通法律规定，国民议会2023年就修改过。",
+    "en": "The powers are set by an ordinary Act, which Parliament amended in 2023."
+   }
+  },
+  {
+   "obj": "unitsHoniara",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Honiara City (Amendment) (No. 2) Act 2023",
+    "quote": "PASSED by the National Parliament this 25th day of July 2023",
+    "source": "provincialElections",
+    "url": "https://parliament.gov.sb/business/acts/files/2023/Honiara%20City%20(Amendment)%20(No.%202)%20Act%202023.pdf"
+   },
+   "note": {
+    "zh": "首都另有专门法律，不适用各省那一部。",
+    "en": "The capital has its own Act instead of the provincial one."
+   }
+  }
+ ]
+}

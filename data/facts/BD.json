@@ -1,0 +1,1037 @@
+{
+ "country": "BD",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "孟加拉国",
+   "en": "Bangladesh"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法机关",
+   "en": "Legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "partOf": "parliament",
+   "zh": "议会（国家议会）",
+   "en": "Parliament (House of the Nation)"
+  },
+  {
+   "id": "soleChamberSeatsGeneral",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区直选席位",
+   "en": "Directly elected constituency seats"
+  },
+  {
+   "id": "soleChamberSeatsWomen",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "女性保留席位",
+   "en": "Seats reserved for women"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律是否违宪",
+   "en": "Judicial review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "第142条修宪程序",
+   "en": "Amendment under Article 142"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localBodies",
+   "zh": "各级地方行政单位的民选机关",
+   "en": "Elected bodies of the local administrative units"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "appellateDivision",
+   "zh": "最高法院（高等法院庭和上诉庭）",
+   "en": "Supreme Court (High Court Division and Appellate Division)"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "By two thirds of Parliament"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过后再交公投",
+   "en": "By Parliament and then a referendum"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态（第141A条）",
+   "en": "Proclamation of Emergency (Article 141A)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Bangladesh is a unitary, independent, sovereign Republic",
+    "source": "constitutionEn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Republic to be known as the People's Republic of Bangladesh",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernmentHead",
+   "basis": "law",
+   "claims": [
+    "BD-07"
+   ],
+   "note": {
+    "zh": "由总理行使，或由别人按总理授权行使。",
+    "en": "Exercised by the Prime Minister or on the Prime Minister’s authority."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "BD-23"
+   ],
+   "cite": {
+    "article": "Arts. 70, 152(1)",
+    "quote": "A person elected as a member of Parliament at an election at which he was nominated as a candidate by a political party shall vacate his seat if he",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "第38条只写结社自由，没有写组党。第70条和第152条提到政党。",
+    "en": "Article 38 covers freedom of association without naming parties. Articles 70 and 152 mention them."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "BD-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院分两庭。高等法院庭先审，再向上诉庭上诉，两庭都能认定。",
+    "en": "The Supreme Court has two Divisions. The High Court Division rules first, with appeal to the Appellate Division; both can so hold."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 44(1), 102(1)",
+    "quote": "The right to move the High Court Division in accordance with clause (1) of article 102, for the enforcement of the rights conferred by this Part is guaranteed.",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 127–132",
+    "quote": "There shall be a Comptroller and Auditor General of Bangladesh",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 118–126",
+    "quote": "There shall be an Election Commission for Bangladesh",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 77(1)",
+    "quote": "Parliament may, by law, provide for the establishment of the office of Ombudsman.",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "监察专员。条文写议会可以立法设立，有没有设立没有核实。",
+    "en": "Ombudsman. The text lets Parliament establish the office by law; whether it has been set up was not verified."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "judgment",
+   "claims": [
+    "BD-21"
+   ],
+   "note": {
+    "zh": "最高司法委员会调查法官是否应免职。这一条由上诉庭2024年判决恢复，官方网上文本还没有改。",
+    "en": "The Supreme Judicial Council inquires into the removal of judges. The article was restored by a 2024 Appellate Division judgment, not yet shown in the official online text."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(2)",
+    "quote": "The President shall, as Head of State, take precedence over all other persons in the State",
+    "source": "constitutionEn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ],
+   "note": {
+    "zh": "公开投票。只有一名有效候选人时直接当选。",
+    "en": "The vote is open. A single valid candidate is elected without a vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ],
+   "note": {
+    "zh": "票数相同时抽签。",
+    "en": "A tie is settled by lot."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ],
+   "note": {
+    "zh": "不管是否连任，一共两届。",
+    "en": "Two terms in all, consecutive or not."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第50、52、53条。只能由议会弹劾或因不能履职免职。",
+    "en": "Articles 50, 52 and 53 were read. Only Parliament may impeach or remove for incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BD-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BD-07",
+    "BD-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BD-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BD-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第56、57条，没有写年数。",
+    "en": "Articles 56 and 57 were read and give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "BD-04",
+    "BD-05"
+   ],
+   "note": {
+    "zh": "须任命他认为得到多数议员支持的议员。",
+    "en": "Must appoint the member who appears to command majority support."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-12",
+    "BD-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55至58条。职位只因辞职或不再是议员而空缺，没有写总统可以免去总理。",
+    "en": "Articles 55 to 58 were read. The office falls vacant only by resignation or loss of the parliamentary seat; no dismissal by the President is mentioned."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BD-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失去多数议员支持，须辞职或建议解散议会。",
+    "en": "On losing majority support, the Prime Minister must resign or advise dissolution."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BD-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55、56条，没有任命前后的议会表决。",
+    "en": "Articles 55 and 56 were read. There is no vote before or after appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "BD-09",
+    "BD-10",
+    "BD-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第57条第2款写总理失去多数支持后二选一，没有写怎样投票认定。总理离任，其他部长也离任。",
+    "en": "Article 57(2) gives this choice once majority support is lost, without saying how a vote is taken. When the Prime Minister goes, so do the other ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第57条，没有要求先定出接任人。",
+    "en": "Article 57 was read and does not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "BD-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统按总理的书面建议解散。总理已失去多数时，总统先要认定没有别的议员能得到多数。",
+    "en": "The President dissolves on the Prime Minister’s written advice. If the majority is lost, the President must first be satisfied that no other member commands one."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "note": {
+    "zh": "只有一名候选人、又输给“不投票给此人”的，另行重选一次。",
+    "en": "Where a sole candidate loses to “No Vote”, a fresh election is held once."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "BD-14",
+    "BD-15"
+   ],
+   "note": {
+    "zh": "选区席位先定，再由当选人选出女性保留席位。",
+    "en": "Constituency seats come first; those elected then choose the reserved seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 300,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 67(1)",
+    "quote": "A member of Parliament shall vacate his seat",
+    "source": "constitutionEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第66、67、70条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 66, 67 and 70 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66(4)",
+    "quote": "the dispute shall be referred to the Election Commission to hear and determine it and the decision of the Commission on such reference shall be final",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失格和退党争议由选举委员会终局裁定。",
+    "en": "The Election Commission finally decides disputes on disqualification and defection."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGeneral",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 67(1)(b)",
+    "quote": "if he is absent from Parliament, without the leave of Parliament, for ninety consecutive sitting days",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "未经准许连续缺席九十个会议日等情形，条文写席位即空出。",
+    "en": "In cases such as ninety consecutive sitting days’ absence without leave, the text says the seat is vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "cooption",
+   "basis": "law",
+   "claims": [
+    "BD-15"
+   ],
+   "note": {
+    "zh": "由300名直选议员选出，用单记可转移投票按比例分。",
+    "en": "Elected by the 300 directly elected members, by proportional representation with the single transferable vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 50,
+   "basis": "law",
+   "claims": [
+    "BD-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第65至72条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 65 to 72 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 67(1)",
+    "quote": "A member of Parliament shall vacate his seat",
+    "source": "constitutionEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第66、67、70条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 66, 67 and 70 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66(4)",
+    "quote": "the dispute shall be referred to the Election Commission to hear and determine it and the decision of the Commission on such reference shall be final",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失格和退党争议由选举委员会终局裁定。",
+    "en": "The Election Commission finally decides disputes on disqualification and defection."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 67(1)(b)",
+    "quote": "if he is absent from Parliament, without the leave of Parliament, for ninety consecutive sitting days",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "未经准许连续缺席九十个会议日等情形，条文写席位即空出。",
+    "en": "In cases such as ninety consecutive sitting days’ absence without leave, the text says the seat is vacated."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BD-17"
+   ],
+   "note": {
+    "zh": "钱款法案不能退回。",
+    "en": "Money Bills cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BD-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80条第4款。只写议会再次通过，没有另定多数。",
+    "en": "Article 80(4) was read. It only says Parliament passes the bill again and sets no special majority."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BD-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "抵触宪法的部分无效。",
+    "en": "Void to the extent of the inconsistency."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "BD-22"
+   ],
+   "note": {
+    "zh": "宪法写由议会立法规定事务，并授权收地方税、编预算，没有写规章权。",
+    "en": "The Constitution leaves functions to Acts of Parliament, with power to levy local taxes and prepare budgets. Rule-making is not mentioned."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BD-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BD-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BD-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "judgment",
+   "claims": [
+    "BD-24"
+   ],
+   "note": {
+    "zh": "修改序言或第8、48、56、142条时适用。2011年删去，高等法院庭2024年判决恢复，上诉庭2026年驳回上诉。",
+    "en": "Applies to changes to the Preamble or Articles 8, 48, 56 or 142. Removed in 2011, restored by the High Court Division in 2024; the appeal was dismissed in 2026."
+   }
+  }
+ ]
+}

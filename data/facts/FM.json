@@ -1,0 +1,1155 @@
+{
+ "country": "FM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "密克罗尼西亚联邦",
+   "en": "Micronesia (Federated States of)"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统和行政部门首长",
+   "en": "President and heads of executive departments"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "Congress"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "congress",
+   "zh": "国会",
+   "en": "Congress",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全州选出的席位",
+   "en": "Seats elected state-wide",
+   "entity": "members"
+  },
+  {
+   "id": "districtSeats",
+   "class": "seatGroup",
+   "zh": "按人口分的选区席位",
+   "en": "District seats shared by population",
+   "partOf": "soleChamber",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "各州选民投票",
+   "en": "Vote in the states"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "四个州",
+   "en": "Four states",
+   "entity": "states"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "序言",
+    "quote": "do hereby establish this Constitution of the Federated States of Micronesia",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只见于国名“联邦”。正文写国家、州和地方三级政府。",
+    "en": "Only in the country's name, “Federated States”. The text sets out national, state and local levels of government."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第一条第1款",
+    "quote": "The territory of the Federated States of Micronesia is comprised of the Districts of the Micronesian archipelago that ratify this Constitution.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有“共和国”等说法。所用文本：官网宪法条文不含2023年7月4日生效的九项修正，涉及修正的按公告和修正案原文。",
+    "en": "A search of the whole Constitution finds no “republic” or similar wording. Text used: the official online Constitution does not show the nine amendments in force from 4 July 2023; amended points follow the proclamation and the amendment texts."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "FM-03"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第1款",
+    "quote": "No law may deny or impair freedom of expression, peaceable assembly, association, or petition.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写政党，只写不得以法律妨碍结社自由（第四条第1款）。",
+    "en": "A search of the whole Constitution finds nothing on parties, only that no law may impair freedom of association (art. IV, s. 1)."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "FM-17"
+   ],
+   "cite": {
+    "article": "第十一条第8款",
+    "quote": "the court shall certify the question to the appellate division of the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "州和地方法院遇到重大宪法问题须移送最高法院上诉庭，上诉庭可以自己裁判或发回。最高法院审判庭也可以初审宪法案件。",
+    "en": "State and local courts must certify substantial constitutional questions to the Supreme Court's appellate division, which may decide or remand. The Court's trial division may also hear constitutional cases first."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第十一条第6款b",
+    "quote": "have concurrent original jurisdiction in cases arising under this Constitution",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "向最高法院审判庭等全国法院起诉。",
+    "en": "By suing in the national courts, including the Supreme Court's trial division."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "FM-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第十二条第3款b",
+    "quote": "The Public Auditor shall inspect and audit accounts in every branch, department, agency or statutory authority of the national government",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [
+    "FM-21"
+   ],
+   "note": {
+    "zh": "2023年修宪设立独立检察官。",
+    "en": "The Independent Prosecutor, created by the 2023 amendments."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "FM-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "FM-03"
+   ],
+   "note": {
+    "zh": "宪法没有写“政府首脑”，但写行政权属于总统，没有另设总理。",
+    "en": "The Constitution does not say “head of government” but vests executive power in the President, with no prime minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ],
+   "note": {
+    "zh": "只能从任期四年的国会议员里选。",
+    "en": "Only a member of Congress with a four-year term may be chosen."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ],
+   "note": {
+    "zh": "读了第十条第1、4、5款，没有写投几轮。",
+    "en": "Art. X, ss. 1, 4 and 5 do not say how many rounds are held."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ],
+   "note": {
+    "zh": "条文只限连任，没有写总次数。",
+    "en": "The text limits only consecutive terms, not the total."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ],
+   "note": {
+    "zh": "条文没有写总年数。",
+    "en": "The text gives no total number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-07"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "FM-07",
+    "FM-08"
+   ],
+   "note": {
+    "zh": "国会免职后，最高法院要复核这个决定。",
+    "en": "After Congress removes the President, the Supreme Court must review the decision."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "FM-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "FM-09",
+    "FM-10"
+   ],
+   "note": {
+    "zh": "副总统直接接任总统。两个职位都空缺时，由国会议长代行，国会三十天内选出新人。",
+    "en": "The Vice-President becomes President. If both offices are vacant, the Speaker acts and Congress elects successors within 30 days."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-01",
+    "FM-03"
+   ],
+   "note": {
+    "zh": "总统自己主持政府，由国会选出，记在总统的产生办法里。部门首长的任命要国会同意。",
+    "en": "The President, elected by Congress, heads the government; see how the President is chosen. Department heads are appointed with Congress's consent."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-06"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有不信任表决。",
+    "en": "A search of the whole Constitution finds no vote of no confidence."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-06"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有写政府向谁负责，只写总统每年向国会报告国情。",
+    "en": "A search of the whole Constitution does not find to whom the government answers; the President only reports to Congress each year."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "FM-04"
+   ],
+   "note": {
+    "zh": "行政部门首长都要国会同意（第十条第2款）。",
+    "en": "Principal officers of the executive departments all need the consent of Congress (Article X, Section 2)."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ],
+   "note": {
+    "zh": "第五条第3款允许国会按需要另设酋长院，不算第二院。",
+    "en": "Art. V, s. 3 lets Congress set up a Chamber of Chiefs if needed; it is not a second chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8款",
+    "quote": "Congressional elections are held biennially as provided by statute.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有解散国会的规定。",
+    "en": "A search of the whole Constitution finds nothing on dissolving Congress."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ],
+   "note": {
+    "zh": "每州一名，由全州选民选出。",
+    "en": "One per state, elected by the whole state."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ],
+   "note": {
+    "zh": "同一名选民各投一票，两组分别计票。",
+    "en": "The same voter votes in both groups, which are counted separately."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "FM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文只写三分之二，没有写分母。",
+    "en": "The text says two-thirds without naming the base."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ],
+   "note": {
+    "zh": "州可以把其中一席留给传统领袖，任期两年，产生办法由州法规定。",
+    "en": "A state may set one of these seats aside for a traditional leader with a two-year term, chosen as statute provides."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ],
+   "note": {
+    "zh": "同一名选民各投一票，两组分别计票。",
+    "en": "The same voter votes in both groups, which are counted separately."
+   }
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "FM-13"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "FM-12"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-11"
+   ]
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "districtSeats",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九条第8、9、17款",
+    "quote": "The Congress shall be the sole judge of the elections and qualifications of its members, may discipline a member, and, by 2/3 vote, may suspend or expel a member.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文只写三分之二，没有写分母。",
+    "en": "The text says two-thirds without naming the base."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "FM-15"
+   ],
+   "note": {
+    "zh": "拨款法案可以只退回其中的项目。",
+    "en": "In appropriation bills single items may be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "FM-16"
+   ],
+   "note": {
+    "zh": "这是选区议员的票数；另外还要全体全州议员至少四分之三赞成。2023年7月4日起这样规定。",
+    "en": "This is the share of district members; at least three-quarters of all state-wide members must also agree. In force since 4 July 2023."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "FM-17"
+   ],
+   "note": {
+    "zh": "抵触的部分无效。",
+    "en": "Invalid to the extent of the conflict."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "FM-22"
+   ],
+   "note": {
+    "zh": "修正案可以由制宪会议、公民联署或国会提出，议会表决不是必经的一步。生效要至少四分之三的州各有三分之二的投票赞成。",
+    "en": "Amendments may come from a convention, a popular initiative or Congress, so a vote in Congress is not a required step. They take effect with two-thirds of the votes in at least three-quarters of the states."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "FM-22"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "FM-19"
+   ],
+   "cite": {
+    "article": "第八条第2款",
+    "quote": "A power not expressly delegated to the national government or prohibited to the states is a state power.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "FM-19",
+    "FM-22"
+   ],
+   "note": {
+    "zh": "权限写在宪法里，修宪要至少四分之三的州各有三分之二的投票赞成。",
+    "en": "The division is in the Constitution, and amending it needs two-thirds of the votes in at least three-quarters of the states."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第一条第4款",
+    "quote": "New states may be formed and admitted by law, subject to the same rights, duties, and obligations as provided for in this Constitution.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "各州权限相同。",
+    "en": "All states have the same powers."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第十条第9款",
+    "quote": "the President may declare a state of emergency and issue appropriate decrees",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第十条第9款c",
+    "quote": "Unless it expires by its own terms, is revoked, or extended, a declaration of emergency is effective for 30 days.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国会三十天内开会，决定撤销、修改还是延长。",
+    "en": "Congress meets within 30 days to consider revoking, amending or extending it."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第十条第9款c",
+    "quote": "a declaration of emergency is effective for 30 days",
+    "source": "constitution"
+   }
+  }
+ ],
+ "noObjects": []
+}

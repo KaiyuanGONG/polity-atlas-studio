@@ -1,0 +1,1835 @@
+{
+ "country": "US",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "美国",
+   "en": "United States"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统和行政各部",
+   "en": "President and executive departments"
+  },
+  {
+   "id": "presidentialElection",
+   "class": "electionProcedure",
+   "zh": "选出总统的程序",
+   "en": "Electing the President"
+  },
+  {
+   "id": "electionRoute",
+   "class": "route",
+   "partOf": "presidentialElection",
+   "zh": "选举人投票，必要时众议院选举",
+   "en": "Electors, then the House if needed"
+  },
+  {
+   "id": "electionStep1",
+   "class": "step",
+   "partOf": "electionRoute",
+   "zh": "各州产生选举人",
+   "en": "States choose electors"
+  },
+  {
+   "id": "electionStep2",
+   "class": "step",
+   "partOf": "electionRoute",
+   "zh": "选举人投票",
+   "en": "Electors vote"
+  },
+  {
+   "id": "electionStep3",
+   "class": "step",
+   "partOf": "electionRoute",
+   "zh": "众议院按州选举",
+   "en": "The House votes by state"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "国会",
+   "en": "Congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "houseOfRepresentatives",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "House of Representatives"
+  },
+  {
+   "id": "houseSeats",
+   "class": "seatGroup",
+   "entity": "representatives",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "House seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "partOf": "parliament",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senateSeats",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "justices",
+   "class": "seatGroup",
+   "entity": "justice",
+   "partOf": "supremeCourt",
+   "zh": "最高法院法官",
+   "en": "Justices of the Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "supremeCourt",
+   "zh": "法院审查法律是否合宪",
+   "en": "Court review of laws under the constitution"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "entity": "amendmentProposal",
+   "partOf": "amendment",
+   "zh": "国会提出，各州批准",
+   "en": "Proposed by Congress, ratified by states"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "entity": "amendmentConvention",
+   "partOf": "amendment",
+   "zh": "会议提出，各州批准",
+   "en": "Proposed by a convention, ratified by states"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "states",
+   "zh": "各州",
+   "en": "States"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "宪法规定的特别状态",
+   "en": "Special states under the constitution"
+  },
+  {
+   "id": "emergencyNational",
+   "class": "emergencyRegime",
+   "zh": "《全国紧急状态法》规定的紧急状态",
+   "en": "National emergency under the National Emergencies Act"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Preamble",
+    "quote": "in Order to form a more perfect Union",
+    "source": "base"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法和27条修正案没有 federal 或 federation，称自己为 Union。",
+    "en": "The constitution and its 27 amendments do not use federal or federation; they say Union."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. IV §4",
+    "quote": "The United States shall guarantee to every State in this Union a Republican Form of Government",
+    "source": "base"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第4条第4款保证各州有共和政体，没有这样称呼整个国家。",
+    "en": "Article IV, section 4 guarantees each state a republican form; the text does not describe the country as a whole this way."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "claims": [
+    "US-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-82"
+   ],
+   "basis": "law",
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法正文和27条修正案都没有写到政党。",
+    "en": "Neither the constitution nor its 27 amendments mention parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "judgment",
+   "claims": [
+    "US-50"
+   ],
+   "cite": {
+    "article": "28 U.S.C. §2403(a)",
+    "quote": "wherein the constitutionality of any Act of Congress affecting the public interest is drawn in question, the court shall certify such fact to the Attorney General",
+    "source": "usc28s2403"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法没有写，1803年判例确立。法典第2403条说的是联邦任何一级法院，第1257条写州最高法院的判决也可以涉及联邦法律是否有效。",
+    "en": "Not in the constitution; established by a case in 1803. Section 2403 covers any federal court, and section 1257 shows that state high courts may also rule on whether a federal statute is valid."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. III §2 cl. 1; Art. I §9 cl. 2",
+    "quote": "The judicial Power shall extend to all Cases, in Law and Equity, arising under this Constitution",
+    "source": "base"
+   },
+   "note": {
+    "zh": "没有写个人怎样起诉。人身保护令只写不得随意中止。",
+    "en": "The text does not say how a person brings a case. Habeas corpus is mentioned only as not to be suspended at will."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §9 cl. 7",
+    "quote": "a regular Statement and Account of the Receipts and Expenditures of all public Money shall be published from time to time.",
+    "source": "base"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "通读后没有专条设立审计、申诉、选举或司法任命机构。",
+    "en": "The text was read through; no article sets up a body for audit, complaints, elections or judicial appointments."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "claims": [
+    "US-27",
+    "US-62"
+   ],
+   "note": {
+    "zh": "条文没有用“国家元首”一词。按职能判断：签署法律，任命各部主官。",
+    "en": "The text does not use the words head of state. Judged by function: signs laws and appoints heads of departments."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "claims": [
+    "US-10",
+    "US-64"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "US-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "specialElectors",
+   "claims": [
+    "US-01",
+    "US-03",
+    "US-09"
+   ],
+   "note": {
+    "zh": "各州选任选举人，现行做法是按普选结果。",
+    "en": "States choose electors, in practice by popular vote."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "US-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "US-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "US-01",
+    "US-02"
+   ],
+   "note": {
+    "zh": "选举人只投一次，不过半就由众议院选。",
+    "en": "Electors vote once; without a majority the House chooses."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "claims": [
+    "US-01",
+    "US-07"
+   ],
+   "note": {
+    "zh": "分母是全体获任命的选举人。",
+    "en": "The base is all electors appointed."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "claims": [
+    "US-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "US-73"
+   ],
+   "note": {
+    "zh": "选举人怎样产生由各州定。凡由选民投票的，年满十八岁的公民不得因年龄被剥夺投票权。",
+    "en": "States decide how electors are chosen. Where voters vote, citizens of eighteen or older may not be refused on account of age."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "US-02"
+   ],
+   "note": {
+    "zh": "众议院从前三名中选，每州一票。",
+    "en": "The House chooses among the top three, one vote per state."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "US-01",
+    "US-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-14"
+   ],
+   "note": {
+    "zh": "条文只限制当选总次数。",
+    "en": "The text only limits the total number of elections."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "US-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-01",
+    "US-03",
+    "US-09"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. II §4",
+    "quote": "The President, Vice President and all civil Officers of the United States, shall be removed from Office on Impeachment for, and Conviction of, Treason, Bribery, or other high Crimes and Misdemeanors.",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统。第25修正案只转交职权。",
+    "en": "Nobody can dismiss the President by decision. The 25th Amendment only transfers powers."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "claims": [
+    "US-12",
+    "US-13"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "US-11"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "claims": [
+    "US-12"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "叛国、贿赂或其他重罪和不端行为",
+    "en": "Treason, bribery or other high crimes and misdemeanours"
+   },
+   "claims": [
+    "US-13"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "partialTermCounts",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "US-14"
+   ],
+   "note": {
+    "zh": "接任超过两年的，只能再当选一次。",
+    "en": "After serving more than two years of another’s term, only one more election."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "claims": [
+    "US-15",
+    "US-58"
+   ],
+   "note": {
+    "zh": "缺位时由副总统继任，不能履职时代行。",
+    "en": "The Vice President succeeds on a vacancy and acts during inability."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-10"
+   ],
+   "note": {
+    "zh": "总统自己领导行政部门，没有这一步。",
+    "en": "The President leads the executive, so there is no such step."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-79"
+   ],
+   "basis": "law",
+   "searched": "fullText",
+   "note": {
+    "zh": "通读后没有不信任投票的条文。",
+    "en": "The text was read through; it has no vote of no confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. II §1 cl. 1",
+    "quote": "The executive Power shall be vested in a President of the United States of America.",
+    "source": "base"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法和27条修正案没有写行政机关向谁负责。",
+    "en": "The constitution and its 27 amendments do not say to whom the executive is responsible."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "US-62"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep1",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "US-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep1",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "units",
+   "claims": [
+    "US-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep1",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "选举人名额等于该州两院席位总数",
+    "en": "Electors equal the state’s seats in both houses"
+   },
+   "claims": [
+    "US-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep2",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "US-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep2",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "claims": [
+    "US-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep2",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "过半当选，否则进入第三步",
+    "en": "A majority elects; otherwise step three"
+   },
+   "claims": [
+    "US-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep3",
+   "attr": "stepNumber",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "US-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep3",
+   "attr": "stepActor",
+   "state": "stated",
+   "value": "firstChamber",
+   "claims": [
+    "US-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep3",
+   "attr": "stepVote",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "unitsCounted",
+    "more": true
+   },
+   "claims": [
+    "US-02"
+   ],
+   "note": {
+    "zh": "每州一票，三分之二的州须出席。",
+    "en": "One vote per state, with two thirds of states present."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "electionStep3",
+   "attr": "stepOutcome",
+   "state": "stated",
+   "value": {
+    "zh": "得到全体州过半支持者当选",
+    "en": "A majority of all states elects"
+   },
+   "claims": [
+    "US-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "US-22",
+    "US-23"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 435,
+   "claims": [
+    "US-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-78"
+   ],
+   "basis": "law",
+   "searched": "fullText",
+   "note": {
+    "zh": "通读后没有解散国会或任何一院的条文。",
+    "en": "The text was read through; nothing provides for dissolving Congress or either house."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "US-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "US-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §4 cl. 1",
+    "quote": "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators.",
+    "source": "base"
+   },
+   "note": {
+    "zh": "交给各州法律，各州可以不一样。《美国法典》第2编第1章没有写得多少票当选，也没有写要不要第二轮。各州法律没有逐州查。",
+    "en": "Left to state law, so states may differ. Chapter 1 of Title 2 of the US Code does not say how many votes win or whether there is a second round. State laws were not checked one by one."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §4 cl. 1",
+    "quote": "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators.",
+    "source": "base"
+   },
+   "note": {
+    "zh": "交给各州法律，各州可以不一样。《美国法典》第2编第1章没有写得多少票当选，也没有写要不要第二轮。各州法律没有逐州查。",
+    "en": "Left to state law, so states may differ. Chapter 1 of Title 2 of the US Code does not say how many votes win or whether there is a second round. State laws were not checked one by one."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "一次选一席，不按名单分席。",
+    "en": "One seat is filled at a time; lists do not share seats."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-26"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "claims": [
+    "US-72"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 435,
+   "claims": [
+    "US-54"
+   ],
+   "basis": "law",
+   "note": {
+    "zh": "有表决权的席位。哥伦比亚特区、波多黎各等地另有六名没有表决权的代表，不计在内。",
+    "en": "Voting seats. Six further delegates, from the District of Columbia, Puerto Rico and other territories, have no vote and are not counted."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "claims": [
+    "US-70"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "US-73"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "byPopulation",
+   "claims": [
+    "US-75"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "US-43"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §2 cl. 1, 2",
+    "quote": "The House of Representatives shall be composed of Members chosen every second Year by the People of the several States",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有届数限制，也没有写不限。",
+    "en": "Terms are neither limited nor said to be unlimited."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §2 cl. 1, 2",
+    "quote": "The House of Representatives shall be composed of Members chosen every second Year by the People of the several States",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有届数限制，也没有写不限。",
+    "en": "Terms are neither limited nor said to be unlimited."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §2 cl. 1, 2",
+    "quote": "The House of Representatives shall be composed of Members chosen every second Year",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有累计年数限制。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §5 cl. 2",
+    "quote": "Each House may determine the Rules of its Proceedings, punish its Members for disorderly Behaviour, and, with the Concurrence of two thirds, expel a Member.",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独免去议员。开除由本院表决，记在 removalDecider。",
+    "en": "Nobody can remove a member alone. Expulsion is by vote of the house; see removalDecider."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "US-77"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "claims": [
+    "US-24",
+    "US-43"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "US-E02"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-78"
+   ],
+   "basis": "law",
+   "searched": "fullText",
+   "note": {
+    "zh": "通读后没有解散国会或任何一院的条文。",
+    "en": "The text was read through; nothing provides for dissolving Congress or either house."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "US-25"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "2 U.S.C. §1",
+    "quote": "a United States Senator from said State shall be elected by the people thereof for the term commencing on the 3d day of January next thereafter.",
+    "source": "usc2s1"
+   },
+   "note": {
+    "zh": "每州两席，分在不同的组，一次选一席。",
+    "en": "Each state has two seats in different classes, filled one at a time."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §4 cl. 1",
+    "quote": "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators.",
+    "source": "base"
+   },
+   "note": {
+    "zh": "交给各州法律，各州可以不一样。《美国法典》第2编第1章没有写得多少票当选，也没有写要不要第二轮。各州法律没有逐州查。",
+    "en": "Left to state law, so states may differ. Chapter 1 of Title 2 of the US Code does not say how many votes win or whether there is a second round. State laws were not checked one by one."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §4 cl. 1",
+    "quote": "The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations, except as to the Places of chusing Senators.",
+    "source": "base"
+   },
+   "note": {
+    "zh": "交给各州法律，各州可以不一样。《美国法典》第2编第1章没有写得多少票当选，也没有写要不要第二轮。各州法律没有逐州查。",
+    "en": "Left to state law, so states may differ. Chapter 1 of Title 2 of the US Code does not say how many votes win or whether there is a second round. State laws were not checked one by one."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "一次选一席，不按名单分席。",
+    "en": "One seat is filled at a time; lists do not share seats."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-25"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "claims": [
+    "US-72"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "US-E02"
+   ]
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "claims": [
+    "US-71"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "US-73"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "seatDistribution",
+   "state": "stated",
+   "value": "equalPerUnit",
+   "claims": [
+    "US-25"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "US-44"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Amend. XVII cl. 1",
+    "quote": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote.",
+    "source": "amd"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有届数限制，也没有写不限。",
+    "en": "Terms are neither limited nor said to be unlimited."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Amend. XVII cl. 1",
+    "quote": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote.",
+    "source": "amd"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有届数限制，也没有写不限。",
+    "en": "Terms are neither limited nor said to be unlimited."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Amend. XVII cl. 1",
+    "quote": "The Senate of the United States shall be composed of two Senators from each State",
+    "source": "amd"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有累计年数限制。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-25"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §5 cl. 2",
+    "quote": "Each House may determine the Rules of its Proceedings, punish its Members for disorderly Behaviour, and, with the Concurrence of two thirds, expel a Member.",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独免去议员。开除由本院表决，记在 removalDecider。",
+    "en": "Nobody can remove a member alone. Expulsion is by vote of the house; see removalDecider."
+   }
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "claims": [
+    "US-77"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "US-76"
+   ],
+   "note": {
+    "zh": "每两年约三分之一。",
+    "en": "About a third every two years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "claims": [
+    "US-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "claims": [
+    "US-28",
+    "US-68"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each house."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "US-66"
+   ],
+   "basis": "practice",
+   "note": {
+    "zh": "国会两院的做法：法案只能由议员提出，总统或内阁的建议也要由议员代为提出。",
+    "en": "Practice of both houses: only members introduce bills, and proposals from the President or the Cabinet need a member to introduce them."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "US-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 10,
+    "unit": "day"
+   },
+   "claims": [
+    "US-27"
+   ],
+   "note": {
+    "zh": "星期日不算。",
+    "en": "Sundays excepted."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "becomesLaw",
+   "claims": [
+    "US-27"
+   ],
+   "note": {
+    "zh": "国会休会使法案无法退回的，不成为法律。",
+    "en": "If adjournment prevents its return, it does not become law."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "US-29",
+    "US-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "claims": [
+    "US-32"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "claims": [
+    "US-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "US-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "US-34"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "没有年数，条文写品行良好期间留任。",
+    "en": "No number of years; justices hold office during good behaviour."
+   }
+  },
+  {
+   "obj": "justices",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "claims": [
+    "US-30",
+    "US-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. III §1",
+    "quote": "The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去法官，只能弹劾。",
+    "en": "Nobody can dismiss a justice by decision; only impeachment removes one."
+   }
+  },
+  {
+   "obj": "justices",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "claims": [
+    "US-80"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "US-80"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "justices",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "claims": [
+    "US-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Marbury v. Madison (1803)",
+    "quote": "if both the law and the constitution apply to a particular case",
+    "source": "marbury"
+   },
+   "complete": true,
+   "note": {
+    "zh": "判决说的是在具体案件里审查。宪法没有写。",
+    "en": "The judgment speaks of review in a particular case. The constitution is silent."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Marbury v. Madison (1803)",
+    "quote": "the constitution, and not such ordinary act, must govern the case to which they both apply",
+    "source": "marbury"
+   },
+   "note": {
+    "zh": "判决同时说，与宪法抵触的法律无效。对其他案件有多大约束力没有另查。",
+    "en": "The judgment also says that an act repugnant to the constitution is void. How far this binds other cases was not checked."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "chamberProposes",
+   "claims": [
+    "US-37",
+    "US-38"
+   ],
+   "note": {
+    "zh": "两院各以三分之二提出。",
+    "en": "Proposed by two thirds of both houses."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "conventionProposes",
+   "basis": "law",
+   "claims": [
+    "US-38"
+   ],
+   "note": {
+    "zh": "由国会应三分之二州议会的请求召集。",
+    "en": "Called by Congress on the application of two thirds of state legislatures."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedStructure",
+   "claims": [
+    "US-81"
+   ],
+   "note": {
+    "zh": "只有一条：没有本州同意，不得剥夺它在参议院的平等表决权。",
+    "en": "One limit: no state may lose its equal suffrage in the Senate without its consent."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "claims": [
+    "US-37",
+    "US-68"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "claims": [
+    "US-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "unitsCounted"
+   },
+   "claims": [
+    "US-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "claims": [
+    "US-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "US-38"
+   ],
+   "note": {
+    "zh": "由会议提出，国会只负责召集。",
+    "en": "Proposed by the convention; Congress only calls it."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "claims": [
+    "US-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "unitsCounted"
+   },
+   "claims": [
+    "US-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "US-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "claims": [
+    "US-35",
+    "US-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "claims": [
+    "US-35",
+    "US-39"
+   ],
+   "note": {
+    "zh": "修宪须四分之三的州批准。",
+    "en": "Amendment needs three quarters of the states."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToUnits",
+   "claims": [
+    "US-35"
+   ],
+   "note": {
+    "zh": "保留给各州或人民。",
+    "en": "Reserved to the states or the people."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "US-35"
+   ],
+   "note": {
+    "zh": "各州权限相同。哥伦比亚特区和海外领地不是州，没有另建对象。",
+    "en": "All states have the same powers. The District of Columbia and the territories are not states and have no object here."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. I §9 cl. 2",
+    "quote": "The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it.",
+    "source": "base"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有宣布特别状态的条款。《全国紧急状态法》规定的另建对象。",
+    "en": "The constitution has no clause on declaring a special state. The one under the National Emergencies Act has its own object."
+   }
+  },
+  {
+   "obj": "emergencyNational",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50 U.S.C. §1621(a)",
+    "quote": "the President is authorized to declare such national emergency",
+    "source": "usc50s1621"
+   },
+   "note": {
+    "zh": "依据是普通法律，宪法没有写。",
+    "en": "The basis is an ordinary statute; the constitution is silent."
+   }
+  },
+  {
+   "obj": "emergencyNational",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentNone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50 U.S.C. §1621(a)",
+    "quote": "Such proclamation shall immediately be transmitted to the Congress and published in the Federal Register.",
+    "source": "usc50s1621"
+   },
+   "note": {
+    "zh": "只须送交国会。两院每六个月须开会考虑是否终止。",
+    "en": "It is only sent to Congress. Each house must meet every six months to consider ending it."
+   }
+  },
+  {
+   "obj": "emergencyNational",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 1,
+    "unit": "year"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "50 U.S.C. §1622(d)",
+    "quote": "shall terminate on the anniversary of the declaration of that emergency if, within the ninety-day period prior to each anniversary date, the President does not publish in the Federal Register and transmit to the Congress a notice",
+    "source": "usc50s1622"
+   },
+   "note": {
+    "zh": "总统在期满前九十天内通知国会，就可以再延一年。",
+    "en": "The President can extend it for another year by notice to Congress in the ninety days before it expires."
+   }
+  }
+ ]
+}

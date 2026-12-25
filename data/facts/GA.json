@@ -1,0 +1,1903 @@
+{
+ "country": "GA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "加蓬",
+   "en": "Gabon"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会议员",
+   "en": "Deputies",
+   "entity": "deputies"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议员",
+   "en": "Senators",
+   "entity": "senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "公民投票",
+   "en": "Referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "市镇和省",
+   "en": "Communes and departments",
+   "entity": "localAuthorities"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院联席会议三分之二通过",
+   "en": "Two-thirds vote in Congress"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态和戒严",
+   "en": "State of emergency and state of siege"
+  },
+  {
+   "id": "emergencyExceptional",
+   "class": "emergencyRegime",
+   "zh": "非常权力（第63条）",
+   "en": "Exceptional powers (Article 63)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1er",
+    "quote": "Le Gabon est une République organisée sous la forme d’un Etat unitaire décentralisé.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1er",
+    "quote": "Le Gabon est une République organisée sous la forme d’un Etat unitaire décentralisé.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1er",
+    "quote": "Le Gabon est une République organisée sous la forme d’un Etat unitaire décentralisé.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "GA-08"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GA-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "cite": {
+    "article": "Art. 113",
+    "quote": "La Cour Constitutionnelle est la juridiction de l'Etat en matière constitutionnelle.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "法官遇到违宪抗辩，要转交宪法法院（第120条）。",
+    "en": "A judge faced with a plea of unconstitutionality must refer it to the Constitutional Court (Article 120)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "cite": {
+    "article": "Art. 119",
+    "quote": "soit par tout citoyen ou toute personne morale lésée par la loi ou l'ordonnance querellée.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "针对法律和总统法令。",
+    "en": "Against statutes and ordinances."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "cite": {
+    "article": "Art. 120",
+    "quote": "soulever une exception d'inconstitutionnalité à l'encontre d'une loi ou d'une ordonnance qui méconnaîtrait ses droits fondamentaux.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 133",
+    "quote": "Elle est l'institution supérieure de contrôle des finances publiques.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Audit."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 128",
+    "quote": "statue de ce fait sur les nominations, les affectations, les avancements et la discipline des magistrats.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "最高司法委员会，由总统主持。选举机构只写在选举法里。",
+    "en": "The Higher Judicial Council, chaired by the President. The election body appears only in the electoral code."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GA-05",
+    "GA-08"
+   ],
+   "cite": {
+    "article": "Art. 41",
+    "quote": "Le Président de la République est le Chef de l'Etat",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GA-05",
+    "GA-08"
+   ],
+   "cite": {
+    "article": "Art. 69",
+    "quote": "Le Président de la République est le Chef du Gouvernement.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "GA-02"
+   ],
+   "note": {
+    "zh": "不得超过70岁。",
+    "en": "Not over 70."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GA-19"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ],
+   "note": {
+    "zh": "原文先写“只可再当选一次”，再写任何人不得连任两届以上。这里按第一句填。",
+    "en": "The text says re-eligible only once, then that nobody may serve more than two successive terms. This follows the first sentence."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 41 à 68, 136 à 140",
+    "quote": "Elle juge le Président de la République en cas de violation du serment ou de haute trahison.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读全文，没有人能以一纸决定免去总统。",
+    "en": "The full text gives nobody the power to dismiss the President by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "GA-04"
+   ],
+   "note": {
+    "zh": "永久不能履职的，由宪法法院确认，国民议会主席团以三分之二或政府提请。违背誓言或叛国由高等司法法院审判，处罚由组织法规定，没有读到。",
+    "en": "The Constitutional Court records permanent incapacity on a request from the Assembly’s Bureau, by two thirds, or from the Government. The High Court of Justice tries breach of oath and high treason; an organic law, not available, sets the penalties."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "GA-04"
+   ],
+   "note": {
+    "zh": "参议院议长，其次是参议院第一副议长。",
+    "en": "The President of the Senate, then its First Vice-President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "earlyElection",
+   "basis": "law",
+   "claims": [
+    "GA-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 120,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-04"
+   ],
+   "note": {
+    "zh": "至少30天，不可抗力除外。",
+    "en": "At least 30 days, except in case of force majeure."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-05"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑。",
+    "en": "The President is the head of the Government."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 69 à 74, 79 à 87",
+    "quote": "la Chambre concernée peut prendre une résolution pour faire des recommandations au Président de la République.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有针对政府的不信任表决。第84条的不信任只针对两院议长和主席团。",
+    "en": "The full text contains no vote of no confidence in the Government. The one in Article 84 concerns only the presiding officers of each chamber."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "GA-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "GA-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministerMembership",
+   "state": "stated",
+   "value": "mustLeaveSeat",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 73",
+    "quote": "Les fonctions de membre du Gouvernement sont Incompatibles avec l'exercice d'un mandat parlementaire.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 145,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 216",
+    "quote": "est de cent quarante-trois (143) sur l’ensemble du territoire national et deux (02) pour les régions électorales représentant les gabonais de l’étranger.",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GA-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "GA-11"
+   ],
+   "note": {
+    "zh": "须先同两院议长商量，并听取宪法法院意见。",
+    "en": "After consulting the presidents of both chambers and hearing the Constitutional Court."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "basis": "law",
+   "claims": [
+    "GA-12"
+   ],
+   "note": {
+    "zh": "任期头24个月、非常权力期间、代理期间、对总统的起诉启动后都不行。每届总统任期只能一次。",
+    "en": "Barred in the first 24 months, under exceptional powers, by an acting President, and once an indictment is opened. Only one per presidential term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "GA-12"
+   ],
+   "note": {
+    "zh": "任期头24个月、非常权力期间、代理期间、对总统的起诉启动后都不行。每届总统任期只能一次。",
+    "en": "Barred in the first 24 months, under exceptional powers, by an acting President, and once an indictment is opened. Only one per presidential term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "basis": "law",
+   "claims": [
+    "GA-12"
+   ],
+   "note": {
+    "zh": "任期头24个月、非常权力期间、代理期间、对总统的起诉启动后都不行。每届总统任期只能一次。",
+    "en": "Barred in the first 24 months, under exceptional powers, by an acting President, and once an indictment is opened. Only one per presidential term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barDuringProceedings",
+   "basis": "law",
+   "claims": [
+    "GA-12"
+   ],
+   "note": {
+    "zh": "任期头24个月、非常权力期间、代理期间、对总统的起诉启动后都不行。每届总统任期只能一次。",
+    "en": "Barred in the first 24 months, under exceptional powers, by an acting President, and once an indictment is opened. Only one per presidential term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "otherDissolutionBar",
+   "basis": "law",
+   "claims": [
+    "GA-12"
+   ],
+   "note": {
+    "zh": "任期头24个月、非常权力期间、代理期间、对总统的起诉启动后都不行。每届总统任期只能一次。",
+    "en": "Barred in the first 24 months, under exceptional powers, by an acting President, and once an indictment is opened. Only one per presidential term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-11"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ],
+   "note": {
+    "zh": "本院只有这一组席位。",
+    "en": "This is the chamber’s only group of seats."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 214",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 145,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ],
+   "cite": {
+    "article": "Art. 216",
+    "quote": "est de cent quarante-trois (143) sur l’ensemble du territoire national et deux (02) pour les régions électorales représentant les gabonais de l’étranger.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "其中2席代表旅居国外的公民。",
+    "en": "Two of them represent citizens living abroad."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 188",
+    "quote": "Sont éligibles à l’Assemblée Nationale tous les électeurs âgés de dix-huit (18) ans révolus",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GA-19"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 209",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 209",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 209",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 76 à 93",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "la déchéance du mandat des Députés et des Sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "任内变得不能参选的，由宪法法院裁决失去席位。",
+    "en": "The Constitutional Court rules on forfeiture when a member becomes ineligible during the term."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 247",
+    "quote": "Le nombre des sénateurs est fixé à soixante-dix (70).",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 62, 76 à 108",
+    "quote": "En cas de dissolution de l'Assemblée Nationale ou d'impossibilité de se réunir pour quelque cause que ce soit, le Sénat adopte les textes législatifs",
+    "source": "c"
+   },
+   "note": {
+    "zh": "全文只写了解散国民议会。",
+    "en": "The full text provides for dissolving only the National Assembly."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ],
+   "cite": {
+    "article": "Art. 245",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ],
+   "note": {
+    "zh": "本院只有这一组席位。",
+    "en": "This is the chamber’s only group of seats."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 245",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 245",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 245",
+    "quote": "Est déclaré élu, le candidat qui a obtenu la majorité absolue des suffrages exprimés. Si celle-ci n’est pas obtenue au premier tour",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 247",
+    "quote": "Le nombre des sénateurs est fixé à soixante-dix (70).",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 221",
+    "quote": "âgés de quarante ans révolu",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只有市镇和省议员能参选。",
+    "en": "Only municipal and departmental councillors may stand."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 241",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 241",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 241",
+    "quote": "Ils sont rééligibles.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 76 à 93",
+    "quote": "Tout mandat impératif est nul.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 114",
+    "quote": "la déchéance du mandat des Députés et des Sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "任内变得不能参选的，由宪法法院裁决失去席位。",
+    "en": "The Constitutional Court rules on forfeiture when a member becomes ineligible during the term."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GA-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-17"
+   ],
+   "note": {
+    "zh": "照原样再通过的，总统必须提交宪法法院裁决。",
+    "en": "If readopted unchanged, the President must refer it to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GA-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "GA-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "GA-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GA-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 25,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-18"
+   ],
+   "note": {
+    "zh": "到期不公布的，总统必须把法律提交宪法法院。",
+    "en": "If the deadline passes, the President must refer the law to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ],
+   "note": {
+    "zh": "三个最高级法院的院长也能提请。组织法必须送审。",
+    "en": "The presidents of the three highest courts may also apply. Organic laws are always reviewed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 119, 120",
+    "quote": "Une disposition déclarée inconstitutionnelle ne peut être promulguée, publiée ou appliquée.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "已经公布的法律，从裁决起不再生效，议会随后处理后果。",
+    "en": "A law already in force ceases to have effect from the decision, and Parliament then deals with the consequences."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ],
+   "note": {
+    "zh": "议员提案须任一院三分之一成员。",
+    "en": "A proposal by members needs a third of either chamber."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ],
+   "note": {
+    "zh": "议员提案须任一院三分之一成员。",
+    "en": "A proposal by members needs a third of either chamber."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "la forme républicaine et décentralisée de l’Etat ; -le caractère pluraliste de la démocratie ; -la séparation des pouvoirs ; -le nombre des mandats présidentiels",
+    "source": "c"
+   },
+   "note": {
+    "zh": "还有总统直选、婚姻的定义、宪法法院成员的届数和对过渡时期参与者的赦免。",
+    "en": "Also direct election of the President, the definition of marriage, term limits for the Constitutional Court and the amnesty linked to the transition."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedStructure",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "la forme républicaine et décentralisée de l’Etat ; -le caractère pluraliste de la démocratie ; -la séparation des pouvoirs ; -le nombre des mandats présidentiels",
+    "source": "c"
+   },
+   "note": {
+    "zh": "还有总统直选、婚姻的定义、宪法法院成员的届数和对过渡时期参与者的赦免。",
+    "en": "Also direct election of the President, the definition of marriage, term limits for the Constitutional Court and the amnesty linked to the transition."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "la forme républicaine et décentralisée de l’Etat ; -le caractère pluraliste de la démocratie ; -la séparation des pouvoirs ; -le nombre des mandats présidentiels",
+    "source": "c"
+   },
+   "note": {
+    "zh": "还有总统直选、婚姻的定义、宪法法院成员的届数和对过渡时期参与者的赦免。",
+    "en": "Also direct election of the President, the definition of marriage, term limits for the Constitutional Court and the amnesty linked to the transition."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "la forme républicaine et décentralisée de l’Etat ; -le caractère pluraliste de la démocratie ; -la séparation des pouvoirs ; -le nombre des mandats présidentiels",
+    "source": "c"
+   },
+   "note": {
+    "zh": "还有总统直选、婚姻的定义、宪法法院成员的届数和对过渡时期参与者的赦免。",
+    "en": "Also direct election of the President, the definition of marriage, term limits for the Constitutional Court and the amnesty linked to the transition."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInEmergency",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 168",
+    "quote": "-pendant les douze (12) mois précédant une élection politique ; -en cas d’empêchement temporaire du Président de la République ; -en cas d’intérim de la Présidence de la République",
+    "source": "c"
+   },
+   "note": {
+    "zh": "政治选举前12个月和总统当选公布后到就任前也不行。",
+    "en": "Also barred in the 12 months before a political election and between the presidential result and the start of the term."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInVacancy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 168",
+    "quote": "-pendant les douze (12) mois précédant une élection politique ; -en cas d’empêchement temporaire du Président de la République ; -en cas d’intérim de la Présidence de la République",
+    "source": "c"
+   },
+   "note": {
+    "zh": "政治选举前12个月和总统当选公布后到就任前也不行。",
+    "en": "Also barred in the 12 months before a political election and between the presidential result and the start of the term."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendTerritoryHarmed",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 168",
+    "quote": "-pendant les douze (12) mois précédant une élection politique ; -en cas d’empêchement temporaire du Président de la République ; -en cas d’intérim de la Présidence de la République",
+    "source": "c"
+   },
+   "note": {
+    "zh": "政治选举前12个月和总统当选公布后到就任前也不行。",
+    "en": "Also barred in the 12 months before a political election and between the presidential result and the start of the term."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "otherAmendmentBar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 168",
+    "quote": "-pendant les douze (12) mois précédant une élection politique ; -en cas d’empêchement temporaire du Président de la République ; -en cas d’intérim de la Présidence de la République",
+    "source": "c"
+   },
+   "note": {
+    "zh": "政治选举前12个月和总统当选公布后到就任前也不行。",
+    "en": "Also barred in the 12 months before a political election and between the presidential result and the start of the term."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ],
+   "note": {
+    "zh": "条文只写修宪由公投通过，没有写议会先表决。",
+    "en": "The text says an amendment is adopted by referendum and mentions no prior vote in Parliament."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "GA-22"
+   ],
+   "note": {
+    "zh": "宪法只写自主管理，权限由法律规定。地方法律没有读到。",
+    "en": "The constitution mentions only self-administration; the statutes that set the powers were not available."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 253",
+    "quote": "sont élus dans chaque département, commune ou arrondissement urbain au suffrage universel direct",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralAgentInUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GA-22"
+   ]
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ],
+   "note": {
+    "zh": "两院先以相同文本通过，再合并计票。走不走这条路由总统决定。",
+    "en": "Each chamber first passes the same text, then votes are counted together. The President decides whether to use this route."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "GA-24"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "proclamer par décret l'état d'urgence ou l'état de siège, qui lui confère des pouvoirs spéciaux",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "La prorogation de l'état d'urgence ou de l'état de siège au-delà de quinze (15) jours est autorisée par le Parlement.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 15,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "La prorogation de l'état d'urgence ou de l'état de siège au-delà de quinze (15) jours est autorisée par le Parlement.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "emergencyExceptional",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 63",
+    "quote": "le Président de la République prend les mesures exigées par ces circonstances, après consultation officielle des Présidents de l'Assemblée Nationale et du Sénat ainsi que de la Cour Constitutionnelle.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "30天后，两院议长可以请宪法法院公开表示条件是否还存在。",
+    "en": "After 30 days either speaker may ask the Constitutional Court for a public opinion on whether the conditions still hold."
+   }
+  }
+ ]
+}

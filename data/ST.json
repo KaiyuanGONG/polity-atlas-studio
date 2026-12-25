@@ -1,0 +1,813 @@
+{
+  "country": "ST",
+  "entities": {
+    "president": [
+      "Office",
+      "总统",
+      "President of the Republic",
+      "Presidente da República"
+    ],
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Eleitores"
+    ],
+    "presCandidates": [
+      "Group",
+      "总统候选人",
+      "Presidential candidates",
+      "Candidatos a Presidente da República"
+    ],
+    "candidates": [
+      "Group",
+      "总统和议员候选人",
+      "Candidates for President and for the Assembly",
+      "Candidatos a Presidente da República e a Deputado"
+    ],
+    "pm": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Primeiro-Ministro"
+    ],
+    "government": [
+      "Body",
+      "政府",
+      "Government",
+      "Governo"
+    ],
+    "policy": [
+      "Function",
+      "国家总政策",
+      "General policy of the country",
+      "Política geral do País"
+    ],
+    "presidency": [
+      "Function",
+      "总统职责",
+      "Presidential functions",
+      "Funções de Presidente da República"
+    ],
+    "speaker": [
+      "Office",
+      "国民议会议长",
+      "President of the National Assembly",
+      "Presidente da Assembleia Nacional"
+    ],
+    "assembly": [
+      "Chamber",
+      "国民议会",
+      "National Assembly",
+      "Assembleia Nacional"
+    ],
+    "deputies": [
+      "Group",
+      "国民议会议员",
+      "Deputies",
+      "Deputados"
+    ],
+    "people": [
+      "Group",
+      "全体人民",
+      "The people",
+      "O povo"
+    ],
+    "constCourt": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Tribunal Constitucional"
+    ],
+    "constJudges": [
+      "Group",
+      "宪法法院法官",
+      "Judges of the Constitutional Court",
+      "Juízes do Tribunal Constitucional"
+    ],
+    "laws": [
+      "Procedure",
+      "法律的公布",
+      "Promulgation of laws",
+      "Promulgação das leis"
+    ],
+    "norms": [
+      "Procedure",
+      "法律规范的制定",
+      "Enactment of legal norms",
+      "Aprovação de normas jurídicas"
+    ],
+    "elections": [
+      "Procedure",
+      "总统和议会选举",
+      "Presidential and legislative elections",
+      "Eleições presidenciais e legislativas"
+    ],
+    "localUnits": [
+      "Group",
+      "普林西比自治区和各县",
+      "Autonomous Region of Príncipe and the districts",
+      "Região Autónoma do Príncipe e distritos"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Partidos políticos"
+    ],
+    "revision": [
+      "Procedure",
+      "修宪",
+      "Constitutional revision",
+      "Revisão constitucional"
+    ],
+    "ministers": [
+      "Group",
+      "部长和国务秘书",
+      "Ministers and Secretaries of State",
+      "Ministros e Secretários de Estado"
+    ]
+  },
+  "sources": {
+    "cst": {
+      "title": "Assembleia Nacional · Constituição da República Democrática de São Tomé e Príncipe, Lei n.º 1/2003",
+      "url": "https://www.wipo.int/wipolex/en/legislation/details/5830",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Texto da quinta revisão constitucional, Diário da República n.º 2, de 29 de Janeiro de 2003, 160 artigos, arquivado no WIPO Lex",
+      "accessed": "2026-12-23"
+    },
+    "lei": {
+      "title": "Assembleia Nacional · Lei n.º 6/2021, Lei Eleitoral",
+      "url": "https://www.asg-plp.org/upload/legislacao/doc_109.pdf",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Diário da República, I Série, n.º 13, de 15 de Fevereiro de 2021",
+      "accessed": "2026-12-23"
+    },
+    "ine": {
+      "title": "Instituto Nacional de Estatística · Sobre o País",
+      "url": "https://www.ine.st/index.php/o-pais/sobre-o-pais",
+      "lang": "pt",
+      "grade": "B",
+      "version": "国家统计局网页，说明行政区划，查阅日的版本",
+      "accessed": "2026-12-24"
+    }
+  },
+  "claims": [
+    {
+      "id": "ST-01",
+      "s": "presCandidates",
+      "v": "beElectedTo",
+      "o": "president",
+      "mode": "fact",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统候选人须原籍为圣多美和普林西比公民，父亲或母亲是该国人，年满35岁，没有其他国籍，参选前三年常住本国。参选须由500至1000名在国内登记的选民提名。",
+      "en": "A presidential candidate must be a citizen of origin with a São Toméan father or mother, be aged 35 or over, hold no other nationality and have lived permanently in the country for the preceding three years. Between 500 and 1,000 voters registered in the country must propose the candidacy.",
+      "refs": [
+        [
+          "cst",
+          "Art. 78, n.º 2"
+        ],
+        [
+          "lei",
+          "Arts. 11 e 12, n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-02",
+      "s": "constCourt",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "总统和议员的参选材料都在选举前45天以上提交宪法法院，由宪法法院审查手续、文件和资格，决定接受或驳回。有选民资格的公民一般可以参选议员。名单由政党、政党联盟或选民团体提出。",
+      "en": "Nominations for President and for the Assembly are filed with the Constitutional Court at least 45 days before the vote. The Court checks procedure, documents and eligibility and admits or rejects them. Citizens entitled to vote may generally stand for the Assembly on lists put forward by parties, coalitions or groups of voters.",
+      "refs": [
+        [
+          "lei",
+          "Arts. 12, n.º 2, 18, 19, 32 e 41"
+        ]
+      ],
+      "after": [
+        "ST-01"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-03",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统由选民直接选举，任期5年。得票超过有效票的半数即当选，空白票不计。无人过半的，第21天由得票最多且没有退选的两人进行第二轮。不得连任第三届，连任两届后的5年内也不得再任。总统辞职的，不得参加紧接着的选举，辞职后5年内也不得参选。",
+      "en": "Voters elect the President directly for five years. More than half of valid votes, excluding blank ballots, wins. Otherwise the two leading candidates who have not withdrawn contest a second round on the twenty-first day. A third consecutive term is barred, as is a return within five years of a second consecutive term. A President who resigns may not stand in the next election or in any held within five years of the resignation.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 78, n.º 1, e 79, n.os 1, 3 e 4"
+        ],
+        [
+          "lei",
+          "Arts. 11, n.º 3, e 14"
+        ]
+      ],
+      "after": [
+        "ST-02"
+      ],
+      "years": 5,
+      "threshold": "majorityValidNonblankBallots",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-04",
+      "s": "president",
+      "v": "appoints",
+      "o": "pm",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统听取议会内各政党意见，并考虑选举结果，任命总理。总理须原籍为本国公民，父亲或母亲是本国人，没有其他国籍。",
+      "en": "The President appoints the Prime Minister after hearing the parties in the Assembly and taking the election results into account. The Prime Minister must be a citizen of origin with a São Toméan father or mother and hold no other nationality.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 81, al. g), e 110, n.os 1 e 3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-05",
+      "s": "pm",
+      "v": "submitsProgrammeTo",
+      "o": "assembly",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总理须在任命后30天内向国民议会提交施政纲领，由议会审议。审议之前，政府只处理日常事务。",
+      "en": "Within thirty days of appointment the Prime Minister presents the Government’s programme to the National Assembly for consideration. Until then the Government is limited to day-to-day business.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 97, al. k), 116 e 118, n.º 2"
+        ]
+      ],
+      "after": [
+        "ST-04"
+      ],
+      "days": 30,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-06",
+      "s": "assembly",
+      "v": "removesByDenyingConfidence",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "施政纲领被国民议会否决，或信任动议没有通过，政府即须离任。",
+      "en": "The Government falls if the National Assembly rejects its programme or does not pass a motion of confidence.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 97, als. k) e s), e 117, n.º 1, als. d) e e)"
+        ]
+      ],
+      "after": [
+        "ST-05"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-07",
+      "s": "assembly",
+      "v": "withdrawsConfidenceFrom",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "国民议会以在任议员绝对多数通过不信任动议，政府即须离任。",
+      "en": "The Government falls when the National Assembly passes a motion of censure by an absolute majority of deputies in office.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 97, al. s), e 117, n.º 1, al. f)"
+        ]
+      ],
+      "threshold": "majorityOfDeputiesInOffice",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-08",
+      "s": "president",
+      "v": "dismisses",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "除宪法列明的离任情形外，总统只有在保障民主制度正常运作确有必要时才能免去政府，事先须听取国务委员会意见。",
+      "en": "Beyond the listed grounds, the President may dismiss the Government only when this is necessary to secure the regular functioning of democratic institutions, after hearing the Council of State.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 81, al. i), 90, n.º 2, al. c), e 117, n.º 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-09",
+      "s": "pm",
+      "v": "tendersResignationTo",
+      "o": "president",
+      "mode": "option",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总理提出辞职并获总统接受，政府即离任。新一届议会开始、总理死亡或长期不能履职，也使政府离任。离任政府留任到新总理就职，只处理日常事务。",
+      "en": "The Government ends when the President accepts the Prime Minister’s resignation. A new legislature, or the Prime Minister’s death or lasting incapacity, has the same effect. The outgoing Government stays on for day-to-day business until a new Prime Minister takes office.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 117, n.º 1, als. a)–c), e 118"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-10",
+      "s": "government",
+      "v": "accountableTo",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府向总统和国民议会负责。总理向总统负责，并在政府政治责任范围内向议会负责。部长和国务秘书向总理负责，并在同一范围内向议会负责。",
+      "en": "The Government is responsible to the President and the National Assembly. The Prime Minister answers to the President and, for the Government’s political responsibility, to the Assembly. Ministers and Secretaries of State answer to the Prime Minister and, on the same basis, to the Assembly.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 113 e 114"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-11",
+      "s": "government",
+      "v": "directs",
+      "o": "policy",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府是国家的执行和行政机关，主持国家总政策。总理是政府首脑，领导和协调政府工作，保障法律执行。总统是国家元首和武装部队最高统帅。",
+      "en": "The Government is the executive and administrative organ of the State and conducts the country’s general policy. The Prime Minister heads it, directs and coordinates its work and ensures that laws are carried out. The President is head of State and supreme commander of the armed forces.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 77, 108 e 109"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-12",
+      "s": "assembly",
+      "v": "authorizesProceedingsAgainst",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统在履职中犯罪，由五分之一议员提议，经在任议员三分之二通过，议会启动刑事程序，由最高法院审判。定罪即免职，不得再当选。总统未经议会同意离境，也会经法定程序丧失职务；议会不在会期时，由其常务委员会同意。不超过5天的非公务出行不需要同意，但须事先告知议会。",
+      "en": "For crimes committed in office, the Assembly starts proceedings on a proposal by one fifth of deputies, approved by two thirds of those in office. The Supreme Court of Justice tries the President. Conviction means removal and a bar on re-election. Leaving the country without the assent of the Assembly, or of its Standing Committee when it is not sitting, also forfeits the office through legal process. Unofficial trips of up to five days need only prior notice to the Assembly.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 85 e 86"
+        ]
+      ],
+      "threshold": "twoThirdsOfDeputiesInOffice",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-13",
+      "s": "speaker",
+      "v": "temporarilyPerforms",
+      "o": "presidency",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统缺位或暂时不能履职，由国民议会议长代理，议长不能代理时由其替补人代理。代理期间不能赦免或减刑，也不能解散议会。缺位后90天内选出新总统，重新起算任期。总统死亡、永久不能履职和丧失职务由宪法法院认定。",
+      "en": "When the presidency is vacant or the President is temporarily unable to act, the President of the National Assembly, or that officer’s substitute, takes over. An acting President may not grant pardons, commute sentences or dissolve the Assembly. A new President is elected within ninety days and begins a new term. The Constitutional Court establishes death, permanent incapacity and loss of office.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 79, n.º 2, 87, n.os 1 e 3, e 133, n.º 2, als. a) e b)"
+        ]
+      ],
+      "days": 90,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-14",
+      "s": "assembly",
+      "v": "represents",
+      "o": "people",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "国民议会是国家最高代表和立法机关，只有一院。选举法规定议员55名。议员代表全体人民，不只代表本选区。",
+      "en": "The National Assembly is the State’s highest representative and legislative organ and has a single chamber. The Electoral Law sets its size at 55. Deputies represent the whole people and not only their constituencies.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 92 e 93"
+        ],
+        [
+          "lei",
+          "Art. 16"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-15",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员按选区从政党或选民团体的名单中直接选出，每人投一票，席位按顿特法分配。国内选区与各县和自治区一致，每区至少4席，其余席位按登记选民人数分配。非洲和欧洲两个海外选区各1席。议会每届4年。",
+      "en": "Deputies are directly elected from lists, with one vote per voter and seats shared by the d’Hondt method. Domestic constituencies match the districts and the region. Each has at least four seats and the rest follow registered voters. Two constituencies abroad, Africa and Europe, have one seat each. The legislature lasts four years.",
+      "refs": [
+        [
+          "cst",
+          "Art. 102"
+        ],
+        [
+          "lei",
+          "Arts. 17, 19, 23 e 24"
+        ]
+      ],
+      "years": 4,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-16",
+      "s": "president",
+      "v": "dissolves",
+      "o": "assembly",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "发生严重制度危机、议会无法正常运作时，总统听取议会内各政党意见，并取得国务委员会赞成意见，可以解散议会。选后12个月内、总统任期最后半年和戒严或紧急状态期间不得解散。新选举在90天内举行，议员任期延续到新议会首次会议。",
+      "en": "In a serious institutional crisis that prevents the Assembly from working normally, the President may dissolve it after hearing its parties and with a favourable opinion of the Council of State. Dissolution is barred within twelve months of its election, in the last six months of the President’s term and during a state of siege or emergency. Elections follow within ninety days, and deputies keep their seats until the new Assembly first meets.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 81, al. e), e 103"
+        ],
+        [
+          "lei",
+          "Art. 21, n.º 2"
+        ]
+      ],
+      "days": 90,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-17",
+      "s": "government",
+      "v": "submitsBillsTo",
+      "o": "assembly",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "议员和政府都可以提出法案。政府提案须经部长会议决定。",
+      "en": "Deputies and the Government may both initiate laws. The Government’s bills are decided in the Council of Ministers.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 99, n.º 1, 111, al. f), e 112, n.º 3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-18",
+      "s": "president",
+      "v": "promulgates",
+      "o": "laws",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统应在收到议会通过的法律后15天内公布。没有公布的，议会重新审议，以议员特定多数再次通过后，总统须在8天内公布。宪法没有写明这一多数的比例。政府制定的法令，总统收到后20天内没有公布或签署的，在法律上视为不存在。",
+      "en": "The President should promulgate laws passed by the Assembly within fifteen days of receipt. If this does not happen, the Assembly reconsiders the law. If a qualified majority of deputies approves it again, the President must promulgate it within eight days. The Constitution does not state the size of that majority. Government legislation that the President has not promulgated or signed within twenty days of receipt is legally non-existent.",
+      "refs": [
+        [
+          "cst",
+          "Art. 83, n.os 1 a 3"
+        ]
+      ],
+      "days": 15,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-19",
+      "s": "constCourt",
+      "v": "reviewsLegality",
+      "o": "norms",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院审查法律规范是否合宪。公布之前，总统可以提请审查；拟作为组织法公布的，总理和五分之一在任议员也可以提请。公布之后，总统、议长、总理、总检察长、十分之一议员以及普林西比区议会和区政府主席可以提请。各法院遇到合宪性问题，也由宪法法院裁决。",
+      "en": "The Constitutional Court reviews legal norms. Before promulgation the President may refer a text and, for organic laws, so may the Prime Minister or one fifth of deputies in office. Afterwards the President, the Assembly’s President, the Prime Minister, the Prosecutor General, one tenth of deputies and Príncipe’s regional Assembly and head of government may apply. It also rules on constitutional questions arising in other courts.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 129, n.º 3, 145, 147 e 149"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-20",
+      "s": "assembly",
+      "v": "elects",
+      "o": "constJudges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院有五名法官，由国民议会选任，任期5年，其中三名须从法官和检察官中选出，另两名从法律专业人士中选出。院长由法官互选。最高法院法官由国民议会依法任免。",
+      "en": "The National Assembly designates the Constitutional Court’s five judges for five-year terms. Three must be magistrates and the others jurists. The judges elect their president. The Assembly also appoints and removes Supreme Court judges as provided by law.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 97, al. e), e 132"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-21",
+      "s": "state",
+      "v": "decentralizesTo",
+      "o": "localUnits",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "普林西比岛是自治区，设区议会和区政府。各县设民选的县议会，成员任期3年，执行机关从县议会成员中选出并向其负责。自治区和各县有自己的财政和财产，负责满足当地基本需要、执行发展计划，具体职权由法律规定。",
+      "en": "Príncipe is an autonomous region with a regional Assembly and Government. Each district has an elected Assembly whose members serve three years, and its executive is chosen from and answers to that Assembly. The region and the districts have their own finances and property. They see to basic local needs and carry out development plans, with specific powers set by law.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 136, n.º 3, 137 e 139–143"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-22",
+      "s": "voters",
+      "v": "useBallot",
+      "o": "elections",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "年满18岁、已登记的公民可以投票，住在国外的也可以。被法院宣告禁治产、因故意犯罪被判监禁而刑期未满、被法院剥夺政治权利等情形除外。有多重国籍的，须常住在登记所在的选区。投票是权利，也是公民义务。",
+      "en": "Registered citizens aged 18 or over may vote, including those living abroad. Exceptions include people under judicial interdiction, those still serving a prison sentence for an intentional crime and those deprived of political rights by a court. Citizens with more than one nationality must live permanently in the constituency where they are registered. Voting is a right and a civic duty.",
+      "refs": [
+        [
+          "cst",
+          "Art. 58"
+        ],
+        [
+          "lei",
+          "Arts. 2, 6, 7, 8 e 9"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-23",
+      "s": "constCourt",
+      "v": "ordersDissolutionOf",
+      "o": "parties",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "公民可以组建或参加依法承认的政治组织，政党的组建另有专门法律。宪法法院审查政党及其联盟的成立、名称和标志是否合法，并可依宪法和法律命令政党解散。",
+      "en": "Citizens may form or join political organisations recognised by law, and a special law governs the formation of parties. The Constitutional Court checks the legality of parties and coalitions, their names and symbols and may order their dissolution under the Constitution and the law.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 63 e 133, n.º 2, al. e)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-24",
+      "s": "assembly",
+      "v": "votesOn",
+      "o": "revision",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "修宪由议员和议会党团提出。上次修宪法公布满五年可以再修，在任议员四分之三同意则不受时间限制。修改须经在任议员三分之二通过，总统不得拒绝公布。共和政体、普选、法院独立和多党制等内容不得修改，戒严或紧急状态期间不得修宪。",
+      "en": "Deputies and parliamentary groups may propose a revision. Five years must have passed since the last one, unless three quarters of deputies in office agree otherwise. Changes need two thirds of deputies in office and the President cannot refuse promulgation. The republican form, universal suffrage, independent courts and party pluralism, among others, cannot be revised. No revision may take place during a state of siege or emergency.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 151, 152, 154 e 155"
+        ]
+      ],
+      "threshold": "twoThirdsOfDeputiesInOffice",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-25",
+      "s": "president",
+      "v": "appoints",
+      "o": "ministers",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "部长和国务秘书由总理提名，总统任命和免职。",
+      "en": "The President appoints and dismisses Ministers and Secretaries of State on the Prime Minister’s proposal.",
+      "refs": [
+        [
+          "cst",
+          "Arts. 81, al. h), e 110, n.º 2"
+        ]
+      ],
+      "after": [
+        "ST-04"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-26",
+      "s": "president",
+      "v": "vetoes",
+      "o": "laws",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "公布前，宪法法院认定法律规范违宪的，总统必须否决，并退回通过它的机关。该机关删去违宪规范，或经到会议员三分之二确认、票数又超过在任议员绝对多数，才可以公布。",
+      "en": "If the Constitutional Court finds a provision unconstitutional before promulgation, the President must veto the text and return it to the body that approved it. It can be promulgated only once that body removes the provision or, where applicable, confirms the text by two thirds of deputies present, provided that this exceeds an absolute majority of deputies in office.",
+      "refs": [
+        [
+          "cst",
+          "Art. 146, n.os 1 e 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-27",
+      "s": "government",
+      "v": "supervises",
+      "o": "localUnits",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "中央政府依法监督普林西比自治区和各县，任免区政府主席和区秘书，也可以按法律规定的原则解散区议会和县议会。",
+      "en": "The national Government supervises the region and the districts under the law. It appoints and removes the President of the Regional Government and the regional secretaries, and may dissolve the regional and district assemblies in line with principles set by law.",
+      "refs": [
+        [
+          "cst",
+          "Art. 111, als. l), m) e n)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-28",
+      "s": "assembly",
+      "v": "recommendsRemovalOf",
+      "o": "pm",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "国民议会可以向总统提议免去总理。",
+      "en": "The National Assembly may propose to the President that the Prime Minister be removed.",
+      "refs": [
+        [
+          "cst",
+          "Art. 97, al. l)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-E01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "全国分9个选区。国内7个，即6个县和普林西比自治区，共53席，每区先得4席，其余25席按登记选民人数分配。海外2个，即非洲和欧洲，各1席。",
+      "en": "There are nine constituencies. The seven at home, six districts and the Autonomous Region of Príncipe, share 53 seats: four each, with the other 25 divided by registered voters. The two abroad, Africa and Europe, have one seat each.",
+      "refs": [
+        [
+          "lei",
+          "Arts. 16 e 17"
+        ],
+        [
+          "ine",
+          "Sobre o País"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "ST-E02",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "选民在一份名单旁的方格里画叉，不能改变候选人次序，议员按名单次序当选。最后一席商数相同的，先给还没有席位的名单，都有席位就给得票较多的，票数也相同就比全国总票数。",
+      "en": "Voters mark a cross beside one list and cannot change its order. Seats are filled in list order. If quotients tie for the last seat, it goes to a list that has no seat yet, or otherwise to the list with more votes, and if those are equal too, to the one with more votes across all constituencies.",
+      "refs": [
+        [
+          "lei",
+          "Arts. 23, 24, al. d), 25 e 122"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    }
+  ]
+}

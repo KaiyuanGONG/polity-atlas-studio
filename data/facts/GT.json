@@ -1,0 +1,1280 @@
+{
+ "country": "GT",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "危地马拉",
+   "en": "Guatemala"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "ministers",
+   "zh": "总统和部长",
+   "en": "President and ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "共和国国会",
+   "en": "Congress of the Republic"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "congress",
+   "zh": "共和国国会",
+   "en": "Congress of the Republic",
+   "partOf": "parliament"
+  },
+  {
+   "id": "districtMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "District seats"
+  },
+  {
+   "id": "nationalListMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "reform",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条文：国会通过后全民投票",
+   "en": "Other provisions: Congress, then a popular vote"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "人权一章和第278条：召集制宪大会",
+   "en": "Individual rights and Article 278: constituent assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Departments"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 140",
+    "quote": "Guatemala es un Estado libre, independiente y soberano, organizado para garantizar a sus habitantes el goce de sus derechos y de sus libertades.",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称单一制或联邦制。第224条的“行政分权”写在地方行政一章，不是国家的总称。",
+    "en": "The full text was searched: the state is not called unitary or federal. Decentralised administration in Article 224 belongs to the chapter on local administration."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 140",
+    "quote": "Su sistema de Gobierno es republicano",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "GT-06"
+   ],
+   "cite": {
+    "article": "Art. 182",
+    "quote": "El Presidente de la República es el Jefe del Estado de Guatemala y ejerce las funciones del Organismo Ejecutivo por mandato del pueblo.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "同一条又写总统始终会同部长行事，行政机关由总统、副总统和部长等组成。",
+    "en": "The same article adds that the President always acts with ministers, and that the executive is made up of the President, Vice-President, ministers and others."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GT-23"
+   ],
+   "cite": {
+    "article": "Art. 223",
+    "quote": "El Estado garantiza la libre formación y funcionamiento de las organizaciones políticas",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "GT-20"
+   ],
+   "cite": {
+    "article": "Art. 267",
+    "quote": "se plantearán directamente ante el Tribunal o Corte de Constitucionalidad",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "GT-20"
+   ],
+   "cite": {
+    "article": "Art. 266",
+    "quote": "en todo proceso de cualquier competencia o jurisdicción, en cualquier instancia y en casación y hasta antes de dictarse sentencia, las partes podrán plantear como acción, excepción o incidente, la inconstitucionalidad total o parcial de una ley. El tribunal deberá pronunciarse al respecto.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 265",
+    "quote": "Se instituye el amparo con el fin de proteger a las personas contra las amenazas de violaciones a sus derechos",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人身自由另有人身出示令（第263条）。",
+    "en": "Personal liberty has a separate habeas corpus (Article 263)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 272 b)",
+    "quote": "Conocer en única instancia en calidad de Tribunal Extraordinario de Amparo en las acciones de amparo interpuestas en contra del Congreso de la República, la Corte Suprema de Justicia, el Presidente y el Vicepresidente de la República",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 275 c)",
+    "quote": "Investigar toda clase de denuncias que le sean planteadas por cualquier persona, sobre violaciones a los Derechos Humanos",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 232",
+    "quote": "La Contraloría General de Cuentas es una institución técnica descentralizada, con funciones fiscalizadoras de los ingresos, egresos",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 274",
+    "quote": "El Procurador de los Derechos Humanos es un comisionado del Congreso de la República para la defensa de los Derechos Humanos que la Constitución garantiza.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "GT-E02"
+   ],
+   "cite": {
+    "article": "Ley Electoral y de Partidos Políticos, art. 121 (citado en el dictamen 642-2018, p. 123)",
+    "quote": "El artículo 121 de la Ley Electoral determina que el Tribunal Supremo Electoral es la máxima autoridad en materia electoral; reconoce su independencia",
+    "source": "d642"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法没有专条，第223条把选举机构交给“宪法性法律”规定；最高选举法院的独立地位写在这部宪法性法律里，这里转引宪法法院的意见书。",
+    "en": "No dedicated article in the constitution; art. 223 leaves electoral bodies to a “constitutional law”. The independence of the Supreme Electoral Tribunal is written in that law, quoted here from an opinion of the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 132",
+    "quote": "Dirigirá este sistema, la Junta Monetaria, de la que depende el Banco de Guatemala, entidad autónoma con patrimonio propio",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GT-06"
+   ],
+   "cite": {
+    "article": "Art. 182",
+    "quote": "El Presidente de la República es el Jefe del Estado de Guatemala y ejerce las funciones del Organismo Ejecutivo por mandato del pueblo.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GT-06"
+   ],
+   "cite": {
+    "article": "Art. 182",
+    "quote": "El Presidente de la República es el Jefe del Estado de Guatemala y ejerce las funciones del Organismo Ejecutivo por mandato del pueblo.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GT-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GT-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "GT-03",
+    "GT-04"
+   ],
+   "cite": {
+    "article": "Art. 184",
+    "quote": "Si ninguno de los candidatos obtiene la mayoría absoluta se procederá a segunda elección",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GT-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GT-03",
+    "GT-04"
+   ],
+   "cite": {
+    "article": "EU EOM Guatemala 2023, Final Report, p. 9",
+    "quote": "If no presidential ticket receives 50 percent plus one of the valid votes cast, a run-off election between the two candidates with the highest number of votes is held",
+    "source": "eueom"
+   },
+   "note": {
+    "zh": "宪法第184条只写“绝对多数”，没有写分母。分母依2023年欧盟选举观察报告的概述，选举法原条手上没有。",
+    "en": "Art. 184 says only “absolute majority” without a base. The base follows the 2023 EU observation report; the article of the electoral law is not at hand."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "GT-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GT-01"
+   ],
+   "cite": {
+    "article": "Art. 147",
+    "quote": "Son ciudadanos los guatemaltecos mayores de dieciocho años de edad.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "GT-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-07"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "La persona que haya desempeñado durante cualquier tiempo el cargo de Presidente de la República por elección popular, o quien la haya ejercido por más de dos años en sustitución de titular, no podrá volver a desempeñarlo en ningún caso.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-07"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "La persona que haya desempeñado durante cualquier tiempo el cargo de Presidente de la República por elección popular, o quien la haya ejercido por más de dos años en sustitución de titular, no podrá volver a desempeñarlo en ningún caso.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "这条不能修改（第281条）。",
+    "en": "This article cannot be amended (Article 281)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-11",
+    "GT-25"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第165、182至189条，没有写谁可以自行免去总统。",
+    "en": "Articles 165 and 182 to 189 were read; nobody may simply dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "GT-11"
+   ],
+   "cite": {
+    "article": "Art. 165 i)",
+    "quote": "la incapacidad física o mental del Presidente de la República para el ejercicio del cargo",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "国会只能宣布身心不能履职，须先有五名医生的意见。犯罪的，国会只决定准不准起诉（第165条h项），由法院审理。",
+    "en": "Congress may only declare physical or mental incapacity, after a report by five doctors. For crimes it only decides whether a prosecution may go ahead (Article 165 h); a court tries the case."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GT-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-06",
+    "GT-08"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，任免部长不需要国会同意。",
+    "en": "The President leads the government and appoints ministers without any vote in Congress."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "GT-16"
+   ],
+   "cite": {
+    "article": "Art. 167",
+    "quote": "Si se ratificara el voto de falta de confianza, se tendrá al ministro por separado de su cargo de inmediato.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "一次最多针对四名部长。总统不接受辞职的，部长可以向国会申诉，国会再以三分之二维持才离任。",
+    "en": "At most four ministers at a time. If the President refuses the resignation the minister may appeal, and leaves only if Congress confirms by two thirds."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "GT-16"
+   ],
+   "cite": {
+    "article": "Art. 167",
+    "quote": "aprobado por no menos de la mayoría absoluta del total de diputados al Congreso",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "GT-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "La potestad legislativa corresponde al Congreso de la República, compuesto por diputados electos directamente por el pueblo",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，“解散”只用于1985年的制宪大会。第141条另禁止各机关互相从属。",
+    "en": "The full text was searched: dissolution is used only of the 1985 constituent assembly. Article 141 also forbids one power being subordinate to another."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 19
+   },
+   "basis": "law",
+   "claims": [
+    "GT-E03"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "GT-E02"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-E02"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-E06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第203条全文（2004年第10-04号法令第114条）：席位按顿特法分，没有写得票门槛。宪法法院2018年引用的现行条文与它一致。选举法里的5%只管政党注销和经费，不管席位。",
+    "en": "Article 203 read in full (Decree 10-04 of 2004, art. 114): seats are allocated by D’Hondt with no vote threshold written. The text in force quoted by the Constitutional Court in 2018 matches it. The 5% elsewhere in the electoral law concerns party registration and funding, not seats."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "GT-E02",
+    "GT-E05"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "GT-E01"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GT-E05"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 128,
+   "basis": "law",
+   "claims": [
+    "GT-E03"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 147",
+    "quote": "Son ciudadanos los guatemaltecos mayores de dieciocho años de edad.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第157至164条，没有写谁可以自行免去议员。",
+    "en": "Articles 157 to 164 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "districtMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "En caso de sentencia condenatoria firme, el cargo quedará vacante.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须先由最高法院准许起诉。",
+    "en": "The Supreme Court must first allow the prosecution."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 32,
+   "basis": "law",
+   "claims": [
+    "GT-E04"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "GT-E02"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GT-E02"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-E06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第203条全文（2004年第10-04号法令第114条）：席位按顿特法分，没有写得票门槛。宪法法院2018年引用的现行条文与它一致。选举法里的5%只管政党注销和经费，不管席位。",
+    "en": "Article 203 read in full (Decree 10-04 of 2004, art. 114): seats are allocated by D’Hondt with no vote threshold written. The text in force quoted by the Constitutional Court in 2018 matches it. The 5% elsewhere in the electoral law concerns party registration and funding, not seats."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "GT-E02",
+    "GT-E05"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "GT-E01"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GT-E05"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 32,
+   "basis": "law",
+   "claims": [
+    "GT-E04"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 147",
+    "quote": "Son ciudadanos los guatemaltecos mayores de dieciocho años de edad.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ],
+   "cite": {
+    "article": "Art. 157",
+    "quote": "para un período de cuatro años, pudiendo ser reelectos",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第157条只写可以连选，没有写上限。",
+    "en": "Article 157 only says members may be re-elected; no limit is given."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GT-14"
+   ]
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第157至164条，没有写谁可以自行免去议员。",
+    "en": "Articles 157 to 164 were read; nobody may simply dismiss a member."
+   }
+  },
+  {
+   "obj": "nationalListMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "En caso de sentencia condenatoria firme, el cargo quedará vacante.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须先由最高法院准许起诉。",
+    "en": "The Supreme Court must first allow the prosecution."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GT-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GT-18"
+   ],
+   "cite": {
+    "article": "Art. 179",
+    "quote": "el Congreso rechazare el veto por las dos terceras partes del total de sus miembros",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "GT-20"
+   ],
+   "cite": {
+    "article": "Art. 175",
+    "quote": "Las leyes que violen o tergiversen los mandatos constitucionales son nulas ipso jure.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失效的时间和范围写在专门的护宪法律里，手上没有。",
+    "en": "When and how far a law falls is in the separate law on constitutional protection, which is not at hand."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "GT-20"
+   ],
+   "cite": {
+    "article": "Art. 266",
+    "quote": "En casos concretos, en todo proceso de cualquier competencia o jurisdicción",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文只写在具体案件里由审案法院认定，没有写对其他案件的效力。",
+    "en": "The text only has the trying court rule in the concrete case; it writes no effect beyond that case."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GT-24"
+   ],
+   "cite": {
+    "article": "Art. 280",
+    "quote": "será necesario que el Congreso de la República la apruebe con el voto afirmativo de las dos terceras partes del total de diputados",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "GT-24"
+   ],
+   "cite": {
+    "article": "Art. 280",
+    "quote": "Las reformas no entrarán en vigencia sino hasta que sean ratificadas mediante la consulta popular",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GT-24"
+   ],
+   "cite": {
+    "article": "Art. 278",
+    "quote": "con el voto afirmativo de las dos terceras partes de los miembros que lo integran, convoque a una Asamblea Nacional Constituyente",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "这是国会召集制宪大会的票数。",
+    "en": "This is the vote by which Congress calls the assembly."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "GT-24"
+   ],
+   "note": {
+    "zh": "第278、279条没有写要再交全民投票；第280条的全民投票只用于“其他”修改。",
+    "en": "Articles 278 and 279 mention no popular vote; the one in Article 280 is only for other amendments."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GT-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 227",
+    "quote": "El gobierno de los departamentos estará a cargo de un gobernador nombrado por el Presidente de la República",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "GT-22"
+   ],
+   "cite": {
+    "article": "Art. 253",
+    "quote": "Para los efectos correspondientes emitirán las ordenanzas y reglamentos respectivos.",
+    "source": "cn"
+   }
+  }
+ ]
+}

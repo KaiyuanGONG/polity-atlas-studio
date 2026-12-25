@@ -1,0 +1,1830 @@
+{
+ "country": "GQ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "赤道几内亚",
+   "en": "Equatorial Guinea"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "premier",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府（总统和部长会议）",
+   "en": "Government (President and Council of Ministers)",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lower",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputies",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "Chamber of Deputies seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senatorsElected",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "直选参议员",
+   "en": "Elected Senators"
+  },
+  {
+   "id": "senatorsAppointed",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "总统指定的参议员",
+   "en": "Senators appointed by the President"
+  },
+  {
+   "id": "senatorsExOfficio",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "当然参议员",
+   "en": "Ex officio Senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改《基本法》",
+   "en": "Changing the Fundamental Law",
+   "entity": "revision"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院四分之三通过",
+   "en": "Three-quarters vote in both chambers",
+   "entity": "revision"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces",
+   "entity": "localUnits"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 3.3",
+    "quote": "El territorio nacional es inalienable e irreducible.",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“unitari”“federal”“indivis”“descentraliz”，全文没有说明国家结构。第3条称国土“不可转让、不可缩减”，说的是国土。",
+    "en": "A search for “unitari”, “federal”, “indivis” and “descentraliz” finds no statement on the structure of the state. Article 3 calls the territory inalienable and irreducible, which concerns the land."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1.1",
+    "quote": "Guinea Ecuatorial es un Estado soberano, independiente, republicano",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "GQ-03"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "El Presidente de la República es el Jefe de Estado, ejerce el Poder Ejecutivo como Jefe de Gobierno.",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "GQ-22"
+   ],
+   "cite": {
+    "article": "Art. 9.1",
+    "quote": "integradas por personas que libremente se asocian para participar en la orientación política del Estado",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "第9条第2款要求政党是全国性的，不得以部族、地区、性别、宗教、职业等为基础，也不得沿用1968年10月12日以前已有政党的名称。",
+    "en": "Article 9.2 requires parties to be national in scope, not based on tribe, region, sex, religion or occupation, and bars names of parties that existed before 12 October 1968."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "GQ-19"
+   ],
+   "cite": {
+    "article": "Art. 101.2, letra a",
+    "quote": "Conocer de los recursos de inconstitucionalidad de las Leyes.",
+    "source": "lf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "GQ-19"
+   ],
+   "cite": {
+    "article": "Art. 102.2",
+    "quote": "Puede interponer recurso de amparo, toda persona natural o causahabiente que invoque un interés legítimo.",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "向宪法法院申请宪法保护。第13条第1款还列出人身保护令，没有写向哪个机关提出。",
+    "en": "A constitutional protection action before the Constitutional Court. Article 13.1 also names habeas corpus without saying where to bring it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 125",
+    "quote": "puede interponer recurso de amparo ante el Defensor del Pueblo",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官。",
+    "en": "The Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115.1",
+    "quote": "El control fiscal es una función pública que ejercerá el Tribunal de Cuentas de la República",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Accounts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 126, letra a",
+    "quote": "Verificar y mediar cualquier conducta irregular en las relaciones entre la Administración Pública o Privada y los ciudadanos.",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官。",
+    "en": "The Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 122",
+    "quote": "designado por éstas para la defensa de los derechos de los ciudadanos comprendidos en esta Ley Fundamental",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官，与上一项是同一机构。",
+    "en": "The Ombudsman, the same body as for complaints."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 96.1",
+    "quote": "El Consejo Superior del Poder Judicial es el Órgano de Gobierno del mismo.",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法最高委员会，由总统任主席，六名成员也由总统任命。",
+    "en": "The High Council of the Judiciary, chaired by the President, who also appoints its six members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "GQ-03"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "El Presidente de la República es el Jefe de Estado",
+    "source": "lf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "GQ-03"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "ejerce el Poder Ejecutivo como Jefe de Gobierno",
+    "source": "lf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GQ-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "Es elegido por sufragio universal, directo y secreto por mayoría simple de los votos válidamente emitidos.",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "Es elegido por sufragio universal, directo y secreto por mayoría simple de los votos válidamente emitidos.",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "原文写“有效票的简单多数”，没有写第二轮，按得票最多者当选理解。",
+    "en": "The text says a simple majority of valid votes and has no second round; it is read as the candidate with the most votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 33.1",
+    "quote": "Es elegido por sufragio universal, directo y secreto por mayoría simple de los votos válidamente emitidos.",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "《基本法》没有写第二轮。总统选举法没有找到。",
+    "en": "The Fundamental Law has no second round. The presidential election law was not found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "GQ-01"
+   ],
+   "cite": {
+    "article": "Art. 35, letra f",
+    "quote": "Tener cuarenta años como mínimo.",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GQ-E05"
+   ],
+   "cite": {
+    "article": "Art. 12.2",
+    "quote": "La mayoría de edad del ciudadano ecuatoguineano se adquiere a los 18 años.",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "成年公民可以投票，成年是18岁。登记等其他条件在选举法里，没有找到原文。",
+    "en": "Citizens of full age may vote, and full age is 18. Registration and other conditions are in the election laws, whose text was not found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 36.1",
+    "quote": "El Presidente de la República es elegido por un periodo de siete años, pudiendo ser reelegido.",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 36.2",
+    "quote": "está limitado en dos periodos consecutivos, no pudiendo presentarse por un tercer mandato hasta que se produzca la alternancia",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "换人执政以后可以再次参选。",
+    "en": "Standing again is possible once another person has held the office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 36.2",
+    "quote": "está limitado en dos periodos consecutivos, no pudiendo presentarse por un tercer mandato hasta que se produzca la alternancia",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第36条只限制连续两届，没有写一生的上限。",
+    "en": "Article 36 only limits consecutive terms to two and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ],
+   "cite": {
+    "article": "Art. 36.2",
+    "quote": "está limitado en dos periodos consecutivos, no pudiendo presentarse por un tercer mandato hasta que se produzca la alternancia",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第36条只限制连续两届，没有写一生的上限。",
+    "en": "Article 36 only limits consecutive terms to two and sets no lifetime limit."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第33至45、50、88、101条，没有人能以决定免去总统。",
+    "en": "Articles 33 to 45, 50, 88 and 101 were read; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "GQ-07"
+   ],
+   "cite": {
+    "article": "Art. 101.2, letra d",
+    "quote": "Declarar la incapacidad física o mental que constituye impedimento legal para el desempeño de las funciones del Presidente de la República",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限宣告永久丧失身体或精神能力。第50条写总统的民事、刑事责任依法律追究，没有写会不会因此离任。",
+    "en": "Only for permanent physical or mental incapacity. Article 50 says the President’s civil and criminal liability follows the law and does not say whether the office is lost."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "assistingPremier",
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ],
+   "cite": {
+    "article": "Art. 32.3",
+    "quote": "podrá designar un Primer Ministro de entre los Miembros del Gobierno para encargarse de la Coordinación Administrativa",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统可以设，也可以不设。总统是政府首脑。",
+    "en": "The President may or may not name one. The President is head of government."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ],
+   "cite": {
+    "article": "Art. 32.3",
+    "quote": "podrá designar un Primer Ministro de entre los Miembros del Gobierno para encargarse de la Coordinación Administrativa",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ],
+   "cite": {
+    "article": "Art. 32.3",
+    "quote": "podrá designar un Primer Ministro de entre los Miembros del Gobierno para encargarse de la Coordinación Administrativa",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32、33、37、41、46至53条，没有写总理任期。总统选举后，当选总统任命新政府（第37条）。",
+    "en": "Articles 32, 33, 37, 41 and 46 to 53 were read and give no term. After a presidential election the President-elect appoints a new government (Article 37)."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "GQ-05",
+    "GQ-06"
+   ],
+   "note": {
+    "zh": "人选限于政府成员，不须议会同意。",
+    "en": "The choice is limited to members of the government and needs no approval by parliament."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05",
+    "GQ-06"
+   ],
+   "cite": {
+    "article": "Art. 41, letra h",
+    "quote": "Nombra y separa a los altos cargos civiles y militares",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第32条只写总统可以指定总理，没有写怎样免去。第41条写总统任免文武高级官员，没有点明包括总理。",
+    "en": "Article 32 only says the President may name a Prime Minister and not how the post ends. Article 41 lets the President appoint and remove senior civil and military officials without naming the Prime Minister."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05",
+    "GQ-06"
+   ],
+   "cite": {
+    "article": "Art. 41, letra h",
+    "quote": "Nombra y separa a los altos cargos civiles y militares",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第32条只写总统可以指定总理，没有写怎样免去。第41条写总统任免文武高级官员，没有点明包括总理。",
+    "en": "Article 32 only says the President may name a Prime Minister and not how the post ends. Article 41 lets the President appoint and remove senior civil and military officials without naming the Prime Minister."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "tenureBasis",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-05",
+    "GQ-06"
+   ],
+   "cite": {
+    "article": "Art. 41, letra h",
+    "quote": "Nombra y separa a los altos cargos civiles y militares",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第32条只写总统可以指定总理，没有写怎样免去。第41条写总统任免文武高级官员，没有点明包括总理。",
+    "en": "Article 32 only says the President may name a Prime Minister and not how the post ends. Article 41 lets the President appoint and remove senior civil and military officials without naming the Prime Minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-03",
+    "GQ-06"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，不须议会表决。",
+    "en": "The President leads the government and no vote in parliament is needed."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-12"
+   ],
+   "cite": {
+    "article": "Art. 81, letra c",
+    "quote": "Interpelar a los Miembros del Gobierno sobre asuntos de su competencia",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“confianza”“censura”，全文没有这种表决。众议院只能质询和设调查委员会（第81条）。",
+    "en": "A search for “confianza” and “censura” finds no such vote. The Chamber of Deputies can only question ministers and set up inquiries (Article 81)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "GQ-06"
+   ],
+   "cite": {
+    "article": "Art. 37.2",
+    "quote": "el Presidente de la República electo nombrará un nuevo Gobierno",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "副总统例外，任命须经两院批准（第33条）。",
+    "en": "The Vice-President is the exception: that appointment needs approval by both chambers (Article 33)."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 55",
+    "quote": "Está integrado por dos Cámaras: la Cámara de los Diputados y el Senado.",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 80",
+    "quote": "Está integrada por 100 Miembros",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GQ-15"
+   ],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "puede disponer la disolución de la Cámara de los Diputados y del Senado y ordenar la convocatoria de Elecciones Generales anticipadas",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统在部长会议上决定。警戒、紧急或戒严状态期间，以及总统、副总统同时缺位的过渡期内不得解散（第44、87条）。",
+    "en": "The President decides in the Council of Ministers. Not during a state of alarm, emergency or siege, nor in the transition after a double vacancy (Articles 44 and 87)."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "GQ-15"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E01"
+   ],
+   "note": {
+    "zh": "2022年选举令各县席数相加是102，与《基本法》的100席不符，不知道哪个县的数字有误。",
+    "en": "The district seats in the 2022 decree add up to 102, not the 100 of the Fundamental Law, and it is not known which figure is wrong."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "《基本法》第56条第2款写席位分给各候选名单，办法由法律规定。缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "Article 56(2) of the Fundamental Law says seats go to candidate lists under a system set by law. The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "《基本法》第56条第2款写席位分给各候选名单，办法由法律规定。缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "Article 56(2) of the Fundamental Law says seats go to candidate lists under a system set by law. The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputies",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "GQ-13",
+    "GQ-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GQ-E05"
+   ],
+   "cite": {
+    "article": "Art. 12.2",
+    "quote": "La mayoría de edad del ciudadano ecuatoguineano se adquiere a los 18 años.",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "成年公民可以投票，成年是18岁。登记等其他条件在选举法里，没有找到原文。",
+    "en": "Citizens of full age may vote, and full age is 18. Registration and other conditions are in the election laws, whose text was not found."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "termYears",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ],
+   "note": {
+    "zh": "2012年文本写5年。第1/2025号法改为7年，只见于政府通报和媒体刊出的全文，缺公报原件，生效日期没有核到。",
+    "en": "The 2012 text says five years. Law 1/2025 changes this to seven, but only government notices and a press copy were seen; the gazette original is missing and the date of entry into force is unconfirmed."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有人能以决定免去议员。",
+    "en": "Articles 54 to 88 were read; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有写议员怎样个别失去席位。空缺依选举法补上，选举法没有找到原文。",
+    "en": "Articles 54 to 88 were read and do not say how a member loses the seat. Vacancies are filled under the election law, whose text was not found."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 84.1",
+    "quote": "El Senado está integrado por setenta Senadores",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "当然参议员另计，2023年1月的名单是这样列的。",
+    "en": "Ex officio senators are counted separately, as in the January 2023 list."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "GQ-15"
+   ],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "puede disponer la disolución de la Cámara de los Diputados y del Senado y ordenar la convocatoria de Elecciones Generales anticipadas",
+    "source": "lf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统在部长会议上决定。警戒、紧急或戒严状态期间，以及总统、副总统同时缺位的过渡期内不得解散（第44、87条）。",
+    "en": "The President decides in the Council of Ministers. Not during a state of alarm, emergency or siege, nor in the transition after a double vacancy (Articles 44 and 87)."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "GQ-15"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "GQ-E02"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "《基本法》第56条第2款写席位分给各候选名单，办法由法律规定。缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "Article 56(2) of the Fundamental Law says seats go to candidate lists under a system set by law. The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "《基本法》第56条第2款写席位分给各候选名单，办法由法律规定。缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "Article 56(2) of the Fundamental Law says seats go to candidate lists under a system set by law. The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-E04"
+   ],
+   "note": {
+    "zh": "缺第8/2015号选举法和2017年第6号修改法的原文。",
+    "en": "The text of Law 8/2015 on elections and its 2017 amendment (Law 6/2017) is missing."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 55,
+   "basis": "law",
+   "claims": [
+    "GQ-E02"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GQ-E05"
+   ],
+   "cite": {
+    "article": "Art. 12.2",
+    "quote": "La mayoría de edad del ciudadano ecuatoguineano se adquiere a los 18 años.",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "成年公民可以投票，成年是18岁。登记等其他条件在选举法里，没有找到原文。",
+    "en": "Citizens of full age may vote, and full age is 18. Registration and other conditions are in the election laws, whose text was not found."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "termYears",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ],
+   "note": {
+    "zh": "2012年文本写5年。第1/2025号法改为7年，只见于政府通报和媒体刊出的全文，缺公报原件，生效日期没有核到。",
+    "en": "The 2012 text says five years. Law 1/2025 changes this to seven, but only government notices and a press copy were seen; the gazette original is missing and the date of entry into force is unconfirmed."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E02"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有人能以决定免去议员。",
+    "en": "Articles 54 to 88 were read; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有写议员怎样个别失去席位。空缺依选举法补上，选举法没有找到原文。",
+    "en": "Articles 54 to 88 were read and do not say how a member loses the seat. Vacancies are filled under the election law, whose text was not found."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GQ-E03"
+   ]
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 15,
+   "basis": "law",
+   "claims": [
+    "GQ-E03"
+   ]
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GQ-E03"
+   ]
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "termYears",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E03"
+   ],
+   "note": {
+    "zh": "2012年文本写5年。第1/2025号法改为7年，只见于政府通报和媒体刊出的全文，缺公报原件，生效日期没有核到。",
+    "en": "The 2012 text says five years. Law 1/2025 changes this to seven, but only government notices and a press copy were seen; the gazette original is missing and the date of entry into force is unconfirmed."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E03"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E03"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-14",
+    "GQ-E03"
+   ],
+   "cite": {
+    "article": "Art. 56.1",
+    "quote": "Los Diputados y los Senadores son elegidos por un mandato de cinco años",
+    "source": "lf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“reelegi”“reelec”，全文只见于总统一条，没有写到议员。",
+    "en": "A search for “reelegi” and “reelec” finds only the article on the President and nothing about members of parliament."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "GQ-E03"
+   ],
+   "cite": {
+    "article": "Art. 84.2",
+    "quote": "La Ley determina el número de Senadores de libre designación por el Presidente de la República",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有人能以决定免去议员。",
+    "en": "Articles 54 to 88 were read; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "senatorsAppointed",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 61",
+    "quote": "son cubiertas conforme a las disposiciones de la Ley Electoral",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有写议员怎样个别失去席位。空缺依选举法补上，选举法没有找到原文。",
+    "en": "Articles 54 to 88 were read and do not say how a member loses the seat. Vacancies are filled under the election law, whose text was not found."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ]
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13",
+    "GQ-E03"
+   ],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "son Senadores Natos con todos los derechos, prerrogativas e inmunidades, cuando conservan su dignidad y reputación política y social",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第85条没有写人数，2023年1月的名单是4人。",
+    "en": "Article 85 gives no number; the January 2023 list had 4."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "son Senadores Natos con todos los derechos, prerrogativas e inmunidades, cuando conservan su dignidad y reputación política y social",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第85条没有写年数，只写保有声誉时为参议员。",
+    "en": "Article 85 gives no years and only says they are senators while they keep their reputation."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ]
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ]
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "note": {
+    "zh": "因曾任总统、副总统或两院议长而取得席位。",
+    "en": "The seat comes from having been President, Vice-President or speaker of either chamber."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "son Senadores Natos con todos los derechos, prerrogativas e inmunidades, cuando conservan su dignidad y reputación política y social",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第54至88条，没有写谁能免去。",
+    "en": "Articles 54 to 88 were read; nobody is given a power to dismiss."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "son Senadores Natos con todos los derechos, prerrogativas e inmunidades, cuando conservan su dignidad y reputación política y social",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第85条以保有声誉为条件，没有写由谁认定。",
+    "en": "Article 85 makes reputation a condition and does not say who judges it."
+   }
+  },
+  {
+   "obj": "senatorsExOfficio",
+   "attr": "tenureBasis",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-13"
+   ],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "son Senadores Natos con todos los derechos, prerrogativas e inmunidades, cuando conservan su dignidad y reputación política y social",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第85条只写保有政治和社会声誉时为参议员，没有写到何时为止。",
+    "en": "Article 85 only makes them senators while they keep their political and social reputation and sets no end point."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "GQ-17"
+   ],
+   "cite": {
+    "article": "Art. 72",
+    "quote": "puede pedir una segunda o tercera lectura de la misma a la Cámara de los Diputados y al Senado",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "第40条还写总统有否决权，以《基本法》写明的方式行使。写明的方式只有要求再次审读。",
+    "en": "Article 40 also gives a right of veto within the terms of the Fundamental Law; the only form set out is a request for a further reading."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GQ-17"
+   ],
+   "cite": {
+    "article": "Art. 72",
+    "quote": "puede pedir una segunda o tercera lectura de la misma",
+    "source": "lf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第40、64、68至75条，没有写再次审读要多少票。第64条写一般决定以出席者简单多数作出。",
+    "en": "Articles 40, 64 and 68 to 75 were read; no majority is given for the further reading. Article 64 says decisions are normally taken by a simple majority of those present."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "GQ-23"
+   ],
+   "cite": {
+    "article": "Art. 133.3",
+    "quote": "se adoptarán por el voto afirmativo de las tres cuartas partes de los Miembros de la Cámara de los Diputados y del Senado",
+    "source": "lf"
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "GQ-23"
+   ],
+   "cite": {
+    "article": "Art. 133.4",
+    "quote": "salvo cuando el Presidente de la República decida someterla a Referéndum",
+    "source": "lf"
+   },
+   "note": {
+    "zh": "由总统决定。",
+    "en": "The President decides."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "GQ-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "GQ-21",
+    "GQ-25"
+   ],
+   "cite": {
+    "article": "Ley 1/2003, art. 327, letra a",
+    "quote": "La gestión económica de la Entidades Locales … les corresponde las funciones siguientes … La potestad de Ordenanza.",
+    "source": "ral"
+   },
+   "note": {
+    "zh": "依据是普通法律：第1/2003号法第119条e项写省委员会通过本省的规章，第327条写地方单位在管理本地财政时有制定规章的权力。《基本法》第132条把地方团体的权限交给法律。大区没有自己的代表机关。",
+    "en": "This rests on ordinary law. Law 1/2003, Article 119(e), has provincial councils adopt ordinances, and Article 327 gives local bodies the power to make ordinances in running their finances. Article 132 of the Fundamental Law leaves the powers of local bodies to statute. Regions have no representative bodies of their own."
+   }
+  }
+ ]
+}

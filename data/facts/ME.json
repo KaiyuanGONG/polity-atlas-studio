@@ -1,0 +1,1425 @@
+{
+ "country": "ME",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "黑山",
+   "en": "Montenegro"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "黑山总统",
+   "en": "President of Montenegro"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "政府总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "黑山政府",
+   "en": "Government of Montenegro"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "黑山议会（立法机关）",
+   "en": "Parliament of Montenegro as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "议会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "members",
+   "partOf": "soleChamber",
+   "zh": "议员席位",
+   "en": "Seats in the Parliament"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "Two-thirds vote of the Parliament"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过，并须公投",
+   "en": "Two-thirds vote and a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 3",
+    "quote": "Teritorija Crne Gore je jedinstvena i neotuđiva.",
+    "source": "ustav"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索。第3条只说领土统一、不可让与；第22条在权利一编保障地方自治。基本规定一编没有写国家是联邦、单一、不可分或实行分权。",
+    "en": "Searched the whole text. Article 3 only calls the territory unified and inalienable, and Article 22, in the part on rights, guarantees local self-government. The basic provisions do not call the state federal, unitary, indivisible or decentralised."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 1",
+    "quote": "Crna Gora je nezavisna i suverena država, republikanskog oblika vladavine.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "ME-09"
+   ],
+   "cite": {
+    "article": "član 11",
+    "quote": "Zakonodavnu vlast vrši Skupština, izvršnu vlast vrši Vlada, a sudsku sud.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "ME-23"
+   ],
+   "cite": {
+    "article": "član 53",
+    "quote": "Jemči se sloboda političkog, sindikalnog i drugog udruživanja i djelovanja, bez odobrenja, uz upis kod nadležnog organa.",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "第53条保障政治结社自由，没有用“政党”一词；“政党”只出现在第95、149条，没有写可以自由成立。",
+    "en": "Article 53 guarantees freedom of political association without using the word party. Parties appear only in Articles 95 and 149, neither of which says they may be freely formed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "ME-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全文检索，没有写普通法院可以自己不适用违宪法律；法院可以向宪法法院启动程序（第150条）。",
+    "en": "Searched the whole text; nothing lets ordinary courts set aside an unconstitutional law. A court may start proceedings before the Constitutional Court (Article 150)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "ME-19"
+   ],
+   "cite": {
+    "article": "član 149",
+    "quote": "o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajamčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 144",
+    "quote": "Državna revizorska institucija Crne Gore je samostalan i vrhovni organ državne revizije.",
+    "source": "ustav"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 143",
+    "quote": "Centralna banka Crne Gore je samostalna organizacija",
+    "source": "ustav"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 81",
+    "quote": "Zaštitnik ljudskih prava i sloboda Crne Gore je samostalan i nezavisan organ koji preduzima mjere za zaštitu ljudskih prava i sloboda.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权与自由保护官。",
+    "en": "The Protector of Human Rights and Freedoms."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "ME-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法委员会。",
+    "en": "The Judicial Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "ME-18"
+   ],
+   "cite": {
+    "article": "član 95",
+    "quote": "predstavlja Crnu Goru u zemlji i inostranstvu",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。第95条写他对外代表国家、公布法律、接受外国使节的国书、授予勋章。",
+    "en": "The text never says head of state. Article 95 has him represent the country, promulgate laws, receive foreign credentials and confer honours."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "cite": {
+    "article": "član 45",
+    "quote": "Pravo da bira i da bude biran ima državljanin Crne Gore koji je navršio 18 godina života i ima najmanje dvije godine prebivališta u Crnoj Gori.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ],
+   "cite": {
+    "article": "član 97",
+    "quote": "Isto lice može biti predsjednik Crne Gore najviše dva puta.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ],
+   "cite": {
+    "article": "član 97",
+    "quote": "Isto lice može biti predsjednik Crne Gore najviše dva puta.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第98条列了离任情形，没有人能以一人决定免去总统。",
+    "en": "Article 98 lists how the term ends; no single person can dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "ME-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "ME-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "ME-02"
+   ],
+   "note": {
+    "zh": "须至少二十五名议员提议。",
+    "en": "On a proposal by at least 25 members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ME-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "ME-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "član 102",
+    "quote": "Predsjednik Vlade predstavlja Vladu i rukovodi njenim radom.",
+    "source": "ustav"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ],
+   "cite": {
+    "article": "Amandman IV",
+    "quote": "bira i razrješava predsjednika i članove Vlade i odlučuje o povjerenju Vladi",
+    "source": "amandmani16"
+   },
+   "note": {
+    "zh": "总统提出组阁人，议会对纲领和名单一并表决。",
+    "en": "The President proposes a candidate; the Parliament votes on the programme and the list together."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第92、103条没有写可以表决几次。从首次提名起九十天内选不出政府的，议会解散。",
+    "en": "Articles 92 and 103 do not say how many votes may be held. If no government is elected within 90 days of the first nomination, the Parliament is dissolved."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "ME-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第103至110条没有写年数，议会任期结束时政府任期也结束。",
+    "en": "Articles 103 to 110 give no years; the government’s term ends with that of the Parliament."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ],
+   "note": {
+    "zh": "由议会选举，没有任命手续。",
+    "en": "Elected by the Parliament; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第105至110条只写辞职、失去信任等情形，没有人能以一人决定免去总理。",
+    "en": "Articles 105 to 110 only list resignation, loss of confidence and the like; no single person can dismiss the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "ME-06",
+    "ME-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "ME-06",
+    "ME-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ME-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "ME-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任只写针对政府。个别部长由总理提议、议会免去，不是不信任表决。",
+    "en": "No confidence is written only for the Government. A single minister is dismissed by the Parliament on the Prime Minister’s proposal, which is not a confidence vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第107、110条没有要求同时选出接任人。",
+    "en": "Articles 107 and 110 do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ME-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 27,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "ME-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "ME-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "ME-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会长时间不履行宪法职责时，听取议长和各党团主席意见后决定。解散令由总统发布。",
+    "en": "When the Parliament has long failed to perform its duties, after hearing the Speaker and the heads of the groups. The President issues the decree."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "ME-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会可以自己缩短任期，须全体议员过半数。",
+    "en": "The Parliament may shorten its own term by a majority of all members."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ME-05"
+   ],
+   "cite": {
+    "article": "član 92",
+    "quote": "Skupština se raspušta, ako ne izabere Vladu u roku od 90 dana od dana kada predsjednik Crne Gore prvi put predloži mandatara.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "九十天内选不出政府即须解散，总统只发布解散令。",
+    "en": "Dissolution follows if no government is elected within 90 days; the President only issues the decree."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "ME-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberIdle",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会长时间不履行宪法规定的职责。",
+    "en": "The Parliament has long failed to perform its constitutional duties."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barDuringProceedings",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAtTermEnd",
+   "basis": "law",
+   "claims": [
+    "ME-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "note": {
+    "zh": "全国是一个选区。",
+    "en": "The whole country is one district."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "cite": {
+    "article": "Zakon o izboru odbornika i poslanika, član 95",
+    "quote": "dijeli sa 1,2 i ... zaključno sa brojem koji odgovara broju odbornika, odnosno poslanika koji se bira u izbornoj jedinici",
+    "source": "izborniZakon"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "note": {
+    "zh": "条文只写一次投票。",
+    "en": "Only one vote is provided for."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "cite": {
+    "article": "Zakon o izboru odbornika i poslanika, član 94",
+    "quote": "U raspodjeli mandata učestvuju izborne liste koje su dobile najmanje 3% od ukupnog broja važećih glasova u izbornoj jedinici.",
+    "source": "izborniZakon"
+   },
+   "note": {
+    "zh": "少数民族名单另有较低的线。",
+    "en": "Lower marks apply to national-minority lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "closedOrder",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izboru odbornika i poslanika, član 96",
+    "quote": "Mandati koje je izborna lista dobila dodjeljuju se kandidatima prema redosljedu na izbornoj listi.",
+    "source": "izborniZakon"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ME-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、83、84、87条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45, 83, 84 and 87 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、83、84、87条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45, 83, 84 and 87 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、83、84、87条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45, 83, 84 and 87 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第87条、选举法第101条没有写谁能以决定免去议员。",
+    "en": "Neither Article 87 of the Constitution nor Article 101 of the election law lets anyone dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izboru odbornika i poslanika, član 101",
+    "quote": "prestaje mandat danom nastupanja slučaja iz stava 1 ovog člana",
+    "source": "izborniZakon"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判六个月以上监禁且判决生效、丧失行为能力或国籍等，情形出现当天席位即终止，议会只作确认。",
+    "en": "The seat ends on the day of a listed event, such as a final sentence of six months or more, loss of legal capacity or of citizenship; the Parliament only records it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "ME-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ME-17"
+   ],
+   "cite": {
+    "article": "član 94",
+    "quote": "Predsjednik Crne Gore dužan je da proglasi ponovno izglasani zakon.",
+    "source": "ustav"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第94条只写退回后再次通过的必须公布，没有写再通过要多少票。第91条的一般规则是出席议员过半数。",
+    "en": "Article 94 only says a law passed again must be promulgated and gives no majority. The general rule in Article 91 is a majority of members present."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "ME-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "ME-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "ME-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "六千名选民，通过他们授权的议员提出。",
+    "en": "Six thousand voters, through a member they authorise."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "ME-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "ME-19"
+   ]
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "note": {
+    "zh": "提议、草案和最后文本三次表决，每次都要达到。",
+    "en": "Needed for the proposal, the draft and the final text."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "note": {
+    "zh": "第155、156条把步骤列全，没有公投；只有第157条列出的条文要公投。",
+    "en": "Articles 155 and 156 set out the steps without a referendum; only the articles listed in Article 157 need one."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "note": {
+    "zh": "提议、草案和最后文本三次表决，每次都要达到。",
+    "en": "Needed for the proposal, the draft and the final text."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ],
+   "cite": {
+    "article": "član 157",
+    "quote": "Promjena članova 1, 2, 3, 4, 12, 13, 15, 45 i 157 konačna je ako se na državnom referendumu za promjenu izjasni najmanje tri petine svih birača.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "第1、2、3、4、12、13、15、45和157条",
+    "en": "Articles 1, 2, 3, 4, 12, 13, 15, 45 and 157"
+   },
+   "basis": "law",
+   "claims": [
+    "ME-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "ME-22"
+   ],
+   "cite": {
+    "article": "član 115",
+    "quote": "Opština donosi statut i opšte akte.",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "第149条写宪法法院审查这类一般规定是否合宪合法。",
+    "en": "Article 149 has the Constitutional Court check such acts against the Constitution and law."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "takeoverControl",
+   "basis": "law",
+   "claims": [
+    "ME-22"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Amandman IV",
+    "quote": "proglašava ratno i vanredno stanje",
+    "source": "amandmani16"
+   },
+   "note": {
+    "zh": "议会不能开会时由国防与安全委员会决定，之后交议会确认（第133条）。",
+    "en": "If the Parliament cannot meet, the Defence and Security Council decides and the Parliament confirms later (Article 133)."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Amandman IV",
+    "quote": "proglašava ratno i vanredno stanje",
+    "source": "amandmani16"
+   },
+   "note": {
+    "zh": "议会不能开会时由国防与安全委员会决定，之后交议会确认（第132条）。",
+    "en": "If the Parliament cannot meet, the Defence and Security Council decides and the Parliament confirms later (Article 132)."
+   }
+  }
+ ]
+}

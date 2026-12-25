@@ -1,0 +1,1957 @@
+{
+ "country": "TH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "泰国",
+   "en": "Thailand"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁（部长会议）",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "国会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "下议院",
+   "en": "House of Representatives"
+  },
+  {
+   "id": "houseConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "mps",
+   "zh": "下议院选区席位",
+   "en": "House constituency seats"
+  },
+  {
+   "id": "houseList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "mps",
+   "zh": "下议院名单席位",
+   "en": "House party-list seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "partOf": "parliament",
+   "zh": "上议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senateGroups",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "上议院各组席位",
+   "en": "Senate group seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localBodies",
+   "zh": "地方行政组织",
+   "en": "Local administrative organisations"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会联席三读（一般条文）",
+   "en": "Three readings in joint sitting (ordinary provisions)"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会三读再加公投（指定条文）",
+   "en": "Three readings plus a referendum (listed provisions)"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "戒严（第176条）",
+   "en": "Martial law (section 176)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑",
+    "quote": "ประเทศไทยเป็นราชอาณาจักร…อันเดียว จะแบ่งแยกมิได้",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第1条写泰国是一个统一、不可分割的王国。",
+    "en": "Section 1 calls Thailand one and indivisible kingdom."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑",
+    "quote": "ประเทศไทยเป็นราชอาณาจักร…อันเดียว จะแบ่งแยกมิได้",
+    "source": "gazette2017"
+   },
+   "note": {
+    "zh": "第1条称国家为王国。",
+    "en": "Section 1 calls the country a kingdom."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "TH-06"
+   ],
+   "note": {
+    "zh": "第158条写内阁负责管理国家行政，集体负责。第3条写国王通过国会、内阁和法院行使主权。",
+    "en": "Section 158 gives the Council of Ministers the duty to administer the state under collective responsibility. Section 3 says the King exercises sovereignty through parliament, the ministers and the courts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "TH-23"
+   ],
+   "cite": {
+    "article": "มาตรา ๔๕",
+    "quote": "บุคคลย่อมมีเสรีภาพในการรวมกันจัด…พรรคการเมืองตามวิถีทางการปกครอง",
+    "source": "gazette2017"
+   },
+   "note": {
+    "zh": "照法律组织。",
+    "en": "As provided by law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๑ (๘)",
+    "quote": "ลาออกจากพรรคการเมือง…ตนเป็นสมาชิก",
+    "source": "gazette2017"
+   },
+   "note": {
+    "zh": "下议院议员退出本党就丧失席位。被党开除的，三十天内没有加入别的党才丧失。",
+    "en": "A member of the House who resigns from the party loses the seat. If expelled, the seat is lost only when no other party is joined within thirty days."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "TH-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法院审案时遇到疑问，必须移送宪法法院，自己不能认定。",
+    "en": "A court with doubts in a case must refer them to the Constitutional Court and cannot decide itself."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๑๓",
+    "quote": "ถูกละเมิดสิทธิหรือเสรีภาพ…รัฐธรรมนูญคุ้มครองไว้มีสิทธิ…ต่อศาลรัฐธรรมนูญ",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条件和程序由宪法法院程序法规定。",
+    "en": "Conditions and procedure are set by the organic law on the court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "TH-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๕ วรรคสาม",
+    "quote": "สามารถยกบทบัญญัติแห่งรัฐธรรมนูญ…ใช้สิทธิทางศาล",
+    "source": "gazette2017"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๔๑ (๒)",
+    "quote": "ราวร้องทุกข์ต่อหน่วยงานของรัฐและได้รับแจ้งผลการพิจารณาโดยรวดเร็ว",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "向国家机关提出申诉，机关须尽快告知结果。监察专员和人权委员会也可以调查，条文没有写怎样受理个人申诉。",
+    "en": "A petition to a state agency, which must give a prompt answer. The ombudsmen and the human rights commission may also investigate, but the text does not say how individual complaints are received."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๒๒",
+    "quote": "ประกอบด้วยกรรมการจำนวนเจ็ดคน…จากบุคคลดังต่อไป",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举委员会，七人。",
+    "en": "Election Commission, seven members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๓๐",
+    "quote": "ผู้ตรวจการแผ่นดินมีหน้า…เสนอแนะต่อหน่วยงานของรัฐ",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，三人，查明公民因机关违法或越权受到的损害并提出建议。",
+    "en": "Three ombudsmen, who look into harm caused by unlawful official acts and make recommendations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๓๒",
+    "quote": "คณะกรรมการป้องกันและปราบปรามการทุจริตแห่งชาติประกอบด้วยกรรมการจำนวนเก้าคน",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家反腐败委员会，九人。",
+    "en": "National Anti-Corruption Commission, nine members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๓๘",
+    "quote": "คณะกรรมการตรวจเงินแผ่นดินประกอบด้วย",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家审计委员会，七人。",
+    "en": "State Audit Commission, seven members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๔๖",
+    "quote": "คณะกรรมการสิทธิมนุษยชนแห่งชาติประกอบด้วย",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权委员会，七人。",
+    "en": "National Human Rights Commission, seven members."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๙๖",
+    "quote": "ศาลยุติธรรมต้องมีความเป็นอิสระ และดำเนินการโดยคณะกรรมการตุลาการศาลยุติธรรม",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法委员会管理法院法官的人事。",
+    "en": "The Judicial Commission runs the personnel affairs of judges."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๖๐ วรรคสาม",
+    "quote": "ความเป็นอิสระในการปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文要求设独立机构管理无线电频率，包括广播电视，没有写名称。",
+    "en": "The text requires an independent body for radio frequencies, broadcasting included, without naming it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TH-06"
+   ],
+   "cite": {
+    "article": "มาตรา ๓",
+    "quote": "พระมหากษัตริย์ผู้ทรงเป็นประมุข",
+    "source": "gazette2017"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirNamed",
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ],
+   "note": {
+    "zh": "国王可以依王位继承宫廷法指定王储。没有指定时，枢密院提名，经内阁送国会同意。宫廷法原文没有收进来。",
+    "en": "The King may name an heir under the Palace Law on Succession. Without one, the Privy Council proposes a name, which goes through the ministers to parliament for approval. The Palace Law itself has not been collected."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "heirByCouncil",
+   "basis": "law",
+   "claims": [
+    "TH-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第二章并检索宪法全文，没有写国王的任期。",
+    "en": "Read chapter 2 and searched the whole constitution: no term is stated."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "TH-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "A hereditary monarch with no set term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第二章并检索宪法全文，没有写谁能免去国王，只写王位空缺后怎么办。",
+    "en": "Read chapter 2 and searched the whole constitution: nobody is given power to remove the King; it only covers what follows a vacancy."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第二章并检索宪法全文，没有写谁能免去国王，只写王位空缺后怎么办。",
+    "en": "Read chapter 2 and searched the whole constitution: nobody is given power to remove the King; it only covers what follows a vacancy."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TH-05",
+    "TH-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "TH-04",
+    "TH-05"
+   ],
+   "note": {
+    "zh": "下议院表决同意的人，国王必须任命。人选只能出自政党事先报出的名单。",
+    "en": "The King must appoint the person approved by the House. Names can only come from lists the parties filed before the election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第159、272条，没有写最多表决几次。",
+    "en": "Read sections 159 and 272: the number of votes is not limited."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-05",
+    "TH-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第158、167、170条，没有写一任几年。下议院届满或解散时，内阁全体离任。",
+    "en": "Read sections 158, 167 and 170: no length is given. All ministers leave when the House ends its term or is dissolved."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "TH-08",
+    "TH-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第158条，不按届数限制，只写合计不得超过八年。",
+    "en": "Read section 158: no limit by number of terms, only a total of eight years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第158条，不按届数限制，只写合计不得超过八年。",
+    "en": "Read section 158: no limit by number of terms, only a total of eight years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "TH-05"
+   ],
+   "note": {
+    "zh": "连任不连任都算，离任后看守的时间不算。",
+    "en": "Counted whether or not consecutive; caretaker time after leaving office is excluded."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "TH-05"
+   ],
+   "note": {
+    "zh": "国王任命，由下议院议长副署。",
+    "en": "Appointed by the King and countersigned by the Speaker of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-09",
+    "TH-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第167、170、171条。国王只能照总理建议免去部长，没有写谁能以一纸决定免去总理。",
+    "en": "Read sections 167, 170 and 171. The King removes ministers on the prime minister’s advice; nobody is given power to remove the prime minister by a single decision."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "TH-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "TH-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "丧失任职资格、做了禁止的事，或任职满八年的。",
+    "en": "For losing the qualifications, doing what is forbidden, or reaching eight years in office."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๒๓๕",
+    "quote": "ผู้ต้องคำพิพากษา…พ้นจากตำแหน่งนับแต่วันหยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "严重违反道德标准、异常致富或舞弊的，由最高法院判决。",
+    "en": "The Supreme Court, for serious ethical breaches, unexplained wealth or corruption."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ],
+   "note": {
+    "zh": "就职后向国会说明施政方针，不作信任表决。",
+    "en": "After taking office it states its policy to parliament without a confidence vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TH-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "TH-08",
+    "TH-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对总理或整个内阁通过时。",
+    "en": "When carried against the prime minister or the whole cabinet."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "TH-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只对单个部长通过时。",
+    "en": "When carried against a single minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第151、167、170条，没有要求同时提出接任人。",
+    "en": "Read sections 151, 167 and 170: no successor has to be named."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TH-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "TH-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TH-12"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 500,
+   "basis": "law",
+   "claims": [
+    "TH-12"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "TH-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由国王以敕令解散，敕令须有部长副署（第182条），所以记在内阁名下。同一件事只能解散一次；不信任案提出后不能解散，除非撤回或没有通过。",
+    "en": "Dissolved by royal decree, which a minister must countersign (section 182), so it is recorded under the cabinet. Only once for the same cause, and not after a no-confidence motion is filed unless it is withdrawn or fails."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TH-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TH-E01"
+   ],
+   "note": {
+    "zh": "最高票还要多于“都不选”的票，否则换一批候选人重选。",
+    "en": "The leader must also beat “none of the above”; otherwise a new election is held with new candidates."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TH-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "TH-E03"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "TH-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "TH-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 400,
+   "basis": "law",
+   "claims": [
+    "TH-13",
+    "TH-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TH-15"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "TH-16"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第82、101、111条，没有人能以一纸决定免去议员。",
+    "en": "Read sections 82, 101 and 111: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๘๒",
+    "quote": "พ้นจากตำแหน่งนับแต่วัน…หยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "资格、缺席、退党等争议，由十分之一的本院议员或选举委员会提请宪法法院裁定。",
+    "en": "Disputes over qualifications, absence or party membership go to the Constitutional Court on a request by a tenth of the chamber or by the Election Commission."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๑ · มาตรา ๒๓๕",
+    "quote": "ผู้ต้องคำพิพากษา…พ้นจากตำแหน่งนับแต่วันหยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "严重违反道德标准、异常致富或舞弊的，由最高法院判决。",
+    "en": "The Supreme Court, for serious ethical breaches, unexplained wealth or corruption."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๑",
+    "quote": "ต้องคำพิพากษาถึงที่สุดให้จำคุก",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审判处监禁的，席位终止，少数轻罪除外。",
+    "en": "The seat ends on a final prison sentence, a few minor offences aside."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "TH-E02"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "TH-E02"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TH-E02"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-E02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "TH-E03"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "TH-E03"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "TH-E03"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "TH-13",
+    "TH-E02"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TH-15"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "TH-16"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，并读了第97、98、101条的参选资格和离任情形，没有届数或累计年数限制。",
+    "en": "Searched the whole constitution and read sections 97, 98 and 101 on eligibility and loss of seat: no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-13"
+   ]
+  },
+  {
+   "obj": "houseList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第82、101、111条，没有人能以一纸决定免去议员。",
+    "en": "Read sections 82, 101 and 111: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๘๒",
+    "quote": "พ้นจากตำแหน่งนับแต่วัน…หยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "资格、缺席、退党等争议，由十分之一的本院议员或选举委员会提请宪法法院裁定。",
+    "en": "Disputes over qualifications, absence or party membership go to the Constitutional Court on a request by a tenth of the chamber or by the Election Commission."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๑ · มาตรา ๒๓๕",
+    "quote": "ผู้ต้องคำพิพากษา…พ้นจากตำแหน่งนับแต่วันหยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "严重违反道德标准、异常致富或舞弊的，由最高法院判决。",
+    "en": "The Supreme Court, for serious ethical breaches, unexplained wealth or corruption."
+   }
+  },
+  {
+   "obj": "houseList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๑",
+    "quote": "ต้องคำพิพากษาถึงที่สุดให้จำคุก",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审判处监禁的，席位终止，少数轻罪除外。",
+    "en": "The seat ends on a final prison sentence, a few minor offences aside."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "TH-12"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-11"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，第103条只写解散下议院，没有写解散上议院。",
+    "en": "A search of the whole constitution: section 103 covers dissolving the House only, and nothing covers the Senate."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "peerVote",
+   "basis": "law",
+   "claims": [
+    "TH-14",
+    "TH-E04"
+   ],
+   "note": {
+    "zh": "投票的人就是报名的人自己：先在本组里选，再由抽到一起的几个组互相选。全体选民不参加。",
+    "en": "The applicants themselves vote: first within their own group, then across groups drawn together by lot. The general electorate takes no part."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "TH-E04",
+    "TH-E05"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TH-E05"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "TH-E04",
+    "TH-E05"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "TH-E05"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "fewerVotes",
+   "basis": "law",
+   "claims": [
+    "TH-E05"
+   ],
+   "note": {
+    "zh": "这是全国一级最后一轮：对同一片里其他每组最多投5人，每组选出10人。",
+    "en": "In the final national round a voter may choose up to 5 people in each other group of the cluster; each group fills 10 seats."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "TH-14",
+    "TH-E04"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-14"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-14"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-14"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๐๘ ก (๒)",
+    "quote": "สิบปีในวันสมัครรับเลือก",
+    "source": "gazette2017"
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TH-12",
+    "TH-14"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "条文只写依本宪法当过上议员的人不能再当，没有另写连续届数。",
+    "en": "The text only bars anyone who has been a senator under this constitution; consecutive terms are not treated separately."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TH-14"
+   ]
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TH-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第82、101、111条，没有人能以一纸决定免去议员。",
+    "en": "Read sections 82, 101 and 111: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๘๒",
+    "quote": "พ้นจากตำแหน่งนับแต่วัน…หยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "资格、缺席、退党等争议，由十分之一的本院议员或选举委员会提请宪法法院裁定。",
+    "en": "Disputes over qualifications, absence or party membership go to the Constitutional Court on a request by a tenth of the chamber or by the Election Commission."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๑๑ · มาตรา ๒๓๕",
+    "quote": "ผู้ต้องคำพิพากษา…พ้นจากตำแหน่งนับแต่วันหยุดปฏิบัติหน้า",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "严重违反道德标准、异常致富或舞弊的，由最高法院判决。",
+    "en": "The Supreme Court, for serious ethical breaches, unexplained wealth or corruption."
+   }
+  },
+  {
+   "obj": "senateGroups",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๑๑",
+    "quote": "ต้องคำพิพากษาถึงที่สุดให้จำคุก",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审判处监禁的，席位终止，少数轻罪除外。",
+    "en": "The seat ends on a final prison sentence, a few minor offences aside."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "TH-18"
+   ],
+   "note": {
+    "zh": "退回，或九十天内不退回，国会都要重新审议。",
+    "en": "Whether returned or not sent back within ninety days, parliament must reconsider the bill."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "TH-18"
+   ],
+   "note": {
+    "zh": "按两院现有议员合计。",
+    "en": "Counted over the sitting members of both houses together."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TH-19"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 90,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "TH-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "countsAsReturn",
+   "basis": "law",
+   "claims": [
+    "TH-18"
+   ],
+   "note": {
+    "zh": "再次呈上后三十天内仍没有签署的，由总理公布，视同已签署。",
+    "en": "If still unsigned thirty days after resubmission, the prime minister publishes it as if signed."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "TH-20"
+   ],
+   "cite": {
+    "article": "มาตรา ๕",
+    "quote": "ขัดหรือแย้งต่อรัฐธรรมนูญ บทบัญญัติหรือการกระทำ…เป็นอันใช้บังคับมิได้",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "裁定在所有案件中都有效力，一般不改变已经终审的判决。",
+    "en": "The ruling applies in all cases but generally leaves final judgments untouched."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "TH-22"
+   ],
+   "cite": {
+    "article": "มาตรา ๒๕๔",
+    "quote": "เสนอข้อบัญญัติหรือ…ถอดถอนสมาชิกสภา",
+    "source": "gazette2017"
+   },
+   "note": {
+    "zh": "第254条写居民可以联名提出地方条例；职权范围由法律规定。",
+    "en": "Section 254 lets residents propose local ordinances; the scope of powers is set by law."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TH-24"
+   ],
+   "note": {
+    "zh": "由两院联席表决。三读还要有至少三分之一的上议员、以及不参与政府的各党议员至少 20% 同意。",
+    "en": "Voted in joint sitting. The third reading also needs a third of senators and at least 20% of members from parties not in government."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TH-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TH-24"
+   ],
+   "note": {
+    "zh": "由两院联席表决。三读还要有至少三分之一的上议员、以及不参与政府的各党议员至少 20% 同意。",
+    "en": "Voted in joint sitting. The third reading also needs a third of senators and at least 20% of members from parties not in government."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "TH-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "总则、国王、修宪程序三章，任职资格，以及法院和独立机构的职权",
+    "en": "The chapters on general provisions, the King and amendment; qualifications for office; and powers of courts and independent bodies"
+   },
+   "basis": "law",
+   "claims": [
+    "TH-24"
+   ]
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๗๖",
+    "quote": "ในการประกาศใช้และเลิกใช้กฎอัยการศึก",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文写国王有权宣布和解除，这类命令一般须有部长副署（第182条）。",
+    "en": "The text gives the King the power to declare and lift it; such acts generally need a minister’s countersignature (section 182)."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "มาตรา ๑๗๖",
+    "quote": "เจ้าหน้าท…ฝ่ายทหารย่อมกระทำได้",
+    "source": "gazette2017"
+   },
+   "complete": true,
+   "note": {
+    "zh": "军事当局，只限局部地区紧急需要时，照戒严法办。",
+    "en": "The military authorities, for a particular area in urgent need, under the martial law act."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第176、182条，没有写国会表决。",
+    "en": "Read sections 176 and 182: no vote by parliament is mentioned."
+   }
+  }
+ ]
+}

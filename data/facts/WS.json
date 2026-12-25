@@ -1,0 +1,1408 @@
+{
+ "country": "WS",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "萨摩亚",
+   "en": "Samoa"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国家元首",
+   "en": "Head of State (O le Ao o le Malo)",
+   "entity": "headOfState"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "萨摩亚议会",
+   "en": "Parliament of Samoa",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "立法会议",
+   "en": "Legislative Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblyConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "assemblyWomen",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "为补足女议员人数增加的席位",
+   "en": "Additional seats for women"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "最高法院审理宪法问题",
+   "en": "Constitutional questions before the Supreme Court",
+   "entity": "supremeCourt"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款",
+   "en": "Ordinary provisions"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "关于习俗土地的第102条和这项保护本身",
+   "en": "Article 102 on customary land and this safeguard itself"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "村议会",
+   "en": "Village councils (fono)",
+   "entity": "villageCouncils"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "shall be free and sovereign",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称联邦或单一制国家，也没有写地方分权。",
+    "en": "The full text was searched. The country is not called federal or unitary, and decentralisation is not mentioned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "The Independent State of Samoa",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，国名是“独立国”，没有自称共和国或君主国。",
+    "en": "The full text was searched. The name is Independent State; neither republic nor monarchy is used."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "WS-04"
+   ],
+   "note": {
+    "zh": "除另有规定外，国家元首按内阁、总理或部长的建议行事。",
+    "en": "Unless otherwise provided, the Head of State acts on the advice of Cabinet, the Prime Minister or a Minister."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 18(1)",
+    "quote": "acting on the recommendation of the party or parties in Government",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第46条第3款允许法律规定议员改变党籍时失去席位。第13条只写可以组织社团和工会。",
+    "en": "Article 46(3) lets an Act vacate the seat of a member who changes party. Article 13 mentions only associations and unions."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "WS-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "这里的最高法院审理一审案件，上面还有上诉法院。别的法院遇到宪法问题，经当事人申请，可以由最高法院决定（第70条第2款）。",
+    "en": "The Supreme Court here hears cases at first instance, with a Court of Appeal above it. When a constitutional question arises in another court, the Supreme Court may decide it on a party’s application (Art. 70(2))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4(1)",
+    "quote": "any person may apply to the Supreme Court by appropriate proceedings to enforce the rights",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97A(1)",
+    "quote": "The Controller and Auditor General is responsible for auditing public assets",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 82B(a)",
+    "quote": "to carry out the functions relating to promotion of good governance in public administration provided by Act",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，具体职权由法律规定。",
+    "en": "The Ombudsman; an Act sets out the details."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 82B(b)",
+    "quote": "to carry out the functions relating to human rights provided by Act",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员兼任。",
+    "en": "Also the Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "WS-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法委员会推荐首席法官以外的最高法院法官。",
+    "en": "The Judicial Service Commission recommends Supreme Court judges other than the Chief Justice."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "law",
+   "claims": [
+    "WS-04"
+   ],
+   "note": {
+    "zh": "宪法条文（第26条）。七天内没有接受也没有另作处理的，视为接受。",
+    "en": "Written in Article 26. Advice neither accepted nor otherwise dealt with within seven days is taken as accepted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 16",
+    "quote": "There shall be a Head of State of Samoa to be known as O le Ao o le Malo.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ],
+   "note": {
+    "zh": "执政的政党只能推荐一个人选，由立法会议任命。",
+    "en": "The party or parties in Government may recommend only one name, and the Legislative Assembly appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ],
+   "note": {
+    "zh": "按第58条的一般规则，出席议员所投票数过半。",
+    "en": "Under the general rule in Article 58, a majority of the votes of members present."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第18、58条，没有写推荐的人没通过时再投几次。",
+    "en": "Articles 18 and 58 do not say how often the Assembly may vote again if the person recommended is not approved."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "WS-01",
+    "WS-16",
+    "WS-17"
+   ],
+   "note": {
+    "zh": "须有当选议员的资格，参选议员须已登记为选民，登记年龄是21岁。",
+    "en": "Must be qualified to be elected as a member; candidates must be registered voters, and registration starts at 21."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "WS-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第19条限制的是总届数，不分是否连续。",
+    "en": "Article 19 limits total terms, whether or not they are consecutive."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "WS-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第19条，只限届数，没有另写累计年数。",
+    "en": "Article 19 was read. It limits terms, not total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-01"
+   ],
+   "note": {
+    "zh": "由立法会议决定，议长签发任命书。",
+    "en": "The Legislative Assembly decides and the Speaker signs the warrant."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第21条，没有人能单凭决定免去国家元首。",
+    "en": "Article 21 gives nobody power to dismiss the Head of State by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "WS-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "WS-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 58(1)",
+    "quote": "shall be decided by a majority of the votes",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按第58条的一般规则：到会议员所投票数的过半数。",
+    "en": "General rule in Article 58: a majority of the votes of the Members present."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(2)(a)",
+    "quote": "the Head of State shall appoint a Prime Minister to preside over Cabinet",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-09",
+    "WS-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32、33条，没有写年数。大选后新一届首次会议第七天，总理离任。",
+    "en": "Articles 32 and 33 give no number of years. A Prime Minister leaves on the seventh day of the first session after a dissolution."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ],
+   "note": {
+    "zh": "须是得到过半议员信任的议员。",
+    "en": "Must be a member who commands the confidence of a majority of the members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "WS-09",
+    "WS-11",
+    "WS-12"
+   ],
+   "note": {
+    "zh": "条文列明的情形出现，国家元首就须终止任命。不信任表决以后，总理请求解散的，可以改为解散立法会议。",
+    "en": "The Head of State must end the appointment in the cases listed. After a no-confidence vote, the Assembly may be dissolved instead if the Prime Minister asks."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "WS-08",
+    "WS-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "WS-11",
+    "WS-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是议员，或大选后新一届首次会议满七天的，任命必须终止。",
+    "en": "The appointment must end if the Prime Minister ceases to be a member, or on the seventh day of the first session after a dissolution."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "WS-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32条，任命前后都没有要求议会表决。",
+    "en": "Article 32 was read. It requires no vote before or after appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "WS-09",
+    "WS-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第33、58条，没有要求提名接任人。",
+    "en": "Articles 33 and 58 were read. No successor need be named."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "WS-08"
+   ],
+   "note": {
+    "zh": "第33条没有单写票数，按第58条的一般规则：到会议员所投票数的过半数。",
+    "en": "Article 33 gives no separate figure; the general rule in Article 58 applies: a majority of the votes of the Members present."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "WS-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "WS-07"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 51,
+    "max": 57
+   },
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ],
+   "note": {
+    "zh": "选区议员51人，女议员不足时另加。",
+    "en": "51 constituency members, plus additional seats if too few women are elected."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "WS-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理得到过半议员信任时，国家元首必须照办。",
+    "en": "The Head of State must follow the advice if the Prime Minister commands a majority."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "WS-13",
+    "WS-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理未必有过半支持时，是否照办由国家元首定。总理出缺且没有人可能得到过半支持的，由国家元首自行判断后解散。",
+    "en": "The Head of State may decline if the Prime Minister may lack a majority. If the office is vacant and nobody is likely to command one, the Head of State judges when to dissolve."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "WS-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "大选满五年必须解散。",
+    "en": "Dissolution is compulsory five years after the last general election."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "WS-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "WS-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "WS-25"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "WS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "WS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "WS-E03"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "WS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "WS-E01"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 51,
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "WS-16",
+    "WS-17"
+   ],
+   "note": {
+    "zh": "候选人须已登记为选民。",
+    "en": "Candidates must be registered voters."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "WS-16"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "WS-14"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)",
+    "quote": "The seat of a Member of Parliament shall become vacant",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46、47条，没有人能单凭决定免去议员。",
+    "en": "Articles 46 and 47 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "WS-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失去国籍或资格的，席位空出。法律可以规定改变党籍也失去席位。",
+    "en": "The seat falls vacant on loss of citizenship or qualification. An Act may add leaving or changing party."
+   }
+  },
+  {
+   "obj": "assemblyConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "shall be referred to and determined by the Supreme Court",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "fromLosers",
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-E03"
+   ],
+   "note": {
+    "zh": "由落选的女候选人按得票率从高到低补入，不另投票。",
+    "en": "Filled by losing women candidates in order of vote share, with no separate vote."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-E03"
+   ],
+   "note": {
+    "zh": "按全国落选的女候选人排序，不按选区分配。",
+    "en": "Losing women candidates are ranked nationally, not by district."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "WS-E03"
+   ],
+   "note": {
+    "zh": "比较各人在本选区所得有效票的百分比。",
+    "en": "Ranked by each candidate’s percentage of valid votes in her own constituency."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-E03"
+   ],
+   "note": {
+    "zh": "不另外投票。",
+    "en": "No separate vote is held."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "triggeredByOther",
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-E03"
+   ],
+   "note": {
+    "zh": "选区选出的女议员不足规定人数时才补。",
+    "en": "Filled only when constituencies elect fewer women than required."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "WS-16",
+    "WS-17"
+   ],
+   "note": {
+    "zh": "候选人须已登记为选民。",
+    "en": "Candidates must be registered voters."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "WS-16"
+   ],
+   "note": {
+    "zh": "用的是大选的选票，不另投票。",
+    "en": "The votes of the general election are used; there is no separate vote."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "WS-14"
+   ]
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15",
+    "WS-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第44至48条，没有届数或累计年数限制。",
+    "en": "Articles 44 to 48 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-15"
+   ]
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(2)",
+    "quote": "The seat of a Member of Parliament shall become vacant",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46、47条，没有人能单凭决定免去议员。",
+    "en": "Articles 46 and 47 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "WS-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失去国籍或资格的，席位空出。法律可以规定改变党籍也失去席位。",
+    "en": "The seat falls vacant on loss of citizenship or qualification. An Act may add leaving or changing party."
+   }
+  },
+  {
+   "obj": "assemblyWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47",
+    "quote": "shall be referred to and determined by the Supreme Court",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "WS-19"
+   ],
+   "note": {
+    "zh": "同意或拒绝都按总理的建议。",
+    "en": "Assent is given or refused on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "WS-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第60条，没有写拒绝后议会可以再通过。",
+    "en": "Article 60 does not provide for passing a refused bill again."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2(2)",
+    "quote": "which is inconsistent with this Constitution shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "WS-24"
+   ],
+   "note": {
+    "zh": "连空缺席位也计算在内。",
+    "en": "Vacant seats are counted."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "WS-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "WS-24"
+   ],
+   "note": {
+    "zh": "连空缺席位也计算在内。",
+    "en": "Vacant seats are counted."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "WS-24"
+   ],
+   "note": {
+    "zh": "有效票至少三分之二赞成。",
+    "en": "Two-thirds of the valid votes must be in favour."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Village Fono Act 1990 s 5(2)",
+    "quote": "A village Fono may make faiga fa’avae or i’ugafono for its application in its village",
+    "source": "villageFono"
+   },
+   "note": {
+    "zh": "可就卫生、村地使用、宵禁等事项订立村规。村议会由普通法律确认，宪法没有地方政府一章。",
+    "en": "Village rules may cover sanitation, use of village land, curfews and similar matters. An ordinary Act recognises the councils; the Constitution has no chapter on local government."
+   }
+  }
+ ]
+}

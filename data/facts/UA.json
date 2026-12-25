@@ -1,0 +1,1863 @@
+{
+ "country": "UA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "乌克兰",
+   "en": "Ukraine"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "乌克兰总统",
+   "en": "President of Ukraine"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（立法机关）",
+   "en": "Verkhovna Rada as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "rada",
+   "zh": "议会（最高拉达）",
+   "en": "Verkhovna Rada (parliament)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "radaRegional",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "地区名单席位",
+   "en": "Regional list seats"
+  },
+  {
+   "id": "radaNational",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "全国名单席位",
+   "en": "National list seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会两次会期通过",
+   "en": "Votes of the Rada in two successive sessions"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过，再经公投批准",
+   "en": "Vote of the Rada and a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localCouncils",
+   "zh": "州、区、城市、镇和村",
+   "en": "Regions, districts, cities, settlements and villages"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "军事状态",
+   "en": "Martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 2, ч. 2",
+    "quote": "Україна є унітарною державою.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 7",
+    "quote": "В Україні визнається і гарантується місцеве самоврядування.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第一章“总则”写承认并保障地方自治。第132条写集权与分权结合，在第九章，不计入。",
+    "en": "Chapter I, the general principles, recognises and guarantees local self-government. Article 132 speaks of combining centralisation and decentralisation, but it is in Chapter IX and is not counted."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 5, ч. 1",
+    "quote": "Україна є республікою.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "UA-03"
+   ],
+   "cite": {
+    "article": "ст. 113, ч. 1",
+    "quote": "Кабінет Міністрів України є вищим органом у системі органів виконавчої влади.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有“行政权属于”一句，按谁是最高行政机关认定。",
+    "en": "No clause says where executive power lies; this rests on which body is the highest executive body."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "UA-23"
+   ],
+   "cite": {
+    "article": "ст. 36, ч. 1",
+    "quote": "Громадяни України мають право на свободу об'єднання у політичні партії та громадські організації",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "UA-19"
+   ],
+   "cite": {
+    "article": "ст. 147, ч. 1",
+    "quote": "Конституційний Суд України вирішує питання про відповідність Конституції України законів України",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第124至131条没有写普通法院能认定法律违宪；最高法院可以提请宪法法院。",
+    "en": "Articles 124 to 131 do not let ordinary courts rule on the constitutionality of laws; the Supreme Court may refer matters to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 55, ч. 1",
+    "quote": "Права і свободи людини і громадянина захищаються судом.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 55, ч. 3",
+    "quote": "Кожен має право звертатися за захистом своїх прав до Уповноваженого Верховної Ради України з прав людини.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "议会人权专员。",
+    "en": "The Parliament’s Commissioner for Human Rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "UA-19"
+   ],
+   "cite": {
+    "article": "ст. 55, ч. 4",
+    "quote": "Кожному гарантується право звернутись із конституційною скаргою до Конституційного Суду України",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只针对在自己案件终局判决里适用的法律，并要先用完国内其他救济。",
+    "en": "Only against a law applied in the final judgment in the person’s own case, once other domestic remedies are exhausted."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 98, ч. 1",
+    "quote": "Контроль від імені Верховної Ради України за надходженням коштів до Державного бюджету України та їх використанням здійснює Рахункова палата.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 101",
+    "quote": "Парламентський контроль за додержанням конституційних прав і свобод людини і громадянина здійснює Уповноважений Верховної Ради України з прав людини.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "UA-21"
+   ],
+   "cite": {
+    "article": "ст. 131, ч. 1",
+    "quote": "В Україні діє Вища рада правосуддя",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举委员会、广播电视委员会只在任命权条文里出现，没有专条；第99、100条没有写中央银行独立。都不计入。",
+    "en": "The electoral commission and the broadcasting council appear only in appointment powers, without an article of their own, and Articles 99 and 100 do not say the central bank is independent; none is counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 102, ч. 1",
+    "quote": "Президент України є главою держави і виступає від її імені.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ],
+   "note": {
+    "zh": "有三名以上候选人而没人过半时。",
+    "en": "Where there were three or more candidates and none won over half."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "UA-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UA-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ],
+   "cite": {
+    "article": "ст. 103, ч. 3",
+    "quote": "Одна й та сама особа не може бути Президентом України більше ніж два строки підряд.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ],
+   "cite": {
+    "article": "ст. 103, ч. 3",
+    "quote": "Одна й та сама особа не може бути Президентом України більше ніж два строки підряд.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条只限制连续两任，没有写总数。",
+    "en": "Article 103 limits only two consecutive terms and gives no total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第102至112条没有累计年数限制。",
+    "en": "Articles 102 to 112 give no limit in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第108至111条没有写谁能以一人决定免去总统。",
+    "en": "Articles 108 to 111 let no single person dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "UA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "弹劾要全体议员四分之三。因健康不能履职，由议会以全体过半数确认。",
+    "en": "Impeachment needs three quarters of all members. Inability to serve for health reasons is confirmed by a majority of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "UA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "就程序是否合宪出具意见。",
+    "en": "It gives an opinion on whether the procedure was followed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "UA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院就行为是否构成犯罪出具意见。",
+    "en": "The Supreme Court gives an opinion on whether the acts are a crime."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "UA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体议员过半数才能启动。",
+    "en": "A majority of all members is needed to start."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "UA-13"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "UA-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "UA-04",
+    "UA-05"
+   ],
+   "note": {
+    "zh": "总统照议会多数联盟的提议提名，任命由议会作出。",
+    "en": "The President nominates on the proposal of the parliamentary majority coalition; the Rada makes the appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第83、85、90、114条没有写人选没通过时可以再表决几次。",
+    "en": "Articles 83, 85, 90 and 114 do not say how many further votes may be held if a nominee is not approved."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UA-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第113至115条没有写年数；内阁向新选出的议会交出职权。",
+    "en": "Articles 113 to 115 give no years; the Cabinet lays down its powers before a newly elected Rada."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第85条第12项写由议会免职，第106条没有给总统免职权。",
+    "en": "Article 85(12) gives dismissal to the Rada; Article 106 gives the President no such power."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "UA-08"
+   ],
+   "cite": {
+    "article": "ст. 85, ч. 1, п. 12",
+    "quote": "звільнення зазначених осіб з посад, вирішення питання про відставку Прем’єр-міністра України, членів Кабінету Міністрів України",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "UA-07",
+    "UA-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UA-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "UA-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第87、115条没有要求同时选出接任人。",
+    "en": "Articles 87 and 115 do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UA-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-08"
+   ],
+   "note": {
+    "zh": "总统也可以提出。",
+    "en": "The President may also propose it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第85、87、113至117条没有写内阁可以自己提出信任问题；议会只就是否赞成内阁的工作纲领作决定，没有写不赞成的后果。",
+    "en": "Articles 85, 87 and 113 to 117 do not provide for the Cabinet itself to ask for a vote of confidence; the Rada decides whether to approve its programme, with no stated result of refusal."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UA-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 450,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UA-09"
+   ],
+   "cite": {
+    "article": "ст. 90, ч. 2",
+    "quote": "Президент України має право достроково припинити повноваження Верховної Ради України",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "先同议长、副议长和党团负责人协商，不受约束。",
+    "en": "After consulting the speaker, deputies and group leaders, without being bound by them."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "UA-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一个月内没有组成多数联盟，或内阁辞职后六十天内没有组成新内阁。",
+    "en": "No majority coalition within a month, or no new Cabinet within 60 days of a resignation."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberIdle",
+   "basis": "law",
+   "claims": [
+    "UA-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一次例会期间三十天内开不成全体会议。",
+    "en": "Plenary sittings cannot start within 30 days of a regular session."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 441
+   },
+   "basis": "law",
+   "claims": [
+    "UA-E01",
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "法律没有给各地区定席数，得几席看投票结果。",
+    "en": "The Code sets no number of seats for a region; it depends on the votes."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ],
+   "note": {
+    "zh": "选举法典里，全部议席都由一次投票的结果分完。",
+    "en": "Under the Electoral Code all seats are allotted from a single vote."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-14",
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "分母是投给各党地区名单的票的总数。",
+    "en": "The base is all votes cast for the parties’ regional lists."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "UA-14",
+    "UA-E02"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "先用全国统一的一席票数去除各党在本地区的得票，得出整数席位。",
+    "en": "Settled first: each party’s regional vote is divided by a single national number of votes per seat."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "thresholdOrder",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ],
+   "note": {
+    "zh": "得到的支持票达到一席所需票数的 25%，就排到前面。",
+    "en": "Candidates whose support reaches 25% of the votes needed for a seat move to the top."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 441
+   },
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "事先不定：450 席减去全国名单所得。过门槛的每个党在全国名单至少有 9 席，所以最多 441。",
+    "en": "Not fixed in advance: 450 less what the national lists receive. Each qualifying party has at least 9 national seats, so at most 441."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "UA-02"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UA-15"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条没有写谁能以一人决定免去议员。",
+    "en": "Article 81 lets no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 4",
+    "quote": "приймається Верховною Радою України, а у випадку, передбаченому пунктом 5 частини другої цієї статті, - судом",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本人辞去，或失去国籍、移居国外时。",
+    "en": "On resignation, or on losing citizenship or moving abroad for good."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 4",
+    "quote": "приймається Верховною Радою України, а у випадку, передбаченому пунктом 5 частини другої цієї статті, - судом",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不相容的职务或活动二十天内没有消除时。",
+    "en": "When an incompatible post or activity is not ended within 20 days."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 5",
+    "quote": "його повноваження припиняються з дня набрання законної сили рішенням суду",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有罪判决生效，或法院认定其无行为能力、失踪。",
+    "en": "When a conviction, or a court finding of incapacity or absence, takes effect."
+   }
+  },
+  {
+   "obj": "radaRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 6",
+    "quote": "за рішенням вищого керівного органу відповідної політичної партії (виборчого блоку політичних партій) з дня прийняття такого рішення",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有加入或退出推举他的政党的党团时，由该党最高领导机关决定。",
+    "en": "On not joining, or leaving, the group of the party that put the member forward, by decision of that party’s highest body."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 9,
+    "max": 450
+   },
+   "basis": "law",
+   "claims": [
+    "UA-E01",
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "全国一个选区，席数随地区分配的结果变。",
+    "en": "One nationwide district whose seat total depends on the regional results."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ],
+   "note": {
+    "zh": "选举法典里，全部议席都由一次投票的结果分完。",
+    "en": "Under the Electoral Code all seats are allotted from a single vote."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-14",
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "分母是投给各党地区名单的票的总数。",
+    "en": "The base is all votes cast for the parties’ regional lists."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "UA-14",
+    "UA-E02"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ],
+   "note": {
+    "zh": "用地区里没有用完的票和国外选区的票，不另投票。",
+    "en": "Uses votes left over in the regions and votes from abroad, with no separate vote."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "closedOrder",
+   "basis": "law",
+   "claims": [
+    "UA-E03"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 9,
+    "max": 450
+   },
+   "basis": "law",
+   "claims": [
+    "UA-E02"
+   ],
+   "note": {
+    "zh": "事先不定：过门槛的每个党保底 9 席，另加地区分剩的席位。",
+    "en": "Not fixed in advance: 9 guaranteed seats for each qualifying party, plus seats left over from the regions."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "UA-02"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UA-15"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第75至83条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 75 to 83 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UA-14"
+   ]
+  },
+  {
+   "obj": "radaNational",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条没有写谁能以一人决定免去议员。",
+    "en": "Article 81 lets no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 4",
+    "quote": "приймається Верховною Радою України, а у випадку, передбаченому пунктом 5 частини другої цієї статті, - судом",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本人辞去，或失去国籍、移居国外时。",
+    "en": "On resignation, or on losing citizenship or moving abroad for good."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 4",
+    "quote": "приймається Верховною Радою України, а у випадку, передбаченому пунктом 5 частини другої цієї статті, - судом",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不相容的职务或活动二十天内没有消除时。",
+    "en": "When an incompatible post or activity is not ended within 20 days."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 5",
+    "quote": "його повноваження припиняються з дня набрання законної сили рішенням суду",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有罪判决生效，或法院认定其无行为能力、失踪。",
+    "en": "When a conviction, or a court finding of incapacity or absence, takes effect."
+   }
+  },
+  {
+   "obj": "radaNational",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 81, ч. 6",
+    "quote": "за рішенням вищого керівного органу відповідної політичної партії (виборчого блоку політичних партій) з дня прийняття такого рішення",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有加入或退出推举他的政党的党团时，由该党最高领导机关决定。",
+    "en": "On not joining, or leaving, the group of the party that put the member forward, by decision of that party’s highest body."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "UA-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "UA-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "UA-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "UA-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "UA-18"
+   ],
+   "note": {
+    "zh": "总统不签再次通过的法律时，由议长公布。",
+    "en": "If the President does not sign a law passed again, the speaker publishes it."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "UA-19"
+   ],
+   "cite": {
+    "article": "ст. 152, ч. 2",
+    "quote": "що визнані неконституційними, втрачають чинність з дня ухвалення Конституційним Судом України рішення про їх неконституційність",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少三分之一议员；要公投的三章要三分之二。",
+    "en": "At least one third of members; two thirds for the three chapters that need a referendum."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ],
+   "note": {
+    "zh": "第155条列完步骤没有公投；第156条另列要公投的三章。",
+    "en": "Article 155 lists the steps with no referendum; Article 156 names the three chapters that need one."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ],
+   "note": {
+    "zh": "先以全体过半数初步通过，下一次例会再以三分之二通过。",
+    "en": "First approved by a majority of all members, then passed by two thirds at the next regular session."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "第一章“总则”、第三章“选举和公投”、第十三章“修改宪法”",
+    "en": "Chapter I (General Principles), Chapter III (Elections and Referendum) and Chapter XIII (Amending the Constitution)"
+   },
+   "basis": "law",
+   "claims": [
+    "UA-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "UA-22"
+   ],
+   "cite": {
+    "article": "ст. 144, ч. 1",
+    "quote": "Органи місцевого самоврядування в межах повноважень, визначених законом, приймають рішення, які є обов'язковими до виконання на відповідній території.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "同宪法或法律不符的决定，依法中止并送法院。州和区的行政权另由中央任命的首长行使。宪法另有一章写自治单位，本表没有收。",
+    "en": "Decisions contrary to the Constitution or laws are suspended and referred to court. Executive power in regions and districts lies with heads appointed by the centre. The Constitution has a separate chapter on an autonomous unit, which this table does not cover."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 144, ч. 2",
+    "quote": "зупиняються у встановленому законом порядку з одночасним зверненням до суду",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 106, ч. 1, п. 21",
+    "quote": "приймає у разі необхідності рішення про введення в Україні або в окремих її місцевостях надзвичайного стану",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 85, ч. 1, п. 31",
+    "quote": "затвердження протягом двох днів з моменту звернення Президента України указів про введення воєнного чи надзвичайного стану",
+    "source": "const"
+   },
+   "note": {
+    "zh": "议会两天内批准。",
+    "en": "The Rada approves within two days."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 106, ч. 1, п. 20",
+    "quote": "введення воєнного стану в Україні або в окремих її місцевостях",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ст. 85, ч. 1, п. 31",
+    "quote": "затвердження протягом двох днів з моменту звернення Президента України указів про введення воєнного чи надзвичайного стану",
+    "source": "const"
+   },
+   "note": {
+    "zh": "议会两天内批准。",
+    "en": "The Rada approves within two days."
+   }
+  }
+ ]
+}

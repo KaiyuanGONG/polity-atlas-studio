@@ -1,0 +1,675 @@
+{
+  "country": "CO",
+  "entities": {
+    "citizens": [
+      "Group",
+      "公民",
+      "Citizens",
+      "Ciudadanos"
+    ],
+    "presidentialCandidates": [
+      "Group",
+      "总统候选人",
+      "Presidential candidates",
+      "Candidatos a la Presidencia de la República"
+    ],
+    "publicForces": [
+      "Group",
+      "现役军人和警察",
+      "Members of the armed forces and police on active duty",
+      "Miembros de la Fuerza Pública en servicio activo"
+    ],
+    "president": [
+      "Office",
+      "共和国总统",
+      "President of the Republic",
+      "Presidente de la República"
+    ],
+    "vicePresident": [
+      "Office",
+      "共和国副总统",
+      "Vice-President of the Republic",
+      "Vicepresidente de la República"
+    ],
+    "ministers": [
+      "Group",
+      "部长和行政部门主任",
+      "Ministers and directors of administrative departments",
+      "Ministros y directores de departamentos administrativos"
+    ],
+    "government": [
+      "Body",
+      "国家政府",
+      "National Government",
+      "Gobierno Nacional"
+    ],
+    "executivePower": [
+      "Function",
+      "行政职能",
+      "Executive functions",
+      "Función ejecutiva y administrativa"
+    ],
+    "congress": [
+      "Body",
+      "共和国国会",
+      "Congress of the Republic",
+      "Congreso de la República"
+    ],
+    "eachChamber": [
+      "Chamber",
+      "国会任一院",
+      "Either house of Congress",
+      "Cada Cámara del Congreso"
+    ],
+    "senate": [
+      "Chamber",
+      "参议院",
+      "Senate of the Republic",
+      "Senado de la República"
+    ],
+    "houseOfRepresentatives": [
+      "Chamber",
+      "众议院",
+      "House of Representatives",
+      "Cámara de Representantes"
+    ],
+    "senators": [
+      "Group",
+      "参议员",
+      "Senators",
+      "Senadores"
+    ],
+    "representatives": [
+      "Group",
+      "众议员",
+      "Representatives",
+      "Representantes a la Cámara"
+    ],
+    "elections": [
+      "Procedure",
+      "全国选举",
+      "National elections",
+      "Elecciones nacionales"
+    ],
+    "candidateRegistration": [
+      "Procedure",
+      "候选人登记",
+      "Registration of candidates",
+      "Inscripción de candidatos"
+    ],
+    "partyRecognition": [
+      "Procedure",
+      "政党法律人格的承认",
+      "Recognition of the legal personality of parties",
+      "Reconocimiento de personería jurídica de los partidos"
+    ],
+    "legislation": [
+      "Procedure",
+      "法律案",
+      "Bills",
+      "Proyectos de ley"
+    ],
+    "amendment": [
+      "Procedure",
+      "修宪案",
+      "Constitutional amendment",
+      "Acto legislativo y demás reformas de la Constitución"
+    ],
+    "constitutionalCourt": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Corte Constitucional"
+    ],
+    "constitutionalJustices": [
+      "Group",
+      "宪法法院法官",
+      "Justices of the Constitutional Court",
+      "Magistrados de la Corte Constitucional"
+    ],
+    "constitutionalReview": [
+      "Function",
+      "违宪审查",
+      "Constitutional review",
+      "Control de constitucionalidad"
+    ],
+    "electoralCouncil": [
+      "Body",
+      "全国选举委员会",
+      "National Electoral Council",
+      "Consejo Nacional Electoral"
+    ],
+    "territorialEntities": [
+      "Group",
+      "省、特区、市镇和原住民领地",
+      "Departments, districts, municipalities and indigenous territories",
+      "Departamentos, distritos, municipios y territorios indígenas"
+    ]
+  },
+  "sources": {
+    "cp": {
+      "title": "DIAN · Compilación Jurídica · Constitución Política de Colombia de 1991",
+      "url": "https://normograma.dian.gov.co/dian/compilacion/docs/constitucion_politica_1991.htm",
+      "lang": "es",
+      "grade": "A",
+      "version": "Texto compilado con reformas hasta el Acto Legislativo 1 de 2025 · cotejado con la compilación de la Secretaría del Senado actualizada al 15.12.2026",
+      "accessed": "2026-12-23"
+    },
+    "ley270": {
+      "title": "Función Pública · Gestor Normativo · Ley 270 de 1996, Estatutaria de la Administración de Justicia",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=6548",
+      "lang": "es",
+      "grade": "A",
+      "version": "Texto con modificaciones de la Ley 2430 de 2024",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "CO-01",
+      "s": "citizens",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "zh": "公民直接选举总统，任期四年，搭档的副总统同时选出。第一轮要拿到所投票数的一半再加一票才当选。",
+      "en": "Citizens elect the President directly for four years, together with the Vice-President on the same ticket. Winning the first round takes half plus one of the votes cast.",
+      "refs": [
+        [
+          "cp",
+          "Art. 190, inc. 1 · Art. 202, inc. 1 · Art. 260"
+        ]
+      ],
+      "years": 4,
+      "threshold": "absoluteMajorityOfVotesCast",
+      "branch": "firstRound",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-02",
+      "s": "citizens",
+      "v": "voteInRunoffFor",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "zh": "第一轮没有人达到这个票数，三周后再投一次，只有得票最多的两人参加，票多的当选。",
+      "en": "If nobody reaches that share, a second vote is held three weeks later between the top two. Whoever gets more votes wins.",
+      "refs": [
+        [
+          "cp",
+          "Art. 190, inc. 1"
+        ]
+      ],
+      "when": [
+        "第一轮没有人得到一半再加一票",
+        "No candidate wins half plus one of the votes in the first round"
+      ],
+      "days": 21,
+      "threshold": "mostVotes",
+      "branch": "runoff",
+      "after": [
+        "CO-01"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-03",
+      "s": "presidentialCandidates",
+      "v": "beElectedTo",
+      "o": "president",
+      "mode": "bar",
+      "path": "term",
+      "zh": "当过总统的公民，不论以什么名义，都不能再当选总统。副总统在四年内代行不满三个月的除外。这条禁令只能由公民发起的公投或制宪会议来改。",
+      "en": "A citizen who has held the presidency in any capacity may not be elected President. A Vice-President who acted for less than three months in the four-year term is exempt. Only a citizen-initiated referendum or a constituent assembly can change this ban.",
+      "refs": [
+        [
+          "cp",
+          "Art. 197, inc. 1"
+        ]
+      ],
+      "when": [
+        "曾经担任过总统",
+        "After having held the presidency"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-04",
+      "s": "president",
+      "v": "exercises",
+      "o": "executivePower",
+      "mode": "power",
+      "path": "role",
+      "zh": "总统是国家元首、政府首脑和最高行政机关，宪法没有设总理。国家政府由总统、部长和行政部门主任组成。总统的行为要有主管部长签署才有效，但任免部长，以及以国家元首或最高行政机关身份作出的行为除外。",
+      "en": "The President is head of state, head of government and supreme administrative authority. The Constitution creates no prime minister. The President, the ministers and the directors of administrative departments form the National Government. Presidential acts need the signature of the minister concerned, except appointing or removing ministers and acts done as head of state or supreme administrative authority.",
+      "refs": [
+        [
+          "cp",
+          "Art. 115, incs. 1, 2 y 4 · Art. 189, encabezamiento"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-05",
+      "s": "president",
+      "v": "appoints",
+      "o": "ministers",
+      "mode": "power",
+      "path": "role",
+      "zh": "总统可以自由任命和免去部长、行政部门主任。条文没有要求国会同意。部长要具备众议员的资格，也就是超过二十五岁、可以行使公民权。",
+      "en": "The President freely appoints and removes ministers and directors of administrative departments. The text does not require the consent of Congress. Ministers need the qualifications of a representative: citizenship in exercise and an age over twenty-five.",
+      "refs": [
+        [
+          "cp",
+          "Art. 177 · Art. 189, num. 1 · Art. 207"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-06",
+      "s": "houseOfRepresentatives",
+      "v": "impeaches",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "zh": "有宪法上的事由，众议院可以向参议院控告总统。总统任内犯罪，也要先经众议院控告、参议院宣布应当立案，才能追诉和审判。",
+      "en": "The House may accuse the President before the Senate when there are constitutional grounds. While in office the President can be prosecuted for crimes only after the House accuses and the Senate declares that there are grounds for a case.",
+      "refs": [
+        [
+          "cp",
+          "Art. 178, nums. 3–4 · Art. 199"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-07",
+      "s": "senate",
+      "v": "triesImpeachment",
+      "o": "president",
+      "mode": "power",
+      "path": "exit",
+      "zh": "参议院审理对总统的控告。控告一经公开受理，总统即停职。作出判决要有出席参议员至少三分之二的票。涉及职务犯罪或行为不端的，参议院只能判免职，或者暂时、永久剥夺政治权利。涉及普通犯罪的，参议院只决定是否立案，立案后交最高法院。",
+      "en": "The Senate hears accusations against the President, who is suspended once an accusation is publicly admitted. Judgment takes at least two thirds of the senators present. For offences in office or misconduct the only penalties the Senate may impose are removal from office, or temporary or permanent loss of political rights. For common crimes the Senate only decides whether there are grounds for a case, and then hands the accused to the Supreme Court.",
+      "refs": [
+        [
+          "cp",
+          "Art. 174 · Art. 175, nums. 1–4 · Art. 194, inc. 1"
+        ]
+      ],
+      "threshold": "twoThirdsOfSenatorsPresent",
+      "after": [
+        "CO-06"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-08",
+      "s": "vicePresident",
+      "v": "succeedsTo",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "zh": "总统死亡、辞职获参议院接受、被判免职，或者由参议院宣布永久丧失能力、弃职，都算永久缺位，由副总统接任到任期结束。请假、生病或因控告停职是暂时缺位，由副总统代理。副总统在行使总统职权时也缺位的，由一名部长按法定顺序代行，国会在三十天内选出副总统，再由副总统就任总统。",
+      "en": "The presidency falls permanently vacant on death, a resignation accepted by the Senate, removal by judgment, or permanent incapacity or abandonment declared by the Senate. The Vice-President then takes over until the end of the term. The Vice-President also stands in during leave, illness or suspension on an accusation. If the Vice-President is lost while exercising the presidency, a minister acts in the order set by law and Congress elects a Vice-President within thirty days, who then becomes President.",
+      "refs": [
+        [
+          "cp",
+          "Art. 173, num. 1 · Art. 194, incs. 1–2 · Art. 202, incs. 3–4 · Art. 203"
+        ]
+      ],
+      "branch": "succession",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-09",
+      "s": "eachChamber",
+      "v": "declaresNoConfidenceIn",
+      "o": "ministers",
+      "mode": "power",
+      "path": "exit",
+      "zh": "任一院都可以因职务事项，或因不理会国会的要求和传唤，对部长、监管局长或行政部门主任提出不信任动议。至少十分之一议员提出，辩论结束后第三到第十天之间表决，全体议员的一半再加一票同意，该官员就离职。一院表决以后，另一院不能再就同一动议表决。条文没有把总统列为对象。",
+      "en": "Either house may move a censure against a minister, superintendent or director of an administrative department over matters of office or for ignoring requests and summonses from Congress. At least one tenth of its members must propose it, and the vote falls between the third and tenth day after the debate. Half plus one of all members removes the official. Once one house has decided, the other may not rule on the same motion. The text does not list the President as a target.",
+      "refs": [
+        [
+          "cp",
+          "Art. 135, num. 9"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-10",
+      "s": "congress",
+      "v": "oversees",
+      "o": "government",
+      "mode": "power",
+      "path": "context",
+      "zh": "国会对政府和行政部门行使政治监督，可以要报告，可以提前至少五天书面传唤部长到会接受质询。总统每届会期开始时要向国会报告，部长要在开头十五天内提交报告。",
+      "en": "Congress exercises political control over the government and the administration. It can request reports and summon ministers with written questions at least five days ahead. The President reports to Congress at the start of each legislature, and ministers within its first fifteen days.",
+      "refs": [
+        [
+          "cp",
+          "Art. 114, inc. 1 · Art. 135, nums. 3 y 8 · Art. 189, num. 12 · Art. 208, incs. 2–4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-11",
+      "s": "president",
+      "v": "dissolvesParliament",
+      "o": "congress",
+      "mode": "fact",
+      "path": "context",
+      "zh": "宪法没有设解散国会的程序，也没有把这项权力列给总统。两院议员任期固定四年。宪法规定，任何机关都不得行使宪法和法律没有授予的职权。",
+      "en": "The Constitution sets out no procedure for dissolving Congress and lists no such presidential power. Members of both houses serve fixed four-year terms. No state authority may exercise functions that the Constitution and the law do not give it.",
+      "refs": [
+        [
+          "cp",
+          "Art. 121 · Art. 132 · Art. 189"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-12",
+      "s": "citizens",
+      "v": "directlyElect",
+      "o": "senators",
+      "mode": "power",
+      "path": "context",
+      "zh": "参议员由公民直接选举，任期四年，从选举后的7月20日起算。全国一个选区选一百名，原住民社区特别选区另选两名，得票第二的总统候选人可再占一席。全国选区的名单要得到至少百分之三的有效票才能分席位，按比例分配。",
+      "en": "Citizens elect senators directly for four years, starting on 20 July after the election: one hundred in a single national constituency and two more in a special constituency for indigenous communities. The runner-up for President may take one further seat. In the national constituency lists need at least three percent of valid votes to share the seats, which are allocated proportionally.",
+      "refs": [
+        [
+          "cp",
+          "Art. 112, incs. 4–5 · Art. 132 · Art. 171, incs. 1–2 · Art. 260 · Art. 263, incs. 1–2"
+        ]
+      ],
+      "years": 4,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-13",
+      "s": "citizens",
+      "v": "directlyElect",
+      "o": "representatives",
+      "mode": "power",
+      "path": "context",
+      "zh": "众议员由公民直接选举，任期四年。各省和波哥大各为一个选区，每区两名，再按人口增加。名单得票要达到选举商数的一半以上才能分席位，按比例分配，只选两名的选区另有规则。另有非洲裔、原住民和海外选区的席位，得票第二的副总统候选人也可占一席。2022至2026年和2026至2030年两届，还多十六个和平特别选区席位。",
+      "en": "Citizens elect representatives directly for four years. Each department and Bogotá is a constituency with two seats plus more by population. Lists need at least half the electoral quotient to share the seats, which are allocated proportionally. Two-seat constituencies follow another rule. Afro-Colombian and indigenous communities and Colombians abroad have special seats, and the runner-up for Vice-President may take one. For the 2022–2026 and 2026–2030 terms there are sixteen extra seats from special peace constituencies.",
+      "refs": [
+        [
+          "cp",
+          "Art. 112, incs. 4–5 · Art. 132 · Art. 176 · Art. 260 · Art. 263 · Acto Legislativo 2 de 2021, art. transitorio 1o"
+        ]
+      ],
+      "years": 4,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-14",
+      "s": "citizens",
+      "v": "contributesTo",
+      "o": "elections",
+      "mode": "power",
+      "path": "context",
+      "zh": "投票是公民的权利，也是义务，秘密进行。法律没有另定年龄之前，满十八岁行使公民权，法院可以依法暂停。住在国外的公民也可以投票选参议员。法律可以让常住外国人在市镇和特区选举中投票。",
+      "en": "Voting is a right and a duty of citizens, and it is secret. Citizenship is exercised from the age of eighteen unless the law sets another age, and a court may suspend it in cases set by law. Citizens living abroad may also vote for the Senate. The law may let resident foreigners vote in municipal and district elections.",
+      "refs": [
+        [
+          "cp",
+          "Art. 98, inc. 1 y parágrafo · Art. 99 · Art. 100, inc. 3 · Art. 171, inc. 3 · Art. 258, inc. 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-15",
+      "s": "publicForces",
+      "v": "contributesTo",
+      "o": "elections",
+      "mode": "bar",
+      "path": "context",
+      "zh": "军人和警察在现役期间不能投票，也不能参加政党的活动或辩论。",
+      "en": "Members of the armed forces and the police may not vote while on active duty, nor take part in party activities or debates.",
+      "refs": [
+        [
+          "cp",
+          "Art. 216, inc. 1 · Art. 219, inc. 2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-16",
+      "s": "electoralCouncil",
+      "v": "determines",
+      "o": "candidateRegistration",
+      "mode": "duty",
+      "path": "context",
+      "zh": "有法律人格的政党、社会运动和公民团体都可以登记候选人。总统候选人须生来就是哥伦比亚人、超过三十岁；参议员也要生来就是哥伦比亚人、超过三十岁；众议员要超过二十五岁。有充分证据证明登记的人有不得参选的情形，全国选举委员会经正当程序撤销登记。",
+      "en": "Parties with legal personality, social movements and citizens' groups may register candidates. A President must be Colombian by birth and over thirty. So must a senator. A representative must be over twenty-five. The National Electoral Council must revoke, with due process, the registration of anyone fully proven to be disqualified.",
+      "refs": [
+        [
+          "cp",
+          "Art. 108, incs. 3–5 · Art. 172 · Art. 177 · Art. 191 · Art. 265, num. 12"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-17",
+      "s": "government",
+      "v": "submitsBillsTo",
+      "o": "eachChamber",
+      "mode": "power",
+      "path": "role",
+      "zh": "法案可以由两院议员、国家政府，以及宪法法院、最高法院、总检察长、总审计长等机关就本身职责提出。占选民名册百分之五的公民，或全国三成的市议员、省议员，也可以提。部分事项只有政府能提。",
+      "en": "Bills may come from members of either house, from the National Government, and from bodies such as the Constitutional Court, the Supreme Court, the Inspector General and the Comptroller General on matters within their functions. Five percent of the electoral register, or thirty percent of the country's councillors or deputies, may also propose. Some subjects are reserved to the government.",
+      "refs": [
+        [
+          "cp",
+          "Art. 154, incs. 1–2 · Art. 155, inc. 1 · Art. 156 · Art. 200, num. 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-18",
+      "s": "president",
+      "v": "vetoes",
+      "o": "legislation",
+      "mode": "power",
+      "path": "role",
+      "zh": "政府可以带着异议把法案退回国会，期限按条数分别是六天、十天或二十天。两院各以全体议员的一半再加一票重新通过，总统就必须签署。以违宪为由退回、两院又坚持的，由宪法法院在六天内决定。",
+      "en": "The government may return a bill with objections within six, ten or twenty days, depending on its length. If each house passes it again by half plus one of its members, the President must sign it. When the objection is unconstitutionality and both houses insist, the Constitutional Court decides within six days.",
+      "refs": [
+        [
+          "cp",
+          "Art. 165 · Art. 166, inc. 1 · Art. 167, incs. 1–3"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-19",
+      "s": "president",
+      "v": "promulgates",
+      "o": "legislation",
+      "mode": "duty",
+      "path": "role",
+      "zh": "两院通过、政府没有退回的法案，总统必须签署并公布。总统不履行，由国会议长签署并公布。",
+      "en": "The President must sign and promulgate a bill passed by both houses and not returned. If the President fails to do so, the President of Congress signs and promulgates it.",
+      "refs": [
+        [
+          "cp",
+          "Art. 165 · Art. 166, inc. 2 · Art. 168 · Art. 189, nums. 9–10"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-20",
+      "s": "constitutionalCourt",
+      "v": "exercises",
+      "o": "constitutionalReview",
+      "mode": "power",
+      "path": "role",
+      "zh": "宪法法院守护宪法。公民可以直接起诉，请它审查法律是否违宪。修宪案它只审查程序。宪法和其他规范冲突时，一律适用宪法。",
+      "en": "The Constitutional Court guards the Constitution. Citizens may bring actions directly to challenge a law. For constitutional amendments the Court reviews procedure only. Where the Constitution conflicts with any other rule, the Constitution applies.",
+      "refs": [
+        [
+          "cp",
+          "Art. 4, inc. 1 · Art. 241, encabezamiento y nums. 1, 4, 5 y 8"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-21",
+      "s": "senate",
+      "v": "elects",
+      "o": "constitutionalJustices",
+      "mode": "power",
+      "path": "role",
+      "zh": "宪法法院有九名法官，由参议院从三人名单中逐一选出，任期八年，不得连任。名单由总统、最高法院和国务委员会各提三份。最高法院和国务委员会的法官由本院自己从十人名单中选。",
+      "en": "The Constitutional Court has nine justices. The Senate elects each from a list of three for a single eight-year term. The President, the Supreme Court and the Council of State each supply three of the lists. The Supreme Court and the Council of State elect their own members from lists of ten.",
+      "refs": [
+        [
+          "cp",
+          "Art. 173, num. 6 · Art. 231, inc. 1 · Art. 239, incs. 2–3"
+        ],
+        [
+          "ley270",
+          "Art. 44, incs. 1–2"
+        ]
+      ],
+      "years": 8,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-22",
+      "s": "state",
+      "v": "decentralizesTo",
+      "o": "territorialEntities",
+      "mode": "fact",
+      "path": "context",
+      "zh": "哥伦比亚是单一制共和国，实行分权。省、特区、市镇和原住民领地在宪法和法律范围内自治，可以由自己的机关治理、管理资金、开征所需税种、分享国家收入。省长和市长由选民选举，任期四年，不能紧接着连任。",
+      "en": "Colombia is a unitary, decentralised republic. Departments, districts, municipalities and indigenous territories are autonomous within the Constitution and the law. They govern through their own authorities, manage resources, set the taxes they need and share in national revenue. Governors and mayors are elected for four years and cannot serve consecutive terms.",
+      "refs": [
+        [
+          "cp",
+          "Art. 1 · Art. 286, inc. 1 · Art. 287 · Art. 303, inc. 1 · Art. 314, inc. 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-23",
+      "s": "electoralCouncil",
+      "v": "determines",
+      "o": "partyRecognition",
+      "mode": "duty",
+      "path": "context",
+      "zh": "公民有权建立、加入和退出政党，但不能同时属于两个有法律人格的政党。政党要按民主方式组织，至少每两年开一次全党大会，否则可丧失法律人格。全国选举委员会承认政党的法律人格，条件是在众议院或参议院选举中得到至少百分之三的有效票，达不到就丧失。少数族裔和政治少数选区的政党，在国会有代表就够。",
+      "en": "Citizens may found, join and leave parties, but may not belong to two parties with legal personality at once. Parties must be organised democratically and hold a convention at least every two years, or they may lose legal personality. The National Electoral Council recognises that status if a party wins at least three percent of the valid votes in a House or Senate election, and it is lost below that share. For ethnic and political minority constituencies, representation in Congress is enough.",
+      "refs": [
+        [
+          "cp",
+          "Art. 107, incs. 1–3 · Art. 108, incs. 1–2 · Art. 265, num. 9"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-24",
+      "s": "congress",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "zh": "修宪案可由政府、十名国会议员、全国两成的市议员或省议员，或者占选民名册百分之五的公民提出。国会要在连续两个常会会期通过：第一次出席者过半数，第二次两院各自全体议员过半数。涉及基本权利、公民参与程序或国会的，公布后六个月内有百分之五的公民要求，就须交公投，投票者多数反对且投票人数达选民名册四分之一的，修正作废。",
+      "en": "The government, ten members of Congress, twenty percent of councillors or deputies, or citizens equal to five percent of the electoral register may propose an amendment. Congress must pass it in two consecutive ordinary periods, first by a majority of those attending and then by a majority of all members of each house. If it concerns fundamental rights, popular participation procedures or Congress, five percent of citizens may demand a referendum within six months of promulgation. It is repealed if most voters say no and turnout reaches a quarter of the register.",
+      "refs": [
+        [
+          "cp",
+          "Art. 374 · Art. 375 · Art. 377"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CO-25",
+      "s": "citizens",
+      "v": "contributesTo",
+      "o": "amendment",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "修宪也可以走公投或制宪会议。政府或公民提出后，国会以两院全体过半数通过法律，把修正案交公投，要投票者过半数赞成，而且投票人数超过选民名册的四分之一。召集制宪会议也要这样的法律，再由至少三分之一的登记选民投票赞成，制宪会议成员由公民直选。",
+      "en": "The Constitution can also be amended by referendum or by a constituent assembly. On a proposal from the government or citizens, Congress may put a text to a referendum by a law passed by a majority of all members of both houses. It needs more than half of the voters in favour and a turnout above a quarter of the electoral register. Convening a constituent assembly needs a similar law and then the approval of at least one third of registered voters. Citizens elect the assembly directly.",
+      "refs": [
+        [
+          "cp",
+          "Art. 374 · Art. 376 · Art. 378"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

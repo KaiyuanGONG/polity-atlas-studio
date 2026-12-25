@@ -1,0 +1,1922 @@
+{
+ "country": "TJ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "塔吉克斯坦",
+   "en": "Tajikistan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统领导的政府",
+   "en": "Government led by the President",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "最高会议",
+   "en": "Majlisi Oli",
+   "entity": "majlisiOli"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lowerHouse",
+   "zh": "代表院",
+   "en": "Majlisi Namoyandagon",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "单席选区席位",
+   "en": "Single-member district seats",
+   "entity": "deputies"
+  },
+  {
+   "id": "firstChamberSeatsList",
+   "class": "seatGroup",
+   "zh": "政党名单席位",
+   "en": "Party-list seats",
+   "entity": "deputies",
+   "partOf": "firstChamber"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "upperHouse",
+   "zh": "民族院",
+   "en": "Majlisi Milli",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "地方代表选出的席位",
+   "en": "Seats elected by local deputies",
+   "entity": "upperMembers"
+  },
+  {
+   "id": "secondChamberSeatsAppointed",
+   "class": "seatGroup",
+   "zh": "总统任命的席位",
+   "en": "Seats appointed by the President",
+   "entity": "upperMembers",
+   "partOf": "secondChamber"
+  },
+  {
+   "id": "secondChamberSeatsFormer",
+   "class": "seatGroup",
+   "zh": "前总统席位",
+   "en": "Seats of former Presidents",
+   "entity": "upperMembers",
+   "partOf": "secondChamber"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "宪法法院",
+   "en": "Constitutional Court",
+   "entity": "constitutionalCourt"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "全民公投修宪",
+   "en": "Amendment by referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州、市、区",
+   "en": "Regions, cities and districts"
+  },
+  {
+   "id": "unitsAutonomous",
+   "class": "territorialUnit",
+   "zh": "戈尔诺-巴达赫尚自治州",
+   "en": "Kuhistoni Badakhshon Autonomous Region"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第1款",
+    "quote": "Ҷумҳурии Тоҷикистон давлати соҳибихтиёр, демократӣ, ҳуқуқбунёд, дунявӣ ва ягона мебошад.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第2款",
+    "quote": "Шакли идораи Ҷумҳурии Тоҷикистон президентӣ мебошад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写“共和国的管理形式”。",
+    "en": "The text speaks of the form of government of the Republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "TJ-12"
+   ],
+   "note": {
+    "zh": "总统是行政权（政府）的首脑。",
+    "en": "The President heads the executive power (the Government)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "TJ-23"
+   ],
+   "note": {
+    "zh": "第28条写公民有权参加组建政党，自愿加入和退出。",
+    "en": "Art. 28 gives citizens the right to take part in forming parties and to join and leave them freely."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "TJ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "TJ-20"
+   ],
+   "note": {
+    "zh": "法律已经用在自己身上的个人可以申请。",
+    "en": "Open to a person to whom the law has been applied."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第19条第1款",
+    "quote": "Ҳар кас кафолати ҳифзи судӣ дорад.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第57条",
+    "quote": "Таъсиси Комиссияи марказии интихобот ва раъйпурсии Ҷумҳурии Тоҷикистон, интихоб ва бозхонди раис, муовин ва аъзои он бо пешниҳоди Президент",
+    "source": "const"
+   },
+   "note": {
+    "zh": "检索宪法全文。中央选举委员会、国家银行和总检察长只写了由谁任命，没有写审计、监察专员或法官委员会。",
+    "en": "Search of the whole Constitution. The election commission, National Bank and Prosecutor General appear only for appointments; no audit office, ombudsman or judicial council is set up."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TJ-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TJ-12"
+   ],
+   "note": {
+    "zh": "总统兼任政府主席。",
+    "en": "The President is also Chair of the Government."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ],
+   "note": {
+    "zh": "投票率还要过半。",
+    "en": "Turnout must also exceed half."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ],
+   "note": {
+    "zh": "投票率仍要过半，赞成票要多于反对票。",
+    "en": "Turnout must again exceed half, and votes for must exceed votes against."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "TJ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TJ-16"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ],
+   "note": {
+    "zh": "条文写明，这个限制不适用于被授予“和平与民族团结的缔造者、民族领袖”称号的人。",
+    "en": "The text exempts the holder of the title Founder of Peace and National Unity, Leader of the Nation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ],
+   "note": {
+    "zh": "读了第65条和过渡条款，只限制连任，没有写总次数或总年数。",
+    "en": "Art. 65 and the transitional clause limit consecutive terms only, with no overall limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ],
+   "note": {
+    "zh": "读了第65条和过渡条款，只限制连任，没有写总次数或总年数。",
+    "en": "Art. 65 and the transitional clause limit consecutive terms only, with no overall limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-03"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TJ-03"
+   ],
+   "note": {
+    "zh": "条文只写因病不能履职时，两院联席会议分别表决让总统提前离任。叛国的，写的是取消豁免权。",
+    "en": "The text provides early release only for illness, by separate votes of both chambers in joint session. For treason it speaks of lifting immunity."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "TJ-03"
+   ],
+   "note": {
+    "zh": "国家医疗委员会的结论。取消豁免权要有宪法法院的结论。",
+    "en": "A state medical commission's conclusion. Lifting immunity needs the Constitutional Court's conclusion."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-03"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "TJ-04"
+   ],
+   "note": {
+    "zh": "民族院主席。",
+    "en": "Chair of the Majlisi Milli."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "assistingPremier",
+   "basis": "law",
+   "claims": [
+    "TJ-12"
+   ],
+   "note": {
+    "zh": "总理受总统委托组织政府工作、主持会议。",
+    "en": "The Prime Minister organises the Government's work and chairs meetings on the President's behalf."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TJ-05",
+    "TJ-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-10",
+    "TJ-13"
+   ],
+   "note": {
+    "zh": "没有写年数。政府的任期不超过总统的任期。",
+    "en": "No number of years. The Government does not outlast the President's term."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TJ-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "TJ-05",
+    "TJ-06",
+    "TJ-07"
+   ],
+   "note": {
+    "zh": "总统先发任命令，两院批准后宣誓。不批准的，可以再提同一人或改提别人。",
+    "en": "The President issues the decree, and the oath follows approval by both chambers. If refused, the same or another person may be put forward."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [
+    "TJ-09"
+   ],
+   "note": {
+    "zh": "免职命令也要交两院联席会议批准。没有写免职理由。",
+    "en": "The dismissal decree also goes to both chambers for approval. No grounds are given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TJ-09"
+   ],
+   "note": {
+    "zh": "命令须经两院批准。",
+    "en": "The decree needs the approval of both chambers."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "TJ-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "TJ-05",
+    "TJ-06",
+    "TJ-07"
+   ],
+   "note": {
+    "zh": "批准后才宣誓就职。其他成员的任命令同样要批准。",
+    "en": "The oath comes after approval. Decrees on other members need approval too."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-07"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第74条",
+    "quote": "Ҳукумат ваколаташро дар назди Президенти навинтихобшуда вомегузорад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "检索宪法、政府法和最高会议法，没有不信任表决。",
+    "en": "A search of the Constitution, the Government law and the Majlisi Oli law finds no vote of no confidence."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "TJ-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TJ-14",
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TJ-11"
+   ],
+   "note": {
+    "zh": "两院在联席会议上以至少三分之二自行解散，同时解散。没有写总统可以解散。",
+    "en": "Both dissolve themselves together in joint session by at least two-thirds. Nothing lets the President dissolve them."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ],
+   "note": {
+    "zh": "投票率还要过半。",
+    "en": "Turnout must also exceed half."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 41,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TJ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第51条",
+    "quote": "Вазъи ҳуқуқии узви Маҷлиси миллӣ ва вакили Маҷлиси намояндагонро қонуни конститутсионӣ танзим менамояд.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第51条列出职权终止的情形，由谁决定没有写。议员地位由宪法性法律规定，那部法律没有读。",
+    "en": "Art. 51 lists when a mandate ends but not who decides. Members' status is left to a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 22,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ],
+   "cite": {
+    "article": "第50条",
+    "quote": "Маҷмӯи овозҳои интихобкунандагон ба 22 (шумораи мандатҳои вакилон аз ҳавзаи ягонаи интихоботии умумиҷумҳурияви) тақсим карда мешавад.……Мандатҳои тақсимнашуда яктои ба ҳизбҳои сиёсие дода мешавад, ки бақияи овозҳои гирифтаи онҳо зиёд аст.",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "基数是过线政党的总票数除以二十二。",
+    "en": "The quota is the total vote of parties over the threshold divided by 22."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ],
+   "note": {
+    "zh": "投票率不到一半，选举算没有完成。",
+    "en": "If turnout is under half, the election is treated as not held."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选民。",
+    "en": "The base is voters taking part."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ],
+   "note": {
+    "zh": "分席只算名单票，没有写扣除选区席位。",
+    "en": "Only list votes count; nothing deducts district seats."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42条",
+    "quote": "Интихобкунанда бояд фақат ба тарафдории як номзад ва ба як ҳизби сиёси овоз диҳад.",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "选民另投一票给一个政党，也可以反对所有名单。",
+    "en": "Voters cast a separate vote for one party, or against all lists."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 22,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TJ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第51条",
+    "quote": "Вазъи ҳуқуқии узви Маҷлиси миллӣ ва вакили Маҷлиси намояндагонро қонуни конститутсионӣ танзим менамояд.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第51条列出职权终止的情形，由谁决定没有写。议员地位由宪法性法律规定，那部法律没有读。",
+    "en": "Art. 51 lists when a mandate ends but not who decides. Members' status is left to a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TJ-11"
+   ],
+   "note": {
+    "zh": "两院在联席会议上以至少三分之二自行解散，同时解散。没有写总统可以解散。",
+    "en": "Both dissolve themselves together in joint session by at least two-thirds. Nothing lets the President dissolve them."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ],
+   "note": {
+    "zh": "各地区的地方人民代表会议代表开联席会议，秘密投票。",
+    "en": "Deputies of the local assemblies in each area vote by secret ballot at a joint meeting."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ],
+   "note": {
+    "zh": "五个选区，名额相同，共二十五席。",
+    "en": "Five constituencies with equal numbers, 25 seats in all."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第43条",
+    "quote": "Ҳамон номзад узви Маҷлиси миллӣ интихобшуда ҳисобида мешавад, агар ба тарафдории ӯ аз нисф зиёди вакилони интихобкунанда овоз дода бошанд",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "第51条另写得票较多者当选。",
+    "en": "Art. 51 separately says those with more votes are elected."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第43条",
+    "quote": "Ҳамон номзад узви Маҷлиси миллӣ интихобшуда ҳисобида мешавад, агар ба тарафдории ӯ аз нисф зиёди вакилони интихобкунанда овоз дода бошанд",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "读了选举法第43、51条，没有写没人过半时要不要再投。",
+    "en": "Arts. 43 and 51 of the election law do not say whether to vote again if no one has a majority."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第43条",
+    "quote": "Ҳамон номзад узви Маҷлиси миллӣ интихобшуда ҳисобида мешавад, агар ба тарафдории ӯ аз нисф зиёди вакилони интихобкунанда овоз дода бошанд",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "读了选举法第21、41至47、51条，没有写每名代表可投几人。",
+    "en": "Arts. 21, 41 to 47 and 51 of the election law do not say how many names a deputy may mark."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Узви Маҷлиси миллӣ шахсе интихоб ё таъин шуда метавонад, ки танҳо шаҳрвандии Ҷумҳурии Тоҷикистонро дошта бошад ва синни ӯ аз 30 кам набуда",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ],
+   "note": {
+    "zh": "投票的是地方人民代表，不是全体选民。",
+    "en": "Local deputies vote, not the general electorate."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第51条",
+    "quote": "Вазъи ҳуқуқии узви Маҷлиси миллӣ ва вакили Маҷлиси намояндагонро қонуни конститутсионӣ танзим менамояд.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第51条列出职权终止的情形，由谁决定没有写。议员地位由宪法性法律规定，那部法律没有读。",
+    "en": "Art. 51 lists when a mandate ends but not who decides. Members' status is left to a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "TJ-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第51条",
+    "quote": "Вазъи ҳуқуқии узви Маҷлиси миллӣ ва вакили Маҷлиси намояндагонро қонуни конститутсионӣ танзим менамояд.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第51条列出职权终止的情形，由谁决定没有写。议员地位由宪法性法律规定，那部法律没有读。",
+    "en": "Art. 51 lists when a mandate ends but not who decides. Members' status is left to a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "每位前总统当然是终身议员，本人放弃的除外。",
+    "en": "Every former President is a member for life unless the right is declined."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "人数随前总统人数变化。",
+    "en": "The number varies with the number of former Presidents."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "termYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身。",
+    "en": "For life."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxTotalYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第48至51条",
+    "quote": "ишғоли вазифае, ки ба ваколати узви Маҷлиси миллӣ мувофиқ нест, парокандашавии Маҷлиси миллӣ ва Маҷлиси намояндагон қатъ мегардад",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第51条",
+    "quote": "Вазъи ҳуқуқии узви Маҷлиси миллӣ ва вакили Маҷлиси намояндагонро қонуни конститутсионӣ танзим менамояд.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第51条列出职权终止的情形，由谁决定没有写。议员地位由宪法性法律规定，那部法律没有读。",
+    "en": "Art. 51 lists when a mandate ends but not who decides. Members' status is left to a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第49条",
+    "quote": "Ҳар Президенти собиқи Ҷумҳурии Тоҷикистон узви якумраи Маҷлиси миллӣ мебошад, агар ӯ аз истифодаи ин ҳуқуқ даст накашад.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "TJ-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TJ-18"
+   ],
+   "note": {
+    "zh": "两院分别达到。宪法性法律要四分之三。",
+    "en": "In each chamber. Constitutional laws need three-quarters."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "TJ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TJ-24"
+   ],
+   "note": {
+    "zh": "总统也可以直接决定公投，议会表决不是必经的一步。",
+    "en": "The President may call the referendum directly, so a parliamentary vote is not a required step."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "TJ-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第79条",
+    "quote": "Мақомоти намояндагӣ ва раис дар доираи салоҳияти худ санадҳои ҳуқуқӣ қабул мекунанд, ки иҷрояшон дар он ҳудуд ҳатмист.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "同宪法和法律不符的可以撤销。各地主席由总统任免。",
+    "en": "Acts contrary to the Constitution or laws may be annulled. The chairs are appointed and dismissed by the President."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第79条",
+    "quote": "Мақомоти намояндагӣ ва раис дар доираи салоҳияти худ санадҳои ҳуқуқӣ қабул мекунанд, ки иҷрояшон дар он ҳудуд ҳатмист.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "还可以向议会提出法案。权限由宪法性法律规定，那部法律没有读。",
+    "en": "It may also submit bills to parliament. Its powers are set by a constitutional law that has not been read."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第81至83条",
+    "quote": "Салоҳияти Вилояти Мухтори Кӯҳистони Бадахшон дар соҳаи иҷтимоӣ, иқтисодӣ, фарҳангӣ ва ваколатҳои дигари вилоятро қонуни конститутсионӣ танзим мекунад.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "权限由全国议会的宪法性法律规定。改变边界要该州人民代表会议同意。",
+    "en": "Its powers are set by a national constitutional law. Changing its boundaries needs the consent of its assembly."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第81至83条",
+    "quote": "Салоҳияти Вилояти Мухтори Кӯҳистони Бадахшон дар соҳаи иҷтимоӣ, иқтисодӣ, фарҳангӣ ва ваколатҳои дигари вилоятро қонуни конститутсионӣ танзим мекунад.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第69条",
+    "quote": "Дар саросари ҷумҳурӣ ва ё дар маҳалҳои алоҳидаи он вазъияти фавқулода эълон намуда, фармонро фавран ба тасдиқи ҷаласаи якҷояи Маҷлиси миллӣ ва Маҷлиси намояндагон пешниҳод менамояд",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第69条",
+    "quote": "Дар саросари ҷумҳурӣ ва ё дар маҳалҳои алоҳидаи он вазъияти фавқулода эълон намуда, фармонро фавран ба тасдиқи ҷаласаи якҷояи Маҷлиси миллӣ ва Маҷлиси намояндагон пешниҳод менамояд",
+    "source": "const"
+   }
+  }
+ ],
+ "noObjects": []
+}

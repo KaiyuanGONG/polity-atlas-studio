@@ -1,0 +1,1693 @@
+{
+ "country": "NA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "纳米比亚",
+   "en": "Namibia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "premier",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁（总统、副总统、总理、副总理和部长）",
+   "en": "Cabinet (President, Vice-President, Prime Minister, Deputy Prime Minister and Ministers)",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（国民议会和全国委员会）",
+   "en": "Parliament (National Assembly and National Council)",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblyList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "政党名单席位",
+   "en": "Party-list seats"
+  },
+  {
+   "id": "assemblyAppointed",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "总统任命席位",
+   "en": "Members appointed by the President"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "council",
+   "zh": "全国委员会",
+   "en": "National Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "councilRegional",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "区议会选出的席位",
+   "en": "Seats elected by regional councils"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "议会立法程序",
+   "en": "Law-making by Parliament",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律是否合宪",
+   "en": "Constitutional review by the courts",
+   "entity": "review"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院都达到三分之二",
+   "en": "Two thirds in both houses"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "只有国民议会达到三分之二，改交公投",
+   "en": "Two thirds in the National Assembly only, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各大区（区议会）",
+   "en": "Regions (regional councils)",
+   "entity": "regional"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "is hereby established as a sovereign, secular, democratic and unitary State",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "地方机关另写在第十二章，不在总则里。",
+    "en": "Regional and local government is in Chapter 12, not among the general provisions."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "The Republic of Namibia is hereby established as",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "NA-05"
+   ],
+   "cite": {
+    "article": "Art. 27(2)",
+    "quote": "The executive power of the Republic of Namibia shall vest in the President and the Cabinet.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "内阁由总统主持，没有另外的政府首脑。",
+    "en": "The President chairs the Cabinet, and there is no separate head of government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "NA-17"
+   ],
+   "cite": {
+    "article": "Art. 17(1)",
+    "quote": "All citizens shall have the right to form and join political parties",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "NA-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "高等法院初审，可上诉至最高法院。总检察长也可把宪法问题直接提交最高法院。",
+    "en": "The High Court hears cases first, with appeal to the Supreme Court. The Attorney-General may refer constitutional questions to the Supreme Court directly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25(2)",
+    "quote": "shall be entitled to approach a competent Court to enforce or protect such a right or freedom",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 91(a)",
+    "quote": "the duty to investigate complaints concerning alleged or apparent instances of violations of fundamental rights and freedoms, abuse of power",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，也可给予法律协助或意见（第25条第2款）。",
+    "en": "The Ombudsman, who may also give legal assistance or advice (Article 25(2))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127(2)",
+    "quote": "The Auditor-General shall audit the State Revenue Fund",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 91(a)",
+    "quote": "the duty to investigate complaints concerning alleged or apparent instances of violations of fundamental rights and freedoms, abuse of power",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，也调查侵犯基本权利的申诉。没有另设人权委员会。",
+    "en": "The Ombudsman, who also investigates complaints of rights violations. There is no separate human rights commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94A(3)",
+    "quote": "The Anti-Corruption Commission shall be an independent and impartial body.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 94B(1)",
+    "quote": "There shall be an Electoral Commission of Namibia which shall be the exclusive body to direct, supervise, manage and control the conduct of elections and referenda",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "NA-22"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法事务委员会推荐法官。第128条写了中央银行，但没有写它独立，所以不列。",
+    "en": "The Judicial Service Commission recommends judges. Article 128 provides for the central bank but does not call it independent, so it is not listed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 28(3)",
+    "quote": "Every citizen of Namibia by birth or descent, over the age of thirty-five (35) years",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写“超过35岁”。",
+    "en": "The text says over the age of 35."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NA-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "NA-02"
+   ],
+   "note": {
+    "zh": "国民议会被解散时，总统任期一并届满（第29条第1款b项）。",
+    "en": "The term also ends if the National Assembly is dissolved (Article 29(1)(b))."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 29(3)",
+    "quote": "A person shall hold office as President for not more than two terms.",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第29条只写总数不得超过两届，没有另写连续届数。",
+    "en": "Article 29 only caps the total at two terms and sets no separate rule on consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NA-02"
+   ],
+   "note": {
+    "zh": "因出缺接任剩余任期的，不算一届。",
+    "en": "Completing a predecessor’s term does not count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 29(2)",
+    "quote": "A President shall be removed from office if a two-thirds majority of all the members of the National Assembly, confirmed by a two-thirds majority of all the members of the National Council",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只能由两院弹劾。",
+    "en": "Nobody can dismiss the President by decision. Only impeachment by both houses is written."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "NA-03",
+    "NA-04"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国民议会通过后，须全国委员会确认。",
+    "en": "After the National Assembly votes, the National Council must confirm."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NA-03",
+    "NA-04"
+   ],
+   "note": {
+    "zh": "两院各自全体成员的三分之二。",
+    "en": "Two thirds of all members of each house."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "assistingPremier",
+   "basis": "law",
+   "claims": [
+    "NA-01",
+    "NA-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统是国家元首和政府首脑。总理在议会领导政府事务，协调内阁工作，并办理总统或副总统交办的事。",
+    "en": "The President heads both State and Government. The Prime Minister leads government business in Parliament, coordinates the Cabinet and does what the President or Vice-President assigns."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NA-06"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "NA-06"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "NA-06"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 35(1)",
+    "quote": "the Cabinet shall consist of the President, the Vice-President, the Prime Minister, Deputy-Prime Minister and such other Ministers",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第32、35、36、39条没有写年数，由总统任免。",
+    "en": "Articles 32, 35, 36 and 39 give no number of years. The President appoints and removes."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-07"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-07"
+   ]
+  },
+  {
+   "obj": "premier",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "NA-06"
+   ],
+   "note": {
+    "zh": "只要求是国民议会议员，包括总统任命的无表决权议员，不须议会同意。",
+    "en": "The person must be a member of the National Assembly, which includes the President’s non-voting appointees. No parliamentary consent is needed."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "NA-07"
+   ],
+   "note": {
+    "zh": "国民议会对他通过不信任的，总统必须免职（第39条）。",
+    "en": "If the National Assembly votes no confidence in the Prime Minister, the President must dismiss (Article 39)."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NA-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "premier",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "NA-08",
+    "NA-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任决议通过后，总统必须终止任命。",
+    "en": "After a no-confidence resolution the President must end the appointment."
+   }
+  },
+  {
+   "obj": "premier",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "NA-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-01"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，没有这一步。",
+    "en": "The President heads the government, so there is no such step."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "NA-08",
+    "NA-09"
+   ],
+   "cite": {
+    "article": "Art. 39",
+    "quote": "The President shall be obliged to terminate the appointment of any member of the Cabinet, if the National Assembly by a majority of all its members resolves that it has no confidence in that member.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "针对内阁中的任何一名成员，包括总理。没有针对整个内阁或总统的表决。",
+    "en": "It targets any single member of the Cabinet, including the Prime Minister. There is no vote against the whole Cabinet or the President."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "NA-08"
+   ],
+   "note": {
+    "zh": "总统任命的无表决权议员不计入分母。",
+    "en": "Non-voting appointees are left out of the count."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "NA-06"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NA-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须根据内阁的意见，且政府已不能有效施政。内阁由总统主持。解散后总统也要重选。",
+    "en": "It needs the advice of the Cabinet, which the President chairs, and a Government unable to govern effectively. The President must also stand for election again."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "NA-12"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "otherCase",
+   "basis": "law",
+   "claims": [
+    "NA-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府不能有效施政。",
+    "en": "The Government is unable to govern effectively."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NA-13",
+    "NA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 96,
+   "basis": "law",
+   "claims": [
+    "NA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-E02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "NA-E01",
+    "NA-E02"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "NA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 96,
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "NA-16"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NA-15"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "NA-12"
+   ],
+   "note": {
+    "zh": "条文写最长五年。",
+    "en": "The text says a maximum of five years."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(a)",
+    "quote": "shall be eligible for candidature as a member of the National Assembly;",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(a)",
+    "quote": "shall be eligible for candidature as a member of the National Assembly;",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(a)",
+    "quote": "shall be eligible for candidature as a member of the National Assembly;",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)",
+    "quote": "Members of the National Assembly shall vacate their seats:",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第48条列出失去席位的情形，没有人能以决定免去民选议员。",
+    "en": "Article 48 lists when a seat is lost. Nobody can dismiss an elected member by decision."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)(d)",
+    "quote": "if they are removed by the National Assembly pursuant to its rules and standing orders permitting or requiring such removal for good and sufficient reasons;",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)(a)",
+    "quote": "if they cease to have the qualifications which rendered them eligible to be members of the National Assembly;",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "未经准许连续缺席十个会议日的，也失去席位。",
+    "en": "A seat is also lost after ten consecutive sitting days of absence without leave."
+   }
+  },
+  {
+   "obj": "assemblyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)(b)",
+    "quote": "if the political party which nominated them to sit in the National Assembly informs the Speaker that such members are no longer members of such political party;",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "政党通知议长后席位即出缺。",
+    "en": "The seat falls vacant once the party informs the Speaker."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 8
+   },
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ]
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "NA-12"
+   ],
+   "note": {
+    "zh": "随国民议会任期，最长五年。",
+    "en": "The term follows that of the National Assembly, at most five years."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(b)",
+    "quote": "not more than eight (8) persons appointed by the President under Article 32(5)(c) hereof by virtue of their special expertise, status, skill or experience:",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(b)",
+    "quote": "not more than eight (8) persons appointed by the President under Article 32(5)(c) hereof by virtue of their special expertise, status, skill or experience:",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)(b)",
+    "quote": "not more than eight (8) persons appointed by the President under Article 32(5)(c) hereof by virtue of their special expertise, status, skill or experience:",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至50条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 46 to 50 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "NA-13"
+   ],
+   "note": {
+    "zh": "最多八人，只写凭专长、地位、技能或经验。这些议员没有表决权。",
+    "en": "Up to eight, chosen for special expertise, status, skill or experience. They have no vote."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(6)",
+    "quote": "any person appointed by the President pursuant to the powers vested in him or her by this Constitution or any other law may be removed by the President by the same process through which such person was appointed.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "这是对总统所任命的人的一般规定，条文没有单独提到议员。第48条的席位出缺情形里也没有写这一条路。",
+    "en": "This is a general rule for presidential appointees and does not mention members of the Assembly. Article 48 on vacating seats does not list this route."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)(d)",
+    "quote": "if they are removed by the National Assembly pursuant to its rules and standing orders permitting or requiring such removal for good and sufficient reasons;",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(1)(a)",
+    "quote": "if they cease to have the qualifications which rendered them eligible to be members of the National Assembly;",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "未经准许连续缺席十个会议日的，也失去席位。",
+    "en": "A seat is also lost after ten consecutive sitting days of absence without leave."
+   }
+  },
+  {
+   "obj": "assemblyAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(6)",
+    "quote": "any person appointed by the President pursuant to the powers vested in him or her by this Constitution or any other law may be removed by the President by the same process through which such person was appointed.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "依据是一般免职规定。",
+    "en": "Based on the general removal rule."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 57(1)",
+    "quote": "The National Assembly may be dissolved by the President on the advice of the Cabinet if the Government is unable to govern effectively.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“dissol”，只写解散国民议会，没有解散全国委员会。",
+    "en": "A search of the whole text for dissolution finds rules only for the National Assembly, none for the National Council."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "NA-14",
+    "NA-E03"
+   ],
+   "note": {
+    "zh": "由区议会从自己的议员里选出。",
+    "en": "Elected by regional councils from their members."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "NA-14",
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ],
+   "note": {
+    "zh": "第一次投票须得到区议会全体成员过半数。名额没有选满或票数相同就再投一次，得票多者当选，仍相同时抽签。",
+    "en": "The first vote needs a majority of all members of the regional council. If seats stay unfilled or votes are tied there is a second vote, won by the most votes, with lots drawn if still tied."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 42,
+   "basis": "law",
+   "claims": [
+    "NA-E03"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "NA-14"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70(1)",
+    "quote": "shall hold their seats for five (5) years from the date of their election and shall be eligible for re-election.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "只写可以再选，没有写次数。第69、70、72条和全文检索也没有上限。",
+    "en": "It only says members may be re-elected, without a number. Articles 69, 70 and 72 and a search of the whole text show no limit."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70(1)",
+    "quote": "shall hold their seats for five (5) years from the date of their election and shall be eligible for re-election.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "只写可以再选，没有写次数。第69、70、72条和全文检索也没有上限。",
+    "en": "It only says members may be re-elected, without a number. Articles 69, 70 and 72 and a search of the whole text show no limit."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70(1)",
+    "quote": "shall hold their seats for five (5) years from the date of their election and shall be eligible for re-election.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "只写可以再选，没有写次数。第69、70、72条和全文检索也没有上限。",
+    "en": "It only says members may be re-elected, without a number. Articles 69, 70 and 72 and a search of the whole text show no limit."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NA-14"
+   ]
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70(2)",
+    "quote": "When a seat of a member of the National Council becomes vacant through death, resignation or disqualification, an election for a successor",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写因死亡、辞职或失去资格出缺，没有人能以决定免去。",
+    "en": "Only death, resignation or disqualification is written. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "councilRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 70(2)",
+    "quote": "When a seat of a member of the National Council becomes vacant through death, resignation or disqualification, an election for a successor",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去资格即出缺。",
+    "en": "Disqualification vacates the seat."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "NA-19",
+    "NA-20"
+   ],
+   "note": {
+    "zh": "只在国民议会赞成票不到全体三分之二时可以拒绝。以怀疑违宪为由拒绝的，另走第64条的程序。",
+    "en": "Refusal is possible only when fewer than two thirds of all Assembly members voted for the bill. Doubts about constitutionality follow a separate procedure in Article 64."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NA-19"
+   ],
+   "note": {
+    "zh": "以较低多数再通过的，总统可再次拒绝，法案即告失效。",
+    "en": "If it passes again by a smaller majority, the President may refuse again and the bill lapses."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25(1)",
+    "quote": "any law or action in contravention thereof shall to the extent of the contravention be invalid",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "backToParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25(1)(a)",
+    "quote": "shall have the power and the discretion in an appropriate case to allow Parliament, any subordinate legislative authority, or the Executive and the agencies of Government, as the case may be, to correct any defect",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院可不宣布无效，而限期由议会改正；期内法律仍有效。",
+    "en": "Instead of declaring a law invalid, the court may give Parliament a period to correct it, during which the law stays valid."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NA-24"
+   ],
+   "note": {
+    "zh": "两院各自全体成员的三分之二。不得削减第三章的基本权利。",
+    "en": "Two thirds of all members of each house. Chapter 3 rights may not be reduced."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NA-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NA-24"
+   ],
+   "note": {
+    "zh": "只须国民议会全体成员的三分之二，全国委员会没有达到。",
+    "en": "Two thirds of all members of the National Assembly, where the National Council falls short."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "NA-24"
+   ],
+   "cite": {
+    "article": "Art. 132(3)(a)",
+    "quote": "the President may by Proclamation make the bill containing the proposed repeals and/or amendments the subject of a national referendum.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由总统决定是否交公投，不是必须。公投须有效票的三分之二赞成。",
+    "en": "The President decides whether to call it. It needs two thirds of valid votes."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "NA-23"
+   ],
+   "cite": {
+    "article": "Art. 108(d)",
+    "quote": "to exercise powers, perform any other functions and make such by-laws or regulations as may be determined by Act of Parliament.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "规章权限由议会法律规定。",
+    "en": "The scope of these rules is set by Act of Parliament."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 26(1)",
+    "quote": "the President may by Proclamation in the Gazette declare that a state of emergency exists in Namibia or any part thereof.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 26(2)",
+    "quote": "it is approved by a resolution passed by the National Assembly by a two-thirds majority of all its members.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国民议会开会期间为七天内，其他时候为三十天内。",
+    "en": "Within seven days if the Assembly is sitting or summoned, otherwise within thirty days."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 6,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 26(3)",
+    "quote": "until the expiration of a period of six (6) months after being so approved",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "可再延长，每次不超过六个月，须全体三分之二赞成。",
+    "en": "It may be extended by up to six months at a time with two thirds of all members."
+   }
+  }
+ ]
+}

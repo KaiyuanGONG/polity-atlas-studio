@@ -1,0 +1,824 @@
+{
+ "country": "QA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "卡塔尔",
+   "en": "Qatar"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "emir",
+   "zh": "埃米尔",
+   "en": "Emir"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "协商会议",
+   "en": "Shura Council"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "shura",
+   "zh": "协商会议",
+   "en": "Shura Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "shuraAppointed",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "协商会议成员",
+   "en": "Members of the Shura Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "最高宪法法院",
+   "en": "Supreme Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "协商会议三分之二通过，埃米尔批准",
+   "en": "Two thirds of the Shura Council and ratification by the Emir"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalCouncil",
+   "zh": "中央市政委员会",
+   "en": "Central Municipal Council"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "军事管制",
+   "en": "Martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 5",
+    "quote": "تحافظ الدولة على استقلالها وسيادتها وسلامة ووحدة إقليمها",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有“联邦”“单一”“分权”一类的用词。第5条只写国家维护领土统一。",
+    "en": "A search of the full constitution finds no word such as federal, unitary or decentralised. Article 5 only says the state preserves the unity of its territory."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "قطر دولة عربية مستقلة ذات سيادة",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第1至17条。国名是“国”，第1条写制度以协商、公正和法治为基础，没有写君主国或共和国；第8条写国家的统治在家族中世袭。",
+    "en": "Articles 1 to 17 were read. The name is State, and Article 1 bases the system on consultation, justice and the rule of law without the words monarchy or republic; Article 8 makes rule of the state hereditary in one family."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "QA-10"
+   ],
+   "note": {
+    "zh": "由内阁协助。",
+    "en": "With the assistance of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-22"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有提到政党，只写依法结社自由（第45条）。社团法不许社团以政治事务为目的。",
+    "en": "A search of the full constitution finds no mention of parties, only freedom of association under the law (Article 45). The associations law bars associations from having political affairs as their purpose."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "QA-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法第140条交给法律规定，2008年第12号法设立最高宪法法院，只由它裁决。",
+    "en": "Article 140 of the constitution leaves this to statute; Law 12 of 2008 set up the Supreme Constitutional Court and gives it alone the decision."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 135",
+    "quote": "التقاضي حق مصون ومكفول للناس كافة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只写人人有起诉权，没有写专门的权利诉讼。在案件里提出违宪异议的办法写在法院法里，不在宪法里。",
+    "en": "The text only gives everyone the right to go to court. Raising unconstitutionality within a case is provided in the court law, not in the constitution."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 46",
+    "quote": "لكل فرد الحق في مخاطبة السلطات العامة",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 137",
+    "quote": "يكون للقضاء مجلس أعلى يشرف على حسن سير العمل في المحاكم",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会，组成和职权由法律规定；2023年第8号法让它对法官任命提意见。检索了宪法全文，没有为其他监督机构设专条。",
+    "en": "The Supreme Judiciary Council, whose membership and powers are set by law; Law 8 of 2023 has it advise on judicial appointments. No other oversight body has an article in the constitution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ],
+   "cite": {
+    "article": "المادة 64",
+    "quote": "الأمير هو رئيس الدولة",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirNamed",
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ],
+   "note": {
+    "zh": "埃米尔指定一子为王储；没有儿子的，从家族中指定。没有指定时，由统治家族委员会按法定次序选定。",
+    "en": "The Emir names one of his sons as heir, or another member of the family if there is no son. If no heir has been named, the Ruling Family Council chooses in the order set by law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了宪法第8至16条、第64至75条和2006年第15号法全部条文，没有写任期、退位或免职。",
+    "en": "Articles 8 to 16 and 64 to 75 of the constitution and all of Law 15 of 2006 mention no term, abdication or dismissal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了宪法第8至16条、第64至75条和2006年第15号法全部条文，没有写任期、退位或免职。",
+    "en": "Articles 8 to 16 and 64 to 75 of the constitution and all of Law 15 of 2006 mention no term, abdication or dismissal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "QA-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "统治家族委员会认定完全丧失能力或长期不能履职，出席成员要一致同意；内阁和协商会议联席后宣布。",
+    "en": "The Ruling Family Council finds total incapacity or lasting inability by unanimity of those present; the Council of Ministers and the Shura Council announce it after a joint sitting."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "QA-01"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "QA-07"
+   ],
+   "cite": {
+    "article": "المادة 125",
+    "quote": "يتولى رئيس مجلس الوزراء رئاسة جلسات المجلس، وإدارة مناقشاته، ويشرف على تنسيق العمل بين الوزارات المختلفة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "埃米尔出席内阁会议时由埃米尔主持（第67条）。",
+    "en": "The Emir chairs the sittings he attends (Article 67)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "QA-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "QA-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-05",
+    "QA-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第72条和第117至128条，没有写年数。",
+    "en": "Articles 72 and 117 to 128 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "QA-03"
+   ],
+   "note": {
+    "zh": "须有卡塔尔国籍（第117条），此外没有写标准。",
+    "en": "The person must hold Qatari nationality (Article 117); no other criterion is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "QA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "QA-05"
+   ],
+   "note": {
+    "zh": "没有标“已查全”：第124条写关于大臣的规定也适用于首相，除非另有规定；第111条的撤回信任能不能用于首相，条文没有说明。",
+    "en": "Not marked complete: Article 124 applies the rules on ministers to the Prime Minister unless otherwise provided, and the text does not say whether withdrawal of confidence under Article 111 can reach the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "QA-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-03",
+    "QA-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第72、73条和第109至128条，没有就任时的议会表决。",
+    "en": "Articles 72, 73 and 109 to 128 provide no vote on taking office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "QA-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只写了对一名大臣撤回信任，没有写对整个内阁的表决。",
+    "en": "Only withdrawal of confidence from a single minister is provided; there is no vote on the whole Council of Ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "QA-09"
+   ],
+   "note": {
+    "zh": "针对一名大臣。",
+    "en": "Against a single minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 15,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "QA-09"
+   ],
+   "note": {
+    "zh": "大臣自己也可以要求表决。",
+    "en": "The minister may also ask for the vote."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "QA-11"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 45
+   },
+   "basis": "law",
+   "claims": [
+    "QA-11"
+   ],
+   "note": {
+    "zh": "宪法只写不少于四十五人；现任49人见席位组。",
+    "en": "The constitution only says no fewer than 45; the current 49 is given under the seats."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "QA-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "QA-11",
+    "QA-E02"
+   ]
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 49,
+   "basis": "law",
+   "claims": [
+    "QA-E03"
+   ]
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "QA-11"
+   ]
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "QA-12"
+   ]
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76至104条和《协商会议法》修改后的有关条文，没有届数限制。",
+    "en": "Articles 76 to 104 and the amended provisions of the Shura Council Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76至104条和《协商会议法》修改后的有关条文，没有届数限制。",
+    "en": "Articles 76 to 104 and the amended provisions of the Shura Council Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "QA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76至104条和《协商会议法》修改后的有关条文，没有届数限制。",
+    "en": "Articles 76 to 104 and the amended provisions of the Shura Council Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "QA-11"
+   ],
+   "note": {
+    "zh": "须有卡塔尔国籍、能读写阿拉伯语、没有相关前科，并有学识、见解或能力经验（第80条）。没有写提名或同意。",
+    "en": "Members must be Qatari, read and write Arabic, have no relevant conviction and be people of learning, judgement or experience (Article 80). No nomination or consent is mentioned."
+   }
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 103",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من المجلس بأغلبية ثلثي أعضائه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第101条列全了资格终止的原因：死亡或完全丧失能力、期满、辞职、被取消资格、会议解散。没有写埃米尔可以免去个别成员。",
+    "en": "Article 101 lists how membership ends: death or total incapacity, end of term, resignation, forfeiture and dissolution. It does not let the Emir dismiss a single member."
+   }
+  },
+  {
+   "obj": "shuraAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 103",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية من المجلس بأغلبية ثلثي أعضائه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去信任和声誉、失去任职条件或违反职责的，由协商会议全体三分之二决定。",
+    "en": "For loss of trust and standing, loss of a qualification or breach of duty; two thirds of all members decide."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "QA-15"
+   ],
+   "note": {
+    "zh": "再次通过后，埃米尔在极端必要时可以下令暂停施行这部法律（第106条）。",
+    "en": "After the second passage the Emir may, in extreme necessity, order the law suspended (Article 106)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "QA-15"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "QA-24"
+   ],
+   "note": {
+    "zh": "先由过半数成员原则同意。",
+    "en": "A majority of members must first agree in principle."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "QA-24"
+   ],
+   "note": {
+    "zh": "第144条列出的步骤里没有公投。第75条另写埃米尔可以把重大问题交公投，2024年修正就举行过公投。",
+    "en": "The steps in Article 144 include no referendum. Article 75 separately lets the Emir put important matters to a referendum, and one was held on the 2024 amendments."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "QA-21"
+   ],
+   "note": {
+    "zh": "全国只有一个市政委员会，主要是监督和提建议。它发布的地方命令要市政大臣批准后才生效。依据是普通法律，宪法没有写地方单位。",
+    "en": "There is one municipal council for the whole country, and it mainly supervises and recommends. The local orders it issues take effect only after the minister approves. The basis is statute; the constitution says nothing on local units."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 69",
+    "quote": "للأمير أن يعلن بمرسوم الأحكام العرفية في البلاد",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能在限定期间内，延长须协商会议同意。",
+    "en": "For a limited period only; extension needs the approval of the Shura Council."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 69",
+    "quote": "ويكون إعلان الأحكام العرفية لمدة محدودة ولا يجوز تمديدها إلا بموافقة مجلس الشورى",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "首次宣布只须在十五天内通知协商会议；期限没有写天数。",
+    "en": "The first declaration only has to be notified to the Shura Council within fifteen days; no number of days is set for its length."
+   }
+  }
+ ]
+}

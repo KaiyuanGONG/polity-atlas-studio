@@ -1,0 +1,10 @@
+PREFIX pa: <urn:polity-atlas:vocab:>
+PREFIX d: <urn:polity-atlas:data:>
+SELECT ?id ?action ?mode ?days ?locator ?source WHERE {
+  d:route.DE.entry.finalPlurality pa:step ?step .
+  ?step pa:operator "oneOf" ; pa:member ?id .
+  ?id pa:action ?action ; pa:mode ?mode ; pa:days ?days ; pa:cites ?note .
+  ?note pa:locator ?locator ; pa:source d:source.DE.gg63 .
+  d:source.DE.gg63 pa:url ?source .
+}
+ORDER BY ?id

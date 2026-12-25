@@ -1,0 +1,1408 @@
+{
+ "country": "BH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "巴林",
+   "en": "Bahrain"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁（大臣会议）",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "Council of Representatives"
+  },
+  {
+   "id": "houseSeats",
+   "class": "seatGroup",
+   "entity": "representatives",
+   "partOf": "firstChamber",
+   "zh": "众议院的选举席位",
+   "en": "Elected seats of the Council of Representatives"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "partOf": "parliament",
+   "zh": "协商会议",
+   "en": "Consultative Council"
+  },
+  {
+   "id": "shuraSeats",
+   "class": "seatGroup",
+   "entity": "shuraMembers",
+   "partOf": "secondChamber",
+   "zh": "协商会议的任命席位",
+   "en": "Appointed seats of the Consultative Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalCouncils",
+   "zh": "市政单位",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencySafety",
+   "class": "emergencyRegime",
+   "zh": "国家安全状态",
+   "en": "State of national safety"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "戒严",
+   "en": "Martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "مملكة البحرين عربية إسلامية مستقلة ذات سيادة تامة",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有写单一、不可分、联邦或分权。第1条只写国家独立、主权完整，不得放弃领土。",
+    "en": "The full text of the constitution was searched; it does not call the state unitary, indivisible, federal or decentralised. Article 1 speaks only of independence, full sovereignty and not giving up territory."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1/ب",
+    "quote": "حكم مملكة البحرين ملكي دستوري وراثي",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "BH-12"
+   ],
+   "cite": {
+    "article": "المادة 32/ب",
+    "quote": "ويتولى الملك السلطة التنفيذية مع مجلس الوزراء والوزراء",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写国王“同内阁和大臣”行使，几方作为一个整体。第47条另写政府总政策由内阁拟定并跟进执行。",
+    "en": "The text has the King exercise it together with the Council of Ministers and the ministers, as one body. Article 47 adds that the Council sets and follows up general government policy."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-23"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有提到政党，第27条只写依法结社自由。2005年第26号法律规定了政治社团。",
+    "en": "The full text of the constitution was searched; parties are not mentioned and Article 27 speaks only of freedom of association under the law. Law 26 of 2005 regulates political societies."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "BH-19"
+   ],
+   "cite": {
+    "article": "مادة 16",
+    "quote": "تختص المحكمة دون غيرها بالفصل في المنازعات المتعلقة بدستورية القوانين واللوائح",
+    "source": "courtLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "BH-19"
+   ],
+   "cite": {
+    "article": "مادة 18",
+    "quote": "ورأت هذه المحكمة أن الدفع جدي أجلت نظر الدعوى",
+    "source": "courtLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法第106条保障个人对法律提出违宪异议的权利；按法院法，须在案件里提出，经法院认为认真后才能起诉。",
+    "en": "Article 106 of the constitution guarantees individuals the right to challenge laws; under the Court law the plea must be raised in a case and found serious by the court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 20/و",
+    "quote": "حق التقاضي مكفول وفقاً للقانون",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 29",
+    "quote": "لكل فرد أن يخاطب السلطات العامة كتابة وبتوقيعه",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 116",
+    "quote": "ينشأ بقانون ديوان للرقابة المالية يكفل القانون استقلاله",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "财务监察署。",
+    "en": "The Financial Audit Office."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "BH-21"
+   ],
+   "cite": {
+    "article": "المادة 105/د",
+    "quote": "مجلس أعلى للقضاء يشرف على حسن سير العمل في المحاكم",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会，由国王主持（第33条）。",
+    "en": "The Supreme Judicial Council, chaired by the King (Article 33)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BH-12"
+   ],
+   "cite": {
+    "article": "المادة 33/أ",
+    "quote": "الملك رأس الدولة، والممثل الأسمى لها",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirNamed",
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ],
+   "note": {
+    "zh": "通常传给长子，国王在世时可以指定另一个儿子继位。没有子孙、兄弟、叔伯后代时，由王室委员会选定（1973年继承令第1至4条）。",
+    "en": "The throne normally passes to the eldest son; in his lifetime the King may name another of his sons. If there are no descendants, brothers or uncles’ descendants, the ruling family council chooses (succession decree of 1973, Articles 1 to 4)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，读了1973年继承令全文，没有写任期，也没有写退位程序；没有人能以决定免去国王。",
+    "en": "The full constitution was searched and the 1973 succession decree read in full; neither sets a term or a procedure for abdication, and nobody may dismiss the King by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，读了1973年继承令全文，没有写任期，也没有写退位程序；没有人能以决定免去国王。",
+    "en": "The full constitution was searched and the 1973 succession decree read in full; neither sets a term or a procedure for abdication, and nobody may dismiss the King by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "BH-02"
+   ],
+   "cite": {
+    "article": "المادة السادسة عشرة",
+    "quote": "قرر بأغلبية ثلثي الأعضاء الذين يتألف منهم انتقال صلاحيات الأمير إلى ولي العهد بصفة مؤقتة أو انتقال لرئاسة الدولة إليه نهائيا",
+    "source": "successionDecree"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国王不再符合继位条件，或因故不能行使职权时。由国民议会秘密开会，全体三分之二决定。",
+    "en": "Only if the King no longer meets the conditions for the throne or cannot exercise his powers. The National Assembly decides in secret session by two thirds of its members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "BH-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "王室委员会先核实。",
+    "en": "The ruling family council first verifies the facts."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "BH-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "内阁提交国民议会。",
+    "en": "The Council of Ministers puts the matter to the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "BH-01"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BH-12"
+   ],
+   "cite": {
+    "article": "المادة 47/ج",
+    "quote": "يشرف رئيس مجلس الوزراء على أداء مهام المجلس وسير أعماله، ويقوم بتنفيذ قراراته وتحقيق التنسيق بين الوزارات المختلفة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国王出席内阁会议时由国王主持（第47条）。",
+    "en": "The King chairs the sittings he attends (Article 47)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BH-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BH-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-10"
+   ],
+   "cite": {
+    "article": "المادة 33/هـ",
+    "quote": "يعاد تشكيل الوزارة على النحو السابق ذكره في هذه المادة عند بدء كل فصل تشريعي للمجلسين",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有写年数，只写每届立法任期开始时内阁重新组成。",
+    "en": "The full text of the constitution was searched; no number of years is given, only that the cabinet is formed anew at the start of each legislative term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BH-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "BH-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BH-10",
+    "BH-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院以三分之二认定无法同首相合作的，也由国王决定：免去首相，或者解散众议院。",
+    "en": "If two thirds of the House declare that cooperation with the Prime Minister is impossible, the King still decides: dismiss the Prime Minister or dissolve the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BH-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在施政纲领第二次被全体三分之二否决时，国王接受内阁辞职。新内阁的纲领又遭否决的，国王可以改为解散众议院。",
+    "en": "Only when two thirds of the members reject the programme a second time; the King then accepts the resignation. If a new cabinet’s programme is rejected too, the King may dissolve the House instead."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "BH-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BH-06"
+   ],
+   "cite": {
+    "article": "المادة 46",
+    "quote": "قبل الملك استقالة الوزارة",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "施政纲领第二次被全体三分之二否决的，内阁离任。",
+    "en": "The cabinet leaves if two thirds of the members reject its programme a second time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "BH-05"
+   ],
+   "note": {
+    "zh": "宣誓后三十天内提交施政纲领，众议院在三十天内以全体过半数表决；没有按期作出决定的，视为接受。",
+    "en": "The programme is submitted within thirty days of the oath and the House votes within thirty days by a majority of its members; if it takes no decision in time, the programme is deemed accepted."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BH-05"
+   ],
+   "note": {
+    "zh": "第一次没有通过的，修改后再提交；第二次须全体三分之二才能否决。",
+    "en": "If it is not approved the first time it is resubmitted after changes; the second time two thirds of the members are needed to reject it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "BH-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对单个大臣。第67条写明不得对首相提出信任问题。",
+    "en": "For a single minister. Article 67 says the question of confidence may not be raised about the Prime Minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "BH-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "认定无法同首相合作后，由国王在免去首相并任命新内阁、解散众议院之间选择。",
+    "en": "After a declaration that cooperation with the Prime Minister is impossible, the King either dismisses the Prime Minister and appoints a new cabinet or dissolves the House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46、65至67条，没有要求先定出接任人。",
+    "en": "Articles 46 and 65 to 67 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BH-08",
+    "BH-09"
+   ],
+   "note": {
+    "zh": "对大臣的不信任和对首相的无法合作，都须全体三分之二。",
+    "en": "Two thirds of all members both for a minister and for a declaration on the Prime Minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "BH-08",
+    "BH-09"
+   ],
+   "note": {
+    "zh": "对大臣的，也可以由大臣自己提出。",
+    "en": "For a minister, the minister may also ask for the vote."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BH-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先听取两院议长和宪法法院院长的意见。",
+    "en": "After hearing the Speakers of both chambers and the President of the Constitutional Court."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "المادة السابعة عشرة",
+    "quote": "وينتخب عن كل دائرة انتخابية عضو واحد",
+    "source": "politicalRights"
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "مادة 20",
+    "quote": "ينتخب عضو مجلس النواب بالأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "councilsLaw"
+   },
+   "note": {
+    "zh": "只有一名候选人的选区不投票，直接当选（两院法第19条）。",
+    "en": "In a district with a single candidate no vote is held and that person is declared elected (Article 19 of the law on the two chambers)."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "مادة 20",
+    "quote": "ينتخب عضو مجلس النواب بالأغلبية المطلقة لعدد الأصوات الصحيحة التي أعطيت في الانتخاب",
+    "source": "councilsLaw"
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "note": {
+    "zh": "第二名有几人同票的，一起进入第二轮。",
+    "en": "Candidates tied for second place all enter the second round."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "مادة 20",
+    "quote": "يعتبر فائزاً من حصل على أكبر عدد من الأصوات",
+    "source": "councilsLaw"
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة الثانية",
+    "quote": "أن يكون قد بلغ من العمر عشرين سنة كاملة يوم الاستفتاء أو الانتخاب",
+    "source": "politicalRights"
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "note": {
+    "zh": "必要时国王可以用王室命令延长，最多两年。2026年第13号王室命令把本届延长一年，从2026年12月12日起算。",
+    "en": "When necessary the King may extend the term by royal order, by at most two years. Royal Order 13 of 2026 extends the current term by one year from 12 December 2026."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "المادة 58",
+    "quote": "ويجوز إعادة انتخاب من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第56至64条和两院法第8至30条，写任满的可以再次当选，没有写次数。",
+    "en": "Articles 56 to 64 of the constitution and Articles 8 to 30 of the law on the two chambers allow re-election and give no number of times."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "المادة 58",
+    "quote": "ويجوز إعادة انتخاب من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第56至64条和两院法第8至30条，写任满的可以再次当选，没有写次数。",
+    "en": "Articles 56 to 64 of the constitution and Articles 8 to 30 of the law on the two chambers allow re-election and give no number of times."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ],
+   "cite": {
+    "article": "المادة 58",
+    "quote": "ويجوز إعادة انتخاب من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第56至64条和两院法第8至30条，写任满的可以再次当选，没有写次数。",
+    "en": "Articles 56 to 64 of the constitution and Articles 8 to 30 of the law on the two chambers allow re-election and give no number of times."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-14"
+   ]
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية بأغلبية ثلثي أعضاء المجلس الذي هو عضو فيه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第56至64、99条和两院法第28至30条，没有人能以决定免去众议员。",
+    "en": "Articles 56 to 64 and 99 of the constitution and Articles 28 to 30 of the law on the two chambers let nobody dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "ويجب أن يصدر قرار إسقاط العضوية بأغلبية ثلثي أعضاء المجلس الذي هو عضو فيه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "理由是丧失资格、失去信任和名誉或违反议员义务。",
+    "en": "For loss of eligibility, loss of trust and standing or breach of duty."
+   }
+  },
+  {
+   "obj": "houseSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "مادة 28",
+    "quote": "وللجهات الرسمية - في أي وقت - أن تطلب من محكمة التمييز الحكم بإبطال العضوية في هذه الحالات",
+    "source": "councilsLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议员当选时或任内不符合条件的，最高上诉法院可以应官方机关请求判决其资格无效。",
+    "en": "The Court of Cassation may annul the membership of someone who did not meet, or no longer meets, the conditions, at the request of an official body."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 55/ب",
+    "quote": "إذا حُل مجلس النواب توقفت جلسات مجلس الشورى",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第42、51至55、64条，没有写能否解散协商会议，只写众议院解散时它停止开会。",
+    "en": "Articles 42, 51 to 55 and 64 do not say whether this chamber can be dissolved, only that its sittings stop when the House is dissolved."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ]
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ]
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ]
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "note": {
+    "zh": "2026年第13号王室命令把两院本届任期都延长一年，从2026年12月12日起算。",
+    "en": "Royal Order 13 of 2026 extends the current term of both chambers by one year from 12 December 2026."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "cite": {
+    "article": "المادة 54/أ",
+    "quote": "ويجوز إعادة تعيين من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第52至55条和两院法第1至7条，写任满的可以再任，没有写次数。",
+    "en": "Articles 52 to 55 of the constitution and Articles 1 to 7 of the law on the two chambers allow reappointment and give no number of times."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "cite": {
+    "article": "المادة 54/أ",
+    "quote": "ويجوز إعادة تعيين من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第52至55条和两院法第1至7条，写任满的可以再任，没有写次数。",
+    "en": "Articles 52 to 55 of the constitution and Articles 1 to 7 of the law on the two chambers allow reappointment and give no number of times."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "cite": {
+    "article": "المادة 54/أ",
+    "quote": "ويجوز إعادة تعيين من انتهت مدة عضويته",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第52至55条和两院法第1至7条，写任满的可以再任，没有写次数。",
+    "en": "Articles 52 to 55 of the constitution and Articles 1 to 7 of the law on the two chambers allow reappointment and give no number of times."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "cite": {
+    "article": "المادة 52",
+    "quote": "وذلك وفقاً للإجراءات والضوابط والطريقة التي تحدد بأمر ملكي",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "须满三十五岁，有经验或对国家有重大贡献（第53条）。任命程序由另一道王室命令规定，没有读到。",
+    "en": "Members must be thirty-five and have experience or distinguished service (Article 53). A separate royal order sets the procedure; it was not read."
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "cite": {
+    "article": "المادة 33/و",
+    "quote": "يعين الملك أعضاء مجلس الشورى ويعفيهم بأمر ملكي",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "shuraSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BH-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "协商会议以三分之二决定取消成员资格的，也须国王批准（第99条）。",
+    "en": "A decision of the chamber to remove a member, by two thirds, also needs the King’s approval (Article 99)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BH-17"
+   ],
+   "note": {
+    "zh": "六个月内附理由退回；过期没有退回的，视为批准。",
+    "en": "Within six months, with reasons; a bill not returned in that time is deemed ratified."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BH-17"
+   ],
+   "note": {
+    "zh": "两院各以全体三分之二，或国民议会以全体三分之二。",
+    "en": "Two thirds of the members of each chamber, or of the National Assembly."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BH-19"
+   ],
+   "cite": {
+    "article": "مادة 31",
+    "quote": "ويمتنع تطبيق النص المقضي بعدم دستوريته من اليوم التالي لنشر الحكم، مالم تحدد المحكمة تاريخا لاحقا لذلك",
+    "source": "courtLaw"
+   },
+   "note": {
+    "zh": "对所有国家机关和所有人有约束力。",
+    "en": "Rulings bind all state authorities and everyone."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BH-24"
+   ],
+   "note": {
+    "zh": "两院各以全体三分之二。有一院不同意的，国民议会合开会议，仍须全体三分之二。",
+    "en": "Two thirds of the members of each chamber. If one disagrees, the National Assembly meets jointly and two thirds of its members are still needed."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BH-24"
+   ],
+   "note": {
+    "zh": "第120条列出的步骤是两院表决和国王批准，没有公投。第43条另写国王可以把法律和重大事项交公投，没有写修宪。",
+    "en": "The steps in Article 120 are the votes of the chambers and the King’s ratification. Article 43 lets the King put laws and important matters to a referendum and does not mention amendments."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BH-22"
+   ],
+   "cite": {
+    "article": "مادة 4",
+    "quote": "وتمارس سلطة إصدار اللوائح والقرارات والأوامر ومراقبة كل ذلك في حدود اختصاصات كل منها",
+    "source": "municipalLaw"
+   },
+   "note": {
+    "zh": "主管大臣可以在三十天内提出异议，议会坚持的交内阁处理（第20条）。首都秘书处的委员会由国王令任命，其他市政委员会由选举产生。",
+    "en": "The minister may object within thirty days and, if the council insists, the matter goes to the cabinet (Article 20). The Capital’s council is appointed by royal decree; the other municipal councils are elected."
+   }
+  },
+  {
+   "obj": "emergencySafety",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "لا تعلن حالة السلامة الوطنية أو الأحكام العرفية إلا بمرسوم",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "以国王令宣布。",
+    "en": "By royal decree."
+   }
+  },
+  {
+   "obj": "emergencySafety",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "ولا يجوز مدها إلا بموافقة المجلس الوطني بأغلبية الأعضاء الحاضرين",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencySafety",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "يجب في جميع الأحوال أن يكون إعلانها لمدة لا تتجاوز ثلاثة أشهر",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "لا تعلن حالة السلامة الوطنية أو الأحكام العرفية إلا بمرسوم",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "以国王令宣布。",
+    "en": "By royal decree."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "ولا يجوز مدها إلا بموافقة المجلس الوطني بأغلبية الأعضاء الحاضرين",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 36/ب",
+    "quote": "يجب في جميع الأحوال أن يكون إعلانها لمدة لا تتجاوز ثلاثة أشهر",
+    "source": "constitution"
+   }
+  }
+ ]
+}

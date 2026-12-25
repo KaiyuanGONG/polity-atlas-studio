@@ -1,0 +1,2700 @@
+{
+ "country": "RW",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "卢旺达",
+   "en": "Rwanda"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cab",
+   "zh": "政府",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parl",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "直选名单席位",
+   "en": "Directly elected list seats"
+  },
+  {
+   "id": "deputiesWomen",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "妇女席位",
+   "en": "Women’s seats"
+  },
+  {
+   "id": "deputiesYouth",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "青年席位",
+   "en": "Youth seats"
+  },
+  {
+   "id": "deputiesDisability",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "残疾人席位",
+   "en": "Seat for persons with disabilities"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senateColleges",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "地方选举团选出的席位",
+   "en": "Seats elected by local colleges"
+  },
+  {
+   "id": "senateAcademic",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "高校席位",
+   "en": "Higher education seats"
+  },
+  {
+   "id": "senatePresident",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "总统任命的席位",
+   "en": "Seats appointed by the President"
+  },
+  {
+   "id": "senateForum",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "政治组织论坛指定的席位",
+   "en": "Seats designated by the political organisations forum"
+  },
+  {
+   "id": "senateFormerHeads",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "前元首席位",
+   "en": "Former heads of state"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "法律的制定",
+   "en": "Making of laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪",
+   "en": "Revision of the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般事项：两院通过",
+   "en": "Ordinary matters: both Chambers"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统任期、政体等事项：再经公投",
+   "en": "Presidential term, form of government and similar matters: a referendum as well"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "district",
+   "zh": "区",
+   "en": "Districts"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 6(1)",
+    "quote": "Public powers are decentralised to local administrative entities in accordance with legal provisions.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在第二章“卢旺达共和国”。全文没有 unitary 或 federal。",
+    "en": "This stands in Chapter II on the Republic. The full text uses neither unitary nor federal."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 4(1)",
+    "quote": "The Rwandan State is an independent, sovereign, democratic, social and secular Republic.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "RW-08"
+   ],
+   "cite": {
+    "article": "Article 97",
+    "quote": "Executive Power is vested in the President of the Republic and the Cabinet.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "RW-17"
+   ],
+   "cite": {
+    "article": "Article 54(2)",
+    "quote": "Political organisations fulfilling the conditions required by law may be formed and operate freely.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "RW-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "下级法院遇到这类问题须停下案件移送最高法院。",
+    "en": "A lower court that meets such a question stops the case and refers it to the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 43",
+    "quote": "The Judiciary is the guardian of human rights and freedoms. This duty is exercised in accordance with this Constitution and other laws.",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "宪法只写法院是权利和自由的守护者，没有写怎样提出。有利害关系的人可以请最高法院宣告法律违宪、下级法院把问题移送最高法院，都只写在2018年法院法第72、74条，不在宪法里。",
+    "en": "The Constitution only calls the Judiciary the guardian of rights and freedoms and does not say how to apply. Petitions to the Supreme Court by interested persons, and referrals by lower courts, are found only in Articles 72 and 74 of the 2018 law on courts, not in the Constitution."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 166",
+    "quote": "The Office of the Auditor General of State Finances is an independent State organ responsible for the auditing of State finances and assets.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "RW-20"
+   ],
+   "note": {
+    "zh": "全国选举委员会。宪法只列名称，职权见选举组织法。",
+    "en": "The National Electoral Commission. The Constitution only names it and the organic law on elections gives its duties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 140(1)(a)",
+    "quote": "(i) National Commission for Human Rights;",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "宪法只列名称，职权由法律规定。",
+    "en": "The Constitution only names it and leaves its mission to statute."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 140(1)(b)",
+    "quote": "(i) Office of the Ombudsman;",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "监察专员公署。宪法只列名称，职权由法律规定，那部法律没有读。",
+    "en": "The Office of the Ombudsman. The Constitution only names it, and the law on its mission was not read."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "RW-22"
+   ],
+   "cite": {
+    "article": "Article 154(3)",
+    "quote": "Judges in charge of other ordinary Courts and commercial Courts are appointed by the High Council of the Judiciary.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ],
+   "note": {
+    "zh": "只有一名候选人时须得有效票过半数。",
+    "en": "A sole candidate needs more than half the valid votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ],
+   "note": {
+    "zh": "最高票并列的重投一次。唯一候选人没过半的，90天内再投，届时不论得票多少都当选。",
+    "en": "A tie for first place leads to a new ballot. A sole candidate who falls short faces a new vote within 90 days, and a candidate still alone then wins whatever the vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "RW-26"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RW-19"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-02"
+   ],
+   "note": {
+    "zh": "本届总统按过渡条款任满七年。",
+    "en": "The incumbent serves out a seven-year term under a transitional clause."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-02"
+   ],
+   "cite": {
+    "article": "Article 101",
+    "quote": "Il peut être réélu une seule fois.",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "法文本写“只能再当选一次”，没有写“连续”，按总数上限填。过渡七年任期结束后才起算。",
+    "en": "The French text says re-elected only once and does not say consecutively, so it is entered as a total cap. Counting starts after the transitional seven-year term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-03",
+    "RW-25"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第98至105条，没有人能以一纸决定免去总统。",
+    "en": "Articles 98 to 105 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "RW-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院以叛国或故意严重违宪终审定罪。",
+    "en": "The Supreme Court, by final conviction for treason or a serious and deliberate breach of the Constitution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 105(6)",
+    "quote": "is certified by a panel of three medical doctors nominated by the Minister in charge of health upon request by the President of the Supreme Court.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "永久丧失能力由三名医生认定，再由最高法院院长宣布出缺。2018年法院法另写由两院联席三分之二请最高法院宣告。",
+    "en": "Three doctors certify permanent incapacity and the President of the Supreme Court then declares a vacancy. The 2018 courts law has both Chambers petition the Supreme Court by two thirds."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "RW-03"
+   ],
+   "note": {
+    "zh": "起诉须先由两院联席开会、各院议员三分之二同意。",
+    "en": "Charges first need two thirds of the members of each Chamber in a joint sitting."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "RW-04",
+    "RW-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文没有用“政府首脑”一词，写总理按总统提出的主要方针领导政府工作。",
+    "en": "The text does not use the phrase head of government. It has the Prime Minister lead the work of Government along the broad guidelines set by the President."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "RW-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "RW-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第115至130条，没有写总理任期。",
+    "en": "Articles 115 to 130 were read and give the Prime Minister no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "There is no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "There is no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "RW-04"
+   ],
+   "note": {
+    "zh": "条文没有写选人标准，也不须谁同意。",
+    "en": "The text sets no criterion and requires no consent."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ],
+   "cite": {
+    "article": "Article 116(1)",
+    "quote": "The Prime Minister is appointed and removed from office by the President of the Republic.",
+    "source": "itegeko"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "RW-11",
+    "RW-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院三分之二通过不信任，或拒绝信任，总理须提交政府辞呈。",
+    "en": "If two thirds of Deputies pass a no-confidence motion or refuse confidence, the Prime Minister tenders the Cabinet’s resignation."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "RW-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-04",
+    "RW-05",
+    "RW-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第115至130条，任命政府不需要议会表决。总理可以另请信任票，不是上任条件。",
+    "en": "Articles 115 to 130 were read. Appointing the Cabinet needs no vote in Parliament. The Prime Minister may ask for a confidence vote, but it is not a condition of taking office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "RW-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "RW-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第127至130条，没有要求先定接任人。",
+    "en": "Articles 127 to 130 were read. No successor has to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RW-11"
+   ],
+   "note": {
+    "zh": "条文写“众议员的三分之二”，没有写空缺怎么算。",
+    "en": "The text says two thirds of Deputies and does not address vacancies."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "RW-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先咨询总理、两院议长和最高法院院长，每届总统任内只能一次。",
+    "en": "After consulting the Prime Minister, both presiding officers and the President of the Supreme Court, and only once per presidential term."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 53,
+   "basis": "law",
+   "claims": [
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "RW-17"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "RW-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E01"
+   ],
+   "note": {
+    "zh": "独立候选人同样要得到5%有效票，而且只能得一席。",
+    "en": "Independent candidates also need five per cent of the valid votes and can win one seat only."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 53,
+   "basis": "law",
+   "claims": [
+    "RW-18"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RW-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(2)",
+    "quote": "Disputes relating to the decision to expel a Deputy from the Chamber of Deputies or a political organisation are adjudicated by a competent Court.",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、77条，没有人能以一纸决定免去众议员。",
+    "en": "Articles 68 and 77 were read. Nobody can dismiss a Deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(c) he or she resigns from the political organisation that seconded him or her;",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退出推荐他的政治组织、加入别的组织、该组织被撤销登记，或被终审定罪的，席位出缺。",
+    "en": "The seat falls vacant if the member leaves the sponsoring organisation, joins another, that organisation loses its registration, or the member is finally convicted."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(d) he or she is expelled from the political organisation that seconded him or her,",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被推荐他的政治组织开除的，席位出缺。有争议的由法院裁决。",
+    "en": "Expulsion from the sponsoring organisation vacates the seat. Disputes go to court."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "RW-E02"
+   ],
+   "note": {
+    "zh": "只有妇女理事会执行委员会和地方议会的成员投票，他们因职务参加。",
+    "en": "Only members of women’s council committees and local councils vote, by virtue of their posts."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 6
+   },
+   "basis": "law",
+   "claims": [
+    "RW-E03"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-E02"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E02"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 24,
+   "basis": "law",
+   "claims": [
+    "RW-E02"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(2)",
+    "quote": "Disputes relating to the decision to expel a Deputy from the Chamber of Deputies or a political organisation are adjudicated by a competent Court.",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、77条，没有人能以一纸决定免去众议员。",
+    "en": "Articles 68 and 77 were read. Nobody can dismiss a Deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(c) he or she resigns from the political organisation that seconded him or her;",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退出推荐他的政治组织、加入别的组织、该组织被撤销登记，或被终审定罪的，席位出缺。",
+    "en": "The seat falls vacant if the member leaves the sponsoring organisation, joins another, that organisation loses its registration, or the member is finally convicted."
+   }
+  },
+  {
+   "obj": "deputiesWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(d) he or she is expelled from the political organisation that seconded him or her,",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被推荐他的政治组织开除的，席位出缺。有争议的由法院裁决。",
+    "en": "Expulsion from the sponsoring organisation vacates the seat. Disputes go to court."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "RW-E04"
+   ],
+   "note": {
+    "zh": "由全国青年理事会选出。",
+    "en": "Elected by the National Youth Council."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-E04"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-E04"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E04"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-E04"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(2)",
+    "quote": "Disputes relating to the decision to expel a Deputy from the Chamber of Deputies or a political organisation are adjudicated by a competent Court.",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、77条，没有人能以一纸决定免去众议员。",
+    "en": "Articles 68 and 77 were read. Nobody can dismiss a Deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(c) he or she resigns from the political organisation that seconded him or her;",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退出推荐他的政治组织、加入别的组织、该组织被撤销登记，或被终审定罪的，席位出缺。",
+    "en": "The seat falls vacant if the member leaves the sponsoring organisation, joins another, that organisation loses its registration, or the member is finally convicted."
+   }
+  },
+  {
+   "obj": "deputiesYouth",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(d) he or she is expelled from the political organisation that seconded him or her,",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被推荐他的政治组织开除的，席位出缺。有争议的由法院裁决。",
+    "en": "Expulsion from the sponsoring organisation vacates the seat. Disputes go to court."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "RW-E05"
+   ],
+   "note": {
+    "zh": "由全国残疾人理事会选出。",
+    "en": "Elected by the National Council of Persons with Disabilities."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E05"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-E05"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E05"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E05"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第76条写可以再当选更多届，没有写最多几届。",
+    "en": "Article 76 says they may be re-elected for additional terms and gives no maximum."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(2)",
+    "quote": "Disputes relating to the decision to expel a Deputy from the Chamber of Deputies or a political organisation are adjudicated by a competent Court.",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、77条，没有人能以一纸决定免去众议员。",
+    "en": "Articles 68 and 77 were read. Nobody can dismiss a Deputy by decision."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(c) he or she resigns from the political organisation that seconded him or her;",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退出推荐他的政治组织、加入别的组织、该组织被撤销登记，或被终审定罪的，席位出缺。",
+    "en": "The seat falls vacant if the member leaves the sponsoring organisation, joins another, that organisation loses its registration, or the member is finally convicted."
+   }
+  },
+  {
+   "obj": "deputiesDisability",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 77(1)",
+    "quote": "(d) he or she is expelled from the political organisation that seconded him or her,",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被推荐他的政治组织开除的，席位出缺。有争议的由法院裁决。",
+    "en": "Expulsion from the sponsoring organisation vacates the seat. Disputes go to court."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-14"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ],
+   "note": {
+    "zh": "投票的是乡议会主席团成员和区议会、基加利市议会成员。",
+    "en": "The voters are bureau members of sector councils and members of district councils and the Kigali City council."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举组织法第98条没有写每人能投几票，选举委员会的指示手上没有。",
+    "en": "Article 98 of the organic law does not say how many votes each elector has, and the Commission’s instructions were not available."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "RW-E06"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条写任期可续一次，没有写隔开以后能不能再任。",
+    "en": "Article 81 says the term is renewable once and does not say whether a person may return after a gap."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至83条，没有年数上限。",
+    "en": "Articles 80 to 83 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-E06",
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、82条，没有人能以一纸决定免去参议员。",
+    "en": "Articles 68 and 82 were read. Nobody can dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "complete": true
+  },
+  {
+   "obj": "senateColleges",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(4)",
+    "quote": "A member of Parliament definitively convicted of a felony or misdemeanour automatically loses his or her parliamentary office.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审定罪的自动失去席位。",
+    "en": "A final conviction ends the seat automatically."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "RW-E07"
+   ],
+   "note": {
+    "zh": "由高校教师和研究人员选出。",
+    "en": "Elected by university lecturers and researchers."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条写任期可续一次，没有写隔开以后能不能再任。",
+    "en": "Article 81 says the term is renewable once and does not say whether a person may return after a gap."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至83条，没有年数上限。",
+    "en": "Articles 80 to 83 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-E06",
+    "RW-E07"
+   ]
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、82条，没有人能以一纸决定免去参议员。",
+    "en": "Articles 68 and 82 were read. Nobody can dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "complete": true
+  },
+  {
+   "obj": "senateAcademic",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(4)",
+    "quote": "A member of Parliament definitively convicted of a felony or misdemeanour automatically loses his or her parliamentary office.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审定罪的自动失去席位。",
+    "en": "A final conviction ends the seat automatically."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "RW-18"
+   ]
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "RW-18",
+    "RW-E08"
+   ]
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "RW-18"
+   ]
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条写任期可续一次，没有写隔开以后能不能再任。",
+    "en": "Article 81 says the term is renewable once and does not say whether a person may return after a gap."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至83条，没有年数上限。",
+    "en": "Articles 80 to 83 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "RW-E08"
+   ],
+   "cite": {
+    "article": "Article 80(1)(b)",
+    "quote": "eight Senators appointed by the President of the Republic, giving particular consideration to the principles of national unity, the representation of historically marginalised groups, and any other national interests;",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "须特别考虑国家团结和历史上处于边缘的群体，不须谁同意。",
+    "en": "Particular regard must be paid to national unity and historically marginalised groups. No consent is needed."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、82条，没有人能以一纸决定免去参议员。",
+    "en": "Articles 68 and 82 were read. Nobody can dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "complete": true
+  },
+  {
+   "obj": "senatePresident",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(4)",
+    "quote": "A member of Parliament definitively convicted of a felony or misdemeanour automatically loses his or her parliamentary office.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审定罪的自动失去席位。",
+    "en": "A final conviction ends the seat automatically."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "specialBodyVote",
+   "basis": "law",
+   "claims": [
+    "RW-E08"
+   ],
+   "note": {
+    "zh": "由常设的全国政治组织协商论坛定人选。宪法第80条用“指定”一词，2026年选举组织法第95条写论坛提名后送最高法院核准，都没有写论坛怎样表决。",
+    "en": "The standing National Consultative Forum of Political Organisations settles the persons. Article 80 says “designated”, and Article 95 of the 2026 organic law on elections has the Forum send its nominees to the Supreme Court for approval. Neither says how the Forum votes."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateForum",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateForum",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateForum",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateForum",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateForum",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "RW-18"
+   ]
+  },
+  {
+   "obj": "senateForum",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateForum",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateForum",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条写任期可续一次，没有写隔开以后能不能再任。",
+    "en": "Article 81 says the term is renewable once and does not say whether a person may return after a gap."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至83条，没有年数上限。",
+    "en": "Articles 80 to 83 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-E08"
+   ],
+   "note": {
+    "zh": "由论坛集体指定，没有另一个任命人。",
+    "en": "The Forum designates them collectively and nobody else appoints them."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、82条，没有人能以一纸决定免去参议员。",
+    "en": "Articles 68 and 82 were read. Nobody can dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "senateForum",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "complete": true
+  },
+  {
+   "obj": "senateForum",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(4)",
+    "quote": "A member of Parliament definitively convicted of a felony or misdemeanour automatically loses his or her parliamentary office.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审定罪的自动失去席位。",
+    "en": "A final conviction ends the seat automatically."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "RW-18"
+   ]
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第81条第1款的五年只写选出和任命的参议员。",
+    "en": "The five years in Article 81(1) cover only elected and appointed Senators."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "maxConsecutiveTerms",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "maxTotalTerms",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ]
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至83条，没有年数上限。",
+    "en": "Articles 80 to 83 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RW-E08"
+   ],
+   "cite": {
+    "article": "Article 80(2)",
+    "quote": "become Senators upon their request to the President of the Senate and approval by the Bureau of the Senate within 30 days.",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "因曾任元首取得资格，本人申请、主席团核准，没有任命人。",
+    "en": "The seat comes from having been Head of State, on request and with approval by the Bureau of the Senate. Nobody appoints."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第68、82条，没有人能以一纸决定免去参议员。",
+    "en": "Articles 68 and 82 were read. Nobody can dismiss a Senator by decision."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(5)",
+    "quote": "the decision for removal is taken by a three-fifths majority vote of members of the Chamber of Parliament concerned.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有严重过失的，本院议员五分之三可以免职。",
+    "en": "For gross misconduct, three fifths of the Chamber’s members may remove."
+   }
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 82",
+    "quote": "(b) he or she is removed from office by a Court decision;",
+    "source": "itegeko"
+   },
+   "complete": true
+  },
+  {
+   "obj": "senateFormerHeads",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 68(4)",
+    "quote": "A member of Parliament definitively convicted of a felony or misdemeanour automatically loses his or her parliamentary office.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被终审定罪的自动失去席位。",
+    "en": "A final conviction ends the seat automatically."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "RW-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent"
+   },
+   "basis": "law",
+   "claims": [
+    "RW-16"
+   ],
+   "note": {
+    "zh": "组织法要四分之三。第106条没有写分母，这里照第91条通过法律的规则按到会议员算。",
+    "en": "Organic laws need three quarters. Article 106 names no base, so this follows Article 91, under which laws are passed by a share of members present."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 3(2)",
+    "quote": "A law, a decision or an act contrary to this Constitution is without effect.",
+    "source": "itegeko"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高法院认定违宪后通知议会和政府，并在公报刊登（2018年法院法第72条）。",
+    "en": "After such a ruling the Supreme Court informs Parliament and the Government and publishes it in the gazette (2018 courts law, Article 72)."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RW-24"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "Required in each Chamber."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "RW-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RW-24"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "Required in each Chamber."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "RW-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "RW-23"
+   ],
+   "cite": {
+    "article": "Article 11",
+    "quote": "to establish administrative sanctions for persons having violated the instructions of the District Council in accordance with the law.",
+    "source": "akarere"
+   },
+   "note": {
+    "zh": "区议会可以发布指示并对违反的人定行政处罚，决定须符合法律。宪法没有写区的规则权。",
+    "en": "The District Council may issue instructions and set administrative sanctions for breaking them, and its decisions must conform to the law. The Constitution does not mention such rules."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Article 137(1)",
+    "quote": "A state of emergency is provided for by a law and declared by the President of the Republic following approval by Cabinet.",
+    "source": "itegeko"
+   },
+   "note": {
+    "zh": "须先经部长会议批准。",
+    "en": "After approval by Cabinet."
+   }
+  }
+ ]
+}

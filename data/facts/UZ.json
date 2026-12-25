@@ -1,0 +1,2048 @@
+{
+ "country": "UZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "乌兹别克斯坦",
+   "en": "Uzbekistan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet of Ministers",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "最高会议",
+   "en": "Oliy Majlis",
+   "entity": "oliyMajlis"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "legislativeChamber",
+   "zh": "立法院",
+   "en": "Legislative Chamber",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "单席选区席位",
+   "en": "Single-member district seats",
+   "entity": "deputies"
+  },
+  {
+   "id": "firstChamberSeatsList",
+   "class": "seatGroup",
+   "zh": "政党名单席位",
+   "en": "Party-list seats",
+   "entity": "deputies",
+   "partOf": "firstChamber"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "地方议员选出的席位",
+   "en": "Seats elected by local deputies",
+   "entity": "senators"
+  },
+  {
+   "id": "secondChamberSeatsAppointed",
+   "class": "seatGroup",
+   "zh": "总统任命的席位",
+   "en": "Seats appointed by the President",
+   "entity": "senators",
+   "partOf": "secondChamber"
+  },
+  {
+   "id": "secondChamberSeatsFormer",
+   "class": "seatGroup",
+   "zh": "前总统席位",
+   "en": "Seats of former Presidents",
+   "entity": "senators",
+   "partOf": "secondChamber"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "zh": "宪法法院",
+   "en": "Constitutional Court",
+   "entity": "constitutionalCourt"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "zh": "两院三分之二通过",
+   "en": "Amendment by two-thirds of each chamber",
+   "partOf": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "zh": "全民公投修宪",
+   "en": "Amendment by referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州、区、市",
+   "en": "Regions, districts and cities"
+  },
+  {
+   "id": "unitsKarakalpakstan",
+   "class": "territorialUnit",
+   "zh": "卡拉卡尔帕克斯坦共和国",
+   "en": "Republic of Karakalpakstan"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第85条",
+    "quote": "Suveren Qoraqalpogʻiston Respublikasi Oʻzbekiston Respublikasi tarkibiga kiradi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写单一制或联邦。第3条写领土不可分，第85条写主权的卡拉卡尔帕克斯坦共和国是国家的一部分。所用文本：2023年5月1日生效的新修订本，含2026年7月13日修改（7月25日生效）。",
+    "en": "Search of the whole Constitution finds neither unitary nor federal. Art. 3 calls the territory indivisible; art. 85 says the sovereign Republic of Karakalpakstan is part of the country. Text used: the version in force from 1 May 2023, as amended on 13 July 2026 (in force 25 July)."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "Oʻzbekiston — boshqaruvning respublika shakliga ega boʻlgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "UZ-11"
+   ],
+   "note": {
+    "zh": "内阁在总统确定的主要方向内工作。",
+    "en": "The Cabinet works within the main directions set by the President."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "UZ-23"
+   ],
+   "cite": {
+    "article": "第39条",
+    "quote": "Oʻzbekiston Respublikasi fuqarolari kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish, ommaviy harakatlarda ishtirok etish huquqiga egadirlar.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "UZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "UZ-20"
+   ],
+   "note": {
+    "zh": "要先用尽其他司法救济。",
+    "en": "Other judicial remedies must be used up first."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第55条",
+    "quote": "Har kimga oʻz huquq va erkinliklarini sud orqali himoya qilish, davlat organlarining hamda boshqa tashkilotlarning, ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlanadi.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第129条",
+    "quote": "Oʻzbekiston Respublikasi Markaziy saylov komissiyasi saylov komissiyalari tizimiga boshchilik qiladi",
+    "source": "const"
+   },
+   "note": {
+    "zh": "审计院、人权专员和反腐败机关只写了怎样产生，没有写职能和独立，不计入。",
+    "en": "The audit chamber, human rights commissioner and anti-corruption body appear only for how they are filled, with no functions or independence, and are not counted."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第135条",
+    "quote": "sudyalar hamjamiyatining mustaqil organi boʻlib, u sudyalar korpusining shakllantirilishini, sud hokimiyati mustaqilligining konstitutsiyaviy prinsipiga rioya etilishini taʼminlaydi",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第151条",
+    "quote": "Oʻzbekiston Respublikasi Markaziy banki oʻz vazifalarini bajarishda mustaqildir.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第105条",
+    "quote": "Oʻzbekiston Respublikasining Prezidenti davlat boshligʻidir",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ],
+   "note": {
+    "zh": "只有两名候选人时，得票较多的当选。投票率要到百分之三十三。",
+    "en": "With only two candidates, the one with more votes wins. Turnout must reach 33 per cent."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "UZ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UZ-16"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ],
+   "note": {
+    "zh": "读了第106条，只限制连任，没有写总次数或总年数。",
+    "en": "Art. 106 limits consecutive terms only, with no overall limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ],
+   "note": {
+    "zh": "读了第106条，只限制连任，没有写总次数或总年数。",
+    "en": "Art. 106 limits consecutive terms only, with no overall limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-03"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-03"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有罢免总统的程序。第112条只写不能履行职责时由谁代行。",
+    "en": "A search of the whole Constitution finds no procedure for removing the President. Art. 112 covers only who stands in when duties cannot be performed."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "UZ-03"
+   ],
+   "note": {
+    "zh": "参议院议长。",
+    "en": "Chair of the Senate."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "UZ-11"
+   ],
+   "note": {
+    "zh": "总统可以主持内阁会议。",
+    "en": "The President may chair Cabinet meetings."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "UZ-04",
+    "UZ-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ],
+   "note": {
+    "zh": "没有写年数。新议会选出后，内阁交回职权。",
+    "en": "No number of years. The Cabinet lays down its powers when a new parliament is elected."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "UZ-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "UZ-04",
+    "UZ-05",
+    "UZ-06"
+   ],
+   "note": {
+    "zh": "总统先同各党团商量。人选三次被否决后，总统可以自行任命，并有权解散立法院。",
+    "en": "The President first consults the party groups. After three refusals the President appoints alone and may dissolve the Legislative Chamber."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "UZ-08",
+    "UZ-09"
+   ],
+   "note": {
+    "zh": "不信任通过后，由总统作出免职决定。",
+    "en": "After a vote of no confidence the President issues the dismissal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "UZ-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "UZ-04",
+    "UZ-05",
+    "UZ-06"
+   ],
+   "note": {
+    "zh": "总理先经立法院同意再任命。其他成员也要立法院同意。",
+    "en": "The Prime Minister is approved by the Legislative Chamber before appointment. Other members need its approval too."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "UZ-08",
+    "UZ-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-08"
+   ],
+   "note": {
+    "zh": "不信任条款没有写要先选出接任人。离任后一个月内由总统另提人选。",
+    "en": "The no-confidence clause does not say that a successor must be chosen first. The President puts forward a new candidate within a month."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "UZ-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "UZ-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "UZ-25"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "UZ-13",
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UZ-06",
+    "UZ-07"
+   ],
+   "note": {
+    "zh": "限于院内或两院之间有无法解决的分歧，或者多次作出违宪决定；要先同宪法法院商量。总理人选三次被否决时也可以解散。",
+    "en": "Only for unresolvable disputes within or between the chambers, or repeated unconstitutional decisions, after consulting the Constitutional Court. Also after three refusals of a prime minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "UZ-07"
+   ],
+   "note": {
+    "zh": "自行解散，要全体成员至少三分之二。",
+    "en": "Self-dissolution by at least two-thirds of all members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "UZ-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第14条",
+    "quote": "qonunchilikda belgilangan asoslarga koʻra Qonunchilik palatasi deputatining hamda Senat aʼzosining vakolatlarini muddatidan ilgari tugatish toʻgʻrisida qaror qabul qiladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "中央选举委员会按法律写的理由决定提前终止。",
+    "en": "The Central Election Commission decides, on grounds set by law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ],
+   "cite": {
+    "article": "选举法典第96-1条",
+    "quote": "ovozlar soni yetmish beshga boʻlinadi. Olingan natija saylov koeffitsiyenti hisoblanadi……sonning qoldiq qismi (verguldan keyin oltita raqamgacha) kattaroq boʻlgan siyosiy partiyalarga bittadan mandat berish orqali taqsimlanadi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "基数是参加分配的政党总票数除以七十五。",
+    "en": "The quota is the total vote of parties taking part divided by 75."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 7,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选民。只有一个党到门槛时，得票第二的党也参加分配。",
+    "en": "The base is voters taking part. If only one party reaches it, the second party shares too."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ],
+   "cite": {
+    "article": "选举法典第55条",
+    "quote": "siyosiy partiyaning nomi roʻparasida, oʻng tomonda joylashgan boʻsh kvadratga",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 75,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "UZ-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "UZ-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第14条",
+    "quote": "qonunchilikda belgilangan asoslarga koʻra Qonunchilik palatasi deputatining hamda Senat aʼzosining vakolatlarini muddatidan ilgari tugatish toʻgʻrisida qaror qabul qiladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "中央选举委员会按法律写的理由决定提前终止。",
+    "en": "The Central Election Commission decides, on grounds set by law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "UZ-07"
+   ],
+   "note": {
+    "zh": "限于院内或两院之间有无法解决的分歧，或者多次作出违宪决定；要先同宪法法院商量。",
+    "en": "Only for unresolvable disputes within or between the chambers, or repeated unconstitutional decisions, after consulting the Constitutional Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "UZ-07"
+   ],
+   "note": {
+    "zh": "自行解散，要全体成员至少三分之二。",
+    "en": "Self-dissolution by at least two-thirds of all members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第83条",
+    "quote": "boshqa nomzodlarga nisbatan koʻproq ovoz olgan Senat aʼzoligiga nomzodlar, basharti qoʻshma majlisda hozir boʻlgan mahalliy Kengashlar deputatlarining ellik foizidan koʻprogʻi ularni yoqlab ovoz bergan boʻlsa, saylangan deb hisoblanadi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "得票较多，并且超过到场代表的一半。",
+    "en": "More votes than others and over half of the deputies present."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第84条",
+    "quote": "ana shu qoʻshma majlisning oʻzida takroriy ovoz berish oʻtkaziladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "名额没选满的，同一会议再投一次；仍不满的，十五天内重新提名、重新选举。",
+    "en": "If seats stay unfilled, a repeat ballot is held at the same meeting; if that fails, a new election follows within 15 days."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第81条",
+    "quote": "oʻzi yoqlab ovoz berayotgan Senat aʼzoligiga nomzodlarning familiyasi roʻparasida",
+    "source": "code"
+   },
+   "note": {
+    "zh": "读了选举法典第75至85条，选票写在支持的几名候选人旁作记号，没有写最多几名。",
+    "en": "Arts. 75 to 85 of the Election Code have deputies mark the candidates they support without saying how many."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第83条",
+    "quote": "boshqa nomzodlarga nisbatan koʻproq ovoz olgan Senat aʼzoligiga nomzodlar, basharti qoʻshma majlisda hozir boʻlgan mahalliy Kengashlar deputatlarining ellik foizidan koʻprogʻi ularni yoqlab ovoz bergan boʻlsa, saylangan deb hisoblanadi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "分母是到场的地方代表。",
+    "en": "The base is local deputies present."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第84条",
+    "quote": "ovozlarning zarur miqdorini toʻplamagan nomzodlar boʻyicha",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ],
+   "note": {
+    "zh": "读了第83、92条和选举法典第75条，只写卡拉卡尔帕克斯坦、各州和塔什干市各四人，没有写总数，也没有列出各州。",
+    "en": "Arts. 83 and 92 and art. 75 of the Election Code give four each for Karakalpakstan, every region and Tashkent, with no total and no list of regions."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ],
+   "note": {
+    "zh": "投票的是地方代表，不是全体选民。",
+    "en": "Local deputies vote, not the general electorate."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第14条",
+    "quote": "qonunchilikda belgilangan asoslarga koʻra Qonunchilik palatasi deputatining hamda Senat aʼzosining vakolatlarini muddatidan ilgari tugatish toʻgʻrisida qaror qabul qiladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "中央选举委员会按法律写的理由决定提前终止。",
+    "en": "The Central Election Commission decides, on grounds set by law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "UZ-26"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "UZ-26"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "UZ-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "UZ-26"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "UZ-26"
+   ],
+   "note": {
+    "zh": "要从有丰富实践经验和特殊贡献的公民里选。",
+    "en": "From citizens with wide practical experience and special merit."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第14条",
+    "quote": "qonunchilikda belgilangan asoslarga koʻra Qonunchilik palatasi deputatining hamda Senat aʼzosining vakolatlarini muddatidan ilgari tugatish toʻgʻrisida qaror qabul qiladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "中央选举委员会按法律写的理由决定提前终止。",
+    "en": "The Central Election Commission decides, on grounds set by law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "任期届满卸任的总统当然是终身参议员。",
+    "en": "A President leaving at the end of a term is a senator for life."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "人数随卸任总统人数变化。",
+    "en": "The number varies with the number of former Presidents."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "termYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身。",
+    "en": "For life."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxTotalYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身，没有届。",
+    "en": "For life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第91、92、104条",
+    "quote": "Oʻzbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi deputati va Senati aʼzosi daxlsizlik huquqidan foydalanadilar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法典第14条",
+    "quote": "qonunchilikda belgilangan asoslarga koʻra Qonunchilik palatasi deputatining hamda Senat aʼzosining vakolatlarini muddatidan ilgari tugatish toʻgʻrisida qaror qabul qiladi",
+    "source": "code"
+   },
+   "note": {
+    "zh": "中央选举委员会按法律写的理由决定提前终止。",
+    "en": "The Central Election Commission decides, on grounds set by law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第113条",
+    "quote": "Vakolati tugashi munosabati bilan isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidenti umrbod Oʻzbekiston Respublikasi Oliy Majlisi Senati aʼzosi lavozimini egallaydi.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "UZ-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-18"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "引的是2026年10月14日的宪法法院法，它取代了2021年的旧法。原机关应在三个月内或裁决定的期限内改正文件。",
+    "en": "From the Constitutional Court law of 14 October 2026, which replaced the 2021 law. The body that issued the act must bring it into line within three months or the period set by the ruling."
+   },
+   "complete": true,
+   "cite": {
+    "article": "OʻRQ-1181, 85-modda",
+    "quote": "Oʻzbekiston Respublikasining Konstitutsiyasiga muvofiq emas deb topilgan normativ-huquqiy hujjat yoki uning bir qismi oʻzining amal qilishini tugatadi",
+    "source": "courtLaw"
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-24"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "UZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "UZ-24"
+   ],
+   "cite": {
+    "article": "第93条第1款第4项、第97条",
+    "quote": "Oʻzbekiston Respublikasining referendumini oʻtkazish toʻgʻrisida va uni oʻtkazish sanasini tayinlash haqida qaror qabul qilish……Senat aʼzolari umumiy sonining koʻpchilik ovozi bilan qabul qilinadi",
+    "source": "const"
+   },
+   "note": {
+    "zh": "两院表决的是要不要举行公投，各要全体成员过半数。",
+    "en": "The chambers vote on whether to hold the referendum, each by a majority of all members."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "UZ-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "UZ-22"
+   ],
+   "cite": {
+    "article": "第126条",
+    "quote": "Xalq deputatlari Kengashi va hokim oʻz vakolatlari doirasida tegishli hududdagi barcha tashkilotlar, shuningdek mansabdor shaxslar va fuqarolar tomonidan bajarilishi majburiy boʻlgan qarorlar qabul qiladi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "州长和塔什干市长由总统任免。参议院可以撤销同法律不符的决定。村镇和街区的居民大会是自治机关，不属于国家权力机关。",
+    "en": "Regional heads and the head of Tashkent are appointed and dismissed by the President. The Senate may annul decisions contrary to law. Citizens' assemblies in villages and neighbourhoods are self-governing bodies outside the state organs."
+   }
+  },
+  {
+   "obj": "unitsKarakalpakstan",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第86条、第133条第1款第4项",
+    "quote": "Qoraqalpogʻiston Respublikasi oʻz Konstitutsiyasiga ega.……Qoraqalpogʻiston Respublikasi qonunlarining Oʻzbekiston Respublikasining qonunlariga muvofiqligi toʻgʻrisida xulosa beradi",
+    "source": "const"
+   },
+   "note": {
+    "zh": "有自己的宪法和法律，都不得同全国的抵触。",
+    "en": "It has its own constitution and laws, which must agree with the national ones."
+   }
+  },
+  {
+   "obj": "unitsKarakalpakstan",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "UZ-24"
+   ],
+   "cite": {
+    "article": "第85至90、154条",
+    "quote": "Qoraqalpogʻiston Respublikasining hududi va chegaralari uning roziligisiz oʻzgartirilishi mumkin emas.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "权限写在宪法里，修宪或决定公投都要参议院同意，参议院是地区代表院。它自己在参议院只有四席；单独要它同意的只有领土和边界。",
+    "en": "Its powers are in the Constitution, and both an amendment and a referendum need the Senate, the chamber of regional representation. It has only four senators; its own separate consent is needed only for its territory and borders."
+   }
+  },
+  {
+   "obj": "unitsKarakalpakstan",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第86条",
+    "quote": "Qoraqalpogʻiston Respublikasi oʻz Konstitutsiyasiga ega.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第109条第1款",
+    "quote": "favqulodda holat joriy etadi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第109条第1款",
+    "quote": "favqulodda holat joriy etadi va qabul qilgan qarorini uch kun ichida Oʻzbekiston Respublikasi Oliy Majlisining palatalari tasdigʻiga kiritadi",
+    "source": "const"
+   },
+   "note": {
+    "zh": "三天内交两院批准。",
+    "en": "Submitted to both chambers within three days."
+   }
+  }
+ ],
+ "noObjects": []
+}

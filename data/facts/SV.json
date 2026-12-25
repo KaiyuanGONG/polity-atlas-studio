@@ -1,0 +1,1442 @@
+{
+ "country": "SV",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "萨尔瓦多",
+   "en": "El Salvador"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "ministers",
+   "zh": "总统和部长",
+   "en": "President and ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "assembly",
+   "zh": "立法议会",
+   "en": "Legislative Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "立法议会",
+   "en": "Legislative Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "departmentalMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "省席位",
+   "en": "Departmental seats"
+  },
+  {
+   "id": "overseasMembers",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "境外席位",
+   "en": "Overseas seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院（宪法庭）",
+   "en": "Supreme Court (Constitutional Chamber)"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "reform",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两届议会先后通过",
+   "en": "Two successive Assemblies"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "同一届议会以四分之三批准",
+   "en": "Ratification by the same Assembly with three quarters"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Departments"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 83",
+    "quote": "El Salvador es un Estado soberano.",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称单一制、联邦制或分权。第89条的“单一、联邦或邦联”说的是中美洲共和国的重建。",
+    "en": "The full text was searched: the state is not called unitary, federal or decentralised. The words unitary and federal in Article 89 concern rebuilding a Central American republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 85",
+    "quote": "El Gobierno es republicano",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "SV-06"
+   ],
+   "cite": {
+    "article": "Art. 150",
+    "quote": "El Presidente y el Vicepresidente de la República, los Ministros y Viceministros de Estado y sus funcionarios dependientes, integran el Órgano Ejecutivo.",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "条文写的是由谁组成行政机关。行政机关内部规章称总统为最高负责人。",
+    "en": "The text says who makes up the executive branch. Its internal rules call the President its highest authority."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "SV-23"
+   ],
+   "cite": {
+    "article": "Art. 72",
+    "quote": "Asociarse para constituir partidos políticos de acuerdo con la Ley e ingresar a los ya constituidos",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "列为公民的政治权利，要依法行使。第85条写官方单一政党与宪法不合。",
+    "en": "Listed as a political right of citizens, exercised under the law. Article 85 rules out a single official party."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "SV-20"
+   ],
+   "cite": {
+    "article": "Art. 183",
+    "quote": "La Corte Suprema de Justicia por medio de la Sala de lo Constitucional será el único tribunal competente para declarar la inconstitucionalidad de las Leyes, Decretos y Reglamentos, en su forma y contenido, de un modo general y obligatorio",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只有它能作普遍有效的宣告。",
+    "en": "Only it can give a ruling with general effect."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "SV-20"
+   ],
+   "cite": {
+    "article": "Art. 185",
+    "quote": "corresponde a los tribunales, en los casos en que tengan que pronunciar sentencia, declarar la inaplicabilidad de cualquier Ley o disposición de los otros Órganos, contraria a los preceptos constitucionales",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "SV-20"
+   ],
+   "cite": {
+    "article": "Art. 247",
+    "quote": "Toda persona puede pedir amparo ante la Sala de lo Constitucional de la Corte Suprema de Justicia por violación de los derechos que otorga la presente Constitución.",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 247",
+    "quote": "ante las Cámaras de Segunda Instancia que no residen en la capital",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限人身保护令，由首都以外的二审法院受理。",
+    "en": "Only for habeas corpus, before second-instance chambers outside the capital."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 194",
+    "quote": "INVESTIGAR, DE OFICIO O POR DENUNCIA QUE HUBIERE RECIBIDO, CASOS DE VIOLACIONES A LOS DERECHOS HUMANOS",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权检察官，可以调查和建议。",
+    "en": "The human rights ombudsman may investigate and recommend."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 195",
+    "quote": "estará a cargo de un organismo independiente del Órgano Ejecutivo, que se denominará Corte de Cuentas de la República",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 194",
+    "quote": "VELAR POR EL RESPETO Y LA GARANTÍA A LOS DERECHOS HUMANOS",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 208",
+    "quote": "EL TRIBUNAL SUPREMO ELECTORAL SERÁ LA AUTORIDAD MÁXIMA EN ESTA MATERIA",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "SV-21"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "EL CONSEJO NACIONAL DE LA JUDICATURA ES UNA INSTITUCIÓN INDEPENDIENTE",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SV-06"
+   ],
+   "cite": {
+    "article": "Art. 168",
+    "quote": "Dirigir las relaciones exteriores",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "检索全文，没有“国家元首”这个称呼。总统主持对外关系、批准并公布法律、统率武装部队。",
+    "en": "The words head of state do not occur. The President directs foreign relations, sanctions and publishes laws and commands the armed forces."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SV-06"
+   ],
+   "cite": {
+    "article": "Reglamento Interno del Órgano Ejecutivo, Art. 22",
+    "quote": "El Consejo de Ministros será presidido por el Presidente de la República",
+    "source": "rie"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, Art. 216 (texto anterior)",
+    "quote": "que hayan obtenido mayoría absoluta de votos, entendiéndose por tal, la mitad más uno de los votos válidos emitidos",
+    "source": "cel"
+   },
+   "until": "2025-08-09"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ],
+   "cite": {
+    "article": "Art. 80",
+    "quote": "los candidatos que hayan obtenido el mayor número de votos válidos en el correspondiente proceso electoral",
+    "source": "d371"
+   },
+   "from": "2025-08-09",
+   "note": {
+    "zh": "2027年大选首次使用。现任总统是按旧规则选出的。",
+    "en": "First used in the 2027 election. The current term was filled under the old rule."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ],
+   "cite": {
+    "article": "Art. 80",
+    "quote": "los candidatos que hayan obtenido el mayor número de votos válidos en el correspondiente proceso electoral",
+    "source": "d371"
+   },
+   "from": "2025-08-09"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SV-01"
+   ],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "Son ciudadanos todos los salvadoreños mayores de dieciocho años.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "SV-03",
+    "SV-04"
+   ],
+   "cite": {
+    "article": "Art. 154",
+    "quote": "El período presidencial será de seis años",
+    "source": "d371"
+   },
+   "from": "2025-08-09",
+   "note": {
+    "zh": "2024年6月1日开始的这一任提前到2027年6月1日结束，六年任期从下一任算起。",
+    "en": "The term that began on 1 June 2024 ends early on 1 June 2027; six-year terms start with the next one."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ],
+   "cite": {
+    "article": "Art. 154",
+    "quote": "En el caso de una reelección, el primer día del nuevo mandato, no constituye un día más del periodo que finalizó.",
+    "source": "d371"
+   },
+   "searched": "fullText",
+   "from": "2025-08-09",
+   "note": {
+    "zh": "2025年的修宪删去了第152条原来的第1项，第154条写到“再次当选”，没有写能连选几次。第88条仍写总统职位必须轮替。",
+    "en": "The 2025 amendment removed the former first item of Article 152, and Article 154 now speaks of re-election without saying how often. Article 88 still requires alternation in the presidency."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ],
+   "cite": {
+    "article": "Art. 154",
+    "quote": "En el caso de una reelección, el primer día del nuevo mandato, no constituye un día más del periodo que finalizó.",
+    "source": "d371"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写一生最多几届，修改前后都没有。",
+    "en": "The full text was searched; no lifetime limit is stated, before or after the amendment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写累计年数。",
+    "en": "The full text was searched; it sets no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-10",
+    "SV-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第131、150至156、235至238条，没有写谁可以自行免去总统。",
+    "en": "Articles 131, 150 to 156 and 235 to 238 were read; nobody may simply dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "SV-11"
+   ],
+   "cite": {
+    "article": "Art. 237",
+    "quote": "Si la sentencia fuere condenatoria, por el mismo hecho quedará depuesto del cargo.",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "先由立法议会决定准予立案，再由二审法院审理，定罪即去职。",
+    "en": "The Assembly first allows proceedings, then a second-instance chamber tries the case; conviction ends the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SV-10"
+   ],
+   "cite": {
+    "article": "Art. 131.20",
+    "quote": "Declarar, con no menos de los dos tercios de votos de los Diputados electos, la incapacidad física o mental del Presidente",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限宣布不能履职，须先有五名医生一致的意见。",
+    "en": "Only to declare incapacity, after a unanimous opinion from five doctors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SV-11"
+   ],
+   "cite": {
+    "article": "Art. 236",
+    "quote": "declarará si hay o no hay lugar a formación de causa",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "只用于刑事审判这条路。",
+    "en": "Only for the criminal trial."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SV-10"
+   ],
+   "cite": {
+    "article": "Art. 131.20",
+    "quote": "Declarar, con no menos de los dos tercios de votos de los Diputados electos, la incapacidad física o mental del Presidente",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "只指立法议会宣布不能履职这条路。刑事审判由二审法院判决，条文没有写票数。",
+    "en": "Only for the Assembly’s declaration of incapacity. In the criminal route the second-instance court rules; no vote count is written."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-06",
+    "SV-07"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，自由任免部长。",
+    "en": "The President leads the government and freely appoints and removes ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "SV-16"
+   ],
+   "cite": {
+    "article": "Art. 131.37",
+    "quote": "RECOMENDAR A LA PRESIDENCIA DE LA REPÚBLICA LA DESTITUCIÓN DE LOS MINISTROS DE ESTADO",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "调查或质询以后，议会可以建议免去部长，去留由总统决定。只有公共安全和国家情报负责人严重侵犯人权时，决议才有约束力。",
+    "en": "After an inquiry or questioning, the Assembly may recommend removing a minister; the President decides. The resolution binds only for the heads of public security or state intelligence in cases of grave human rights violations."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "SV-07",
+    "SV-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 121",
+    "quote": "La Asamblea Legislativa es un cuerpo colegiado compuesto por Diputados",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有解散立法议会的条文。",
+    "en": "The full text was searched; nothing provides for dissolving the Assembly."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 16
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, Art. 13 (texto anterior)",
+    "quote": "SAN SALVADOR, 16 DIPUTADOS O DIPUTADAS",
+    "source": "cel"
+   },
+   "until": "2026-05-23"
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 11
+   },
+   "basis": "law",
+   "claims": [
+    "SV-E03"
+   ],
+   "cite": {
+    "article": "Código Electoral, Art. 13",
+    "quote": "San Salvador, 11 diputados o diputadas",
+    "source": "ce"
+   },
+   "from": "2026-05-23"
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举法典第217条。在本选区得到有效票的政党和独立候选人都参加分席，没有写最低得票率。",
+    "en": "Electoral Code art. 217 was read. Every party or independent with valid votes in the district takes part; no minimum share is written."
+   },
+   "cite": {
+    "article": "Código Electoral, art. 217 a)",
+    "quote": "Podrán participar en la asignación de los diputados de un departamento y en el extranjero, los partidos o candidatas y/o candidatos no partidarios que hubieren obtenido votos válidos emitidos en la circunscripción electoral donde compitieron.",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "SV-14",
+    "SV-E03"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "crossListMarks",
+   "basis": "law",
+   "claims": [
+    "SV-E01"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SV-E01"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 60,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, Art. 13 (texto anterior)",
+    "quote": "LA ASAMBLEA LEGISLATIVA ESTARÁ COMPUESTA POR 60 DIPUTADOS O DIPUTADAS PROPIETARIOS",
+    "source": "cel"
+   },
+   "until": "2026-05-23",
+   "note": {
+    "zh": "原来60席都在14个省。",
+    "en": "All 60 seats were in the 14 departments."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 54,
+   "basis": "law",
+   "claims": [
+    "SV-14",
+    "SV-E03"
+   ],
+   "cite": {
+    "article": "Código Electoral, Art. 13",
+    "quote": "San Salvador, 11 diputados o diputadas",
+    "source": "ce"
+   },
+   "from": "2026-05-23",
+   "note": {
+    "zh": "2027年选举首次使用。2024年选出的本届议会仍按旧划分，60席都在14个省。",
+    "en": "First used in the 2027 election. The Assembly elected in 2024 follows the old division, with all 60 seats in the 14 departments."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SV-01"
+   ],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "Son ciudadanos todos los salvadoreños mayores de dieciocho años.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第121至131条和第236至238条，没有写谁可以自行免去议员。",
+    "en": "Articles 121 to 131 and 236 to 238 were read; nobody may simply dismiss a deputy."
+   }
+  },
+  {
+   "obj": "departmentalMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "Cuando en sentencia definitiva fueren condenados por delitos graves",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "重罪定罪即去职，审判前要立法议会准予立案（第238条）。做了第128条禁止的事也去职，由谁认定没有写明。",
+    "en": "Conviction for a serious crime ends the term; the Assembly must first allow proceedings (Article 238). Breaking the bans in Article 128 also ends it, but the text does not say who decides."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "SV-E03"
+   ],
+   "cite": {
+    "article": "Código Electoral, Art. 13",
+    "quote": "En el Extranjero, 6 diputados o diputadas.",
+    "source": "ce"
+   },
+   "from": "2026-05-23"
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举法典第217条。在本选区得到有效票的政党和独立候选人都参加分席，没有写最低得票率。",
+    "en": "Electoral Code art. 217 was read. Every party or independent with valid votes in the district takes part; no minimum share is written."
+   },
+   "cite": {
+    "article": "Código Electoral, art. 217 a)",
+    "quote": "Podrán participar en la asignación de los diputados de un departamento y en el extranjero, los partidos o candidatas y/o candidatos no partidarios que hubieren obtenido votos válidos emitidos en la circunscripción electoral donde compitieron.",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "SV-14",
+    "SV-E03"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "crossListMarks",
+   "basis": "law",
+   "claims": [
+    "SV-E01"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SV-E01"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "SV-14",
+    "SV-E03"
+   ],
+   "cite": {
+    "article": "Código Electoral, Art. 13",
+    "quote": "En el Extranjero, 6 diputados o diputadas.",
+    "source": "ce"
+   },
+   "from": "2026-05-23",
+   "note": {
+    "zh": "这个选区2026年才设立，2027年选举首次使用。",
+    "en": "This district was created in 2026 and is first used in the 2027 election."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SV-01"
+   ],
+   "cite": {
+    "article": "Art. 71",
+    "quote": "Son ciudadanos todos los salvadoreños mayores de dieciocho años.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ],
+   "cite": {
+    "article": "Art. 124",
+    "quote": "Los miembros de la Asamblea se renovarán cada tres años y podrán ser reelegidos.",
+    "source": "cn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第124条只写可以连选，没有写上限。",
+    "en": "Article 124 only says members may be re-elected and gives no limit."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SV-14"
+   ]
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第121至131条和第236至238条，没有写谁可以自行免去议员。",
+    "en": "Articles 121 to 131 and 236 to 238 were read; nobody may simply dismiss a deputy."
+   }
+  },
+  {
+   "obj": "overseasMembers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "Cuando en sentencia definitiva fueren condenados por delitos graves",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "重罪定罪即去职，审判前要立法议会准予立案（第238条）。做了第128条禁止的事也去职，由谁认定没有写明。",
+    "en": "Conviction for a serious crime ends the term; the Assembly must first allow proceedings (Article 238). Breaking the bans in Article 128 also ends it, but the text does not say who decides."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "SV-18"
+   ],
+   "note": {
+    "zh": "以违宪为由否决、议会又坚持的，由最高法院裁定。",
+    "en": "If the veto is for unconstitutionality and the Assembly insists, the Supreme Court decides."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SV-18"
+   ],
+   "cite": {
+    "article": "Art. 137",
+    "quote": "SI LO RATIFICARE CON LOS DOS TERCIOS DE VOTOS, POR LO MENOS, DE LOS DIPUTADOS ELECTOS",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "这是否决以后的票数。只附意见退回的，过半数就够。",
+    "en": "This follows a veto. If the bill is only returned with observations, a majority is enough."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "SV-20"
+   ],
+   "cite": {
+    "article": "Art. 183",
+    "quote": "declarar la inconstitucionalidad de las Leyes, Decretos y Reglamentos, en su forma y contenido, de un modo general y obligatorio",
+    "source": "cn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "SV-20"
+   ],
+   "cite": {
+    "article": "Art. 185",
+    "quote": "declarar la inaplicabilidad de cualquier Ley",
+    "source": "cn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各级法院只在本案里不适用。",
+    "en": "Courts only decline to apply the law in the case."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SV-24"
+   ],
+   "cite": {
+    "article": "Art. 248",
+    "quote": "DEBERÁ SER RATIFICADA EN LA SIGUIENTE ASAMBLEA LEGISLATIVA CON DOS TERCIOS",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "第一次表决须全体议员半数加一票，下一届议会以三分之二批准。",
+    "en": "The first vote needs half of all deputies plus one; the next Assembly ratifies by two thirds."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SV-24"
+   ],
+   "note": {
+    "zh": "第248条把步骤写全了，没有全民投票。",
+    "en": "Article 248 sets out every step and none is a popular vote."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SV-24"
+   ],
+   "cite": {
+    "article": "Art. 248",
+    "quote": "POR LA MISMA ASAMBLEA LEGISLATIVA CON EL VOTO DE LAS TRES CUARTAS PARTES DE LOS DIPUTADOS ELECTOS",
+    "source": "cn"
+   },
+   "from": "2025-02-06",
+   "note": {
+    "zh": "2025年修宪新加的一条路。第一次表决仍须全体议员半数加一票。",
+    "en": "Added by the 2025 amendment. The first vote still needs half of all deputies plus one."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SV-24"
+   ],
+   "from": "2025-02-06",
+   "note": {
+    "zh": "第248条把步骤写全了，没有全民投票。",
+    "en": "Article 248 sets out every step and none is a popular vote."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 200",
+    "quote": "En cada uno de ellos habrá un Gobernador propietario y un suplente, nombrados por el Órgano Ejecutivo",
+    "source": "cn"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SV-22"
+   ],
+   "cite": {
+    "article": "Art. 204",
+    "quote": "Decretar las ordenanzas y reglamentos locales",
+    "source": "cn"
+   },
+   "note": {
+    "zh": "自办事务上的权力写在宪法里。收费和分摊款要在法律定的范围内。",
+    "en": "The power over their own affairs is in the constitution. Fees and contributions must stay within limits set by law."
+   }
+  }
+ ]
+}

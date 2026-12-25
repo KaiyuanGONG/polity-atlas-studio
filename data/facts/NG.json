@@ -1,0 +1,1409 @@
+{
+ "country": "NG",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "尼日利亚",
+   "en": "Nigeria"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "联邦总统",
+   "en": "President of the Federation",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统、副总统和联邦部长",
+   "en": "President, Vice-President and federal Ministers",
+   "entity": "council"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "entity": "assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院选区席位",
+   "en": "House of Representatives constituency seats",
+   "entity": "representatives"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院选区席位",
+   "en": "Senate district seats",
+   "entity": "senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "联邦立法程序",
+   "en": "Federal legislation",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律是否合宪",
+   "en": "Court review of laws",
+   "entity": "review"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Altering the Constitution",
+   "entity": "amend"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改一般条款",
+   "en": "Altering ordinary provisions"
+  },
+  {
+   "id": "amendmentByHigherVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改第八条、第九条或第四章",
+   "en": "Altering sections 8 or 9 or Chapter IV"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各州",
+   "en": "States"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "councils",
+   "zh": "地方政府",
+   "en": "Local governments"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 2(2)",
+    "quote": "Nigeria shall be a Federation consisting of States and a Federal Capital Territory.",
+    "source": "consol"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 2(1)",
+    "quote": "Nigeria is one indivisible and indissoluble Sovereign State to be known by the name of the Federal Republic of Nigeria.",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只指“不可分”。条文同时自称联邦，没有自称单一制。",
+    "en": "This records only the word indivisible. The same section calls Nigeria a Federation; it does not use the word unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 2(1)",
+    "quote": "to be known by the name of the Federal Republic of Nigeria",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "国名含“共和国”。",
+    "en": "The official name contains the word republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "NG-05"
+   ],
+   "cite": {
+    "article": "S. 5(1)(a)",
+    "quote": "shall be vested in the President and may, subject as aforesaid and to the provisions of any law made by the National Assembly, be exercised by him either directly or through the Vice-President and Ministers",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "只指联邦的行政权。各州行政权属于州长。",
+    "en": "This concerns federal executive power. State executive power is vested in the Governor."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "NG-25"
+   ],
+   "cite": {
+    "article": "S. 40",
+    "quote": "in particular he may form or belong to any political party",
+    "source": "consol"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "NG-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第295条写，高等法院以下的法院遇到宪法解释问题，可以移送，当事人要求时必须移送。联邦高等法院和各高等法院可以自己裁判，再上诉到上诉法院和最高法院。",
+    "en": "Under section 295 courts below the High Courts may refer a constitutional question, and must do so if a party asks. The Federal High Court and High Courts may decide it, with appeals to the Court of Appeal and Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 46(1)",
+    "quote": "may apply to a High Court in that State for redress",
+    "source": "consol"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 85(1)–(2)",
+    "quote": "shall be audited and reported on by the Auditor-General who shall submit his reports to the National Assembly",
+    "source": "consol"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 153(1)(a); Third Schedule, Part I, para. 3(e)",
+    "quote": "receive complaints about non-compliance with or breach of the provisions of the Code of Conduct or any law in relation thereto, investigate the complaint",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公职人员行为守则局。",
+    "en": "Code of Conduct Bureau."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 153(1)(f); Third Schedule, Part I, para. 15(a)",
+    "quote": "organise, undertake and supervise all elections to the offices of the President and Vice-President",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "独立全国选举委员会。",
+    "en": "Independent National Electoral Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "NG-22"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全国司法委员会。",
+    "en": "National Judicial Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NG-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "NG-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文写“联邦最高行政首长”。",
+    "en": "The text says Chief Executive of the Federation."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "NG-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "NG-02"
+   ],
+   "note": {
+    "zh": "两人以上竞选时，得票最多，并在至少三分之二的州（连同联邦首都区）各得四分之一选票，才当选。只有两人时须过半，地区要求相同。条文写了比例，所以归“须达到规定比例”。",
+    "en": "With more than two candidates the winner needs the most votes and a quarter of the votes in each of at least two thirds of the states and the Federal Capital Territory. With two candidates a majority is needed, with the same spread. A share is written into the rule, so it is recorded as a set share."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "NG-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "spreadCondition",
+   "basis": "law",
+   "claims": [
+    "NG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "NG-03"
+   ],
+   "note": {
+    "zh": "第二轮须过半，并满足地区要求。第三轮只要过半。",
+    "en": "The second ballot needs a majority and the spread. The third needs only a majority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "NG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NG-02",
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NG-04"
+   ],
+   "note": {
+    "zh": "战时可由国民议会延长，每次不超过六个月。",
+    "en": "In wartime the National Assembly may extend the term by up to six months at a time."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 137(1)(b)",
+    "quote": "he has been elected to such office at any two previous elections",
+    "source": "consol"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第137条只限制当选总次数，没有另写连续届数。",
+    "en": "Section 137 caps the total number of elections and sets no separate rule on consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NG-04"
+   ],
+   "note": {
+    "zh": "宣誓接任他人剩余任期的，以后只能再当选一次。",
+    "en": "A person sworn in to complete another’s term may be elected only once more."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-10",
+    "NG-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只有第143条和第144条两条路。",
+    "en": "Nobody can dismiss the President by decision. Only sections 143 and 144 apply."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "NG-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第143条。两院各须全体成员三分之二通过七人调查组的报告。",
+    "en": "Section 143. Each House must adopt the seven-person panel’s report by two thirds of all its members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "NG-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第144条，永久丧失能力。先由联邦行政会议全体成员三分之二宣布，再由医务小组认定，公告后离任。",
+    "en": "Section 144, permanent incapacity. Two thirds of the Executive Council declare it, a medical panel certifies it, and the President leaves office on publication."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "NG-08"
+   ],
+   "note": {
+    "zh": "国民议会议员的三分之一。",
+    "en": "One third of the members of the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-10"
+   ],
+   "note": {
+    "zh": "两院各算。",
+    "en": "In each House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-05"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，没有这一步。部长任命须参议院确认。",
+    "en": "The President leads the government, so there is no such step. Ministers need Senate confirmation."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 147(1)",
+    "quote": "There shall be such offices of Ministers of the Government of the Federation as may be established by the President.",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“confidence”“censure”。“失去信任”只出现在选民罢免议员的第69、110条，没有针对政府或部长的表决。",
+    "en": "The text was searched for confidence and censure. Loss of confidence appears only in the recall of legislators (sections 69 and 110); there is no such vote on the government or ministers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "NG-06"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 360,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“dissol”。第64条只写自首次开会起四年届满解散，由总统发公告，没有写谁能提前解散。",
+    "en": "The text was searched for dissolution. Section 64 provides only for dissolution four years after the first sitting, proclaimed by the President. No one is given a power of early dissolution."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ],
+   "note": {
+    "zh": "得票最多者当选。只有最高票相同时才在并列者之间另投一次。",
+    "en": "The most votes win. A fresh poll is held only between candidates tied for the lead."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ],
+   "note": {
+    "zh": "本院只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 360,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 68(1)",
+    "quote": "shall vacate his seat in the House of which he is a member if -",
+    "source": "consol"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第68条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Section 68 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 69(b)",
+    "quote": "approved by a simple majority of the votes of the persons registered to vote in that member's constituency",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "罢免。先由本选区一半以上登记选民联署。",
+    "en": "Recall. A petition signed by more than half of the constituency’s registered voters comes first."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 68(2)",
+    "quote": "shall first present evidence satisfactory to the House concerned that any of the provisions of that subsection has become applicable",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "转党、长期缺席、失去资格等情形。由议长执行，但须先有众议院认可的证据。",
+    "en": "Changing party, long absence or losing eligibility. The presiding officer gives effect once evidence satisfies the House of Representatives."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 69(a)",
+    "quote": "signed by more than one-half of the persons registered to vote in that member's constituency",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "只指选民罢免这条路。",
+    "en": "For the recall route only."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 109,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ],
+   "note": {
+    "zh": "36个州各3席，联邦首都区1席。",
+    "en": "Three for each of 36 states and one for the Federal Capital Territory."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文“dissol”。第64条只写自首次开会起四年届满解散，由总统发公告，没有写谁能提前解散。",
+    "en": "The text was searched for dissolution. Section 64 provides only for dissolution four years after the first sitting, proclaimed by the President. No one is given a power of early dissolution."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ],
+   "note": {
+    "zh": "得票最多者当选。只有最高票相同时才在并列者之间另投一次。",
+    "en": "The most votes win. A fresh poll is held only between candidates tied for the lead."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ],
+   "note": {
+    "zh": "本院只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 109,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NG-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 65(1)",
+    "quote": "65.Qualifications for election (1) Subject to the provisions of section 66 of this Constitution, a person shall be qualified for election as a member of",
+    "source": "consol"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第64、65、66、68条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 64, 65, 66 and 68 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NG-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 68(1)",
+    "quote": "shall vacate his seat in the House of which he is a member if -",
+    "source": "consol"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第68条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Section 68 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 69(b)",
+    "quote": "approved by a simple majority of the votes of the persons registered to vote in that member's constituency",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "罢免。先由本选区一半以上登记选民联署。",
+    "en": "Recall. A petition signed by more than half of the constituency’s registered voters comes first."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 68(2)",
+    "quote": "shall first present evidence satisfactory to the House concerned that any of the provisions of that subsection has become applicable",
+    "source": "consol"
+   },
+   "complete": true,
+   "note": {
+    "zh": "转党、长期缺席、失去资格等情形。由议长执行，但须先有参议院认可的证据。",
+    "en": "Changing party, long absence or losing eligibility. The presiding officer gives effect once evidence satisfies the Senate."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 69(a)",
+    "quote": "signed by more than one-half of the persons registered to vote in that member's constituency",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "只指选民罢免这条路。",
+    "en": "For the recall route only."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "NG-19"
+   ],
+   "note": {
+    "zh": "三十天内表示同意或拒绝。条文没有写退回重新审议。",
+    "en": "The President signifies assent or refusal within 30 days. The text does not speak of a return for reconsideration."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-19"
+   ],
+   "cite": {
+    "article": "Ss. 58(5), 56(1)",
+    "quote": "the bill is again passed by each House by two-thirds majority, the bill shall become law and the assent of the President shall not be required",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "两院各须三分之二。第58条没有写分母，按第56条第1款“出席并投票的成员”计。财政法案由两院联席会议以三分之二通过。",
+    "en": "Two thirds in each House. Section 58 does not name the base; section 56(1) speaks of members present and voting. Money bills go to a joint sitting, also by two thirds."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 1(3)",
+    "quote": "this Constitution shall prevail, and that other law shall to the extent of the inconsistency be void",
+    "source": "consol"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ],
+   "note": {
+    "zh": "两院各算，空缺也计入分母（第9条第4款）。另须三分之二以上州的州议会以决议批准。新设州另依第8条，还要在有关地区公投，没有单列一条路径。",
+    "en": "In each House, counting vacant seats (section 9(4)). Resolutions of the assemblies of at least two thirds of the states are also needed. Creating a new state follows section 8, which includes a referendum in the area; it is not listed here as a route."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "unitsCounted"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ]
+  },
+  {
+   "obj": "amendmentByHigherVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ],
+   "note": {
+    "zh": "两院各算，空缺也计入分母。另须三分之二以上州的州议会以决议批准。",
+    "en": "In each House, counting vacant seats. Resolutions of the assemblies of at least two thirds of the states are also needed."
+   }
+  },
+  {
+   "obj": "amendmentByHigherVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ]
+  },
+  {
+   "obj": "amendmentByHigherVote",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "unitsCounted"
+   },
+   "basis": "law",
+   "claims": [
+    "NG-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "NG-23"
+   ],
+   "cite": {
+    "article": "S. 4(6)–(7)",
+    "quote": "The legislative powers of a State of the Federation shall be vested in the House of Assembly of the State.",
+    "source": "consol"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ss. 4(7), 9(2)",
+    "quote": "approved by resolution of the Houses of Assembly of not less than two-thirds of all the States",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "立法权划分写在宪法第4条和附表二，修改须三分之二以上州议会同意。",
+    "en": "The division is in section 4 and the Second Schedule. Changing it needs at least two thirds of the state assemblies."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 36,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 3(1)",
+    "quote": "There shall be thirty-six States in Nigeria",
+    "source": "consol"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 4(7)",
+    "quote": "The House of Assembly of a State shall have power to make laws for the peace, order and good government of the State or any part thereof",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "各州权限相同。联邦首都区另由国民议会立法（第299条），不在这一组。",
+    "en": "All states have the same powers. The Federal Capital Territory is legislated for by the National Assembly (section 299) and is not in this group."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "NG-23"
+   ],
+   "note": {
+    "zh": "职能由州法律规定，须包括附表四所列事项。宪法没有写规章权。",
+    "en": "Functions are conferred by state law and must include those in the Fourth Schedule. The Constitution does not mention a rule-making power."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 305(1)",
+    "quote": "the President may by instrument published in the official Gazette of the Government of the Federation issue a proclamation of a state of emergency in the Federation or any part thereof",
+    "source": "consol"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 305(6)(b)",
+    "quote": "there is no resolution supported by two-thirds majority of all the members of each House of the National Assembly approving the proclamation",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "开会期间两天内、休会期间十天内，两院各须全体成员三分之二通过，否则失效。",
+    "en": "It lapses unless two thirds of all members of each House approve within two days in session or ten days out of session."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 6,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "S. 305(6)(c)",
+    "quote": "after a period of six months has elapsed since it has been in force",
+    "source": "consol"
+   },
+   "note": {
+    "zh": "可以同样多数再延长六个月，次数没有写上限。",
+    "en": "It may be extended by six months at a time by the same majority, with no limit on the number of extensions."
+   }
+  }
+ ]
+}

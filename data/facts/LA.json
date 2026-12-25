@@ -1,0 +1,1182 @@
+{
+ "country": "LA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "老挝人民民主共和国",
+   "en": "Lao People's Democratic Republic"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国家主席",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "国会议员",
+   "en": "Members of the National Assembly",
+   "entity": "deputies"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "lawmaking"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "宪法监督",
+   "en": "Supervision of the Constitution"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会三分之二以上通过",
+   "en": "More than two-thirds of the National Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省、县、乡三级地方",
+   "en": "Provinces, districts and sub-districts",
+   "entity": "localUnits"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "ເປັນປະເທດເອກະພາບຂອງທຸກຊົນເຜົ່າ ທີ່ຕັດແຍກອອກຈາກກັນບໍ່ໄດ້.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写“各族不可分割的统一国家”。",
+    "en": "The text says “a unified country of all ethnic groups that cannot be divided”."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第2条",
+    "quote": "ລັດ ແຫ່ງ ສາທາລະນະລັດ ປະຊາທິປະໄຕ ປະຊາຊົນລາວ ແມ່ນ ລັດປະຊາທິປະໄຕ ປະຊາຊົນ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "国名写作共和国，正文没有另写政体。",
+    "en": "The country's name says “Republic”; the text does not describe the form of government elsewhere."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "LA-07"
+   ],
+   "note": {
+    "zh": "条文写政府是行政机关，全面、统一地管理国家行政。",
+    "en": "The text calls the Government the executive organ, administering the state comprehensively and uniformly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partyNamed",
+   "basis": "law",
+   "claims": [
+    "LA-23"
+   ],
+   "note": {
+    "zh": "宪法指明的政党是政治制度的领导核心。第10条写党的组织也必须遵守宪法和法律。",
+    "en": "The party named in the Constitution is the leading core of the political system. Art. 10 says party bodies must also obey the Constitution and the law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "legislatureReviews",
+   "basis": "law",
+   "claims": [
+    "LA-20"
+   ],
+   "cite": {
+    "article": "第54条第16、20项，第57条第2项",
+    "quote": "ສະເໜີສ້າງ, ປັບປຸງ, ຕີຄວາມໝາຍ, ອະທິບາຍ ລັດຖະທຳມະນູນ ແລະ ກົດໝາຍ;",
+    "source": "const"
+   },
+   "note": {
+    "zh": "国会监督国家机关遵守宪法，撤销各部门违宪违法的规范性文件；常务委员会解释宪法和法律。通读宪法，没有写法院可以审查法律。",
+    "en": "The Assembly oversees state bodies' compliance with the Constitution and annuls legal acts contrary to it; its Standing Committee interprets the Constitution and laws. The Constitution, read in full, gives courts no power to review laws."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第42条",
+    "quote": "ພົນລະເມືອງລາວ ມີສິດສະເໜີ, ຮ້ອງຟ້ອງ ແລະ ຮ້ອງຂໍຄວາມເປັນທຳ ຕໍ່ອົງການທີ່ກ່ຽວຂ້ອງ",
+    "source": "const"
+   },
+   "note": {
+    "zh": "向有关机关提建议、控告和请求公正处理，机关必须依法审理。国会常务委员会也受理这类请求。",
+    "en": "Proposals, complaints and petitions for justice go to the body concerned, which must consider them under the law. The Standing Committee also receives such petitions."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第104条",
+    "quote": "ຕິດຕາມ, ກວດກາ, ສະກັດກັ້ນ ແລະ ຕ້ານການສໍ້ລາດບັງຫຼວງ, ພິຈາລະນາ ແລະ ແກ້ໄຂຄຳສະເໜີ ທີ່ເປັນການລະເມີດກົດໝາຍ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "国家监察机关，也受理有关违法行为的申诉。",
+    "en": "The State Inspection body; it also handles petitions about breaches of the law."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第108条",
+    "quote": "ອົງການກວດສອບແຫ່ງລັດ ປະຕິບັດພາລະບົດບາດ ກວດສອບ ແລະ ຢັ້ງຢືນຄວາມຖືກຕ້ອງ",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第111条",
+    "quote": "ຄະນະກຳມະການເລືອກຕັ້ງລະດັບຊາດ ແມ່ນ ການຈັດຕັ້ງທີ່ຄະນະປະຈຳສະພາແຫ່ງຊາດ ຕົກລົງສ້າງຕັ້ງ",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第66条",
+    "quote": "ປະທານປະເທດ ເປັນປະມຸກລັດ ແຫ່ງ ສາທາລະນະລັດ",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "人选由国会常务委员会提出。",
+    "en": "The Standing Committee proposes the candidate."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "要超过到会议员的三分之二。",
+    "en": "It takes more than two-thirds of the members present."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "读了宪法第67条、国会法第12条，没有写达不到票数时再投几次。",
+    "en": "Art. 67 of the Constitution and art. 12 of the Assembly law do not say how many further votes follow if the majority is missed."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "跟国会任期一样。",
+    "en": "The same as the Assembly's term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "条文只限连任，没有写总次数。",
+    "en": "The text limits only consecutive terms, not the total."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ],
+   "note": {
+    "zh": "条文没有写总年数。",
+    "en": "The text gives no total number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-02"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LA-02"
+   ],
+   "note": {
+    "zh": "由国会常务委员会提出，没有写理由。",
+    "en": "Proposed by the Standing Committee; no grounds are listed."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-02"
+   ],
+   "cite": {
+    "article": "第59条",
+    "quote": "ຫຼາຍກວ່າເຄິ່ງໜຶ່ງ ຂອງຈຳນວນສະມາຊິກສະພາແຫ່ງຊາດ ທີ່ເຂົ້າຮ່ວມກອງປະຊຸມ",
+    "source": "const"
+   },
+   "note": {
+    "zh": "按第59条的一般决定票数。",
+    "en": "The general rule for decisions in art. 59."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第69条",
+    "quote": "ຮອງປະທານປະເທດ ເປັນຜູ້ຮັກສາການແທນ ຈົນກວ່າສະພາແຫ່ງຊາດ ຈະເລືອກຕັ້ງປະທານປະເທດຜູ້ໃໝ່.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第73条",
+    "quote": "ນາຍົກລັດຖະມົນຕີ ເປັນຫົວໜ້າລັດຖະບານ",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "LA-03",
+    "LA-04"
+   ],
+   "note": {
+    "zh": "国家主席提名，由国会选举。",
+    "en": "The President nominates and the Assembly elects."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ],
+   "note": {
+    "zh": "读了宪法第54、59条和国会法第12条，没有写没有通过时再投几次。",
+    "en": "Arts. 54 and 59 of the Constitution and art. 12 of the Assembly law do not say how many further votes follow a failed one."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第72条",
+    "quote": "ລັດຖະບານ ມີອາຍຸການເທົ່າກັບອາຍຸການຂອງສະພາແຫ່ງຊາດ, ສະມາຊິກລັດຖະບານ ດຳລົງຕຳແໜ່ງຢູ່ບ່ອນເກົ່າ ບໍ່ເກີນ ສອງສະໄໝ ຕິດຕໍ່ກັນ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "政府任期跟国会一样。",
+    "en": "The Government's term is the same as the Assembly's."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第72条",
+    "quote": "ລັດຖະບານ ມີອາຍຸການເທົ່າກັບອາຍຸການຂອງສະພາແຫ່ງຊາດ, ສະມາຊິກລັດຖະບານ ດຳລົງຕຳແໜ່ງຢູ່ບ່ອນເກົ່າ ບໍ່ເກີນ ສອງສະໄໝ ຕິດຕໍ່ກັນ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "政府成员在同一职位上最多连任两届，总理是政府成员。",
+    "en": "Members of the Government may hold the same post for at most two consecutive terms, and the Prime Minister is a member."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第72条",
+    "quote": "ລັດຖະບານ ມີອາຍຸການເທົ່າກັບອາຍຸການຂອງສະພາແຫ່ງຊາດ, ສະມາຊິກລັດຖະບານ ດຳລົງຕຳແໜ່ງຢູ່ບ່ອນເກົ່າ ບໍ່ເກີນ ສອງສະໄໝ ຕິດຕໍ່ກັນ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文只限连任，没有写总次数。",
+    "en": "The text limits only consecutive terms, not the total."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第72条",
+    "quote": "ລັດຖະບານ ມີອາຍຸການເທົ່າກັບອາຍຸການຂອງສະພາແຫ່ງຊາດ, ສະມາຊິກລັດຖະບານ ດຳລົງຕຳແໜ່ງຢູ່ບ່ອນເກົ່າ ບໍ່ເກີນ ສອງສະໄໝ ຕິດຕໍ່ກັນ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文没有写总年数。",
+    "en": "The text gives no total number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-10"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去总理，国家主席只能向国会提出。",
+    "en": "No one can dismiss the Prime Minister by decision alone; the President can only propose it to the Assembly."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LA-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第74条",
+    "quote": "ຮອງນາຍົກລັດຖະມົນຕີທ່ານໃດໜຶ່ງ ເປັນຜູ້ຮັກສາການແທນໃນເວລາ ນາຍົກລັດຖະມົນຕີ ຕິດຂັດ.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写总理不能履行职务时由一名副总理代理，没有单独写空缺。",
+    "en": "The text says a Deputy Prime Minister acts when the Prime Minister is unable to; it does not mention a vacancy separately."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "LA-04",
+    "LA-05"
+   ],
+   "note": {
+    "zh": "总理由国会选举；其他成员由总理提名、国会同意后由国家主席任命。",
+    "en": "The Assembly elects the Prime Minister; the other members are proposed by the Prime Minister and appointed by the President once the Assembly agrees."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "LA-08",
+    "LA-09"
+   ],
+   "note": {
+    "zh": "可以针对个别成员或整个政府。通过以后，由国家主席决定是请国会重新考虑，还是同意辞职。重新考虑后仍不信任的，条文没有写怎么办。",
+    "en": "It may target one member or the whole Government. Afterwards the President either asks the Assembly to reconsider or agrees to the resignation. The text does not say what follows if the Assembly repeats its vote."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LA-08"
+   ],
+   "note": {
+    "zh": "国会常务委员会也可以提出。",
+    "en": "The Standing Committee may also propose it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "LA-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "LA-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "LA-14"
+   ],
+   "note": {
+    "zh": "国会可以由到会议员至少三分之二同意提前选举。通读宪法，没有写别的机关可以解散国会。",
+    "en": "The Assembly may agree to an early election by at least two-thirds of those present. The Constitution, read in full, gives no other body the power to dissolve it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 5,
+    "max": 25
+   },
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ],
+   "note": {
+    "zh": "首都和每个省各为一个选区。",
+    "en": "The capital and each province form one district."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ],
+   "cite": {
+    "article": "选举法第40条",
+    "quote": "ຜູ້ໄດ້ຮັບການເລືອກຕັ້ງເປັນສະມາຊິກສະພາ ແມ່ນ ຜູ້ໄດ້ຮັບຄະແນນສຽງຫຼາຍກວ່າ ຕາມລຳດັບ ຈົນຄົບຕາມຈຳນວນທີ່ຕ້ອງການເລືອກເອົາໃນແຕ່ລະເຂດເລືອກຕັ້ງ.",
+    "source": "elecLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法第38条第2项",
+    "quote": "ຂີດຊື່ຜູ້ສະໝັກຮັບເລືອກຕັ້ງເກີນ ຫຼື ຫຼຸດຈຳນວນທີ່ໄດ້ກຳນົດໄວ້;",
+    "source": "elecLaw"
+   },
+   "note": {
+    "zh": "在候选人名单上划名，人数多于或少于规定数的作废。",
+    "en": "Voters mark names on the list of candidates; a ballot with more or fewer than the set number is void."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "选举法第38条第2项",
+    "quote": "ຂີດຊື່ຜູ້ສະໝັກຮັບເລືອກຕັ້ງເກີນ ຫຼື ຫຼຸດຈຳນວນທີ່ໄດ້ກຳນົດໄວ້;",
+    "source": "elecLaw"
+   },
+   "note": {
+    "zh": "条文写划名人数要合乎规定数，没有另写每人几票。",
+    "en": "The law says the number of names marked must match the set number; it does not state the number of votes separately."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 175,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ],
+   "note": {
+    "zh": "条文写最多一百七十五席。",
+    "en": "The law sets a maximum of 175."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "LA-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LA-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第32条第5项",
+    "quote": "ຖືກປົດອອກຈາກການເປັນສະມາຊິກສະພາແຫ່ງຊາດ;",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第32条第5项",
+    "quote": "ຖືກປົດອອກຈາກການເປັນສະມາຊິກສະພາແຫ່ງຊາດ;",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第32条第5项",
+    "quote": "ຖືກປົດອອກຈາກການເປັນສະມາຊິກສະພາແຫ່ງຊາດ;",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第32条第5项",
+    "quote": "ຖືກປົດອອກຈາກການເປັນສະມາຊິກສະພາແຫ່ງຊາດ;",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会法第32条第5项",
+    "quote": "ຖືກປົດອອກຈາກການເປັນສະມາຊິກສະພາແຫ່ງຊາດ;",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "宪法第4条写选民可以提议罢免自己的代表，国会法第32条写被免去议员资格的即离任，两条都没有写由谁决定。另读了宪法第53至65条、国会法第12和26至34条，也没有。",
+    "en": "Art. 4 of the Constitution lets voters propose removing their representative, and art. 32 of the Assembly law ends membership on removal; neither says who decides. Arts. 53 to 65 of the Constitution and arts. 12 and 26 to 34 of the Assembly law do not say either."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "LA-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-17"
+   ],
+   "cite": {
+    "article": "第59条",
+    "quote": "ຫຼາຍກວ່າເຄິ່ງໜຶ່ງ ຂອງຈຳນວນສະມາຊິກສະພາແຫ່ງຊາດ ທີ່ເຂົ້າຮ່ວມກອງປະຊຸມ",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第61条只写国会维持原来的决定，票数按第59条的一般规定。",
+    "en": "Art. 61 only says the Assembly confirms its decision; the majority is the general one in art. 59."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LA-20"
+   ],
+   "note": {
+    "zh": "读了第54、57、120条。第54条第20项只写国会撤销各部门违反宪法和法律的规范性文件，法院和检察机关办案的决定除外；没有写国会自己制定的法律违宪以后怎样。",
+    "en": "Articles 54, 57 and 120 were read. Article 54(20) only lets the Assembly annul legal acts of other bodies that conflict with the Constitution or laws, except case decisions of courts and prosecutors; nothing says what follows if one of the Assembly’s own laws is unconstitutional."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LA-24"
+   ],
+   "note": {
+    "zh": "宪法写要超过全体议员的三分之二；2024年国会法第62条写的是到会议员，这里按宪法。",
+    "en": "The Constitution requires more than two-thirds of all members; art. 62 of the 2024 Assembly law refers to those present. The Constitution is followed here."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LA-24"
+   ],
+   "note": {
+    "zh": "只有国会全体会议能修改宪法。",
+    "en": "Only the Assembly in session may amend the Constitution."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "LA-22"
+   ],
+   "cite": {
+    "article": "第77条",
+    "quote": "ຮັບຮອງເອົານິຕິກຳທີ່ມີຜົນບັງຄັບທົ່ວໄປ",
+    "source": "const"
+   },
+   "note": {
+    "zh": "由地方人民议会通过。县级和乡级人民议会要由国会决定才设立。",
+    "en": "Adopted by local people's assemblies. District and sub-district assemblies exist only if the National Assembly so decides."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第68条第10项",
+    "quote": "ຕົກລົງພາວະສຸກເສີນໃນທົ່ວປະເທດ ຫຼື ໃນບາງທ້ອງຖິ່ນ;",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第68条第10项",
+    "quote": "ຕົກລົງພາວະສຸກເສີນໃນທົ່ວປະເທດ ຫຼື ໃນບາງທ້ອງຖິ່ນ;",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法，没有写国会要不要批准。",
+    "en": "The Constitution, read in full, does not say whether the Assembly must approve."
+   },
+   "searched": "fullText"
+  }
+ ],
+ "noObjects": []
+}

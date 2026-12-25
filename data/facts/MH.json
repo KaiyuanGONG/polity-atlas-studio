@@ -1,0 +1,1116 @@
+{
+ "country": "MH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "马绍尔群岛",
+   "en": "Marshall Islands"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（尼蒂杰拉）",
+   "en": "Nitijela (parliament)"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nitijela",
+   "zh": "议会（尼蒂杰拉）",
+   "en": "Nitijela",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "一席选区的席位",
+   "en": "Seats in single-seat districts",
+   "entity": "members"
+  },
+  {
+   "id": "multiSeats",
+   "class": "seatGroup",
+   "zh": "多席选区的席位",
+   "en": "Seats in multi-seat districts",
+   "partOf": "soleChamber",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "zh": "制宪会议提出加公投",
+   "en": "Proposed by a convention, then a referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "amendmentByNitijela",
+   "class": "amendmentRoute",
+   "zh": "议会提出加公投",
+   "en": "Proposed by the Nitijela, then a referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "地方政府",
+   "en": "Local governments",
+   "entity": "localGovernments"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-22"
+   ],
+   "note": {
+    "zh": "检索宪法全文，没有自称联邦或单一制国家，总则里也没有写地方分权。地方政府一章写各环礁和岛屿有权设地方政府。",
+    "en": "A search of the whole Constitution finds no description as federal or unitary, and no general principle of decentralisation. The chapter on local government gives each atoll and island a right to local government."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第一条第1款",
+    "quote": "This Constitution shall be the supreme law of the Republic of the Marshall Islands",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "MH-05"
+   ],
+   "note": {
+    "zh": "归内阁，内阁由总统和部长组成。",
+    "en": "Vested in the Cabinet, made up of the President and the ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第二条第1款",
+    "quote": "Freedom of Thought, Speech, Press, Religion, Assembly, Association, and Petition.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写政党，只写人人有结社自由（第二条第1款）。",
+    "en": "A search of the whole Constitution finds nothing on parties, only that everyone has freedom of association (art. II, s. 1)."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "MH-19"
+   ],
+   "cite": {
+    "article": "第六条第2款",
+    "quote": "The High Court may, on its own motion or on application of any party to the proceedings, remove to the Supreme Court any question arising as to the interpretation or effect of the",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "有一般管辖权的法院审案时都可以判断。高等法院先审，可以上诉到最高法院，也可以把宪法问题移交最高法院。",
+    "en": "Any court of general jurisdiction may decide in a case. The High Court hears it first, with appeal to the Supreme Court, and may also pass constitutional questions to the Supreme Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第一条第4款",
+    "quote": "all persons directly affected by an alleged violation of this Constitution, whether by private individuals or public officials, shall have standing to complain of such violation",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第八条第15款",
+    "quote": "The Auditor-General shall audit the public funds and accounts of the Republic of the Marshall Islands",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七条第12款",
+    "quote": "the Ombudsman shall investigate and may prosecute any fraud, misuse of public funds, misconduct in office, abuse of office, bribery, corruption",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "监察专员，2025年公投加进宪法，负责查办民选官员和高级官员。",
+    "en": "The Ombudsman, added by the 2025 referendum, investigates elected and high officials."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "MH-20"
+   ],
+   "cite": {
+    "article": "第六条第5款",
+    "quote": "the Judicial Service Commission shall not receive any direction from the Cabinet or from any other authority or person",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ],
+   "cite": {
+    "article": "第五条第3款",
+    "quote": "The President shall be the Head of State of the Republic of the Marshall Islands.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MH-05"
+   ],
+   "note": {
+    "zh": "宪法没有写“政府首脑”，但写总统主持内阁会议，没有另设总理。",
+    "en": "The Constitution does not say “head of government”, but the President presides over the Cabinet and there is no prime minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ],
+   "note": {
+    "zh": "读了第五条第3、4款，没有写投几轮。",
+    "en": "Art. V, ss. 3 and 4 do not say how many rounds are held."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ],
+   "note": {
+    "zh": "没有写年数。每次大选后的第一次会议都要重新选总统。",
+    "en": "No number of years is given. The President is elected again at the first meeting after each general election."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01",
+    "MH-07"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去总统，只能通过不信任案。",
+    "en": "No one can remove the President by a simple decision; only a no-confidence vote applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MH-07"
+   ],
+   "note": {
+    "zh": "对内阁的不信任案通过，视为总统辞职。十四天内没有选出总统的，表决失效。",
+    "en": "A no-confidence vote in the Cabinet counts as the President's resignation. It lapses if no President is elected within 14 days."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "MH-09"
+   ],
+   "note": {
+    "zh": "部长不足六人，总统三十天内没有补提名，视为辞职。",
+    "en": "If ministers fall below six and the President names no one within 30 days, the President is deemed to have resigned."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MH-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MH-01",
+    "MH-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "otherStandIn",
+   "basis": "law",
+   "claims": [
+    "MH-10"
+   ],
+   "note": {
+    "zh": "由议长任命一名部长代行。",
+    "en": "The Speaker appoints a minister to act."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-01",
+    "MH-03"
+   ],
+   "note": {
+    "zh": "总统自己主持内阁，由议会选出，记在总统的产生办法里。部长由议长照总统的提名任命，不经议会表决。",
+    "en": "The President, elected by the Nitijela, heads the Cabinet; see how the President is chosen. The Speaker appoints ministers as the President names them, without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MH-07",
+    "MH-08"
+   ],
+   "note": {
+    "zh": "总统视为已辞职，内阁留任到继任者获得任命。十四天内没有选出总统的，表决和辞职都失效。",
+    "en": "The President is deemed to have resigned and the Cabinet stays until successors are appointed. If no President is elected within 14 days, the vote and the resignation lapse."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-07",
+    "MH-08"
+   ],
+   "note": {
+    "zh": "读了第五条第7款。表决时不用提出接任人，但十四天内没有选出总统，表决就失效。",
+    "en": "Art. V, s. 7 does not require naming a successor at the vote, but the vote lapses if no President is elected within 14 days."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "MH-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ],
+   "note": {
+    "zh": "另有酋长委员会，只能请议会重新考虑部分法案，不算第二院。",
+    "en": "There is also a Council of Iroij, which can only ask the Nitijela to reconsider some bills; it is not a second chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MH-11"
+   ],
+   "note": {
+    "zh": "只限两种情形：不信任案两次通过又两次失效，或者三十天内没有任命内阁。",
+    "en": "Only in two cases: two no-confidence votes that lapsed, or no Cabinet within 30 days."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ],
+   "cite": {
+    "article": "第四条第2款",
+    "quote": "every qualified voter shall have the right to vote for as many candidates as there are seats to be filled",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "十九个选区各选一人。",
+    "en": "Nineteen districts elect one member each."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MH-12",
+    "MH-13"
+   ],
+   "note": {
+    "zh": "每名选民只在一个选区投票。",
+    "en": "Each voter votes in only one district."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 19,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "MH-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MH-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现条文列明的情形，席位就空缺，例如连续二十个会议日未经准许缺席。有争议的由高等法院裁定。",
+    "en": "The seat falls vacant in listed cases, such as absence without leave for 20 sitting days in a row. The High Court settles disputes."
+   },
+   "complete": true
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 5
+   },
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ],
+   "cite": {
+    "article": "第四条第2款",
+    "quote": "every qualified voter shall have the right to vote for as many candidates as there are seats to be filled",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "五个选区各选二至五人，共十四人。",
+    "en": "Five districts elect two to five members each, 14 in all."
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MH-12",
+    "MH-13"
+   ],
+   "note": {
+    "zh": "每名选民只在一个选区投票。",
+    "en": "Each voter votes in only one district."
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第2款",
+    "quote": "every qualified voter shall have the right to vote for as many candidates as there are seats to be filled",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 14,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "MH-14"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MH-13"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-12"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第6款",
+    "quote": "The seat of any member of the Nitijela shall become vacant if, and only if",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现条文列明的情形，席位就空缺，例如连续二十个会议日未经准许缺席。有争议的由高等法院裁定。",
+    "en": "The seat falls vacant in listed cases, such as absence without leave for 20 sitting days in a row. The High Court settles disputes."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-18"
+   ],
+   "note": {
+    "zh": "读了第四条第21款。议长签证后法案就成为法律，没有交总统签署或退回这一步。",
+    "en": "Under art. IV, s. 21 a bill becomes law once the Speaker certifies it; it does not go to the President for signature or return."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "MH-19"
+   ],
+   "cite": {
+    "article": "第一条第2款",
+    "quote": "which is inconsistent with this Constitution, shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "抵触的部分无效。",
+    "en": "Void to the extent of the inconsistency."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MH-24"
+   ],
+   "note": {
+    "zh": "修正案由专门选出的制宪会议提出，不由议会表决。议会立法召开制宪会议要全体议员三分之二赞成，也可以由公投决定召开。",
+    "en": "Amendments come from a specially elected convention, not a vote in the Nitijela. Calling one takes two-thirds of all members, or a referendum."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MH-24"
+   ]
+  },
+  {
+   "obj": "amendmentByNitijela",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MH-23"
+   ],
+   "note": {
+    "zh": "二读和三读都要，中间至少隔六十天。",
+    "en": "Needed at both second and third reading, at least 60 days apart."
+   }
+  },
+  {
+   "obj": "amendmentByNitijela",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MH-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MH-22"
+   ]
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "emergencyRegime",
+   "cite": {
+    "article": "第二条第11款",
+    "quote": "except in time of war or imminent danger of war as certified by the Cabinet",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有紧急状态条款，只在两处提到战时。普通法律没有查。",
+    "en": "A search of the whole Constitution finds no emergency clause; war is mentioned only twice. Ordinary laws were not checked."
+   }
+  }
+ ]
+}

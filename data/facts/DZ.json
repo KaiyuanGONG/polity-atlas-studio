@@ -1,0 +1,1980 @@
+{
+ "country": "DZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "阿尔及利亚",
+   "en": "Algeria"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "chief",
+   "zh": "总理或政府首脑",
+   "en": "Prime Minister or Head of Government"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "gov",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parl",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lower",
+   "zh": "国民议会",
+   "en": "People’s National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesDomestic",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国内名单席位",
+   "en": "Domestic list seats"
+  },
+  {
+   "id": "deputiesAbroad",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "海外名单席位",
+   "en": "Overseas list seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "民族院",
+   "en": "Council of the Nation",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senateElected",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "民族院民选席位",
+   "en": "Elected seats of the Council of the Nation"
+  },
+  {
+   "id": "senateAppointed",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "民族院任命席位",
+   "en": "Appointed seats of the Council of the Nation"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces (wilayas)"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统提出，两院通过后交公投",
+   "en": "Presidential draft passed by both chambers and put to a referendum"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院四分之三票通过，免公投",
+   "en": "Passed by three quarters of both chambers without a referendum"
+  },
+  {
+   "id": "amendmentByMembers",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院四分之三议员向总统提议",
+   "en": "Proposal by three quarters of the members of both chambers"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "local",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergencyUrgency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态或戒严状态",
+   "en": "State of emergency or siege"
+  },
+  {
+   "id": "emergencyException",
+   "class": "emergencyRegime",
+   "zh": "非常状态",
+   "en": "State of exception"
+  },
+  {
+   "id": "emergencyMobilisation",
+   "class": "emergencyRegime",
+   "zh": "总动员",
+   "en": "General mobilisation"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة الأولى",
+    "quote": "وهي وحدة لا تتجزأ",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 18",
+    "quote": "تقوم العلاقات بين الدولة والجماعات المحلية على مبادئ اللامركزية وعدم التركيز",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在第一编总则里。",
+    "en": "In Title One, among the general principles."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة الأولى",
+    "quote": "الجزائر جمهورية",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文和2026年修正，没有写行政权属于谁。第91、112、141条把规章权、主持会议、执行法律分别写给总统和总理或政府首脑。",
+    "en": "A search of the full constitution and the 2026 amendment finds no clause vesting executive power. Articles 91, 112 and 141 divide regulatory power, chairing of meetings and execution of laws between the President and the Prime Minister or Head of Government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "DZ-23"
+   ],
+   "note": {
+    "zh": "第57条写组党权受到承认和保障，组织法不得损害组党自由。",
+    "en": "Article 57 recognises and guarantees the right to form parties and bars the organic law from impairing that freedom."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "DZ-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索了宪法全文，没有写普通法院可以认定法律违宪；个案抗辩由最高法院或国务委员会移送。",
+    "en": "A search of the full constitution finds no power of ordinary courts to hold a law unconstitutional; pleas in a case are referred by the Supreme Court or the Council of State."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 164",
+    "quote": "يحمي القضاء المجتمع وحريات وحقوق المواطنين طبقا للدستور",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第168条另写法院审理对行政决定的诉讼。没有写专门的权利诉讼。",
+    "en": "Article 168 adds that courts hear challenges to administrative decisions. No separate rights action is provided."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "DZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 77",
+    "quote": "لكل مواطن الحق في تقديم ملتمسات إلى الإدارة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "可以就损害基本权利的行为向行政机关提出，机关须在合理期限内答复。",
+    "en": "May concern acts that infringe fundamental rights; the administration must reply within a reasonable time."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 199",
+    "quote": "مجلس المحاسبة مؤسسة عليا مستقلة للرقابة على الممتلكات والأموال",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Accounts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 200",
+    "quote": "السلطة الوطنية المستقلة للانتخابات مؤسسة مستقلة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家独立选举机构。2026年修正第202条后，物质准备由行政机关保障。",
+    "en": "The National Independent Authority for Elections. Since the 2026 amendment of Article 202 the administration provides the material preparation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 204",
+    "quote": "السلطة العليا للشفافية والوقاية من الفساد ومكافحته مؤسسة مستقلة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "透明和预防、打击腐败最高机构。",
+    "en": "The High Authority for Transparency, Prevention and Fight against Corruption."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "DZ-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会。",
+    "en": "The High Judicial Council."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 212",
+    "quote": "يتولى المجلس مهمة الرقابة والإنذار المبكر والتقييم في مجال احترام حقوق",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权委员会，条文写它是设在总统之下的咨询机构（第211条）。",
+    "en": "The National Human Rights Council, which Article 211 describes as an advisory body to the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ],
+   "cite": {
+    "article": "المادة 84",
+    "quote": "يجسد رئيس الجمهورية، رئيس الدولة، وحدة الأمة",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ],
+   "note": {
+    "zh": "选举法对各种选举用同一条选民年龄规定（第50条）。",
+    "en": "The election law sets one voting age for all elections (Article 50)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ],
+   "note": {
+    "zh": "连续或间隔都算，中途离任也算满一届。",
+    "en": "Consecutive or separate terms both count, and a term cut short counts as a full one."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-02",
+    "DZ-25"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有人能以决定免去总统。不能履职由两院联席会议认定。",
+    "en": "A search of the full constitution finds nobody who may dismiss the President by decision. Incapacity is declared by a joint sitting of parliament."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "DZ-02"
+   ],
+   "note": {
+    "zh": "因病不能履职：宪法法院以四分之三提议，两院联席会议以三分之二宣告，满45天仍未恢复即依同一程序出缺。叛国案归国家最高法庭审理（DZ-25），宪法没有写定罪后是否去职，组织法没有读到。",
+    "en": "Incapacity through illness: the Constitutional Court proposes by three quarters, a joint sitting declares it by two thirds, and after 45 days the office falls vacant by the same procedure. High treason goes to the High Court of the State (DZ-25); the constitution does not say whether conviction ends the term and the organic law was not read."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "DZ-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "DZ-09"
+   ],
+   "cite": {
+    "article": "المادة 103",
+    "quote": "يقود الحكومة وزير أول",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文写由总理或政府首脑领导政府，用哪个称呼看立法选举结果。部长会议由总统主持。",
+    "en": "The text has a Prime Minister or a Head of Government lead the government; which title applies depends on the legislative election. The President chairs the Council of Ministers."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DZ-03",
+    "DZ-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DZ-03",
+    "DZ-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-08",
+    "DZ-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有写年数。",
+    "en": "A search of the full constitution finds no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "otherDiscretion",
+   "basis": "law",
+   "claims": [
+    "DZ-03",
+    "DZ-04"
+   ],
+   "note": {
+    "zh": "看选举结果：出现支持总统的多数时，条文没有给人选标准（第105条）；出现另一个议会多数时，须从该多数中任命（第110条）。",
+    "en": "It depends on the election: with a presidential majority the text sets no criterion for the person (Article 105); with a different parliamentary majority the person must come from that majority (Article 110)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "DZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "DZ-07",
+    "DZ-08",
+    "DZ-13",
+    "DZ-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统可以免职；国民议会不批准计划、否决信任或通过不信任动议时，首脑须递交政府辞呈。",
+    "en": "The President may end the functions; the People’s National Assembly forces resignation by rejecting the plan, refusing confidence or passing a censure motion."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "DZ-07",
+    "DZ-08",
+    "DZ-13",
+    "DZ-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "DZ-08",
+    "DZ-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "DZ-08",
+    "DZ-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "DZ-06",
+    "DZ-07"
+   ],
+   "note": {
+    "zh": "总统先任命，再由国民议会表决行动计划或纲领。第一次不批准，政府辞职；第二次不批准，国民议会解散。条文没有写提交期限。",
+    "en": "The President appoints first and the People’s National Assembly then votes on the action plan or programme. After a first refusal the government resigns; after a second the chamber is dissolved. No deadline for submission is given."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "DZ-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府自己提出的信任案没通过时也须辞职，但总统可以在接受辞呈前解散国民议会（第111条）。",
+    "en": "If a confidence vote sought by the government fails it must also resign, but the President may dissolve the chamber before accepting (Article 111)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第107至113、161、162条，没有要求先定出接任人。",
+    "en": "Articles 107 to 113, 161 and 162 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 7,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-10"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 407,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "DZ-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先征询两院议长、宪法法院院长和总理或政府首脑。",
+    "en": "After consulting both Speakers, the President of the Constitutional Court and the Prime Minister or Head of Government."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "DZ-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第二次不批准行动计划或纲领时，条文写该院必须解散。",
+    "en": "The chamber must be dissolved if it refuses the plan or programme a second time."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 31
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-E03"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "DZ-E03",
+    "DZ-E04"
+   ],
+   "note": {
+    "zh": "海外选区由登记在驻外使领馆的选民投票，国内选区由本省选民投票，两组选民不同（选举组织法第158条）。",
+    "en": "The overseas constituencies are voted on by electors registered at diplomatic and consular posts, the domestic ones by electors of each province, so the two groups have different voters (organic election law, article 158)."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "DZ-E01"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ],
+   "note": {
+    "zh": "没有一份名单达到5%时，所有名单都参加分席。",
+    "en": "If no list reaches 5%, all lists share in the seats."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 395,
+   "basis": "law",
+   "claims": [
+    "DZ-E03"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "两院合计，连续或间隔都算。",
+    "en": "Terms in parliament count whether consecutive or separate."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 127",
+    "quote": "تجريده من عهدته",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117至132条，没有人能以决定免去议员。由本院表决或宪法法院宣告，记在 removalDecider。",
+    "en": "Articles 117 to 132 let nobody dismiss a member by decision. The chamber itself votes or the Constitutional Court declares the vacancy; see removalDecider."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 126",
+    "quote": "هذا السقوط بأغلبية أعضائه",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不符合或失去当选条件的，以及行为有损本院名誉的（第127条），由本院以全体过半数决定。",
+    "en": "The chamber decides by a majority of its members when a member lacks or loses eligibility, or has acted against its honour (Article 127)."
+   }
+  },
+  {
+   "obj": "deputiesDomestic",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 120",
+    "quote": "تعلن المحكمة الدستورية شغور المقعد بعد إخطارها وجوبا من رئيس الغرفة المعنية",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "自愿改变当选时所属政党的，任期依法终止，由宪法法院宣布席位空缺。",
+    "en": "A member who voluntarily leaves the party of election loses the seat by law and the Constitutional Court declares the vacancy."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-E04"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E02"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "DZ-E03",
+    "DZ-E04"
+   ],
+   "note": {
+    "zh": "海外选区由登记在驻外使领馆的选民投票，国内选区由本省选民投票，两组选民不同（选举组织法第158条）。",
+    "en": "The overseas constituencies are voted on by electors registered at diplomatic and consular posts, the domestic ones by electors of each province, so the two groups have different voters (organic election law, article 158)."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "DZ-11",
+    "DZ-E01"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "DZ-E01"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "DZ-E02"
+   ],
+   "note": {
+    "zh": "没有一份名单达到5%时，所有名单都参加分席。",
+    "en": "If no list reaches 5%, all lists share in the seats."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "DZ-E04"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "两院合计，连续或间隔都算。",
+    "en": "Terms in parliament count whether consecutive or separate."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-11"
+   ]
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 127",
+    "quote": "تجريده من عهدته",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117至132条，没有人能以决定免去议员。由本院表决或宪法法院宣告，记在 removalDecider。",
+    "en": "Articles 117 to 132 let nobody dismiss a member by decision. The chamber itself votes or the Constitutional Court declares the vacancy; see removalDecider."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 126",
+    "quote": "هذا السقوط بأغلبية أعضائه",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不符合或失去当选条件的，以及行为有损本院名誉的（第127条），由本院以全体过半数决定。",
+    "en": "The chamber decides by a majority of its members when a member lacks or loses eligibility, or has acted against its honour (Article 127)."
+   }
+  },
+  {
+   "obj": "deputiesAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 120",
+    "quote": "تعلن المحكمة الدستورية شغور المقعد بعد إخطارها وجوبا من رئيس الغرفة المعنية",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "自愿改变当选时所属政党的，任期依法终止，由宪法法院宣布席位空缺。",
+    "en": "A member who voluntarily leaves the party of election loses the seat by law and the Constitutional Court declares the vacancy."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 177,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "按民选118席占三分之二推算。",
+    "en": "Worked out from 118 elected seats being two thirds."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-15"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，解散的条文只写国民议会。",
+    "en": "A search of the full constitution finds dissolution provided only for the People’s National Assembly."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "DZ-12",
+    "DZ-E05"
+   ],
+   "note": {
+    "zh": "由本省的省议员和市镇议员选出。",
+    "en": "Elected by provincial and communal councillors."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "DZ-E05"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "DZ-E05"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateElected",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "DZ-E05"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-E05"
+   ],
+   "note": {
+    "zh": "第218条只写多名制投票，每人最多选几人没有写；条例和选举机构主席的决定没有读到。",
+    "en": "Article 218 only speaks of voting for several names and gives no maximum; the regulations and the authority’s decision could not be read."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 118,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "两院合计，连续或间隔都算。",
+    "en": "Terms in parliament count whether consecutive or separate."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 127",
+    "quote": "تجريده من عهدته",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117至132条，没有人能以决定免去议员。由本院表决或宪法法院宣告，记在 removalDecider。",
+    "en": "Articles 117 to 132 let nobody dismiss a member by decision. The chamber itself votes or the Constitutional Court declares the vacancy; see removalDecider."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 126",
+    "quote": "هذا السقوط بأغلبية أعضائه",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不符合或失去当选条件的，以及行为有损本院名誉的（第127条），由本院以全体过半数决定。",
+    "en": "The chamber decides by a majority of its members when a member lacks or loses eligibility, or has acted against its honour (Article 127)."
+   }
+  },
+  {
+   "obj": "senateElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 120",
+    "quote": "تعلن المحكمة الدستورية شغور المقعد بعد إخطارها وجوبا من رئيس الغرفة المعنية",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "自愿改变当选时所属政党的，任期依法终止，由宪法法院宣布席位空缺。",
+    "en": "A member who voluntarily leaves the party of election loses the seat by law and the Constitutional Court declares the vacancy."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 59,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ]
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "两院合计，连续或间隔都算。",
+    "en": "Terms in parliament count whether consecutive or separate."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "DZ-12"
+   ],
+   "note": {
+    "zh": "须从科学、专业、经济和社会领域的人士中选，条文没有写提名或同意。",
+    "en": "The persons must come from the scientific, professional, economic and social fields; the text mentions no nomination or consent."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 127",
+    "quote": "تجريده من عهدته",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117至132条，没有人能以决定免去议员。由本院表决或宪法法院宣告，记在 removalDecider。",
+    "en": "Articles 117 to 132 let nobody dismiss a member by decision. The chamber itself votes or the Constitutional Court declares the vacancy; see removalDecider."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 126",
+    "quote": "هذا السقوط بأغلبية أعضائه",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不符合或失去当选条件的，以及行为有损本院名誉的（第127条），由本院以全体过半数决定。",
+    "en": "The chamber decides by a majority of its members when a member lacks or loses eligibility, or has acted against its honour (Article 127)."
+   }
+  },
+  {
+   "obj": "senateAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 120",
+    "quote": "تعلن المحكمة الدستورية شغور المقعد بعد إخطارها وجوبا من رئيس الغرفة المعنية",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "自愿改变当选时所属政党的，任期依法终止，由宪法法院宣布席位空缺。",
+    "en": "A member who voluntarily leaves the party of election loses the seat by law and the Constitutional Court declares the vacancy."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "DZ-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-17"
+   ],
+   "note": {
+    "zh": "国民议会议员和民族院议员的三分之二。",
+    "en": "Two thirds of the members of each chamber."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 19",
+    "quote": "يمثل المجلس المنتخب قاعدة اللامركزية، ومكان مشاركة المواطنين في تسيير الشؤون العمومية",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法第16至19条只写参与管理公共事务，没有写规章权。省法没有读到。",
+    "en": "Articles 16 to 19 of the constitution speak only of managing public affairs and give no regulatory power. The law on provinces was not read."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ],
+   "cite": {
+    "article": "المادة 145",
+    "quote": "بأغلبية أعضائه الحاضرين بالنسبة لمشاريع القوانين العادية",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第219条写按普通立法的条件表决。第145条写民族院通过普通法律用到会议员过半数；国民议会要多少票，宪法没有写。",
+    "en": "Article 219 applies the conditions for ordinary legislation. Article 145 requires a majority of members present in the Council of the Nation; the constitution gives no figure for the People’s National Assembly."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ],
+   "note": {
+    "zh": "两院议员的四分之三票，并须宪法法院先出具附理由的意见。",
+    "en": "Three quarters of the votes of the members of both chambers, after a reasoned opinion of the Constitutional Court."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByMembers",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ],
+   "note": {
+    "zh": "两院联席会议的四分之三议员提出。",
+    "en": "Proposed by three quarters of the members of both chambers sitting together."
+   }
+  },
+  {
+   "obj": "amendmentByMembers",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "DZ-24"
+   ],
+   "note": {
+    "zh": "总统可以决定交不交公投；第222条只写经公投同意后颁布。",
+    "en": "The President may decide whether to put it to a referendum; Article 222 provides for promulgation only after approval there."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "DZ-22"
+   ],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "القرارات البلدية … بالتنظيمات العامة … قابلة للتنفيذ بعد شهر",
+    "source": "municipal"
+   },
+   "note": {
+    "zh": "宪法第16至19条只写参与管理公共事务，没有写规章权。市镇长可以发布含一般规定的决定，这项权力只来自普通法律（市镇法第96至99条），须先送省长。",
+    "en": "Articles 16–19 of the Constitution only speak of taking part in managing public affairs and give no regulatory power. The head of the municipal assembly may issue decisions with general provisions; this power comes only from ordinary law (Municipal Code, articles 96–99), and they are first sent to the wali."
+   }
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 97",
+    "quote": "حالة الطوارئ أو الحصار",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 97",
+    "quote": "لمدة أقصاها ثلاثون",
+    "source": "const"
+   },
+   "note": {
+    "zh": "延长须两院联席会议同意。",
+    "en": "Extension needs the approval of both chambers sitting together."
+   }
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 97",
+    "quote": "لا يمكن تمديد حالة الطوارئ أو الحصار، إلا بعد موافقة البرلمان المنعقد بغرفتيه المجتمعتين",
+    "source": "const"
+   },
+   "note": {
+    "zh": "延长须两院联席会议同意。首次宣布不用议会表决。",
+    "en": "Extension needs the approval of both chambers sitting together. The first declaration needs no vote in parliament."
+   }
+  },
+  {
+   "obj": "emergencyException",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 98",
+    "quote": "يقرر رئيس الجمهورية الحالة الاستثنائية إذا كانت البلاد مهددة بخطر داهم",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyException",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 98",
+    "quote": "لمدة أقصاها ستون",
+    "source": "const"
+   },
+   "note": {
+    "zh": "延长须两院联席会议的过半数议员同意。",
+    "en": "Extension needs the consent of a majority of the members of both chambers sitting together."
+   }
+  },
+  {
+   "obj": "emergencyException",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 98",
+    "quote": "لا يمكن تمديد مدة الحالة الاستثنائية إلا بعد موافقة أغلبية أعضاء غرفتي البرلمان",
+    "source": "const"
+   },
+   "note": {
+    "zh": "延长须两院联席会议的过半数议员同意。首次宣布不用议会表决。",
+    "en": "Extension needs the consent of a majority of the members of both chambers sitting together. The first declaration needs no vote in parliament."
+   }
+  },
+  {
+   "obj": "emergencyMobilisation",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 99",
+    "quote": "يقرر رئيس الجمهورية التعبئة العامة في مجلس الوزراء",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 100",
+    "quote": "رئيس الجمهورية الحرب، بعد اجتماع مجلس الوزراء",
+    "source": "const"
+   },
+   "complete": true
+  }
+ ]
+}

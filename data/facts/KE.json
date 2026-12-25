@@ -1,0 +1,2479 @@
+{
+ "country": "KE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "肯尼亚",
+   "en": "Kenya"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeatsConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会：选区席位",
+   "en": "National Assembly: constituency seats"
+  },
+  {
+   "id": "firstChamberSeatsWomen",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会：各郡女议员席位",
+   "en": "National Assembly: county women members"
+  },
+  {
+   "id": "firstChamberSeatsNominated",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会：政党提名席位",
+   "en": "National Assembly: party-nominated seats"
+  },
+  {
+   "id": "firstChamberSeatsSpeaker",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会：议长",
+   "en": "National Assembly: Speaker"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeatsCounty",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院：各郡席位",
+   "en": "Senate: county seats"
+  },
+  {
+   "id": "secondChamberSeatsNominated",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院：政党提名席位",
+   "en": "Senate: party-nominated seats"
+  },
+  {
+   "id": "secondChamberSeatsSpeaker",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院：议长",
+   "en": "Senate: Speaker"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "议会立法程序",
+   "en": "Law-making by Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律是否合宪",
+   "en": "Court review of laws",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionalAmendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会提出，不涉及列明事项",
+   "en": "Parliamentary initiative, other matters"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "entity": "amendmentReferendum",
+   "partOf": "amendment",
+   "zh": "议会提出，涉及列明事项",
+   "en": "Parliamentary initiative, listed matters"
+  },
+  {
+   "id": "amendmentByInitiative",
+   "class": "amendmentRoute",
+   "entity": "popularInitiative",
+   "partOf": "amendment",
+   "zh": "民众提出，议会通过",
+   "en": "Popular initiative passed by Parliament"
+  },
+  {
+   "id": "amendmentByInitiativeReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "民众提出，须交公投",
+   "en": "Popular initiative put to a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各郡",
+   "en": "Counties",
+   "entity": "countyGovernment"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 10(2)(a)",
+    "quote": "patriotism, national unity, sharing and devolution of power, the",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在国家价值和治理原则一条里。",
+    "en": "In the article on national values and principles of governance."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Preamble",
+    "quote": "determined to live in peace and unity as one indivisible sovereign",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在序言里，说的是“不可分的主权民族（nation）”，没有自称单一制国家。",
+    "en": "Only in the preamble, and of an indivisible sovereign nation. The text does not call itself a unitary state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 4(1)",
+    "quote": "Kenya is a sovereign Republic.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "KE-05"
+   ],
+   "cite": {
+    "article": "Art. 131(1)(b)",
+    "quote": "exercises the executive authority of the Republic, with the",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第131条写总统行使共和国的行政权，由副总统和内阁部长协助。第130条另写全国行政机关由总统、副总统和其余内阁成员组成。",
+    "en": "Article 131 says the President exercises executive authority with the assistance of the Deputy President and Cabinet Secretaries. Article 130 says the national executive comprises the President, the Deputy President and the rest of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38(1)(a)",
+    "quote": "to form, or participate in forming, a political party;",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "政党的基本要求写在第91条。",
+    "en": "Article 91 sets basic requirements for parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "KE-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "高等法院裁判，可上诉至上诉法院和最高法院。",
+    "en": "The High Court decides, with appeals to the Court of Appeal and the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22(1)",
+    "quote": "Every person has the right to institute court proceedings claiming that a right or fundamental freedom in the Bill of Rights has been denied, violated or infringed, or is threatened.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 59(2)(e)",
+    "quote": "to receive and investigate complaints about alleged abuses of human rights and take steps to secure appropriate redress where human rights have been violated",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权与平等委员会。",
+    "en": "Kenya National Human Rights and Equality Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 229(4)",
+    "quote": "Auditor-General shall audit and report, in respect of that financial year",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 59(1), (2)(d)",
+    "quote": "to monitor, investigate and report on the observance of human rights in all spheres of life in the Republic",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家人权与平等委员会。",
+    "en": "Kenya National Human Rights and Equality Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 59(2)(i)",
+    "quote": "to investigate complaints of abuse of power, unfair treatment, manifest injustice or unlawful, oppressive, unfair or unresponsive official conduct",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "同一委员会的职能。第59条第4款允许议会把它分成几个机构。",
+    "en": "A function of the same Commission. Article 59(4) lets Parliament split it into two or more."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 88(1), (4)",
+    "quote": "The Commission is responsible for conducting or supervising referenda and elections to any elective body or office established by this Constitution",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "独立选举与边界委员会。",
+    "en": "Independent Electoral and Boundaries Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 79",
+    "quote": "Parliament shall enact legislation to establish an independent ethics and anti-corruption commission",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由议会立法设立，地位同第十五章的委员会。",
+    "en": "Set up by legislation, with the status of a Chapter Fifteen commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 231(3)",
+    "quote": "The Central Bank of Kenya shall not be under the direction or control of any person or authority in the exercise of its powers or in the performance of its functions.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "KE-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法服务委员会。",
+    "en": "Judicial Service Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 34(5)",
+    "quote": "set media standards and regulate and monitor compliance with those standards",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由议会立法设立，须不受政府和政治、商业利益控制。",
+    "en": "Set up by legislation and independent of government, political and commercial control."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "KE-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "KE-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "KE-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "KE-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KE-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "judgment",
+   "claims": [
+    "KE-02"
+   ],
+   "note": {
+    "zh": "条文写“全部所投票”，最高法院认定只算有效票。",
+    "en": "The text says all the votes cast. The Supreme Court held that only valid votes count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "spreadCondition",
+   "basis": "law",
+   "claims": [
+    "KE-02"
+   ],
+   "note": {
+    "zh": "还须在半数以上的郡各得至少25%的票。",
+    "en": "At least 25% of the votes in each of more than half of the counties is also needed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "KE-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "KE-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KE-34"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "KE-01"
+   ],
+   "note": {
+    "zh": "条文写任期到下一位当选总统宣誓为止，大选每五年一次。",
+    "en": "The term runs until the next elected President is sworn in, and general elections are held every fifth year."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142(2)",
+    "quote": "A person shall not hold office as President for more than two terms.",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写总共不得超过两届，没有另写连续届数。",
+    "en": "The text caps the total at two terms and sets no separate rule on consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-11",
+    "KE-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只有第144、145条两条路。",
+    "en": "Nobody can dismiss the President by decision. Only Articles 144 and 145 apply."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "KE-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "弹劾。先由国民议会全体成员三分之二通过指控，再由参议院全体成员三分之二认定。",
+    "en": "Impeachment. The National Assembly first passes the charges by two thirds of all members; the Senate upholds them by two thirds of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "KE-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不能履职。先由五人特别庭认定，再由国民议会全体成员过半数批准。",
+    "en": "Incapacity. A five-member tribunal reports first; a majority of all National Assembly members ratifies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "KE-10",
+    "KE-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-05"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，没有这一步。内阁部长任命须国民议会同意。",
+    "en": "The President heads the government, so there is no such step. Cabinet Secretaries need the National Assembly’s approval."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "KE-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国民议会可以列明的违法或失职理由，过半数决议要求总统免去某位内阁部长，总统必须照办（第152条第6至10款）。检索全文，没有针对整个内阁的不信任表决。",
+    "en": "On listed grounds of wrongdoing the National Assembly may, by majority resolution, require the President to dismiss a Cabinet Secretary, and the President must do so (Article 152(6)–(10)). A search of the whole text finds no vote against the Cabinet as a whole."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "KE-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KE-16",
+    "KE-17"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "KE-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会没有按高等法院命令制定宪法要求的法律时，首席大法官须建议总统解散议会，总统必须照办（第261条第7款）。意思出自首席大法官，取值里没有单独一项，归入法院。没有别的提前解散途径。",
+    "en": "If Parliament fails to pass a law the Constitution requires after a High Court order, the Chief Justice must advise the President to dissolve Parliament, and the President must do so (Article 261(7)). The decision comes from the Chief Justice; no value names that office, so it is placed under the courts. There is no other route to early dissolution."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberIdle",
+   "basis": "law",
+   "claims": [
+    "KE-14"
+   ],
+   "note": {
+    "zh": "议会没有按高等法院命令制定宪法要求的法律。",
+    "en": "Parliament fails to enact legislation the Constitution requires after a High Court order."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "This is the logical meaning to be attributed to the words greatest number of votes. It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "宪法第97、98条只写由登记选民选出，没有写怎样算当选。最高法院在郡长选举案里说，除总统选举外，各项选举都是得票最多者当选。手上没有《选举法》。",
+    "en": "Articles 97 and 98 only say registered voters elect the members, not how the winner is decided. In a case about a county governor, the Supreme Court said every election except the presidential one goes to the candidate with the most votes. The Elections Act is not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "依据同一判决：票多即可，不看差距，所以投一次就定。第二轮只写在总统选举一条（第138条第5款）。",
+    "en": "From the same judgment: the most votes is enough whatever the margin, so one round decides. Only the presidential article provides for a second round (Article 138(5))."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ],
+   "note": {
+    "zh": "本组各选区自己定当选人。政党提名席位再按各党已得席位分。",
+    "en": "Each constituency settles its own winner. Party-nominated seats are then shared by seats already won."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 290,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KE-34"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 102(1)",
+    "quote": "The term of each House of Parliament expires on the date of the next general election.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选在每第五年八月举行（第101条第1款）。战时可延长，累计不超过十二个月。",
+    "en": "General elections are held in August of every fifth year (Article 101(1)). The term may be extended in wartime by up to twelve months in total."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "The office of a member of Parliament becomes vacant--",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Article 103 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 104(1)",
+    "quote": "The electorate under Articles 97 and 98 have the right to recall the member of Parliament representing their constituency before the end of the term",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "理由和程序由法律规定，手上没有那部法律。",
+    "en": "Grounds and procedure are left to legislation, which is not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)(e)",
+    "quote": "as a member of a political party, the member resigns from that party or is deemed to have resigned from the party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退党、缺席八次会议、失去资格等情形出现即出缺。有争议的由高等法院裁定（第105条）。",
+    "en": "The seat falls vacant on leaving the party, missing eight sittings or losing eligibility, among others. The High Court settles disputes (Article 105)."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "This is the logical meaning to be attributed to the words greatest number of votes. It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "宪法第97、98条只写由登记选民选出，没有写怎样算当选。最高法院在郡长选举案里说，除总统选举外，各项选举都是得票最多者当选。手上没有《选举法》。",
+    "en": "Articles 97 and 98 only say registered voters elect the members, not how the winner is decided. In a case about a county governor, the Supreme Court said every election except the presidential one goes to the candidate with the most votes. The Elections Act is not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "依据同一判决：票多即可，不看差距，所以投一次就定。第二轮只写在总统选举一条（第138条第5款）。",
+    "en": "From the same judgment: the most votes is enough whatever the margin, so one round decides. Only the presidential article provides for a second round (Article 138(5))."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ],
+   "note": {
+    "zh": "本组各选区自己定当选人。政党提名席位再按各党已得席位分。",
+    "en": "Each constituency settles its own winner. Party-nominated seats are then shared by seats already won."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forWomen",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 47,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KE-34"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 102(1)",
+    "quote": "The term of each House of Parliament expires on the date of the next general election.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选在每第五年八月举行（第101条第1款）。战时可延长，累计不超过十二个月。",
+    "en": "General elections are held in August of every fifth year (Article 101(1)). The term may be extended in wartime by up to twelve months in total."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "The office of a member of Parliament becomes vacant--",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Article 103 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 104(1)",
+    "quote": "The electorate under Articles 97 and 98 have the right to recall the member of Parliament representing their constituency before the end of the term",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "理由和程序由法律规定，手上没有那部法律。",
+    "en": "Grounds and procedure are left to legislation, which is not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)(e)",
+    "quote": "as a member of a political party, the member resigns from that party or is deemed to have resigned from the party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退党、缺席八次会议、失去资格等情形出现即出缺。有争议的由高等法院裁定（第105条）。",
+    "en": "The seat falls vacant on leaving the party, missing eight sittings or losing eligibility, among others. The High Court settles disputes (Article 105)."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "allottedToParties",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97(1)(c)",
+    "quote": "twelve members nominated by parliamentary political parties according to their proportion of members of the National Assembly in accordance with Article 90",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有单独的选票。按各党在本院选区席位中已得的席数分，由政党名单依次递补。",
+    "en": "There is no separate ballot. Seats are shared by the constituency seats each party has won in this House and filled from party lists."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97(1)(c)",
+    "quote": "twelve members nominated by parliamentary political parties according to their proportion of members of the National Assembly in accordance with Article 90",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按各党已得席位分，不按票。",
+    "en": "By seats won, not by votes."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 102(1)",
+    "quote": "The term of each House of Parliament expires on the date of the next general election.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选在每第五年八月举行（第101条第1款）。战时可延长，累计不超过十二个月。",
+    "en": "General elections are held in August of every fifth year (Article 101(1)). The term may be extended in wartime by up to twelve months in total."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "The office of a member of Parliament becomes vacant--",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Article 103 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)(e)",
+    "quote": "as a member of a political party, the member resigns from that party or is deemed to have resigned from the party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退党、缺席八次会议、失去资格等情形出现即出缺。有争议的由高等法院裁定（第105条）。",
+    "en": "The seat falls vacant on leaving the party, missing eight sittings or losing eligibility, among others. The High Court settles disputes (Article 105)."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法把选举办法交给本院议事规则，没有写要多少票。手上没有议事规则。",
+    "en": "The Constitution leaves the method to the House’s Standing Orders and gives no majority. The Standing Orders are not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法把选举办法交给本院议事规则，没有写投几轮。手上没有议事规则。",
+    "en": "The Constitution leaves the method to the House’s Standing Orders and gives no number of rounds. The Standing Orders are not at hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只选一个人，不按名单分席位。",
+    "en": "One person is chosen, so no seats are shared out by list."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由本院从议员以外的人里选出，当然是本院成员。",
+    "en": "Elected by the House from outside its members and a member ex officio."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数，到选举后新一届本院首次开会为止。",
+    "en": "No number of years. The office ends when a new House first meets after an election."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第106条只写本院决议罢免，没有人能以决定免去。",
+    "en": "Article 106 provides only for removal by the House."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSpeaker",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(c)",
+    "quote": "if the relevant House so resolves by resolution supported by the votes of at least two-thirds of its members",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "KE-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会没有按高等法院命令制定宪法要求的法律时，首席大法官须建议总统解散议会，总统必须照办（第261条第7款）。意思出自首席大法官，取值里没有单独一项，归入法院。没有别的提前解散途径。",
+    "en": "If Parliament fails to pass a law the Constitution requires after a High Court order, the Chief Justice must advise the President to dissolve Parliament, and the President must do so (Article 261(7)). The decision comes from the Chief Justice; no value names that office, so it is placed under the courts. There is no other route to early dissolution."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberIdle",
+   "basis": "law",
+   "claims": [
+    "KE-14"
+   ],
+   "note": {
+    "zh": "议会没有按高等法院命令制定宪法要求的法律。",
+    "en": "Parliament fails to enact legislation the Constitution requires after a High Court order."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "This is the logical meaning to be attributed to the words greatest number of votes. It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "宪法第97、98条只写由登记选民选出，没有写怎样算当选。最高法院在郡长选举案里说，除总统选举外，各项选举都是得票最多者当选。手上没有《选举法》。",
+    "en": "Articles 97 and 98 only say registered voters elect the members, not how the winner is decided. In a case about a county governor, the Supreme Court said every election except the presidential one goes to the candidate with the most votes. The Elections Act is not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "judgment",
+   "claims": [],
+   "cite": {
+    "article": "Munya v Kithinji (Supreme Court), para. 201, quoted at (2013–2022) 1 KLR (PEP) 825",
+    "quote": "It matters not how wide or small the margin of victory is. Indeed, this is the requirement in all the elections other than a Presidential election",
+    "source": "petitionReports"
+   },
+   "note": {
+    "zh": "依据同一判决：票多即可，不看差距，所以投一次就定。第二轮只写在总统选举一条（第138条第5款）。",
+    "en": "From the same judgment: the most votes is enough whatever the margin, so one round decides. Only the presidential article provides for a second round (Article 138(5))."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ],
+   "note": {
+    "zh": "本组各选区自己定当选人。政党提名席位再按各党已得席位分。",
+    "en": "Each constituency settles its own winner. Party-nominated seats are then shared by seats already won."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 47,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KE-34"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 102(1)",
+    "quote": "The term of each House of Parliament expires on the date of the next general election.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选在每第五年八月举行（第101条第1款）。战时可延长，累计不超过十二个月。",
+    "en": "General elections are held in August of every fifth year (Article 101(1)). The term may be extended in wartime by up to twelve months in total."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "The office of a member of Parliament becomes vacant--",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Article 103 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 104(1)",
+    "quote": "The electorate under Articles 97 and 98 have the right to recall the member of Parliament representing their constituency before the end of the term",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "理由和程序由法律规定，手上没有那部法律。",
+    "en": "Grounds and procedure are left to legislation, which is not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsCounty",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)(e)",
+    "quote": "as a member of a political party, the member resigns from that party or is deemed to have resigned from the party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退党、缺席八次会议、失去资格等情形出现即出缺。有争议的由高等法院裁定（第105条）。",
+    "en": "The seat falls vacant on leaving the party, missing eight sittings or losing eligibility, among others. The High Court settles disputes (Article 105)."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "allottedToParties",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 98(1)(b)–(d), (2)",
+    "quote": "sixteen women members who shall be nominated by political parties according to their proportion of members of the Senate elected under clause (a) in accordance with Article 90",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有单独的选票。按各党在本院选区席位中已得的席数分，由政党名单依次递补。",
+    "en": "There is no separate ballot. Seats are shared by the constituency seats each party has won in this House and filled from party lists."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 98(1)(b)–(d), (2)",
+    "quote": "sixteen women members who shall be nominated by political parties according to their proportion of members of the Senate elected under clause (a) in accordance with Article 90",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按各党已得席位分，不按票。",
+    "en": "By seats won, not by votes."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ],
+   "note": {
+    "zh": "16名妇女，另有青年、残障人士代表各一男一女。",
+    "en": "Sixteen women, plus one man and one woman each for youth and for persons with disabilities."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 102(1)",
+    "quote": "The term of each House of Parliament expires on the date of the next general election.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选在每第五年八月举行（第101条第1款）。战时可延长，累计不超过十二个月。",
+    "en": "General elections are held in August of every fifth year (Article 101(1)). The term may be extended in wartime by up to twelve months in total."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99(1)",
+    "quote": "a person is eligible for election as a member of Parliament if the person",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第99、101至103条和全文检索，没有届数或累计年数限制。",
+    "en": "Articles 99 and 101 to 103 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KE-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)",
+    "quote": "The office of a member of Parliament becomes vacant--",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Article 103 lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103(1)(e)",
+    "quote": "as a member of a political party, the member resigns from that party or is deemed to have resigned from the party",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "退党、缺席八次会议、失去资格等情形出现即出缺。有争议的由高等法院裁定（第105条）。",
+    "en": "The seat falls vacant on leaving the party, missing eight sittings or losing eligibility, among others. The High Court settles disputes (Article 105)."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法把选举办法交给本院议事规则，没有写要多少票。手上没有议事规则。",
+    "en": "The Constitution leaves the method to the House’s Standing Orders and gives no majority. The Standing Orders are not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法把选举办法交给本院议事规则，没有写投几轮。手上没有议事规则。",
+    "en": "The Constitution leaves the method to the House’s Standing Orders and gives no number of rounds. The Standing Orders are not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只选一个人，不按名单分席位。",
+    "en": "One person is chosen, so no seats are shared out by list."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由本院从议员以外的人里选出，当然是本院成员。",
+    "en": "Elected by the House from outside its members and a member ex officio."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数，到选举后新一届本院首次开会为止。",
+    "en": "No number of years. The office ends when a new House first meets after an election."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(1)(a)",
+    "quote": "a Speaker for each House of Parliament, who shall be elected by that House in accordance with the Standing Orders",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(a), (c)",
+    "quote": "when a new House of Parliament first meets after an election",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第106条只写本院决议罢免，没有人能以决定免去。",
+    "en": "Article 106 provides only for removal by the House."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsSpeaker",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 106(2)(c)",
+    "quote": "if the relevant House so resolves by resolution supported by the votes of at least two-thirds of its members",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "KE-32"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KE-32"
+   ],
+   "note": {
+    "zh": "国民议会成员的三分之二。须参议院同意的法案，还要参议院各代表团的三分之二。只有不改或不完全采纳总统意见时才要这个多数。",
+    "en": "Two thirds of the members of the National Assembly, plus two thirds of the Senate delegations where the Senate’s approval is required. This applies when the bill is passed unchanged or without fully accommodating the reservations."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 14,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "KE-32"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "KE-21"
+   ],
+   "cite": {
+    "article": "Art. 2(4)",
+    "quote": "is void to the extent of the inconsistency",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KE-25"
+   ],
+   "note": {
+    "zh": "两院各算，二读和三读都要达到。",
+    "en": "In each House, at both second and third reading."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 255(3)(a), 256(4)",
+    "quote": "An amendment to this Constitution that does not relate to a matter specified in clause (1) shall be enacted either--",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KE-25"
+   ],
+   "note": {
+    "zh": "两院各算，二读和三读都要达到。",
+    "en": "In each House, at both second and third reading."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "KE-26"
+   ],
+   "note": {
+    "zh": "列明事项有十类，如领土、主权归属、权利法案、总统任期、地方分权。",
+    "en": "Ten listed matters, such as territory, the sovereignty of the people, the Bill of Rights, the President’s term and devolution."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KE-27"
+   ],
+   "note": {
+    "zh": "两院各算。先要一百万登记选民联署，并经过半数郡议会同意。",
+    "en": "In each House. One million registered voters must sign and a majority of county assemblies must approve first."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 257(9), 255(3)(b)",
+    "quote": "If Parliament passes the Bill, it shall be submitted to the President for assent in accordance with Articles 256 (4) and (5).",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只指不涉及第255条第1款列明事项、两院又都通过的。其余情形归另一条路。",
+    "en": "This covers only bills that touch no matter listed in Article 255(1) and pass both Houses. Other cases take the other route."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "unitsCounted",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KE-27"
+   ],
+   "note": {
+    "zh": "过半数的郡议会先同意，草案才送交议会。",
+    "en": "More than half of the county assemblies must approve before the draft goes to Parliament."
+   }
+  },
+  {
+   "obj": "amendmentByInitiativeReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 257(10)",
+    "quote": "If either House of Parliament fails to pass the Bill, or the Bill relates to a matter specified in 255 (1), the proposed amendment shall be submitted to the people in a referendum.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "两院仍要表决，但任何一院没有通过，草案照样交公投，所以没有非达到不可的票数。",
+    "en": "Both Houses still vote, but the draft goes to a referendum even if either House does not pass it, so no majority is required."
+   }
+  },
+  {
+   "obj": "amendmentByInitiativeReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 257(10)",
+    "quote": "If either House of Parliament fails to pass the Bill, or the Bill relates to a matter specified in 255 (1), the proposed amendment shall be submitted to the people in a referendum.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "任何一院没有通过，或涉及第255条第1款列明事项的，必须公投。",
+    "en": "A referendum is required if either House fails to pass the bill or it concerns a matter listed in Article 255(1)."
+   }
+  },
+  {
+   "obj": "amendmentByInitiativeReferendum",
+   "attr": "subnationalRatification",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "unitsCounted",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KE-27"
+   ],
+   "note": {
+    "zh": "过半数的郡议会先同意，草案才送交议会。",
+    "en": "More than half of the county assemblies must approve before the draft goes to Parliament."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "KE-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 255(1)(i)",
+    "quote": "the objects, principles and structure of devolved government",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "职能划分写在附表四。涉及地方分权的目标、原则和结构的修宪，须两院各三分之二通过并经公投，其中参议院代表各郡（第96条第1款）。与全国法律冲突时，列明情形下全国法律优先（第191条）。",
+    "en": "The division is in the Fourth Schedule. Amendments on the objects, principles and structure of devolution need two thirds of each House and a referendum; the Senate is the House that represents the counties (Article 96(1)). National law prevails over county law in listed cases (Article 191)."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 47,
+   "basis": "law",
+   "claims": [
+    "KE-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 186(1)",
+    "quote": "the functions and powers of the national government and the county governments, respectively, are as set out in the Fourth Schedule",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "47个郡权限相同。",
+    "en": "All 47 counties have the same powers."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 58(1), 132(4)(d)",
+    "quote": "A state of emergency may be declared only under Article 132 (4) (d)",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 58(2)(b)",
+    "quote": "for not longer than fourteen days from the date of the declaration, unless the National Assembly resolves to extend the declaration",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "首次延长须全体成员三分之二，以后每次须四分之三。",
+    "en": "The first extension needs two thirds of all members, later ones three quarters."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 14,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 58(2)(b)",
+    "quote": "for not longer than fourteen days from the date of the declaration",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "延长每次不超过两个月。",
+    "en": "Each extension is for up to two months."
+   }
+  }
+ ]
+}

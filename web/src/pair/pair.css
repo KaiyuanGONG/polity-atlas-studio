@@ -1,0 +1,25 @@
+/* 两国对比页 */
+.pr-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 620px); gap: 0 32px; align-items: end; } #page .pr-top h1 { margin: 0 0 4px; } .pr-bar .pairbar { max-width: none; }
+.pr-lead { margin: 18px 0 18px; max-width: 1060px; } .pr-lead > p:first-child { font-size: 21px; line-height: 1.7; } .pr-lead .small { font-size: 16px; line-height: 1.7; color: var(--soft); margin-top: 6px; } html:lang(en) .pr-lead > p:first-child { font-size: 20px; line-height: 1.6; }
+[aria-busy="true"] { visibility: hidden; }
+.pr-go { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin-bottom: 12px; scroll-margin-top: 10px; } .pr-go .btn { min-height: 44px; padding: 6px 20px 6px 16px; font-size: 16px; }
+.pr-models { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; } .pr-side { min-width: 0; }
+.pr-box { position: relative; width: 100%; aspect-ratio: 5 / 4; max-height: clamp(290px, 46vh, 600px); border: 1px solid var(--rule-2); border-radius: var(--r); overflow: hidden; background: #1b1420; } .pr-box .wait, .pr-none { height: 100%; display: grid; place-content: center; justify-items: center; text-align: center; padding: 16px; color: var(--soft); }
+.pr-line { min-height: 116px; padding: 10px 2px 0; } .pr-line .pl-say { font-size: 17px; line-height: 1.6; margin-bottom: 6px; }
+
+.pr-asks { margin-top: 30px; } #page .pr-asks h3 { font-size: 18px; color: var(--gold); margin: 22px 0 4px; }
+.pr-list > li { padding: 16px 0 18px; border-top: 1px solid var(--rule); } .pr-list h4 { font-size: 18px; line-height: 1.5; margin-bottom: 8px; }
+.pr-two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; } .pr-cell { min-width: 0; overflow-wrap: anywhere; } .pr-who { color: var(--gold); font-size: 15px; }
+.pr-kind { margin: 8px 0 2px; font-size: 14.5px; line-height: 1.6; } .pr-kind > div { display: grid; grid-template-columns: 13em 1fr; gap: 10px; padding: 2px 0 2px 14px; position: relative; } html:lang(en) .pr-kind > div { grid-template-columns: 15em 1fr; } .pr-kind dt { color: var(--dim); } .pr-kind .on::before { content: ""; position: absolute; left: 1px; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+.pr-asks > details { border-top: 1px solid var(--rule); } .pr-asks > details > summary { padding: 13px 4px; font-size: 18px; } .pr-asks > details > div { padding: 0 0 18px 18px; } .pr-asks > details > div > .small { margin-bottom: 10px; }
+
+@media (max-width: 1180px) { .pr-kind > div, html:lang(en) .pr-kind > div { grid-template-columns: 9.5em 1fr; } }
+@media (max-width: 1080px) { .pr-top { grid-template-columns: 1fr; gap: 12px; } .pr-line { min-height: 144px; } #page .pr-box .pm.small .pm-head h2 { font-size: 19px; } }
+@media (max-height: 480px) { .pr-box { max-height: max(200px, calc(100dvh - 180px)); } }
+@media (max-width: 900px), (max-height: 480px) { .pr-kind a { position: relative; display: inline-flex; min-height: 32px; align-items: center; } .pr-kind a::before { content: ""; position: absolute; inset: -6px -8px; } }
+@media (max-width: 719px) {
+  .pr-lead > p:first-child, html:lang(en) .pr-lead > p:first-child { font-size: 18px; } .pr-lead { margin: 18px 0 20px; }
+  .pr-models { grid-template-columns: 1fr; gap: 10px; } .pr-box { max-height: clamp(210px, 31dvh, 320px); } .pr-line { min-height: 104px; padding-top: 8px; } .pr-line .pl-say { font-size: 16px; }
+  .pr-two { grid-template-columns: 1fr; gap: 16px; } .pr-asks > details > div { padding-left: 0; }
+}
+@media (max-width: 480px) { #page .pr-box .pm.small .pm-head h2 { font-size: 17px; letter-spacing: .01em; } .pr-kind > div, html:lang(en) .pr-kind > div { grid-template-columns: 1fr; gap: 0; } }

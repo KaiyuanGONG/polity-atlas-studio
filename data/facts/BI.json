@@ -1,0 +1,2732 @@
+{
+ "country": "BI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "布隆迪",
+   "en": "Burundi"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "pm"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesElected",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "直选名单席位",
+   "en": "Directly elected list seats"
+  },
+  {
+   "id": "deputiesBalance",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "族群和性别增补席位",
+   "en": "Added seats for ethnic and gender balance"
+  },
+  {
+   "id": "deputiesTwa",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "特瓦族增补席位",
+   "en": "Added Twa seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senatorsElected",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "各省参议员",
+   "en": "Provincial senators"
+  },
+  {
+   "id": "senatorsTwa",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "特瓦族增补参议员",
+   "en": "Added Twa senators"
+  },
+  {
+   "id": "senatorsWomen",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "女性比例增补席位",
+   "en": "Added seats for women"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "law"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院表决",
+   "en": "Vote of both chambers"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Provinces"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统交公民投票",
+   "en": "Referendum called by the President"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "communes",
+   "zh": "市镇",
+   "en": "Communes"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "非常状态",
+   "en": "State of exception"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1er",
+    "quote": "Le Burundi est une République indépendante, souveraine, laïque, démocratique, unitaire et respectant sa diversité ethnique et religieuse.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "市镇是分权单位的说法写在第270条地方一章，不在总则。",
+    "en": "The description of communes as decentralised bodies is in Article 270, in the title on local authorities, not in the general principles."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1er",
+    "quote": "Le Burundi est une République indépendante",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第4条另写恢复君主制须经公投。",
+    "en": "Article 4 adds that restoring the monarchy would require a referendum."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "BI-08"
+   ],
+   "note": {
+    "zh": "原文称总统是“行政权首长”，由一名副总统协助。总理是政府首脑，政府执行总统确定的国家政策（第93、129、136条）。",
+    "en": "The text calls the President “chief of the executive power”, assisted by a Vice-President. The Prime Minister heads the Government, which carries out the policy set by the President (Articles 93, 129 and 136)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "BI-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ],
+   "note": {
+    "zh": "其他法院遇到违宪抗辩要中止审理，等宪法法院裁决（第236条）。",
+    "en": "Other courts must stay the case and await the Constitutional Court (Article 236)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ],
+   "note": {
+    "zh": "有利害关系的个人和法人可以直接起诉，或在案件中提出抗辩。",
+    "en": "Any interested person may apply directly or raise the point in a case."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ],
+   "note": {
+    "zh": "有利害关系的个人和法人可以直接起诉，或在案件中提出抗辩。",
+    "en": "Any interested person may apply directly or raise the point in a case."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 243",
+    "quote": "L'ombudsman reçoit les plaintes et mène des enquêtes concernant des fautes de gestion et des violations des droits des citoyens",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "监察专员，结果是向主管机关提建议。",
+    "en": "The Ombudsman, who makes recommendations to the authorities."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "Le pouvoir judiciaire, gardien des droits et des libertés publiques, assure le respect de ces droits et libertés dans les conditions prévues par la loi.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "条文只写司法机关守护权利和自由，没有写怎样提出。",
+    "en": "The text only makes the judiciary the guardian of rights and freedoms and does not say how a claim is brought."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 183",
+    "quote": "Il est créé une Cour des comptes chargée d'examiner et de certifier les comptes de tous les services publics.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第275条还列出五个全国委员会，包括全国传播委员会，但没有写职权，所以没有记。",
+    "en": "Article 275 also lists five national councils, including one for communication, without stating their powers, so they are not recorded here."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 243",
+    "quote": "L'ombudsman reçoit les plaintes et mène des enquêtes",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "Une commission électorale nationale indépendante, garantit la liberté, l'impartialité et l'indépendance du processus électoral.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 215",
+    "quote": "Le Conseil supérieur de la magistrature veille à la bonne administration de la justice.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "由总统主持（第224条）。",
+    "en": "Chaired by the President (Article 224)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BI-08"
+   ],
+   "note": {
+    "zh": "第96条称总统为国家元首。第129条称总理为政府首脑。",
+    "en": "Article 96 names the President as head of state. Article 129 names the Prime Minister as head of the Government."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ],
+   "note": {
+    "zh": "只有一名候选人的，选举法另有规定，见主张。",
+    "en": "The electoral code has a separate rule where there is only one candidate."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "BI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Nul ne peut exercer plus de deux mandats consécutifs.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第97条只限制连续任职。",
+    "en": "Article 97 limits only consecutive terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 97",
+    "quote": "Nul ne peut exercer plus de deux mandats consécutifs.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第97条只限制连续任职。",
+    "en": "Article 97 limits only consecutive terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 117, 121, 240",
+    "quote": "La haute trahison relève de la compétence de la Haute Cour de justice.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "通读全文，没有人能以一纸决定免去总统。",
+    "en": "The full text gives nobody the power to dismiss the President by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "BI-07"
+   ],
+   "note": {
+    "zh": "由最高法院和宪法法院合组。宪法法院另外确认职位出缺，条文没有把认定不能履职写成单独的罢免程序。",
+    "en": "The Supreme Court and the Constitutional Court sitting together. The Constitutional Court separately records a vacancy; the text sets out no removal procedure for incapacity."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "BI-06"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "叛国罪",
+    "en": "High treason"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-06"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "BI-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "earlyElection",
+   "basis": "law",
+   "claims": [
+    "BI-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-05"
+   ],
+   "note": {
+    "zh": "至少一个月。",
+    "en": "At least one month."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BI-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "BI-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BI-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BI-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 128 à 132",
+    "quote": "Le Premier Ministre est le Chef du Gouvernement.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第128至136条没有写年数。",
+    "en": "Articles 128 to 136 give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "BI-09",
+    "BI-10"
+   ],
+   "note": {
+    "zh": "人选须先由两院分别以全体议员过半数批准。",
+    "en": "Each chamber must first approve the nominee by an absolute majority of its members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 109, 123, 128 à 136",
+    "quote": "sur proposition du Premier Ministre, en consultation avec le Vice-Président, nomme les membres du Gouvernement et met fin à leurs fonctions.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第109条写总统按总理提议免去政府成员，没有写怎样免去总理本人。第123条只写总统可以免去副总统。",
+    "en": "Article 109 has the President dismiss members of the Government on the Prime Minister’s proposal and does not say how the Prime Minister may be dismissed. Article 123 provides for dismissal of the Vice-President only."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BI-07",
+    "BI-12"
+   ],
+   "note": {
+    "zh": "国民议会不信任案，或高等司法法院定罪。总统能否直接免去总理，条文没有写。",
+    "en": "A motion of no confidence in the National Assembly, or conviction by the High Court of Justice. The text does not say whether the President may dismiss the Prime Minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "basis": "law",
+   "claims": [
+    "BI-07",
+    "BI-12"
+   ],
+   "note": {
+    "zh": "国民议会不信任案，或高等司法法院定罪。总统能否直接免去总理，条文没有写。",
+    "en": "A motion of no confidence in the National Assembly, or conviction by the High Court of Justice. The text does not say whether the President may dismiss the Prime Minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BI-12"
+   ],
+   "note": {
+    "zh": "国民议会三分之二通过不信任案后须辞职。",
+    "en": "Must resign when two thirds of the National Assembly pass a motion of no confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "BI-09",
+    "BI-10"
+   ],
+   "note": {
+    "zh": "只表决总理人选，两院都要通过。",
+    "en": "Only the choice of Prime Minister is put to a vote, in both chambers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "BI-12"
+   ],
+   "note": {
+    "zh": "对总理的不信任案通过后，全体政府辞职。对个别成员的通过后，该成员辞职。第208条另写可对政府提出谴责案，没有写后果。",
+    "en": "A motion against the Prime Minister brings down the whole Government; one against a member removes that member. Article 208 also allows a censure motion against the Government without stating its effect."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "BI-12"
+   ],
+   "note": {
+    "zh": "对总理的不信任案通过后，全体政府辞职。对个别成员的通过后，该成员辞职。第208条另写可对政府提出谴责案，没有写后果。",
+    "en": "A motion against the Prime Minister brings down the whole Government; one against a member removes that member. Article 208 also allows a censure motion against the Government without stating its effect."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "resultNotWritten",
+   "basis": "law",
+   "claims": [
+    "BI-12"
+   ],
+   "note": {
+    "zh": "对总理的不信任案通过后，全体政府辞职。对个别成员的通过后，该成员辞职。第208条另写可对政府提出谴责案，没有写后果。",
+    "en": "A motion against the Prime Minister brings down the whole Government; one against a member removes that member. Article 208 also allows a censure motion against the Government without stating its effect."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 208",
+    "quote": "Dans ce cas, le Gouvernement présente obligatoirement sa démission.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第208条没有要求同时提出接任人。",
+    "en": "Article 208 does not require naming a successor."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-12"
+   ],
+   "note": {
+    "zh": "对个别政府成员是五分之三。",
+    "en": "Three fifths for an individual member."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "BI-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "collectiveResponsibility",
+   "basis": "law",
+   "claims": [
+    "BI-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BI-11"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "Le pouvoir législatif est exercé par le Parlement qui comprend deux chambres : l'Assemblée nationale et le Sénat.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 111,
+   "basis": "law",
+   "claims": [
+    "BI-E02",
+    "BI-E03",
+    "BI-E04"
+   ],
+   "note": {
+    "zh": "2025年选举后的人数。法定至少100名直选议员，增补数每届不同。",
+    "en": "The number after the 2025 election. The law requires at least 100 elected deputies and the number added varies."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BI-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "inDeadlock",
+   "basis": "law",
+   "claims": [
+    "BI-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "BI-14"
+   ],
+   "note": {
+    "zh": "总统参选连任时，行使非常权力期间，叛国指控程序未结束时，都不得解散。",
+    "en": "Not while the President is standing for re-election, during emergency powers, or while treason proceedings are pending."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barDuringProceedings",
+   "basis": "law",
+   "claims": [
+    "BI-14"
+   ],
+   "note": {
+    "zh": "总统参选连任时，行使非常权力期间，叛国指控程序未结束时，都不得解散。",
+    "en": "Not while the President is standing for re-election, during emergency powers, or while treason proceedings are pending."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "otherDissolutionBar",
+   "basis": "law",
+   "claims": [
+    "BI-14"
+   ],
+   "note": {
+    "zh": "总统参选连任时，行使非常权力期间，叛国指控程序未结束时，都不得解散。",
+    "en": "Not while the President is standing for re-election, during emergency powers, or while treason proceedings are pending."
+   }
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 16,
+    "max": 23
+   },
+   "basis": "law",
+   "claims": [
+    "BI-E02"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "BI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "本院只有这一组是选举产生的，其余由增补产生。",
+    "en": "This is the only group in the chamber filled by election; the others are co-opted."
+   }
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "BI-15",
+    "BI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BI-E01"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ],
+   "note": {
+    "zh": "独立候选人改为须得本选区40%的有效票。",
+    "en": "Independents instead need 40% of the valid votes in their constituency."
+   }
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 100,
+   "basis": "law",
+   "claims": [
+    "BI-E02"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BI-01"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-15",
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "allottedToParties",
+   "basis": "law",
+   "claims": [
+    "BI-E03"
+   ],
+   "note": {
+    "zh": "选民没有单独一票。选举委员会按比例把席位分给全国得票至少2%的政党，照封闭名单的次序取人（选举法典第108条）。",
+    "en": "No separate vote. The electoral commission allots the seats in proportion to parties with at least 2% of the national vote, following the order of their closed lists (Electoral Code, Art. 108)."
+   }
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "BI-E03"
+   ],
+   "note": {
+    "zh": "选民没有单独一票。选举委员会按比例把席位分给全国得票至少2%的政党，照封闭名单的次序取人（选举法典第108条）。",
+    "en": "No separate vote. The electoral commission allots the seats in proportion to parties with at least 2% of the national vote, following the order of their closed lists (Electoral Code, Art. 108)."
+   }
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0
+   },
+   "basis": "law",
+   "claims": [
+    "BI-E03"
+   ],
+   "note": {
+    "zh": "按需要增补，法律没有写上限，每届不同。2025年是8席。",
+    "en": "Added as needed; the law sets no ceiling and the number differs each term. There were 8 in 2025."
+   }
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-E03"
+   ]
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesBalance",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BI-E04"
+   ]
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forMinorities",
+   "basis": "law",
+   "claims": [
+    "BI-15",
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BI-E04"
+   ]
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-15"
+   ]
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 169, 170",
+    "quote": "pour un mandat de cinq ans",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "BI-E04"
+   ],
+   "note": {
+    "zh": "人选出自特瓦族代表性组织提交的名单。",
+    "en": "Chosen from lists submitted by representative Twa organisations."
+   }
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "deputiesTwa",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 208",
+    "quote": "Elle peut être dissoute par le Chef de l'Etat en cas de dysfonctionnement grave conduisant à la paralysie des activités du Gouvernement.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "通读全文，只写了解散国民议会，没有写解散参议院。第105、116、118条禁止解散时用的是“议会”一词。",
+    "en": "The full text provides for dissolving the National Assembly only. Articles 105, 116 and 118, which bar dissolution, use the word Parliament."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "BI-16",
+    "BI-E05"
+   ],
+   "note": {
+    "zh": "由本省各市镇议会的议员选出。",
+    "en": "Elected by commune councillors of the province."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "本院只有这一组是选举产生的，其余由增补产生。",
+    "en": "This is the only group in the chamber filled by election; the others are co-opted."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ],
+   "note": {
+    "zh": "第三轮。第二轮仍须过半，条文没有限制谁能参加。",
+    "en": "For the third round. The second still needs a majority and the text does not restrict who may stand."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BI-E05"
+   ],
+   "note": {
+    "zh": "第三轮。",
+    "en": "In the third round."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forMinorities",
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ],
+   "note": {
+    "zh": "每省两人须来自不同族群。",
+    "en": "The two from each province must come from different ethnic communities."
+   }
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 10,
+   "basis": "law",
+   "claims": [
+    "BI-16",
+    "BI-E02"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-15",
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ]
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forMinorities",
+   "basis": "law",
+   "claims": [
+    "BI-15",
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ]
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ],
+   "note": {
+    "zh": "只要求三人来自不同的省。",
+    "en": "The only condition is that the three come from different provinces."
+   }
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsTwa",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "allottedToParties",
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ],
+   "note": {
+    "zh": "选民没有单独一票。选举委员会按比例把席位分给得票至少2%的政党，并同政党商量人选（选举法典第142条）。",
+    "en": "No separate vote. The electoral commission allots the seats in proportion to parties with at least 2% of the votes and settles the names with them (Electoral Code, Art. 142)."
+   }
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ],
+   "note": {
+    "zh": "选民没有单独一票。选举委员会按比例把席位分给得票至少2%的政党，并同政党商量人选（选举法典第142条）。",
+    "en": "No separate vote. The electoral commission allots the seats in proportion to parties with at least 2% of the votes and settles the names with them (Electoral Code, Art. 142)."
+   }
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forWomen",
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ]
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0
+   },
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ],
+   "note": {
+    "zh": "女性不到30%才增补，法律没有写数目。2025年参议院选举的正式结果没有找到。",
+    "en": "Added only if women are under 30%; the law gives no number. No official result of the 2025 Senate election was found."
+   }
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BI-16"
+   ]
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 142",
+    "quote": "Le Sénat est composé de",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有届数限制。",
+    "en": "The full constitution contains no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-E06"
+   ]
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 161",
+    "quote": "Le mandat de député et celui de sénateur prend fin par le décès, la démission, l'incapacité permanente et l'absence injustifiée à plus d'un quart des séances d'une session",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "第153至161条没有让谁以决定免去议员。",
+    "en": "Articles 153 to 161 give nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "senatorsWomen",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 234",
+    "quote": "constater la vacance des sièges des parlementaires",
+    "source": "const"
+   },
+   "note": {
+    "zh": "长期无故缺席或出现组织法规定的失格情形时，任期终止（第161条），由宪法法院确认席位空缺。组织法没有读到。",
+    "en": "A seat ends for prolonged unexcused absence or a ground set by organic law (Article 161), and the Constitutional Court records the vacancy. The organic law was not available."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BI-18"
+   ],
+   "note": {
+    "zh": "可以只要求重议一部分。总统30天内不公布的，法律视为失效（第202条末款）。",
+    "en": "The request may cover part of the law. A law not promulgated within 30 days is deemed to lapse (Article 202, last paragraph)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-18"
+   ],
+   "note": {
+    "zh": "两院都要达到。原文写“五分之三的议员和五分之三的参议员”，没有写按全体还是按到场，这里按全体算。",
+    "en": "Both chambers must reach it. The text says three fifths of deputies and three fifths of senators without saying whether of all members or of those present; read here as all members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BI-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "BI-17"
+   ],
+   "note": {
+    "zh": "第197条写国民议会和参议院有提案权，第199条提到议员提出的法案。",
+    "en": "Article 197 gives the initiative to the two chambers and Article 199 refers to bills tabled by members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "BI-17"
+   ],
+   "note": {
+    "zh": "第197条写国民议会和参议院有提案权，第199条提到议员提出的法案。",
+    "en": "Article 197 gives the initiative to the two chambers and Article 199 refers to bills tabled by members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "BI-17"
+   ],
+   "note": {
+    "zh": "第197条写国民议会和参议院有提案权，第199条提到议员提出的法案。",
+    "en": "Article 197 gives the initiative to the two chambers and Article 199 refers to bills tabled by members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "BI-17"
+   ],
+   "note": {
+    "zh": "第197条写国民议会和参议院有提案权，第199条提到议员提出的法案。",
+    "en": "Article 197 gives the initiative to the two chambers and Article 199 refers to bills tabled by members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BI-19"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-19"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "billLapses",
+   "basis": "law",
+   "claims": [
+    "BI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ],
+   "note": {
+    "zh": "任何一院的四分之一。",
+    "en": "A quarter of either chamber."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BI-20"
+   ]
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "议院提出须全体议员过半数。",
+    "en": "A chamber proposes by an absolute majority of its members."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "议院提出须全体议员过半数。",
+    "en": "A chamber proposes by an absolute majority of its members."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedReligion",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "国家的世俗性。",
+    "en": "The secular character of the State."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "国家统一、民族凝聚、和解等原则和领土完整。",
+    "en": "National unity, the cohesion of the people, reconciliation and territorial integrity, among others."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "国民议会全体议员五分之四。参议院是三分之二。",
+    "en": "Four fifths of all deputies. The Senate requires two thirds."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 143",
+    "quote": "Le pouvoir exécutif est délégué, au niveau provincial, à un Gouverneur de province",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "省长由总统任命，经参议院确认。宪法没有设省议会。",
+    "en": "The governor is appointed by the President with confirmation by the Senate. The constitution provides no provincial council."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 144",
+    "quote": "Il est nommé par le président de la République après confirmation par le Sénat.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralAgentInUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 143",
+    "quote": "Le pouvoir exécutif est délégué, au niveau provincial, à un Gouverneur de province",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ],
+   "note": {
+    "zh": "第285条只写总统可以把修宪草案交公投，没有写议会先表决。",
+    "en": "Article 285 only says the President may submit a draft to a referendum and mentions no prior vote in Parliament."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "BI-24"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "BI-22"
+   ],
+   "note": {
+    "zh": "宪法写市镇由选出的议会监督行政长官管理，没有写制定规则。《市镇法》没有读到。",
+    "en": "The constitution has an elected council supervise the administrator and does not mention rule-making. The law on communes was not available."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BI-22"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "BI-22"
+   ],
+   "note": {
+    "zh": "由市镇议会从本会成员中选出。",
+    "en": "Elected by the communal council from among its members."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 116",
+    "quote": "le président de la république peut proclamer par décret-loi l'état d'exception et prendre toutes les mesures exigées par ces circonstances",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "须先正式征求政府、两院主席团、国家安全委员会和宪法法院意见。",
+    "en": "After formal consultation of the Government, the bureaux of both chambers, the National Security Council and the Constitutional Court."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 116",
+    "quote": "Le Parlement ne peut être dissout pendant l'exercice des pouvoirs exceptionnels.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "以法令宣布，期间不得解散议会。",
+    "en": "Declared by decree-law; Parliament may not be dissolved meanwhile."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 116",
+    "quote": "Le Parlement ne peut être dissout pendant l'exercice des pouvoirs exceptionnels.",
+    "source": "const",
+    "url": "https://courconstitutionnelle.gov.bi/wp-content/uploads/2023/08/CONSTITUTION-DU-BURUNDI.pdf（扫描件无文字层"
+   },
+   "note": {
+    "zh": "以法令宣布，期间不得解散议会。",
+    "en": "Declared by decree-law; Parliament may not be dissolved meanwhile."
+   }
+  }
+ ]
+}

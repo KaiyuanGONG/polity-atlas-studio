@@ -1,0 +1,1905 @@
+{
+ "country": "BZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "伯利兹",
+   "en": "Belize"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "君主",
+   "en": "Sovereign"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "gg",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "members",
+   "partOf": "firstChamber",
+   "zh": "选区议员",
+   "en": "Constituency members"
+  },
+  {
+   "id": "firstChamberSeatsExOfficio",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "院外议长",
+   "en": "Speaker from outside the House"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeatsPm",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "总理建议任命的参议员",
+   "en": "Senators appointed on the Prime Minister’s advice"
+  },
+  {
+   "id": "secondChamberSeatsOpposition",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "反对党领袖建议任命的参议员",
+   "en": "Senators appointed on the Opposition Leader’s advice"
+  },
+  {
+   "id": "secondChamberSeatsOrganisations",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "社会组织建议任命的参议员",
+   "en": "Senators appointed on the advice of social organisations"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bills",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款的路径",
+   "en": "Route for ordinary provisions"
+  },
+  {
+   "id": "amendmentByThreeQuarters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第69条和附表二所列条款的路径",
+   "en": "Route for section 69 and provisions listed in Schedule 2"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "市、镇和村（各设议会）",
+   "en": "Cities, towns and villages (each with a council)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "Belize shall be a sovereign",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有自称单一制或联邦的用词。第1条只写独立自主的国家。",
+    "en": "A search of the full Constitution finds no wording calling the state unitary or federal. Section 1 only calls it a sovereign state."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1(1)",
+    "quote": "Belize shall be a sovereign",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国名和第一编都没有写共和国或君主国。",
+    "en": "Neither the name nor Part I uses the word republic or monarchy."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "BZ-02"
+   ],
+   "note": {
+    "zh": "写在君主名下，总督可代为行使，一般须照内阁的建议办。",
+    "en": "Vested in the Sovereign. The Governor-General may exercise it and as a rule must act on the advice of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "BZ-23"
+   ],
+   "note": {
+    "zh": "写在结社自由一条里：可以组建或加入政党。",
+    "en": "Stated in the section on freedom of association: people may form or belong to political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "BZ-19"
+   ],
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院和加勒比法院。下级法院遇到重大的宪法解释问题，移送高等法院。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and the Caribbean Court of Justice. Lower courts refer substantial questions of interpretation to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "BZ-19"
+   ],
+   "note": {
+    "zh": "向高等法院申请。",
+    "en": "By application to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 120(1)–(2)",
+    "quote": "There shall be an Auditor-General whose office shall be a public office",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "审计长每年至少审计一次各机关账目。",
+    "en": "The Auditor-General audits public accounts at least once a year."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 88(1), (14)",
+    "quote": "the Commission shall not be subject to the direction or control of any other person or authority",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举和选区划界委员会，管选民登记、选举、公投和选区。",
+    "en": "The Elections and Boundaries Commission handles registration, elections, referendums and electoral divisions."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "BZ-32"
+   ],
+   "cite": {
+    "article": "s. 110E(1)",
+    "quote": "There shall be established for Belize a Judicial and Legal Services Commission",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "司法和法律服务委员会，对高等法院普通法官的任命提出建议，并任命裁判官。监察专员、廉政委员会和总合同监察长在宪法里只被提到，没有设立的专条，所以没有填。",
+    "en": "The Judicial and Legal Services Commission advises on other High Court justices and appoints magistrates. The Ombudsman, the Integrity Commission and the Contractor General are only mentioned in the Constitution, with no section setting them up, so they are not entered."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BZ-01",
+    "BZ-02"
+   ],
+   "note": {
+    "zh": "宪法没有用“国家元首”一词。条文写总督代表君主行使职权，行政权归君主，所以君主是元首。",
+    "en": "The Constitution does not use the words head of state. The Governor-General acts for the Sovereign, in whom executive authority is vested, so the Sovereign is the head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "BZ-25"
+   ],
+   "note": {
+    "zh": "继承顺序由王位继承的法律规定，本国宪法没有写。",
+    "en": "The order of succession is set by the laws on succession to the Crown. The Constitution does not state it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主的任期。",
+    "en": "A search of the full Constitution finds no term for the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去君主。",
+    "en": "A search of the full Constitution finds no power to dismiss the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主怎样提前离任。",
+    "en": "A search of the full Constitution finds nothing on the Sovereign leaving early."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "BZ-25"
+   ],
+   "note": {
+    "zh": "世袭君主按填法归这一项。条文只写继任者继承称号，没有写年限。",
+    "en": "Hereditary monarchs are recorded here. The text refers to heirs and successors and gives no number of years."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写任职多久由君主决定，没有写年数。",
+    "en": "The text has the Governor-General serve at the Sovereign’s pleasure and gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文只要求是伯利兹公民，由君主任命，没有写须根据谁的提名或建议。",
+    "en": "The text requires a Belizean citizen appointed by the Sovereign and does not require anyone’s nomination or advice."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "BZ-01"
+   ],
+   "cite": {
+    "article": "s. 30",
+    "quote": "hold office during Her Majesty’s pleasure",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BZ-05",
+    "BZ-06"
+   ],
+   "note": {
+    "zh": "内阁统一指挥和控制政府，由总理和其他部长组成。",
+    "en": "The Cabinet, made up of the Prime Minister and other ministers, has general direction and control of the government."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BZ-03",
+    "BZ-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-09",
+    "BZ-26"
+   ],
+   "note": {
+    "zh": "第37条没有写年数，任总理的总次数按议会届期计算。",
+    "en": "Section 37 gives no number of years. The limit on holding the office is counted in parliamentary terms."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BZ-03"
+   ],
+   "cite": {
+    "article": "s. 37(2)",
+    "quote": "who has previously held the office of the Prime Minister for three parliamentary terms, either consecutively",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按议会届期计算：任总理满三个议会届期的，不论是否连续，都不能再任命。",
+    "en": "Counted in parliamentary terms. A person who has held the office for three of them, consecutive or not, cannot be appointed again."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BZ-03"
+   ],
+   "cite": {
+    "article": "s. 37(2)",
+    "quote": "who has previously held the office of the Prime Minister for three parliamentary terms, either consecutively",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按议会届期计算：任总理满三个议会届期的，不论是否连续，都不能再任命。",
+    "en": "Counted in parliamentary terms. A person who has held the office for three of them, consecutive or not, cannot be appointed again."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "BZ-03",
+    "BZ-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "BZ-03",
+    "BZ-04"
+   ],
+   "note": {
+    "zh": "有政党得到多数议员支持时必须任命该党领袖；没有时，由总督判断谁可能得到多数支持。",
+    "en": "The leader of a party with majority support must be appointed. If there is none, the Governor-General judges who is likely to command a majority."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "BZ-09"
+   ],
+   "note": {
+    "zh": "众议院通过不信任决议满七天，总理没有辞职也没有建议解散的，总督必须免职。没有写别的免职权。",
+    "en": "If the Prime Minister neither resigns nor advises dissolution within seven days of a no-confidence resolution, the Governor-General must remove the Prime Minister. No other power of dismissal is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BZ-07",
+    "BZ-08",
+    "BZ-09"
+   ],
+   "note": {
+    "zh": "决议由出席并投票的议员过半数通过。总理可以在七天内改为建议解散议会，总督可以拒绝。",
+    "en": "The resolution needs a majority of members present and voting. Within seven days the Prime Minister may advise dissolution instead, which the Governor-General may refuse."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "BZ-26"
+   ],
+   "note": {
+    "zh": "大选后众议院首次开会前，总督通知将重新任命或另行任命总理时，原任期结束。人选仍看谁能得到多数议员支持。",
+    "en": "Between a general election and the first sitting of the House, the term ends when the Governor-General gives notice of a reappointment or of someone else’s appointment. The choice still depends on majority support."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "BZ-26"
+   ],
+   "note": {
+    "zh": "不因解散而失去众议院席位的，总理职位随之空缺。",
+    "en": "The office falls vacant if the Prime Minister loses the House seat for a reason other than dissolution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BZ-09",
+    "BZ-26"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-03",
+    "BZ-04",
+    "BZ-05"
+   ],
+   "note": {
+    "zh": "第37、40条没有要求议会表决。",
+    "en": "Sections 37 and 40 require no vote in Parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "BZ-07",
+    "BZ-08",
+    "BZ-09",
+    "BZ-27"
+   ],
+   "note": {
+    "zh": "总理七天内可以辞职，也可以建议解散；都不做的，总督必须免去总理，也可以自行解散议会。部长同时离任。",
+    "en": "Within seven days the Prime Minister may resign or advise dissolution. Failing both, the Governor-General must remove the Prime Minister and may also dissolve the Assembly. Ministers leave at the same time."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-07",
+    "BZ-09"
+   ],
+   "note": {
+    "zh": "第37条第4款没有要求先选定接任人。",
+    "en": "Section 37(4) does not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BZ-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "BZ-10"
+   ],
+   "note": {
+    "zh": "总督照总理的建议解散整个议会，两院同时解散。总督认为不解散也能维持政府、解散不合国家利益时，可以拒绝。",
+    "en": "The Governor-General dissolves the Assembly, both Houses together, on the Prime Minister’s advice, but may refuse if government can be carried on and dissolution would not be in the country’s interests."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "BZ-09",
+    "BZ-28"
+   ],
+   "note": {
+    "zh": "不信任决议后总理七天内既不辞职也不建议解散的，总督可以自行解散。总理职位空缺而短期内无人可任时，总督须解散。",
+    "en": "If the Prime Minister neither resigns nor advises dissolution within seven days of a no-confidence vote, the Governor-General may dissolve. If the office is vacant and nobody can be appointed within a reasonable time, the Governor-General must dissolve."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ],
+   "note": {
+    "zh": "一轮。得票相同时，三个月内在该选区重新投票。",
+    "en": "One round. If the leading candidates tie, the division votes again within three months."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ],
+   "cite": {
+    "article": "Election Rules, r. 10(1)",
+    "quote": "shall not vote for the election of more than one person, and shall mark a cross within the space opposite the name of the candidate",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BZ-14"
+   ],
+   "cite": {
+    "article": "Election Rules, r. 10(1)",
+    "quote": "shall not vote for the election of more than one person, and shall mark a cross within the space opposite the name of the candidate",
+    "source": "elections"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 31,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 56(1)",
+    "quote": "the House of Representatives shall consist of thirty-one members",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BZ-36"
+   ],
+   "note": {
+    "zh": "英联邦国家公民符合居住条件的也可以登记投票。",
+    "en": "Commonwealth citizens who meet the residence rules may also register."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BZ-12"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 59(2)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the Standing Orders of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第56至59A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 56 to 59A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 59(2)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the Standing Orders of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第56至59A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 56 to 59A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 59(2)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the Standing Orders of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第56至59A条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 56 to 59A."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-36"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 59(2)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the Standing Orders of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第59条列出失去席位的情形，没有让任何人决定免去议员。",
+    "en": "Section 59 lists how a seat is lost and gives nobody a power to dismiss a member."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "BZ-33"
+   ],
+   "cite": {
+    "article": "s. 59(2)",
+    "quote": "if he is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the Standing Orders of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第59条列明的情形即失去席位，例如失去公民身份、长期缺席、退党或转投另一阵营。有争议时由高等法院裁判。",
+    "en": "The seat is lost when a case listed in section 59 arises, such as loss of citizenship, prolonged absence, leaving the party or crossing the floor. Disputes go to the High Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "BZ-34"
+   ],
+   "note": {
+    "zh": "选区三成登记选民联署后举行罢免投票，至少六成五登记选民投票，过半数赞成即失去席位。",
+    "en": "After a petition by 30% of the division’s registered electors, a recall vote is held. It needs a 65% turnout and a majority in favour."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 1
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "众议院从议员以外选出议长时才有这一席。院外议长没有表决权（第73条第3款），议会解散时离任。",
+    "en": "This seat exists only when the House elects a Speaker from outside its membership. Such a Speaker has no vote (section 73(3)) and leaves at a dissolution."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第56、60条没有写年数。",
+    "en": "The seat goes with the office; sections 56 and 60 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第56、60条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Sections 56 and 60 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 56(2), 60(2), (4)(b)",
+    "quote": "he shall, by virtue of holding the office of Speaker, be a member of the House",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "BZ-10"
+   ],
+   "note": {
+    "zh": "总督照总理的建议解散整个议会，两院同时解散。总督认为不解散也能维持政府、解散不合国家利益时，可以拒绝。",
+    "en": "The Governor-General dissolves the Assembly, both Houses together, on the Prime Minister’s advice, but may refuse if government can be carried on and dissolution would not be in the country’s interests."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "BZ-09",
+    "BZ-28"
+   ],
+   "note": {
+    "zh": "不信任决议后总理七天内既不辞职也不建议解散的，总督可以自行解散。总理职位空缺而短期内无人可任时，总督须解散。",
+    "en": "If the Prime Minister neither resigns nor advises dissolution within seven days of a no-confidence vote, the Governor-General may dissolve. If the office is vacant and nobody can be appointed within a reasonable time, the Governor-General must dissolve."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ],
+   "note": {
+    "zh": "参议院议长从两院以外选出，没有表决权，条文没有把议长算进13席。",
+    "en": "The President of the Senate is elected from outside both Houses, has no vote and is not counted in the 13 seats."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BZ-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ],
+   "note": {
+    "zh": "总督须照总理的建议任命。",
+    "en": "The Governor-General must follow the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "if the Governor-General, acting in accordance with the advice of the Prime Minister in the",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总督照总理的建议宣布席位空缺。",
+    "en": "The Governor-General declares the seat vacant on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "if the Governor-General, acting in accordance with the advice of the Prime Minister in the",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由总理决定，总督宣布。",
+    "en": "The Prime Minister decides and the Governor-General makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(a)–(d)",
+    "quote": "if he ceases to be a citizen of Belize",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第64条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 64 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BZ-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ],
+   "note": {
+    "zh": "总督须照反对党领袖的建议任命。",
+    "en": "The Governor-General must follow the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "acting in accordance with the advice of the Leader of the Opposition in the case of a Senator appointed in accordance with that advice",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总督照反对党领袖的建议宣布席位空缺。",
+    "en": "The Governor-General declares the seat vacant on the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "acting in accordance with the advice of the Leader of the Opposition in the case of a Senator appointed in accordance with that advice",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由反对党领袖决定，总督宣布。",
+    "en": "The Leader of the Opposition decides and the Governor-General makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(a)–(d)",
+    "quote": "if he ceases to be a citizen of Belize",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第64条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 64 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ],
+   "note": {
+    "zh": "教会、工商界、工会与公民社会、非政府组织各1席。",
+    "en": "One seat each for the churches, business, unions with civil society, and non-governmental organisations."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BZ-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(1)",
+    "quote": "Every Senator shall vacate his seat in the Senate at the next dissolution of the National Assembly after his appointment",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第61至64条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 61 to 64."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "BZ-13"
+   ],
+   "note": {
+    "zh": "总督须照各组织的建议任命。组织十四天内不答复的，照咨询委员会的建议任命。",
+    "en": "The Governor-General must follow the advice of each organisation. If an organisation does not reply within 14 days, the advice of the Belize Advisory Council is followed."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "acting in accordance with the advice of any organization referred to in paragraphs (c), (d), (e) and (f)",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总督照原来提出建议的组织的建议宣布席位空缺。",
+    "en": "The Governor-General declares the seat vacant on the advice of the organisation that proposed the senator."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(e)",
+    "quote": "acting in accordance with the advice of any organization referred to in paragraphs (c), (d), (e) and (f)",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由原来提出建议的组织决定，总督宣布。",
+    "en": "The organisation that proposed the senator decides and the Governor-General makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOrganisations",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 64(2)(a)–(d)",
+    "quote": "if he ceases to be a citizen of Belize",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "出现第64条列明的情形，例如失去公民身份、长期缺席。",
+    "en": "When a case listed in section 64 arises, such as loss of citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "BZ-17"
+   ],
+   "note": {
+    "zh": "条文写总督表示同意或不予同意，一般须照内阁或获授权部长的建议。",
+    "en": "The Governor-General signifies assent or withholds it, normally on the advice of the Cabinet or an authorised minister."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BZ-17",
+    "BZ-18"
+   ],
+   "note": {
+    "zh": "第81条没有写不予同意以后议会怎样再通过。读了第77至81条。",
+    "en": "Section 81 does not say how Parliament may pass a bill again after assent is withheld. Read: sections 77 to 81."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BZ-19"
+   ],
+   "note": {
+    "zh": "只在抵触的范围内无效（第2条）。",
+    "en": "Void only to the extent of the inconsistency (section 2)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BZ-24"
+   ],
+   "note": {
+    "zh": "须众议院全体议员的三分之二。参议院按普通法案处理，众议院可以依第78、79条越过参议院。",
+    "en": "Two thirds of all members of the House. The Senate acts as on ordinary bills, and the House can override it under sections 78 and 79."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BZ-24"
+   ],
+   "cite": {
+    "article": "s. 69(9)",
+    "quote": "the provisions of this section are all-inclusive and exhaustive",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第69条写明本条列出的步骤就是全部，其中没有公民投票。",
+    "en": "Section 69 says its steps are exhaustive, and they do not include a referendum."
+   }
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BZ-24"
+   ],
+   "note": {
+    "zh": "须众议院全体议员的四分之三，提出和二读之间至少隔90天。基本权利一编还须参议院简单多数，众议院仍可依第78、79条越过。",
+    "en": "Three quarters of all members of the House, with at least 90 days between introduction and second reading. Changes to the part on rights also need a simple Senate majority, subject to sections 78 and 79."
+   }
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BZ-24"
+   ],
+   "cite": {
+    "article": "s. 69(9)",
+    "quote": "the provisions of this section are all-inclusive and exhaustive",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第69条写明本条列出的步骤就是全部，其中没有公民投票。",
+    "en": "Section 69 says its steps are exhaustive, and they do not include a referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BZ-22",
+    "BZ-37"
+   ],
+   "cite": {
+    "article": "Village Councils Act s. 23(1)",
+    "quote": "A council may from time to time make by-laws for the rule and good government of its village generally",
+    "source": "village"
+   },
+   "note": {
+    "zh": "宪法没有设立地方单位，只顺带提到“地方政府机构”。普通法律准许市议会和村议会制定附例；村附例须经国民议会批准，市附例可由众议院决议撤销。",
+    "en": "The Constitution creates no local units and only mentions a local government authority in passing. Ordinary laws let city and village councils make by-laws. Village by-laws need the National Assembly’s approval, and the House may annul city by-laws."
+   }
+  }
+ ]
+}

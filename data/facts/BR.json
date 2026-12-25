@@ -1,0 +1,1354 @@
+{
+ "country": "BR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "巴西",
+   "en": "Brazil"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "ministers",
+   "zh": "总统和国务部长",
+   "en": "The President and the Ministers of State"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "nationalCongress",
+   "zh": "国会",
+   "en": "National Congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "chamberOfDeputies",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院比例席位",
+   "en": "Chamber proportional seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "federalSenate",
+   "zh": "联邦参议院",
+   "en": "Federal Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "法律的制定",
+   "en": "Making of laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "联邦最高法院",
+   "en": "Supreme Federal Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径：两院各两轮通过",
+   "en": "Amendment route: two rounds in each house"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州",
+   "en": "States"
+  },
+  {
+   "id": "unitsFederalDistrict",
+   "class": "territorialUnit",
+   "zh": "联邦区",
+   "en": "Federal District"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyDefence",
+   "class": "emergencyRegime",
+   "zh": "防卫状态",
+   "en": "State of defence"
+  },
+  {
+   "id": "emergencySiege",
+   "class": "emergencyRegime",
+   "zh": "戒严状态",
+   "en": "State of siege"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedFederal",
+   "basis": "law",
+   "claims": [
+    "BR-27"
+   ],
+   "cite": {
+    "article": "Art. 60, § 4º, I",
+    "quote": "I – a forma federativa de Estado;",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不得废除的事项之一。第1条的国名也写联邦共和国。",
+    "en": "One of the matters that cannot be abolished. The name in Article 1 is also a federative republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1º, caput",
+    "quote": "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "BR-06"
+   ],
+   "cite": {
+    "article": "Art. 76",
+    "quote": "O Poder Executivo é exercido pelo Presidente da República, auxiliado pelos Ministros de Estado.",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "BR-28"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "BR-25",
+    "BR-35"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "各级法院都可以在案件里认定违宪，合议制法院须经绝对多数。直接审查法律只归联邦最高法院。",
+    "en": "Any court can find a law unconstitutional in a case, and collegiate courts need an absolute majority. Only the Supreme Federal Court reviews laws directly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5º, XXXV",
+    "quote": "a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 5º, XXXIV, a",
+    "quote": "o direito de petição aos poderes públicos em defesa de direitos ou contra ilegalidade ou abuso de poder",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71, caput",
+    "quote": "O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "BR-26"
+   ],
+   "note": {
+    "zh": "由选举法院系统管理。",
+    "en": "Run by the electoral courts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 103-B, caput",
+    "quote": "O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "国家司法委员会，监督法院行政和法官履职。中央银行一条没有写独立，没有算进来。",
+    "en": "The National Council of Justice oversees court administration and judges’ duties. The central bank clause says nothing about independence, so it is not counted."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 130-A, § 2º",
+    "quote": "Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "国家检察院委员会，监督检察机关。",
+    "en": "The National Council of the Public Prosecution oversees prosecutors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BR-06"
+   ],
+   "cite": {
+    "article": "Art. 84, VII",
+    "quote": "VII – manter relações com Estados estrangeiros e acreditar seus representantes diplomáticos;",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法没有用国家元首这个称呼，按对外代表和公布法律的职能判断。",
+    "en": "The Constitution does not use the title head of state, so this goes by its functions of representing the country abroad and promulgating laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BR-06"
+   ],
+   "cite": {
+    "article": "Art. 84, II",
+    "quote": "II – exercer, com o auxílio dos Ministros de Estado, a direção superior da administração federal;",
+    "source": "cf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "BR-06"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ],
+   "note": {
+    "zh": "空白票和废票不算。",
+    "en": "Blank and void votes do not count."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BR-03"
+   ],
+   "cite": {
+    "article": "Art. 77, § 3º",
+    "quote": "concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "第二轮只有得票最多的两人参选，得有效票多数的当选。",
+    "en": "Only the top two run in the second round, and the one with a majority of valid votes wins."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "BR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "BR-33"
+   ],
+   "note": {
+    "zh": "16、17岁可以自愿投票，18岁起必须投票。",
+    "en": "Voting is optional at 16 and 17 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BR-05"
+   ],
+   "cite": {
+    "article": "Art. 14, § 5º",
+    "quote": "poderão ser reeleitos para um único período subseqüente",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款只限制紧接着的下一任，没有写一生最多几届。",
+    "en": "Article 14(5) limits only the immediately following term and gives no lifetime cap."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第14、77、82条，没有累计年数上限。",
+    "en": "Articles 14, 77 and 82 were read and set no limit in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-14",
+    "BR-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76至86条，没有人能以一纸决定免去总统。",
+    "en": "Articles 76 to 86 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "BR-14",
+    "BR-15"
+   ],
+   "note": {
+    "zh": "参议院审判弹劾案，全体三分之二定罪，由联邦最高法院院长主持。普通犯罪由联邦最高法院审判，第86条没有直接写定罪后怎样离任。",
+    "en": "The Senate tries impeachments and convicts by two thirds of all members, with the President of the Supreme Federal Court presiding. That Court tries common crimes, but Article 86 does not say directly how conviction ends the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BR-10"
+   ],
+   "note": {
+    "zh": "众议院全体三分之二准许立案。",
+    "en": "Two thirds of the Chamber of Deputies must authorise the case."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-06"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，由选民选出。",
+    "en": "The President heads the Government and is chosen by the voters."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-36"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 moção、confiança、desconfiança，没有不信任表决。弹劾另记在提前离任。",
+    "en": "The full text was searched for moção, confiança and desconfiança, with no no-confidence vote. Impeachment is recorded under early removal."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BR-19",
+    "BR-20"
+   ],
+   "cite": {
+    "article": "Art. 44, caput",
+    "quote": "O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal.",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-18"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 dissolu、dissolver，没有写谁能解散国会或任何一院。第84条列举的总统职权里没有这一项。",
+    "en": "The full text was searched for dissolu and dissolver. Nobody is given power to dissolve Congress or either house, and it is not among the presidential powers in Article 84."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 8,
+    "max": 70
+   },
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "BR-E02",
+    "BR-E03"
+   ],
+   "note": {
+    "zh": "先按当选基数给整席，余席再按最高平均数分。",
+    "en": "Full quotas first, then highest averages for the rest."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BR-E02",
+    "BR-E03"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-E02",
+    "BR-E03"
+   ],
+   "cite": {
+    "article": "Art. 107",
+    "quote": "Determina-se para cada partido o quociente partidário dividindo-se pelo quociente eleitoral o número de votos válidos dados sob a mesma legenda, desprezada a fração.",
+    "source": "codigoEleitoral"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《选举法典》第106至109条，没有管整个名单的得票率门槛。分余席时，政党票数要达到选举商数的80%，按整商得到的席位不受此限。没有政党合格时，按同样的平均数分给所有参选政党。",
+    "en": "Articles 106 to 109 of the Electoral Code were read and set no vote threshold for a list as a whole. For the remaining seats a party needs 80% of the electoral quotient. Seats won by full quotients are not affected, and if no party qualifies all parties share by the same averages."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "BR-E01",
+    "BR-E02"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BR-E01"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 513,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "BR-34"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "BR-33"
+   ],
+   "note": {
+    "zh": "16、17岁可以自愿投票，18岁起必须投票。",
+    "en": "Voting is optional at 16 and 17 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ]
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53至56条，没有人能以一纸决定免去议员。",
+    "en": "Articles 53 to 56 were read. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55, § 2º",
+    "quote": "a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "违反禁止规定、有失体统或被终审定罪的，由本院绝对多数决定。缺席过多的，由本院主席团宣告。",
+    "en": "The house decides by absolute majority for breaches of the bans, conduct against decorum or a final conviction. Its board declares the loss for missed sittings."
+   }
+  },
+  {
+   "obj": "deputiesList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55, V",
+    "quote": "V – quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição;",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举法院判令丧失席位。",
+    "en": "The electoral courts order the loss of the seat."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-18"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 dissolu、dissolver，没有写谁能解散国会或任何一院。第84条列举的总统职权里没有这一项。",
+    "en": "The full text was searched for dissolu and dissolver. Nobody is given power to dissolve Congress or either house, and it is not among the presidential powers in Article 84."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "BR-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BR-20",
+    "BR-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BR-20",
+    "BR-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "BR-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "BR-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 81,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "BR-34"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "BR-33"
+   ],
+   "note": {
+    "zh": "16、17岁可以自愿投票，18岁起必须投票。",
+    "en": "Voting is optional at 16 and 17 and compulsory from 18."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第14条第5款的连任限制只管行政首长。读了第44至56条，没有给议员规定届数或年数上限。",
+    "en": "The re-election limit in Article 14(5) covers only executive heads. Articles 44 to 56 were read and set no limit for members of Congress."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BR-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53至56条，没有人能以一纸决定免去议员。",
+    "en": "Articles 53 to 56 were read. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55, § 2º",
+    "quote": "a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "违反禁止规定、有失体统或被终审定罪的，由本院绝对多数决定。缺席过多的，由本院主席团宣告。",
+    "en": "The house decides by absolute majority for breaches of the bans, conduct against decorum or a final conviction. Its board declares the loss for missed sittings."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55, V",
+    "quote": "V – quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição;",
+    "source": "cf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举法院判令丧失席位。",
+    "en": "The electoral courts order the loss of the seat."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BR-30",
+    "BR-31"
+   ],
+   "note": {
+    "zh": "可以全部或部分否决，理由可以是违宪，也可以是违背公共利益。",
+    "en": "The President can veto all or part, on grounds of unconstitutionality or of the public interest."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BR-31"
+   ],
+   "cite": {
+    "article": "Art. 66, § 4º",
+    "quote": "só podendo ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "联席会议上两院分开计票，各须全体过半数。",
+    "en": "The houses sit together but count votes separately, and each needs a majority of all its members."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BR-25"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "BR-35"
+   ],
+   "note": {
+    "zh": "其他法院在案件里认定违宪。",
+    "en": "Other courts find the law unconstitutional in a case."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BR-22"
+   ],
+   "note": {
+    "zh": "两院各投两轮，每轮都要达到。",
+    "en": "Needed in both rounds in each house."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BR-22"
+   ],
+   "cite": {
+    "article": "Art. 60, § 3º",
+    "quote": "A emenda à Constituição será promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "第60条列完了步骤，没有公投。",
+    "en": "Article 60 sets out every step, with no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "BR-27"
+   ],
+   "cite": {
+    "article": "Art. 25, § 1º",
+    "quote": "São reservadas aos Estados as competências que não lhes sejam vedadas por esta Constituição.",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BR-20",
+    "BR-22"
+   ],
+   "note": {
+    "zh": "权限写在宪法里。修宪须经各州和联邦区同等席位的参议院五分之三同意。",
+    "en": "The powers are in the Constitution. Changing it needs three fifths of the Senate, where every state and the Federal District have equal seats."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BR-27"
+   ]
+  },
+  {
+   "obj": "unitsFederalDistrict",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "BR-38"
+   ],
+   "cite": {
+    "article": "Art. 32, § 1º",
+    "quote": "Ao Distrito Federal são atribuídas as competências legislativas reservadas aos Estados e Municípios.",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "unitsFederalDistrict",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BR-20",
+    "BR-22"
+   ],
+   "note": {
+    "zh": "权限写在宪法里。修宪须经各州和联邦区同等席位的参议院五分之三同意。",
+    "en": "The powers are in the Constitution. Changing it needs three fifths of the Senate, where every state and the Federal District have equal seats."
+   }
+  },
+  {
+   "obj": "unitsFederalDistrict",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BR-38"
+   ],
+   "note": {
+    "zh": "不分市，同时行使州和市的立法权。首都在这里。",
+    "en": "It has no municipalities and holds the law-making powers of both states and municipalities. The capital is here."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "BR-38"
+   ],
+   "cite": {
+    "article": "Art. 30, I",
+    "quote": "I – legislar sobre assuntos de interesse local;",
+    "source": "cf"
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BR-20",
+    "BR-22"
+   ],
+   "note": {
+    "zh": "权限写在宪法里。修宪须经各州和联邦区同等席位的参议院五分之三同意。",
+    "en": "The powers are in the Constitution. Changing it needs three fifths of the Senate, where every state and the Federal District have equal seats."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "BR-38"
+   ]
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 136, caput",
+    "quote": "O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "事后须交国会批准。",
+    "en": "Congress must approve it afterwards."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 137, caput",
+    "quote": "solicitar ao Congresso Nacional autorização para decretar o estado de sítio",
+    "source": "cf"
+   },
+   "note": {
+    "zh": "须先得到国会绝对多数授权。",
+    "en": "Congress must authorise it first by absolute majority."
+   }
+  }
+ ]
+}

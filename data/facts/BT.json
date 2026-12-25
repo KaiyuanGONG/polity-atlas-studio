@@ -1,0 +1,1287 @@
+{
+ "country": "BT",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "不丹",
+   "en": "Bhutan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "Druk Gyalpo (King)"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Lhengye Zhungtshog (Cabinet)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "国民议会席位",
+   "en": "National Assembly seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "partOf": "parliament",
+   "zh": "国家委员会",
+   "en": "National Council"
+  },
+  {
+   "id": "secondChamberSeatsElected",
+   "class": "seatGroup",
+   "entity": "councilMembers",
+   "partOf": "secondChamber",
+   "zh": "国家委员会民选席位",
+   "en": "Elected National Council seats"
+  },
+  {
+   "id": "secondChamberSeatsNominated",
+   "class": "seatGroup",
+   "entity": "eminentMembers",
+   "partOf": "secondChamber",
+   "zh": "国家委员会国王提名席位",
+   "en": "National Council seats nominated by the King"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律违宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "第35条修宪程序",
+   "en": "Amendment under Article 35"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "宗",
+   "en": "Dzongkhags (districts)"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院联席会议通过",
+   "en": "By a joint sitting of Parliament"
+  },
+  {
+   "id": "amendmentMonarchy",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "改动君主制和政体条款",
+   "en": "Changing the articles on the monarchy and form of government"
+  },
+  {
+   "id": "unitsLocal",
+   "class": "territorialUnit",
+   "zh": "格窝和市镇",
+   "en": "Gewogs and Thromdes"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态（第33条第1、2款）",
+   "en": "Emergency (Article 33(1)–(2))"
+  },
+  {
+   "id": "emergencyFinancial",
+   "class": "emergencyRegime",
+   "zh": "财政紧急状态（第33条第8款）",
+   "en": "Financial emergency (Article 33(8))"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22(1)",
+    "quote": "Power and authority shall be decentralized and devolved to elected Local Governments",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第1、9、22条，检索了全文。没有自称单一制或联邦制，权力下放只写在地方政府一章（第22条第1款）。",
+    "en": "Articles 1, 9 and 22 were read and the text searched. It does not call the state unitary or federal; decentralisation appears only in the chapter on local government (Article 22(1))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(2)",
+    "quote": "The form of Government shall be that of a Democratic Constitutional Monarchy.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "BT-11"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "BT-24"
+   ],
+   "note": {
+    "zh": "第15条规定政党登记条件和两轮选举，没有写可以自由组党。第7条第12款只写结社自由。",
+    "en": "Article 15 sets conditions for registering parties and the two rounds of voting, without a freedom to form them. Article 7(12) covers association only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "BT-20"
+   ],
+   "cite": {
+    "article": "Art. 21(9)–(10)",
+    "quote": "The Supreme Court and the High Court may issue such declarations, orders, directions or writs",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "高等法院可以审理涉及宪法解释的案件，最高法院可以提上来自己审，并有最终解释权。条文没有明写由谁宣布法律无效。",
+    "en": "The High Court may hear cases on constitutional interpretation; the Supreme Court may withdraw them to itself and has the final word. The text does not say expressly which court declares a law void."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 7(23)",
+    "quote": "All persons in Bhutan shall have the right to initiate appropriate proceedings in the Supreme Court or High Court for the enforcement of the rights conferred by this Article",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 24",
+    "quote": "There shall be an Election Commission which shall be responsible for",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25",
+    "quote": "There shall be a Royal Audit Authority to audit and report",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 27",
+    "quote": "There shall be an Anti-Corruption Commission",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 21(17)",
+    "quote": "The National Judicial Commission shall comprise",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2(1)",
+    "quote": "His Majesty the Druk Gyalpo is the Head of State",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "BT-01"
+   ],
+   "note": {
+    "zh": "先直系，按长幼，王子先于公主。年长王子有不足时，由国王选定继承人。",
+    "en": "Direct descendants first, by seniority, princes before princesses. If the elder prince has shortcomings, the King selects the heir."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第2条。没有年数，但年满65岁要退位，条件是继承人已成年。",
+    "en": "Article 2 was read. No number of years; the King steps down at 65 if the heir has come of age."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第2条第20至25款。退位须经联席会议和全国公投。",
+    "en": "Article 2(20)–(25) was read. Abdication needs a joint sitting and a National Referendum."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "BT-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "先由联席会议以全体议员四分之三通过，再由全国公投过半批准。",
+    "en": "First three quarters of all members in a joint sitting, then a majority in a National Referendum."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "BT-03"
+   ],
+   "note": {
+    "zh": "联席会议以全体议员四分之三通过后，才交全国公投。",
+    "en": "A joint sitting must first pass the motion by three quarters of all members before the referendum."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "toRetirementAge",
+   "basis": "law",
+   "claims": [
+    "BT-02"
+   ],
+   "note": {
+    "zh": "65岁退位，条件是继承人已成年。",
+    "en": "The King steps down at 65, provided the heir has come of age."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 20(2)",
+    "quote": "which shall consist of the Ministers headed by the Prime Minister",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Lhengye Zhungtshog Act 2021, s. 11",
+    "quote": "The tenure of the members of the Lhengye Zhungtshog shall be five years in one term",
+    "source": "cabinetAct"
+   },
+   "note": {
+    "zh": "内阁成员的任期。",
+    "en": "The tenure of members of the Cabinet."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ],
+   "note": {
+    "zh": "不管是否连任，一共两任。",
+    "en": "Two terms in all, consecutive or not."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ],
+   "note": {
+    "zh": "须是国民议会多数党的党首或该党提名的人。",
+    "en": "Must be the leader or nominee of the party with the majority in the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "BT-07"
+   ],
+   "note": {
+    "zh": "不信任案以三分之二通过后，国王要免去政府。没有写别的免职权。",
+    "en": "After a two-thirds vote of no confidence the King is required to dismiss the Government. No other power of dismissal is written."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "BT-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第15条第8款和第17条，没有任命前后的议会表决。",
+    "en": "Articles 15(8) and 17 were read. There is no vote in Parliament before or after appointment."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "BT-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二赞成。国民议会也随之解散。",
+    "en": "Needs two thirds of all members. The National Assembly is dissolved as well."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-07",
+    "BT-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第17条第6、7款和第19条，没有要求先定出接任人。解散后由临时政府接手。",
+    "en": "Articles 17(6)–(7) and 19 were read. No successor is required; an Interim Government takes over after dissolution."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "note": {
+    "zh": "议会由国王和两院组成。",
+    "en": "Parliament consists of the King and two Houses."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "BT-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相向国王建议。条文没写国王能不能拒绝。",
+    "en": "On the Prime Minister’s recommendation to the King. The text does not say whether the King may refuse."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "BT-07",
+    "BT-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任案通过，或执政党被最高法院解散时，随之解散。",
+    "en": "Follows automatically when a no-confidence vote passes or the Supreme Court dissolves the ruling party."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "partyPrimaryRule",
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ],
+   "note": {
+    "zh": "只有两个党报名时，不办第一轮。",
+    "en": "The first round is skipped if only two parties enter."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 55,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ],
+   "note": {
+    "zh": "条文只写上限55席，每宗2至7席。实际席数由划分选区决定，手上没有那份文件。",
+    "en": "The text only sets a maximum of 55, with 2 to 7 per district. The actual number follows from delimitation; that order is not among the local texts."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BT-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BT-04",
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Assembly Act 2008, s. 20",
+    "quote": "The seat of a member shall become vacant upon",
+    "source": "assemblyAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第10、12条和国民议会法第14至21条，没有人能随意免去。",
+    "en": "Articles 10 and 12 and sections 14 to 21 of the National Assembly Act were read. Nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Assembly Act 2008, s. 312",
+    "quote": "The decision of the House to disqualify a member under this Act shall require a two-thirds majority of the members present.",
+    "source": "assemblyAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-09"
+   ],
+   "cite": {
+    "article": "Art. 10(24)",
+    "quote": "the National Council shall complete its five-year term",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Election Act 2008, s. 444",
+    "quote": "the candidates who have secured the highest number of valid votes in their respective constituencies as having been duly elected from those constituencies to the National Council",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "只有一名候选人时也要投票，过半才当选（第575、576条）。",
+    "en": "A sole candidate still faces a poll and needs a majority (ss. 575–576)."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Election Act 2008, s. 444",
+    "quote": "the candidates who have secured the highest number of valid votes in their respective constituencies as having been duly elected from those constituencies to the National Council",
+    "source": "electionAct"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BT-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BT-04",
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 24",
+    "quote": "The seat of a member of the National Council shall become vacant upon",
+    "source": "councilAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第10、11条和国家委员会法第16至24条，没有人能随意免去。",
+    "en": "Articles 10 and 11 and sections 16 to 24 of the National Council Act were read. Nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 18",
+    "quote": "a resolution passed by the National Council on a petition addressed to the Chairperson",
+    "source": "councilAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 19",
+    "quote": "Any disqualification under this Act shall be adjudicated by the High Court on an election petition with a right of appeal to the Supreme Court.",
+    "source": "councilAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BT-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BT-04",
+    "BT-13"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BT-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第10至12条和第23条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 10 to 12 and 23 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BT-14"
+   ],
+   "note": {
+    "zh": "条文只要求是杰出人士。",
+    "en": "The text only asks for eminent persons."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 24",
+    "quote": "The seat of a member of the National Council shall become vacant upon",
+    "source": "councilAct"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第10、11条和国家委员会法第16至24条，没有人能随意免去。",
+    "en": "Articles 10 and 11 and sections 16 to 24 of the National Council Act were read. Nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 18",
+    "quote": "a resolution passed by the National Council on a petition addressed to the Chairperson",
+    "source": "councilAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsNominated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "National Council Act 2008, s. 19",
+    "quote": "Any disqualification under this Act shall be adjudicated by the High Court on an election petition with a right of appeal to the Supreme Court.",
+    "source": "councilAct"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BT-18"
+   ],
+   "note": {
+    "zh": "附修改意见或反对理由退回，由两院联席会议重新审议。再次通过后国王要批准。",
+    "en": "Returned with amendments or objections to a joint sitting. If passed again, assent shall be granted."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "BT-17",
+    "BT-18"
+   ],
+   "cite": {
+    "article": "Art. 13(4)",
+    "quote": "of the total number of members of both Houses present and voting, in the case of a joint sitting",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "两院联席会议上出席并投票的议员。",
+    "en": "Of members present and voting in a joint sitting."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BT-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BT-23"
+   ],
+   "cite": {
+    "article": "Local Government Act 2009, s. 5",
+    "quote": "shall not be law-making bodies and thus shall not have legislative functions while they may make rules and regulations consistent with law made by parliament",
+    "source": "localGovernmentAct"
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BT-22"
+   ],
+   "note": {
+    "zh": "先以全体议员过半数提出，下一会期由联席会议表决。",
+    "en": "Initiated by a simple majority of all members, then voted on in a joint sitting in the next session."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "BT-22"
+   ],
+   "note": {
+    "zh": "国王不批准、而议会认为事关国家大事时，议会可以交公投。",
+    "en": "If the King does not grant assent and Parliament finds the matter of national importance, it may call a referendum."
+   }
+  },
+  {
+   "obj": "amendmentMonarchy",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BT-22"
+   ],
+   "note": {
+    "zh": "先以全体议员过半数提出，下一会期由联席会议表决。",
+    "en": "Initiated by a simple majority of all members, then voted on in a joint sitting in the next session."
+   }
+  },
+  {
+   "obj": "amendmentMonarchy",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "BT-22"
+   ],
+   "cite": {
+    "article": "Art. 2(26)",
+    "quote": "except through a National Referendum",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "unitsLocal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BT-23"
+   ],
+   "cite": {
+    "article": "Local Government Act 2009, s. 5",
+    "quote": "shall not be law-making bodies and thus shall not have legislative functions while they may make rules and regulations consistent with law made by parliament",
+    "source": "localGovernmentAct"
+   }
+  }
+ ]
+}

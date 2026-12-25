@@ -1,0 +1,1000 @@
+{
+ "country": "CR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "哥斯达黎加",
+   "en": "Costa Rica"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "council",
+   "zh": "行政机关（总统和部长）",
+   "en": "Executive (President and ministers)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "legislature",
+   "zh": "立法大会",
+   "en": "Legislative Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "立法大会",
+   "en": "Legislative Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputies",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "立法大会席位",
+   "en": "Seats in the Legislative Assembly"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "全国立法程序",
+   "en": "National legislation"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "chamber",
+   "zh": "最高法院宪法庭",
+   "en": "Constitutional Chamber of the Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "立法大会部分修改",
+   "en": "Partial amendment by the Assembly"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "召集公投部分修改",
+   "en": "Partial amendment by referendum"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "制宪会议全面修改",
+   "en": "General revision by a constituent assembly"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipality",
+   "zh": "县（市政府）",
+   "en": "Cantons (municipalities)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Costa Rica es una República democrática, libre, independiente, multiétnica y pluricultural.",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "总则第1至18条没有写单一制、联邦制或分权。地方一章写市政府自治（第170条），那是具体规定。",
+    "en": "Articles 1 to 18 do not say unitary, federal or decentralised. The municipal title calls municipalities autonomous (Article 170), which is a specific rule."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Costa Rica es una República democrática, libre, independiente, multiétnica y pluricultural.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "CR-06"
+   ],
+   "cite": {
+    "article": "Art. 130",
+    "quote": "El Poder Ejecutivo lo ejercen, en nombre del pueblo, el Presidente de la República y los Ministros de Gobierno en calidad de obligados colaboradores.",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "CR-23"
+   ],
+   "cite": {
+    "article": "Art. 98",
+    "quote": "Su creación y el ejercicio de su actividad serán libres dentro del respeto a la Constitución y la ley.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "政党纲领须承诺尊重宪制秩序。",
+    "en": "Party programmes must commit to respecting the constitutional order."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "CR-20"
+   ],
+   "cite": {
+    "article": "Art. 10",
+    "quote": "Corresponderá a una Sala especializada de la Corte Suprema de Justicia declarar, por mayoría absoluta de sus miembros, la inconstitucionalidad de las normas de cualquier naturaleza y de los actos sujetos al Derecho Público.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法庭设在最高法院内，按法院归类。",
+    "en": "The Constitutional Chamber sits inside the Supreme Court, so it is counted as a court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "Toda persona tiene derecho al recurso de hábeas corpus para garantizar su libertad e integridad personales, y al recurso de amparo para mantener o restablecer el goce de los otros derechos consagrados en esta Constitución",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两种申诉都直接由最高法院宪法庭受理。",
+    "en": "Both remedies go straight to the Constitutional Chamber of the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 183",
+    "quote": "La Contraloría General de la República es una institución auxiliar de la Asamblea Legislativa en la vigilancia de la Hacienda Pública; pero tiene absoluta independencia funcional y administrativa en el desempeño de sus labores.",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 99",
+    "quote": "La organización, dirección y vigilancia de los actos relativos al sufragio, corresponden en forma exclusiva al Tribunal Supremo de Elecciones, el cual goza de independencia en el desempeño de su cometido.",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文，没有写护民官或人权机构。",
+    "en": "A search of the full text finds no ombudsman or human rights body."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "CR-06",
+    "CR-18"
+   ],
+   "cite": {
+    "article": "Art. 139.2",
+    "quote": "Representar a la Nación en los actos de carácter oficial",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "检索全文没有“国家元首”一词。按职能判断：正式场合代表国家，公布法律。",
+    "en": "The words head of state do not occur in the text. Judged by function: represents the nation on official occasions and promulgates laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "CR-06"
+   ],
+   "cite": {
+    "article": "Art. 147",
+    "quote": "El Consejo de Gobierno lo forman el Presidente de la República y los Ministros, para ejercer, bajo la Presidencia del primero, las siguientes funciones",
+    "source": "cp"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ],
+   "cite": {
+    "article": "Art. 138",
+    "quote": "por una mayoría de votos que exceda del cuarenta por ciento del número total de sufragios válidamente emitidos",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CR-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 40,
+    "den": 100,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "CR-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CR-04"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CR-19"
+   ],
+   "cite": {
+    "article": "Art. 90",
+    "quote": "corresponde a los costarricenses mayores de dieciocho años",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CR-01"
+   ],
+   "cite": {
+    "article": "Art. 132.1",
+    "quote": "El que hubiera servido a la Presidencia en cualquier lapso dentro de los ocho años anteriores al período para cuyo ejercicio se verificare la elección",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "卸任后要隔八年才能再当选。",
+    "en": "A former President must wait eight years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第132条只写隔八年，没有写一生最多几届。",
+    "en": "Article 132 only requires eight years’ gap and sets no lifetime total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第132、134条没有写累计年数。",
+    "en": "Articles 132 and 134 give no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-09",
+    "CR-11"
+   ],
+   "cite": {
+    "article": "Art. 151",
+    "quote": "no podrán ser perseguidos, ni juzgados sino después de que, en virtud de acusación interpuesta, haya declarado la Asamblea Legislativa haber lugar a formación de causa penal",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第130至151条，没有写谁可以自行免去总统。",
+    "en": "Articles 130 to 151 were read; nobody may simply dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "CR-11"
+   ],
+   "cite": {
+    "article": "Art. 121.9",
+    "quote": "poniéndolos, en caso afirmativo, a disposición de la Corte Suprema de Justicia para su juzgamiento",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "立法大会以全体议员三分之二同意立案后，由最高法院审判。条文没有另写议会自己罢免总统的程序。",
+    "en": "The Assembly authorises the case by two thirds of all members and the Supreme Court tries it. The text has no separate procedure for the Assembly to remove the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "CR-11"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Código Electoral, art. 262",
+    "quote": "El TSE cancelará o anulará las credenciales del presidente, los vicepresidentes de la República y de los diputados(as) a la Asamblea Legislativa, únicamente por las causales establecidas en la Constitución Política",
+    "source": "ce"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高选举法院依宪法写明的理由取消总统当选证书。先要立法大会解除豁免，本人自愿放弃豁免的除外。",
+    "en": "The Supreme Electoral Tribunal cancels the credentials on grounds written in the constitution. The Assembly must first lift immunity unless the President waives it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-06",
+    "CR-07"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，自由任免部长，没有议会表决。",
+    "en": "The President leads the government and freely appoints and removes ministers; there is no vote in the Assembly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "resultNotWritten",
+   "basis": "law",
+   "claims": [
+    "CR-15",
+    "CR-08"
+   ],
+   "cite": {
+    "article": "Art. 121.24",
+    "quote": "Formular interpelaciones a los Ministros de Gobierno, y además, por dos tercios de votos presentes, censurar a los mismos funcionarios",
+    "source": "cp"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只能谴责部长，条文没有写谴责以后部长要不要离任。部长由总统自由免去（第139条第1项）。",
+    "en": "Only ministers can be censured, and the text does not say whether they must then leave. The President freely removes ministers (Article 139(1))."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CR-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CR-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 107",
+    "quote": "Los Diputados durarán en sus cargos cuatro años",
+    "source": "cp"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有“解散”一词，也没有写谁能提前结束这一届。",
+    "en": "The full text was searched; the word dissolve does not occur and nobody may end a term early."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-E03"
+   ],
+   "note": {
+    "zh": "各省名额由最高选举法院在人口普查后决定（第106条）。2026年选举用的那份决定手上没有。",
+    "en": "The Supreme Electoral Tribunal sets each province’s seats after a census (Article 106). The decision used for the 2026 election is not at hand."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "CR-E02",
+    "CR-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CR-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "CR-E02"
+   ],
+   "cite": {
+    "article": "Código Electoral, art. 205",
+    "quote": "incluyendo, también, los partidos que apenas alcanzaron subcociente, como si su votación total fuera cifra residual",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "分母是一席所需票数，也就是本省有效票除以席数；门槛是它的一半。够一整席票数的政党不受影响，不够一半的分不到余席。没有政党够一整席票数时，同一办法照用。",
+    "en": "The base is the quota for one seat, that is, the province’s valid votes divided by its seats; the bar is half of it. Parties with a full quota are unaffected; those below half get no remainder seat. The same method applies if no party reaches a quota."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputies",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "CR-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "CR-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 57,
+   "basis": "law",
+   "claims": [
+    "CR-12",
+    "CR-E03"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CR-19"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ],
+   "cite": {
+    "article": "Art. 107",
+    "quote": "no podrán ser reelectos en forma sucesiva",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第107条只禁止紧接着连选，没有写一生最多几届。",
+    "en": "Article 107 only bars immediate re-election and sets no lifetime total."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第107条没有写累计年数。",
+    "en": "Article 107 gives no total in years."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CR-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 112",
+    "quote": "producirá la pérdida de la credencial de diputado",
+    "source": "cp"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第111、112条写违反兼职和廉洁规定会失去资格，没有写谁可以自行免去议员。",
+    "en": "Articles 111 and 112 say breaches of the incompatibility and probity rules cost the seat; nobody may simply dismiss a deputy."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byElectionAuthority",
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "最高选举法院依宪法写明的理由取消议员资格。先要立法大会解除豁免，本人自愿放弃豁免的除外。议员犯罪受审另走最高法院（宪法第121条第9项）。",
+    "en": "The Supreme Electoral Tribunal cancels the credentials on grounds written in the constitution. The Assembly must first lift immunity unless the member waives it. Criminal trial goes to the Supreme Court (Constitution, art. 121.9)."
+   },
+   "cite": {
+    "article": "Código Electoral, art. 262",
+    "quote": "El TSE cancelará o anulará las credenciales del presidente, los vicepresidentes de la República y de los diputados(as) a la Asamblea Legislativa, únicamente por las causales establecidas en la Constitución Política",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "CR-17"
+   ],
+   "note": {
+    "zh": "总统和主管部长共同行使。年度预算不能否决。以违宪为由、大会又不接受的，由宪法庭裁定。",
+    "en": "Exercised by the President with the minister concerned. The ordinary budget cannot be vetoed. If the ground is unconstitutionality and the Assembly disagrees, the Constitutional Chamber decides."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CR-17"
+   ],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "el proyecto fuere nuevamente aprobado por dos tercios de votos del total de sus miembros",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "judgment",
+   "claims": [
+    "CR-20"
+   ],
+   "note": {
+    "zh": "第10条只写由宪法庭宣告违宪，没有写效力。这里依宪法庭判决：选举法官方文本所附判词撤销了违宪的字句，并写效力溯及被撤销规范生效之日。写明效力的宪法审判法手上没有。",
+    "en": "Art. 10 only says the Chamber declares unconstitutionality. This cell rests on its judgments: the rulings printed in the official Electoral Code annul the words and take effect from the date the annulled rule came into force. The statute on constitutional jurisdiction is not at hand."
+   },
+   "cite": {
+    "article": "Código Electoral, nota al art. 68 (Sala Constitucional, sentencia 16592-2011)",
+    "quote": "se anula por inconstitucional la frase",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CR-24"
+   ],
+   "note": {
+    "zh": "先后两个年度会期各要一次。",
+    "en": "Needed in each of two yearly legislatures."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "CR-24"
+   ],
+   "cite": {
+    "article": "Art. 195.8",
+    "quote": "las reformas constitucionales podrán someterse a referéndum después de ser aprobadas en una legislatura y antes de la siguiente, si lo acuerdan las dos terceras partes del total de los miembros de la Asamblea Legislativa",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CR-25"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "la Asamblea Legislativa, mediante la aprobación de las dos terceras partes del total de sus miembros, o el Poder Ejecutivo junto con la mayoría absoluta de la totalidad de los miembros de la Asamblea Legislativa",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "这是立法大会召集公投的票数。行政机关连同全体议员过半数，或者5%的登记选民，也可以召集；由选民召集时没有议会表决。",
+    "en": "This is the vote by which the Assembly calls the referendum. The Executive with an absolute majority of all deputies, or 5% of registered voters, may also call it; when voters call it there is no vote in the Assembly."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CR-25"
+   ],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "El pueblo también podrá ejercer esta potestad mediante el referéndum, para aprobar o derogar leyes y reformas parciales de la Constitución",
+    "source": "cp"
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CR-24"
+   ],
+   "cite": {
+    "article": "Art. 196",
+    "quote": "La ley que haga esa convocatoria, deberá ser aprobada por votación no menor de dos tercios del total de los miembros de la Asamblea Legislativa y no requiere sanción del Poder Ejecutivo.",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "这是召集制宪会议的票数。制宪会议自己怎样表决，条文没有写。",
+    "en": "This is the vote to call the constituent assembly. How that assembly votes is not stated."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CR-24"
+   ],
+   "note": {
+    "zh": "第196条列出的步骤里没有公投。",
+    "en": "No referendum appears among the steps in Article 196."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CR-24"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "CR-22"
+   ],
+   "cite": {
+    "article": "Art. 169",
+    "quote": "La administración de los intereses y servicios locales en cada cantón, estará a cargo del Gobierno Municipal",
+    "source": "cp"
+   },
+   "note": {
+    "zh": "宪法只写管理本地利益和服务，没有写制定规章的权力。市政法典手上没有。",
+    "en": "The constitution speaks only of administering local interests and services and names no power to make rules. The Municipal Code is not at hand."
+   }
+  }
+ ]
+}

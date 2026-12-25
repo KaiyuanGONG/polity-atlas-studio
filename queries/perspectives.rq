@@ -1,0 +1,6 @@
+PREFIX pa: <urn:polity-atlas:vocab:>
+SELECT ?group ?scheme ?label ?locator ?url WHERE {
+  ?assertion a pa:ClassificationClaim ; pa:positionGroup ?group ;
+       pa:scheme ?scheme ; pa:object ?label ; pa:cites ?citation .
+  ?citation pa:locator ?locator ; pa:source/pa:url ?url .
+} ORDER BY ?scheme

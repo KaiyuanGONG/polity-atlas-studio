@@ -1,0 +1,1222 @@
+{
+ "country": "SL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "塞拉利昂",
+   "en": "Sierra Leone"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法机关",
+   "en": "Legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区议员",
+   "en": "Constituency members"
+  },
+  {
+   "id": "soleChamberSeatsChiefs",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "大酋长议员",
+   "en": "Paramount Chief members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "法案的制定",
+   "en": "Enactment of a bill"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪",
+   "en": "Alteration of the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过，不经公投",
+   "en": "Parliament alone"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过，再经公投",
+   "en": "Parliament and a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "council",
+   "zh": "地方议会所辖地区",
+   "en": "Localities with a local council"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "公共紧急状态",
+   "en": "State of public emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 1",
+    "quote": "Sierra Leone is a Sovereign Republic, the boundaries of which are delimited in the First Schedule hereto.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 federal、unitary、indivisible、decentralis 都没有。第1条只写主权共和国。",
+    "en": "The full text was searched for federal, unitary, indivisible and decentralised, with no result. Section 1 only says sovereign republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 1",
+    "quote": "Sierra Leone is a Sovereign Republic, the boundaries of which are delimited in the First Schedule hereto.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "SL-07"
+   ],
+   "cite": {
+    "article": "Section 53(1)",
+    "quote": "the executive power in Sierra Leone shall vest in the President and may be exercised by him directly or through members of the Cabinet, Ministers, Deputy Ministers or public",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 26(1)",
+    "quote": "in particular to form or belong to any political party",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第26条第1款把组织或加入政党写进结社自由。第35条另写须经登记。",
+    "en": "Section 26(1) includes forming or joining a political party in freedom of association. Section 35 adds a registration requirement."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "SL-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "其他法院遇到此类问题须中止并移送最高法院。",
+    "en": "Other courts must stay the case and refer the question to the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 28(1)",
+    "quote": "may apply by motion to the Supreme Court for redress.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "直接向最高法院提出，限第16至27条的权利。最高法院不是专设审查机关。",
+    "en": "Applications go straight to the Supreme Court, for rights in sections 16 to 27. It is not a separate review organ."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 28(3)",
+    "quote": "that court may, and shall if any party to the proceedings so",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "其他法院审案时遇到这类问题，当事人要求的须移送最高法院。",
+    "en": "Another court hearing a case must refer the question to the Supreme Court if a party asks."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 119(1), (6)",
+    "quote": "There shall be an Auditor-General for Sierra Leone whose office shall be a public office",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 32(11), 33",
+    "quote": "the Electoral Commission shall be responsible for the conduct and supervision of the registration of voters for, and of, all public elections and referenda",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举委员会。政党登记另由第34条的政党登记委员会办理。",
+    "en": "The Electoral Commission. Party registration belongs to a separate commission under section 34."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "SL-22"
+   ],
+   "cite": {
+    "article": "Section 140(1)",
+    "quote": "There shall be established a Judicial and Legal Service Commission",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法与法律服务委员会，就法官任命向总统提出建议。",
+    "en": "The Judicial and Legal Service Commission advises the President on appointing judges."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 146(1)–(2)",
+    "quote": "establish the office of Ombudsman.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，由议会立法设立，调查政府机关的作为和不作为。条文没有写公民怎样申诉。",
+    "en": "An Ombudsman set up by Act of Parliament to investigate acts and omissions of government bodies. The text does not say how people complain."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SL-07",
+    "SL-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文没有用“政府首脑”一词。总统是最高行政长官，主持内阁会议。",
+    "en": "The text does not use the words head of government. The President is the supreme executive authority and presides over Cabinet."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SL-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 55,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SL-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "SL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SL-19"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SL-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SL-03"
+   ],
+   "note": {
+    "zh": "条文写无论是否连续，最多两届。",
+    "en": "The text caps service at two terms, consecutive or not."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SL-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-04",
+    "SL-05",
+    "SL-26"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46、49至51条，没有人能以一纸决定免去总统。",
+    "en": "Sections 46 and 49 to 51 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SL-04",
+    "SL-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "调查庭先认定指控成立，再由全体议员三分之二议决。",
+    "en": "A tribunal must first substantiate the charge. Two thirds of all members then decide."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SL-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限不能履职。医疗委员会认定后，议长书面确认，总统随即离任。",
+    "en": "Only for incapacity. After the medical board so finds, the Speaker certifies it and the President ceases to hold office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SL-05"
+   ],
+   "note": {
+    "zh": "首席大法官任命的调查庭。",
+    "en": "A tribunal appointed by the Chief Justice."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-07",
+    "SL-09"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，没有这一步。每名部长的提名须经议会批准，记在另一题。",
+    "en": "The President leads the government, so there is no such step. Each ministerial nomination needs parliamentary approval, recorded separately."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-11"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 confidence、censure，没有不信任表决。第60条只写内阁集体向议会负责。",
+    "en": "The full text was searched for confidence and censure, with no such vote. Section 60 only makes the Cabinet collectively responsible to Parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SL-09"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SL-12"
+   ],
+   "note": {
+    "zh": "条文写议会由总统、议长和议员组成，议员同在一院。",
+    "en": "The text says Parliament consists of the President, the Speaker and Members sitting in one chamber."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 dissol 各处，读了第85至87条。只有满五年自行解散，没有写谁能提前解散。",
+    "en": "Every use of dissolve was checked and sections 85 to 87 were read. Parliament stands dissolved after five years, and nobody is given power to dissolve it earlier."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SL-18"
+   ],
+   "note": {
+    "zh": "每区一席，由选民投票。第38A条另写选区没有按时划定时，可改按各区由政党名单按比例分席。",
+    "en": "Voters choose one member per constituency. Section 38A adds that if constituencies are not established in time, seats may be shared by district among party lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SL-18"
+   ],
+   "cite": {
+    "article": "Section 38(2)",
+    "quote": "Every constituency established under this section shall return one Member of Parliament.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitutional Review",
+    "quote": "Among the proposed changes are a transition from the First-Past-The-Post system to Proportional Representation",
+    "source": "ministry"
+   },
+   "note": {
+    "zh": "宪法第74条把选举办法交给法律。总检察长2026年9月说明，现行办法是得票最多者当选，修宪案要改为比例代表，当时仍待签署。选举法没有读到。",
+    "en": "Section 74 leaves the method to statute. In September 2026 the Attorney General described the current rule as most votes wins, with a bill to change it to proportional representation then awaiting assent. The election statute was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Constitutional Review",
+    "quote": "Among the proposed changes are a transition from the First-Past-The-Post system to Proportional Representation",
+    "source": "ministry"
+   },
+   "note": {
+    "zh": "按得票最多者当选推出只投一轮。选举法没有读到。",
+    "en": "One round follows from most votes wins. The election statute was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)–(b)",
+    "quote": "such number of Members as Parliament may prescribe who, subject to the provisions of this Constitution, shall be elected in such manner as may be prescribed by or under any law.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "一区一席，不看大酋长议员的结果。",
+    "en": "One seat per constituency, decided without regard to Paramount Chief members."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(b), (2)",
+    "quote": "such number of Members as Parliament may prescribe who, subject to the provisions of this Constitution, shall be elected in such manner as may be prescribed by or under any law.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由议会规定。宪法只写两类议员合计不少于60人。规定席数的法律没有读到。",
+    "en": "Set by Parliament. The Constitution only says the two kinds of members together number at least 60. The law fixing the figure was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SL-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SL-13"
+   ],
+   "note": {
+    "zh": "议会从大选后首次开会起满五年解散，议员随之离席。",
+    "en": "Parliament stands dissolved five years after its first sitting, and members leave with it."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第77、78条，没有人能以一纸决定免去议员。",
+    "en": "Sections 77 and 78 were read. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SL-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "出现第77条列明的情形即须离席，例如退出当选时的政党。",
+    "en": "A member vacates the seat when a case listed in section 77 arises, such as leaving the party they were elected with."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "SL-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "席位是否出缺有争议的，由高等法院裁定，可上诉到上诉法院。",
+    "en": "Disputes over whether a seat is vacant go to the High Court, with appeal to the Court of Appeal."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "selectionRoute",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "one Member of Parliament for each District who shall, subject to the provisions of this Constitution, be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由谁投票交给法律规定，那部法律没有读到。候选人限在任大酋长。",
+    "en": "Who votes is left to statute, which was not read. Candidates must be serving Paramount Chiefs."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SL-29"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举办法交给法律，那部法律没有读到。",
+    "en": "The method is left to statute, which was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举办法交给法律，那部法律没有读到。",
+    "en": "The method is left to statute, which was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "listThreshold",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举办法交给法律，那部法律没有读到。",
+    "en": "The method is left to statute, which was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "groupLink",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举办法交给法律，那部法律没有读到。",
+    "en": "The method is left to statute, which was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "seatCount",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "每个区（District）一席。区的数目由别的法律规定，没有读到。",
+    "en": "One for each District. The number of Districts is set elsewhere and was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "votingAge",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 74(1)(a)",
+    "quote": "be elected in such manner as may be prescribed by or under any law from among the persons who, under any law, are for the time being Paramount Chiefs",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选举办法交给法律，那部法律没有读到。",
+    "en": "The method is left to statute, which was not read."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SL-13"
+   ],
+   "note": {
+    "zh": "议会从大选后首次开会起满五年解散，议员随之离席。",
+    "en": "Parliament stands dissolved five years after its first sitting, and members leave with it."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-28"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第74至77条，参选资格和离席情形里没有届数或年数限制。",
+    "en": "Sections 74 to 77 were read. The rules on qualification and vacating a seat set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-29"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SL-13",
+    "SL-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第77、78条，没有人能以一纸决定免去议员。",
+    "en": "Sections 77 and 78 were read. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SL-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "出现第77条列明的情形即须离席，例如退出当选时的政党。",
+    "en": "A member vacates the seat when a case listed in section 77 arises, such as leaving the party they were elected with."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsChiefs",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "SL-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "席位是否出缺有争议的，由高等法院裁定，可上诉到上诉法院。",
+    "en": "Disputes over whether a seat is vacant go to the High Court, with appeal to the Court of Appeal."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "SL-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SL-15"
+   ],
+   "note": {
+    "zh": "条文写“议员的三分之二”，没有写空缺怎么算。",
+    "en": "The text says two thirds of the Members of Parliament and does not address vacancies."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "SL-21"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "SL-21"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "SL-21"
+   ],
+   "cite": {
+    "article": "Section 171(15)",
+    "quote": "This Constitution shall be the supreme law of Sierra Leone and any other law found to be inconsistent with any provision of this Constitution shall, to the extent of the inconsistency, be void and of no effect.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在抵触范围内无效。",
+    "en": "Only to the extent of the inconsistency."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SL-24"
+   ],
+   "note": {
+    "zh": "二读和三读都要达到。条文写“议员的三分之二”。",
+    "en": "Required at both second and third readings. The text says two thirds of the Members of Parliament."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SL-24"
+   ],
+   "note": {
+    "zh": "第108条第3款没有列入的条款。",
+    "en": "For provisions not listed in section 108(3)."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SL-24"
+   ],
+   "note": {
+    "zh": "二读和三读都要达到。条文写“议员的三分之二”。",
+    "en": "Required at both second and third readings. The text says two thirds of the Members of Parliament."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "SL-24"
+   ],
+   "note": {
+    "zh": "新宪法，或第108条第3款列明的条款。须合资格选民半数和有效票三分之二。",
+    "en": "For a new Constitution or provisions listed in section 108(3). It needs half of eligible voters and two thirds of valid votes."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Local Government Act 2022, s. 98(1)",
+    "quote": "A local council may make bye-laws not inconsistent",
+    "source": "localAct"
+   },
+   "note": {
+    "zh": "只有普通法律授权。宪法没有地方政府一章。细则不得同宪法和法律抵触。",
+    "en": "Granted by ordinary statute only. The Constitution has no chapter on local government. Bye-laws may not conflict with the Constitution or statutes."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Section 29(1)",
+    "quote": "Whenever in the opinion of the President a state of public emergency is imminent or has commenced, the President may, at any time, by Proclamation which shall be published in the Gazette, declare that",
+    "source": "constitution"
+   }
+  }
+ ]
+}

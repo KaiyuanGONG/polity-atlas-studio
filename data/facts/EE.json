@@ -1,0 +1,1526 @@
+{
+ "country": "EE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "爱沙尼亚",
+   "en": "Estonia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "共和国政府",
+   "en": "Government of the Republic"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（立法机关）",
+   "en": "Riigikogu as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "riigikogu",
+   "zh": "议会",
+   "en": "Riigikogu (parliament)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "议员席位",
+   "en": "Seats in the Riigikogu"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "公民投票",
+   "en": "By referendum"
+  },
+  {
+   "id": "amendmentByTwoParliaments",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "前后两届议会通过",
+   "en": "By two successive memberships of the Riigikogu"
+  },
+  {
+   "id": "amendmentUrgent",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "加急通过",
+   "en": "As a matter of urgency"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localAuthorities",
+   "zh": "乡镇和城市",
+   "en": "Rural municipalities and cities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencyDisaster",
+   "class": "emergencyRegime",
+   "zh": "灾害或疫情的紧急情况",
+   "en": "Emergency situation on disaster or epidemic"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 2",
+    "quote": "Eesti on riiklikult korralduselt ühtne riik, mille territooriumi haldusjaotuse sätestab seadus.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文写国家组织上是统一的国家。地方自治写在第十四章，不在总则。",
+    "en": "The text says the state is unitary in its organisation. Local self-government is in Chapter XIV, not the general provisions."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 1",
+    "quote": "kus kõrgeima riigivõimu kandja on rahvas",
+    "source": "const"
+   },
+   "note": {
+    "zh": "同一句称爱沙尼亚是独立自主的共和国（vabariik）。",
+    "en": "The same sentence calls Estonia an independent and sovereign republic (vabariik)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "EE-10"
+   ],
+   "cite": {
+    "article": "§ 86",
+    "quote": "Täidesaatev riigivõim kuulub Vabariigi Valitsusele.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "EE-23"
+   ],
+   "cite": {
+    "article": "§ 48",
+    "quote": "Erakondadesse võivad kuuluda ainult Eesti kodanikud.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第48条写人人有权结成社团，没有写政党可以自由成立。",
+    "en": "Section 48 gives everyone the right to form associations; it does not say parties may be freely formed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "EE-20"
+   ],
+   "cite": {
+    "article": "§ 152",
+    "quote": "Kohus jätab kohtuasja lahendamisel kohaldamata mis tahes seaduse või muu õigusakti, kui see on vastuolus põhiseadusega.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "各级法院审案时都不适用违宪的法律；只有最高法院能宣告法律无效。",
+    "en": "Any court deciding a case sets aside an unconstitutional law; only the Supreme Court can declare it invalid."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "EE-20"
+   ],
+   "cite": {
+    "article": "§ 15",
+    "quote": "Igaühel on õigus pöörduda oma õiguste ja vabaduste rikkumise korral kohtusse.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "审案时还可以要求认定有关法律违宪。",
+    "en": "In the case, a person may also ask that the law concerned be declared unconstitutional."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 132",
+    "quote": "Riigikontroll on oma tegevuses sõltumatu majanduskontrolli teostav riigiorgan.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 139",
+    "quote": "Õiguskantsler on oma tegevuses sõltumatu ametiisik, kes teostab järelevalvet seadusandliku ja täidesaatva riigivõimu ning kohaliku omavalitsuse õigustloovate aktide põhiseadusele ja seadustele vastavuse üle.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法律总监，监督法规是否合宪合法。第111、112条另写中央银行，没有写它独立，不计入。",
+    "en": "The Chancellor of Justice supervises whether legislation accords with the Constitution and law. Sections 111 and 112 cover the central bank without saying it is independent, so it is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 77",
+    "quote": "Vabariigi President on Eesti riigipea.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "note": {
+    "zh": "指议会里的投票；选举人会议另有最多两轮。",
+    "en": "In the Riigikogu; the electoral body then has up to two rounds."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "note": {
+    "zh": "第三轮只在第二轮前两名之间进行；第二轮可以重新提名。",
+    "en": "The third round is between the top two of the second; new candidates may be nominated for the second."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "note": {
+    "zh": "仍要全体议员三分之二。",
+    "en": "Two thirds of all members are still needed."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "note": {
+    "zh": "至少五分之一议员。",
+    "en": "At least one fifth of members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "EE-02"
+   ],
+   "note": {
+    "zh": "议会三轮都没选出时，由全体议员和地方议会代表组成的选举人会议选。",
+    "en": "If three rounds in the Riigikogu fail, an electoral body of all members and representatives of local councils elects."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "cite": {
+    "article": "§ 80",
+    "quote": "Kedagi ei tohi valida Vabariigi Presidendiks rohkem kui kaheks ametiajaks järjestikku.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ],
+   "cite": {
+    "article": "§ 80",
+    "quote": "Kedagi ei tohi valida Vabariigi Presidendiks rohkem kui kaheks ametiajaks järjestikku.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第80条只限制连续两任，没有写总数。",
+    "en": "Section 80 limits only consecutive terms and gives no total."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第79至85条没有累计年数限制。",
+    "en": "Sections 79 to 85 give no limit in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第82、83、85条没有写谁能以一人决定免去总统。",
+    "en": "Sections 82, 83 and 85 let no single person dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "EE-03"
+   ],
+   "cite": {
+    "article": "§ 82",
+    "quote": "teda süüdi mõistva kohtuotsuse jõustumisega",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有罪判决生效，职务终止；长期不能履职由最高法院认定（第83条）。",
+    "en": "The office ends when a conviction takes effect; the Supreme Court rules on lasting incapacity (Section 83)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "EE-03"
+   ],
+   "note": {
+    "zh": "法律总监提出、全体议员过半数同意，才能追究刑事责任。",
+    "en": "Criminal proceedings need a proposal of the Chancellor of Justice and the consent of a majority of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "EE-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "EE-10"
+   ],
+   "cite": {
+    "article": "§ 93",
+    "quote": "Peaminister esindab Vabariigi Valitsust ja juhib selle tegevust.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "EE-04",
+    "EE-05",
+    "EE-06"
+   ],
+   "note": {
+    "zh": "总统定候选人，议会授权后由总统任命。",
+    "en": "The President names the candidate; once the Riigikogu grants authority, the President appoints."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "EE-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "EE-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第88至98条没有写年数；新一届议会开会时政府辞职。",
+    "en": "Sections 88 to 98 give no years; the Government resigns when a new Riigikogu convenes."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "EE-04",
+    "EE-05"
+   ],
+   "note": {
+    "zh": "候选人由总统自己定，但要议会授权。授权以后能不能不任命，条文没写。",
+    "en": "The President chooses the candidate, who needs authority from the Riigikogu. Whether appointment can still be refused after that is not stated."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "EE-12"
+   ],
+   "cite": {
+    "article": "§ 92",
+    "quote": "Vabariigi President vabastab Vabariigi Valitsuse ametist uue valitsuse ametisseastumisel.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "政府在列明情形下辞职，总统在新政府就职时解除旧政府职务。",
+    "en": "The Government resigns in the listed cases; the President releases it when the new one takes office."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "EE-11",
+    "EE-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "EE-11",
+    "EE-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "EE-05",
+    "EE-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "EE-05"
+   ],
+   "cite": {
+    "article": "Rakendamise seadus § 3",
+    "quote": "poolthäälte enamus – poolt hääletab enam kui vastu",
+    "source": "implAct"
+   },
+   "note": {
+    "zh": "赞成票多于反对票即可，弃权不算。",
+    "en": "More votes for than against; abstentions do not count."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "EE-11",
+    "EE-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对政府或总理表示不信任时。政府可以在三天内提议提前选举，由总统决定。",
+    "en": "Where the vote is against the Government or the Prime Minister. The Government may within three days propose early elections, for the President to decide."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "EE-11"
+   ],
+   "cite": {
+    "article": "§ 97",
+    "quote": "Ministrile umbusalduse avaldamise korral teatab Riigikogu esimees sellest Vabariigi Presidendile, kes vabastab ministri ametist.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第92、97条没有要求同时选出接任人。",
+    "en": "Sections 92 and 97 do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "EE-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "EE-12"
+   ],
+   "cite": {
+    "article": "§ 98",
+    "quote": "Kui Riigikogu ei võta eelnõu vastu, astub valitsus tagasi.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "政府把法案同信任绑在一起的情形。",
+    "en": "Where the Government ties a bill to confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceBan",
+   "state": "stated",
+   "value": "barSameGround",
+   "basis": "law",
+   "claims": [
+    "EE-11"
+   ],
+   "note": {
+    "zh": "同一理由要隔三个月。",
+    "en": "Three months on the same ground."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "EE-12"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 101,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "EE-09",
+    "EE-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "由总统宣布提前选举。不信任通过后政府提议的，他可以决定要不要宣布；组不成政府、预算逾期两个月未过、公投法案没通过这三种，他必须宣布。",
+    "en": "The President calls early elections. After a vote of no confidence, on the Government’s proposal, he may decide; if no government is formed, the budget is two months late or a bill fails in a referendum, he must."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "EE-13"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "EE-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "EE-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "EE-09"
+   ],
+   "cite": {
+    "article": "§ 119",
+    "quote": "Kui Riigikogu ei ole riigieelarvet vastu võtnud kahe kuu jooksul pärast eelarveaasta algust, kuulutab Vabariigi President välja Riigikogu erakorralised valimised.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "otherCase",
+   "basis": "law",
+   "claims": [
+    "EE-09"
+   ],
+   "cite": {
+    "article": "§ 105",
+    "quote": "Kui rahvahääletusele pandud seaduseelnõu ei saa poolthäälte enamust, kuulutab Vabariigi President välja Riigikogu erakorralised valimised.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "交公投的法案没有得到过半赞成。",
+    "en": "A bill put to a referendum fails to win a majority."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Riigikogu valimise seadus § 6",
+    "quote": "Riigikogu valimised toimuvad 12-s mitmemandaadilises valimisringkonnas",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "条文只写十二个多席选区，各区席数每次按选民人数算出，法律没有写数目。",
+    "en": "The Act only says there are 12 multi-member districts; seats per district are worked out from voter numbers each time and are not in the Act."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Riigikogu valimise seadus § 62",
+    "quote": "Iga valimisringkonna kohta arvutatakse lihtkvoot ……Kompensatsioonimandaadid jaotatakse modifitseeritud d’Hondti jagajate meetodil",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "选区里按简单基数分席，余票达到基数 75% 的再得一席；剩下的席位在全国用除数 1、2 的 0.9 次方、3 的 0.9 次方……分，跳过已得的席数。个人得票达到基数的直接当选。",
+    "en": "In the districts seats go by simple quota, with one more for a remainder of 75% of the quota; the rest are shared nationally with divisors 1, 2^0.9, 3^0.9 and so on, skipping seats already won. A candidate reaching the quota is elected directly."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Riigikogu valimise seadus § 1",
+    "quote": "Igal valijal on üks hääl.",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "选举法只写一次投票。",
+    "en": "The Act provides for one vote only."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ],
+   "cite": {
+    "article": "Riigikogu valimise seadus § 75",
+    "quote": "kandidaadid kogusid üleriigiliselt kokku vähemalt 5 protsenti kehtivatest häältest",
+    "source": "electionAct"
+   },
+   "note": {
+    "zh": "第62条的分席办法用同一条线，个人达到基数当选的不受限。",
+    "en": "Section 62 uses the same mark for sharing seats; candidates elected by reaching the quota are not bound by it."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ],
+   "note": {
+    "zh": "只有一组席位：补偿席位和选区席位由同一张票产生，数目不固定，没有分成两组。",
+    "en": "There is one group: compensation seats come from the same vote as district seats and their number is not fixed, so they are not split."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 101,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "EE-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "EE-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第57、58、60至64条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Sections 57, 58 and 60 to 64 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第57、58、60至64条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Sections 57, 58 and 60 to 64 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第57、58、60至64条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Sections 57, 58 and 60 to 64 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第64条列了任期提前终止的情形，没有写谁能以一人决定免去议员。",
+    "en": "Section 64 lists when a seat ends early; no single person can dismiss a member."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 64",
+    "quote": "teda süüdi mõistva kohtuotsuse jõustumisel",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有罪判决生效，或改任其他国家职务，席位即终止。",
+    "en": "The seat ends when a conviction takes effect or on taking up another state office."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 64",
+    "quote": "kui Riigikohus on otsustanud, et ta on kestvalt võimetu oma ülesandeid täitma",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高法院认定长期不能履职。",
+    "en": "The Supreme Court finds the member lastingly unable to serve."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "EE-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "EE-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第107条只写议会不加修改地再次通过，没有写要多少票；第73条的一般规则是赞成多于反对。再通过后总统可以公布，也可以请最高法院审查。",
+    "en": "Section 107 only says the Riigikogu passes the law again unamended and gives no majority; the general rule in Section 73 is more votes for than against. The President then promulgates or turns to the Supreme Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "EE-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "EE-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "EE-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "otherSponsor",
+   "basis": "law",
+   "claims": [
+    "EE-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会党团。总统只能提修宪案。",
+    "en": "Parliamentary groups. The President may only propose amendments to the Constitution."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "EE-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "EE-20"
+   ],
+   "cite": {
+    "article": "§ 152",
+    "quote": "Kohus jätab kohtuasja lahendamisel kohaldamata mis tahes seaduse või muu õigusakti, kui see on vastuolus põhiseadusega.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "EE-20"
+   ],
+   "cite": {
+    "article": "§ 152",
+    "quote": "Riigikohus tunnistab kehtetuks mis tahes seaduse või muu õigusakti, kui see on vastuolus põhiseaduse sätte ja mõttega.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限最高法院。",
+    "en": "Supreme Court only."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五分之一议员。",
+    "en": "At least one fifth of members."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "cite": {
+    "article": "§ 164",
+    "quote": "Põhiseaduse muutmise seaduse eelnõu rahvahääletusele panekuks on nõutav Riigikogu koosseisu kolmeviiendikuline häälteenamus.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "全部条文；第一章和第十五章只能走这条路",
+    "en": "Any provision; Chapters I and XV can only be amended this way"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ]
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "cite": {
+    "article": "§ 165",
+    "quote": "Kui Riigikogu järgmine koosseis võtab esimesel lugemisel oma koosseisu kolmeviiendikulise häälteenamusega muutmatult vastu põhiseaduse muutmise seaduse eelnõu",
+    "source": "const"
+   },
+   "note": {
+    "zh": "后一届的票数；前一届要全体过半数。",
+    "en": "For the second Riigikogu; the first needs a majority of all members."
+   }
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "note": {
+    "zh": "第163条把公投和这条路并列，步骤里没有公投。",
+    "en": "Section 163 lists the referendum as a separate route; this one has no such step."
+   }
+  },
+  {
+   "obj": "amendmentByTwoParliaments",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ]
+  },
+  {
+   "obj": "amendmentUrgent",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "cite": {
+    "article": "§ 166",
+    "quote": "Põhiseaduse muutmise seadus võetakse sel juhul vastu Riigikogu koosseisu kahekolmandikulise häälteenamusega.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "先要以五分之四多数决定加急。",
+    "en": "A four-fifths majority must first agree to treat it as urgent."
+   }
+  },
+  {
+   "obj": "amendmentUrgent",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "EE-24"
+   ],
+   "note": {
+    "zh": "第163条把公投和这条路并列，步骤里没有公投。",
+    "en": "Section 163 lists the referendum as a separate route; this one has no such step."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 142",
+    "quote": "kohaliku omavalitsuse õigustloov akt on põhiseaduse või seadusega vastuolus",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文承认地方能制定普遍适用的法规，但不得同宪法和法律相抵触；第154条写地方依法独立办事。",
+    "en": "The text recognises general rules made by local authorities, which must accord with the Constitution and laws; Section 154 says they act independently under the law."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 129",
+    "quote": "võib Riigikogu Vabariigi Presidendi või Vabariigi Valitsuse ettepanekul oma koosseisu häälteenamusega välja kuulutada erakorralise seisukorra kogu riigis",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 128",
+    "quote": "Riigikogu kuulutab Vabariigi Presidendi ettepanekul välja sõjaseisukorra",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 128",
+    "quote": "Eesti Vabariigi vastu suunatud agressiooni korral kuulutab Vabariigi President välja sõjaseisukorra ja mobilisatsiooni, ootamata ära Riigikogu otsust.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "遭侵略时，不等议会决定。",
+    "en": "On aggression, without waiting for the Riigikogu."
+   }
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 87",
+    "quote": "kuulutab loodusõnnetuse ja katastroofi korral või nakkushaiguse leviku tõkestamiseks välja eriolukorra riigis või selle osas",
+    "source": "const"
+   }
+  }
+ ]
+}

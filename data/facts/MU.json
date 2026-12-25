@@ -1,0 +1,1375 @@
+{
+ "country": "MU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "毛里求斯",
+   "en": "Mauritius"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeatsConstituency",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "soleChamberSeatsAdditional",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "附加席位",
+   "en": "Additional seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律违宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "第47条修宪程序",
+   "en": "Amendment under section 47"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "regional",
+   "zh": "罗德里格斯",
+   "en": "Rodrigues"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条文",
+   "en": "Other provisions"
+  },
+  {
+   "id": "amendmentByThreeQuarters",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "列明的重要条文",
+   "en": "Listed provisions"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国名政体和议会任期",
+   "en": "The state clause and the length of Parliament"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "公共紧急时期（第18、19条）",
+   "en": "Period of public emergency (sections 18 and 19)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "a sovereign democratic State which shall be known as the Republic of Mauritius",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，没有单一制、联邦、分权或不可分的用词。",
+    "en": "The whole Constitution was searched. It does not use unitary, federal, decentralised or indivisible."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "a sovereign democratic State which shall be known as the Republic of Mauritius",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MU-05"
+   ],
+   "note": {
+    "zh": "总统一般须按内阁或获授权部长的建议行事。",
+    "en": "The President normally acts on the advice of the Cabinet or an authorised minister."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "MU-17"
+   ],
+   "note": {
+    "zh": "附表一写政党和联盟怎样登记参选。没有写可以自由组党。",
+    "en": "The First Schedule covers registration of parties and alliances for elections. It does not say parties may be freely formed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "MU-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院先审，可以依法上诉到上诉法院和枢密院司法委员会。其他法院遇到重大的宪法解释问题须移送最高法院。",
+    "en": "The Supreme Court decides first, with appeal as the law provides to the Court of Appeal and the Judicial Committee of the Privy Council. Other courts must refer substantial questions of interpretation to the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "MU-21"
+   ],
+   "cite": {
+    "article": "s. 17(1)",
+    "quote": "that person may apply to the Supreme Court for redress",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "向最高法院申请。",
+    "en": "By application to the Supreme Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 110",
+    "quote": "There shall be a Director of Audit, whose office shall be a public office",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计长。",
+    "en": "Director of Audit."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 97, 98",
+    "quote": "There shall be an Ombudsman, whose office shall be a public office",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员，调查行政失当。",
+    "en": "Ombudsman, who investigates maladministration."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 38(2), 40, 41",
+    "quote": "There shall be an Electoral Supervisory Commission",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举监督委员会，另有选举专员和选区划分委员会。",
+    "en": "Electoral Supervisory Commission, with an Electoral Commissioner and an Electoral Boundaries Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 77(3), 85",
+    "quote": "There shall be a Judicial and Legal Service Commission",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法及法律服务委员会，对副法官的任命提出建议。",
+    "en": "Judicial and Legal Service Commission, which advises on the appointment of Puisne Judges."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "note": {
+    "zh": "由总理提出动议，国民议会不经辩论表决。",
+    "en": "The Prime Minister moves the motion and the Assembly votes without debate."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "note": {
+    "zh": "全体议员过半数。",
+    "en": "A majority of all the members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28条，没有写最多表决几次。",
+    "en": "Section 28 was read and sets no number of votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "note": {
+    "zh": "任满后留任到继任者就职。",
+    "en": "The holder stays on until a successor takes office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28、30条。只写可以再次当选，没有写几次。",
+    "en": "Sections 28 and 30 were read. They only say the President may be re-elected and do not set how many times."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28、30条。只写可以再次当选，没有写总届数。",
+    "en": "Sections 28 and 30 were read. They only say the President may be re-elected and do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28、30条。只写可以再次当选，没有写累计年数。",
+    "en": "Sections 28 and 30 were read. They only say the President may be re-elected and do not set a total number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30条，只有国民议会可以免去总统。",
+    "en": "Section 30 was read. Only the Assembly may remove the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MU-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体议员过半数，由总理提出动议。",
+    "en": "By a majority of all the members, on a motion by the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "MU-02"
+   ],
+   "note": {
+    "zh": "全体议员三分之二先同意调查，再由调查庭建议免职。总统不依第46条第2款处理法案的，不用这一步。",
+    "en": "Two thirds of all the members must first approve an investigation, and the tribunal must recommend removal. This step is not needed where the President fails to comply with section 46(2) on bills."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(1)",
+    "quote": "There shall be a Cabinet for Mauritius consisting of the Prime Minister and the other Ministers",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-09",
+    "MU-25"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第59、60条，没有写年数，靠国民议会多数支持维持。",
+    "en": "Sections 59 and 60 were read. No years are given; office depends on majority support in the Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "MU-03"
+   ],
+   "note": {
+    "zh": "总统自行判断哪位议员最能得到多数支持。",
+    "en": "The President judges which member is best able to command majority support."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "MU-09",
+    "MU-25"
+   ],
+   "note": {
+    "zh": "只有两种情形：不信任决议后三天内没有辞职、议会也不解散的，总统必须免去；大选后、议会首次开会前判断他不能再得到多数支持的，总统可以免去。",
+    "en": "Only two cases. The President must remove a Prime Minister who does not resign within three days of a no-confidence resolution when Parliament is not dissolved, and may do so between a general election and the first sitting on judging that majority support is lost."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MU-09",
+    "MU-25"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(3)(a)",
+    "quote": "he ceases to be a member of the Assembly otherwise than by reason of a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不再是议员时，职位空出。",
+    "en": "The office falls vacant on ceasing to be a member."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MU-09"
+   ],
+   "note": {
+    "zh": "只适用于不信任决议这一种情形。",
+    "en": "Only in the no-confidence case."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MU-07",
+    "MU-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第59至61条，没有要求国民议会表决。",
+    "en": "Sections 59 to 61 were read and require no vote in the Assembly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "MU-07",
+    "MU-08",
+    "MU-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理三天内辞职或建议解散。都没有做的，总统可以解散议会，否则必须免去总理。",
+    "en": "The Prime Minister resigns or advises dissolution within three days. Failing both, the President may dissolve Parliament and otherwise must remove the Prime Minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第57、60条，没有要求同时提出接任人。",
+    "en": "Sections 57 and 60 were read and do not require a successor to be named."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MU-12"
+   ],
+   "note": {
+    "zh": "议会由总统和国民议会组成。",
+    "en": "Parliament consists of the President and the National Assembly."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "MU-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任决议后总理辞职前建议解散、总统认为另有人能得到多数支持的，可以拒绝（第57条第1款但书(a)(ii)）。",
+    "en": "If the Prime Minister advises dissolution before resigning after a no-confidence resolution, the President may refuse where another person could command a majority (section 57(1), proviso (a)(ii))."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MU-08",
+    "MU-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限不信任决议后总理没有行动，或总理空缺又无望任命能得到多数支持的人。",
+    "en": "Only if the Prime Minister does not act after a no-confidence resolution, or the office is vacant with no prospect of appointing someone who commands a majority."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "cite": {
+    "article": "First Schedule para. 1(1)",
+    "quote": "each constituency shall return 3 members to the Assembly in such manner as may be prescribed, except Rodrigues, which shall so return 2 members",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "20个选区各3席，罗德里格斯2席。",
+    "en": "Three seats in each of 20 constituencies and two in Rodrigues."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "First Schedule para. 1(1)",
+    "quote": "each constituency shall return 3 members to the Assembly in such manner as may be prescribed, except Rodrigues, which shall so return 2 members",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法只写按规定的办法选出，没有写怎样算当选。选举法规手上没有。",
+    "en": "The Constitution only says members are returned as prescribed and does not state the winning rule. The election regulations are not in the local texts."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "First Schedule para. 1(1)",
+    "quote": "each constituency shall return 3 members to the Assembly in such manner as may be prescribed, except Rodrigues, which shall so return 2 members",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法没有写投几轮，留给选举法规，手上没有。",
+    "en": "The Constitution does not state the number of rounds and leaves this to election regulations that are not in the local texts."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选民投给候选人，不按名单分席位。",
+    "en": "Votes go to candidates; seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "note": {
+    "zh": "选区席位先定，附加席位再根据选区结果分配。",
+    "en": "Constituency seats are settled first; additional seats are then allocated from those results."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "cite": {
+    "article": "First Schedule para. 1(3)",
+    "quote": "no vote cast by any elector at any general election shall be counted unless he cast valid votes for 3 candidates in the constituency in which he is registered",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "cite": {
+    "article": "First Schedule para. 1(3)",
+    "quote": "no vote cast by any elector at any general election shall be counted unless he cast valid votes for 3 candidates in the constituency in which he is registered",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "大选时必须投满，少投的不计。",
+    "en": "At a general election all votes must be used or the ballot is not counted."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 62,
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MU-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MU-13"
+   ],
+   "note": {
+    "zh": "从大选后首次开会算起。",
+    "en": "Counted from the first sitting after a general election."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写连任次数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写总届数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写累计年数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第35至37条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Sections 35 to 37 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 37(1)(c)",
+    "quote": "any member of the Assembly has vacated his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位有争议时，由最高法院裁定。",
+    "en": "The Supreme Court decides disputes on whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形一出现，席位就空出。",
+    "en": "The seat falls vacant once a listed event occurs."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "fromLosers",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "note": {
+    "zh": "由选举监督委员会分给没有当选的政党候选人，不另外投票。",
+    "en": "Allocated by the Electoral Supervisory Commission to unreturned party candidates, without a separate vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "在全国落选候选人里分配，不分选区。",
+    "en": "Allocated among unreturned candidates nationwide, not by constituency."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "cite": {
+    "article": "First Schedule para. 5(9)",
+    "quote": "comparing the percentage of all the valid votes cast in the constituency in which he stood for election secured by him",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "在应得席位的社群里，后几席还要看政党，由在本选区得票率最高的落选候选人补入。",
+    "en": "Within the community due a seat, and for later seats also the party, the unreturned candidate with the highest share in his or her own constituency is chosen."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不另外投票。",
+    "en": "There is no separate vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不按名单分席位。",
+    "en": "Seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherGroupLink",
+   "basis": "law",
+   "claims": [
+    "MU-14"
+   ],
+   "cite": {
+    "article": "First Schedule para. 5(1)",
+    "quote": "In order to ensure a fair and adequate representation of each community, there shall be 8 seats in the Assembly, additional to the 62 seats",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "按选区结果看哪个社群代表不足，把席位分给它；后4席再兼顾选区席位最多的政党。不是按政党得票扣除席位。",
+    "en": "Seats go to communities found under-represented after the constituency results; the second four also take account of the party with the most constituency seats. It is not a deduction based on party votes."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "MU-12",
+    "MU-14"
+   ],
+   "note": {
+    "zh": "附表一第5段写设8席，尽可能分满；没有合适的落选候选人时可以空着，实际人数可能不足8人。",
+    "en": "Paragraph 5 of the First Schedule creates eight seats, to be filled so far as possible. Some stay empty when no suitable unreturned candidate exists, so fewer than eight may sit."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MU-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MU-13"
+   ],
+   "note": {
+    "zh": "从大选后首次开会算起。",
+    "en": "Counted from the first sitting after a general election."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写连任次数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写总届数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第31至37条和附表一，没有写累计年数。",
+    "en": "The whole Constitution was searched and sections 31 to 37 and the First Schedule were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第35至37条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Sections 35 to 37 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 37(1)(c)",
+    "quote": "any member of the Assembly has vacated his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位有争议时，由最高法院裁定。",
+    "en": "The Supreme Court decides disputes on whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAdditional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 35(1)(a)",
+    "quote": "upon a dissolution of Parliament",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明的情形一出现，席位就空出。",
+    "en": "The seat falls vacant once a listed event occurs."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MU-19"
+   ],
+   "note": {
+    "zh": "财政法案和经证明符合第47条的修宪案不能退回。",
+    "en": "Money bills and amendment bills certified as complying with section 47 may not be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MU-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第46条。只写议会再次通过，没有另定多数。",
+    "en": "Section 46 was read. It only says the Assembly passes the bill again and sets no special majority."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 2",
+    "quote": "that other law shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "抵触的部分无效。",
+    "en": "Void to the extent of the inconsistency."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MU-23"
+   ],
+   "note": {
+    "zh": "自己能制定地区规章；地区法案要经国家议会通过才成为地区法律。宪法没有写毛里求斯岛的地方机关，有关法律手上没有。",
+    "en": "It makes regional regulations itself; its bills become regional laws only when Parliament adopts them. The Constitution does not cover local bodies on the island of Mauritius, and that law is not in the local texts."
+   }
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ]
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ]
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ]
+  },
+  {
+   "obj": "amendmentByThreeQuarters",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ],
+   "note": {
+    "zh": "须全体议员赞成。",
+    "en": "All members must vote in favour."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MU-24"
+   ],
+   "note": {
+    "zh": "提出法案以前举行，须得到全体选民至少四分之三赞成。",
+    "en": "Held before the bill is introduced; at least three quarters of the whole electorate must approve."
+   }
+  }
+ ]
+}

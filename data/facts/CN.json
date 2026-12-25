@@ -1,0 +1,2983 @@
+{
+ "country": "CN",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "中国",
+   "en": "China"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "国家主席",
+   "en": "President of the State"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "premier",
+   "zh": "国务院总理",
+   "en": "Premier of the State Council"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "stateCouncil",
+   "zh": "国务院",
+   "en": "State Council"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "全国人民代表大会及其常务委员会",
+   "en": "National People’s Congress and its Standing Committee"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "npc",
+   "partOf": "parliament",
+   "zh": "全国人民代表大会",
+   "en": "National People’s Congress"
+  },
+  {
+   "id": "npcProvincialSeats",
+   "class": "seatGroup",
+   "entity": "npcDeputies",
+   "partOf": "soleChamber",
+   "zh": "全国人大代表：省级人大选出",
+   "en": "NPC deputies elected by provincial congresses"
+  },
+  {
+   "id": "npcMilitarySeats",
+   "class": "seatGroup",
+   "entity": "npcDeputies",
+   "partOf": "soleChamber",
+   "zh": "全国人大代表：军队选出",
+   "en": "NPC deputies elected by the armed forces"
+  },
+  {
+   "id": "npcHongKongSeats",
+   "class": "seatGroup",
+   "entity": "npcDeputies",
+   "partOf": "soleChamber",
+   "zh": "全国人大代表：香港特别行政区选出",
+   "en": "NPC deputies elected in Hong Kong"
+  },
+  {
+   "id": "npcMacaoSeats",
+   "class": "seatGroup",
+   "entity": "npcDeputies",
+   "partOf": "soleChamber",
+   "zh": "全国人大代表：澳门特别行政区选出",
+   "en": "NPC deputies elected in Macao"
+  },
+  {
+   "id": "standingOrgan",
+   "class": "standingOrgan",
+   "entity": "npcsc",
+   "partOf": "parliament",
+   "zh": "全国人大常委会",
+   "en": "Standing Committee of the National People’s Congress"
+  },
+  {
+   "id": "npcscChairs",
+   "class": "seatGroup",
+   "partOf": "standingOrgan",
+   "zh": "全国人大常委会：委员长、副委员长",
+   "en": "NPC Standing Committee: Chair and Vice-Chairs"
+  },
+  {
+   "id": "npcscSeats",
+   "class": "seatGroup",
+   "entity": "npcscMembers",
+   "partOf": "standingOrgan",
+   "zh": "全国人大常委会：秘书长和委员",
+   "en": "NPC Standing Committee: Secretary-General and members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "全国人大立法程序",
+   "en": "Law-making of the National People’s Congress"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高人民法院",
+   "en": "Supreme People’s Court"
+  },
+  {
+   "id": "courtPresidentSeat",
+   "class": "seatGroup",
+   "entity": "supremeCourtPresident",
+   "partOf": "supremeCourt",
+   "zh": "最高人民法院院长",
+   "en": "President of the Supreme People’s Court"
+  },
+  {
+   "id": "courtJudges",
+   "class": "seatGroup",
+   "entity": "supremeCourtJudges",
+   "partOf": "supremeCourt",
+   "zh": "最高人民法院副院长、审判员等",
+   "en": "Vice-presidents and judges of the Supreme People’s Court"
+  },
+  {
+   "id": "supervisoryCommission",
+   "class": "independentBody",
+   "entity": "supervisoryCommission",
+   "zh": "国家监察委员会",
+   "en": "National Supervisory Commission"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "全国人大表决",
+   "en": "Vote of the National People’s Congress"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省、自治区、直辖市",
+   "en": "Provinces, autonomous regions and centrally governed cities"
+  },
+  {
+   "id": "unitsPrefecture",
+   "class": "territorialUnit",
+   "zh": "设区的市",
+   "en": "Cities divided into districts"
+  },
+  {
+   "id": "unitsCounty",
+   "class": "territorialUnit",
+   "zh": "县、乡两级",
+   "en": "Counties and townships"
+  },
+  {
+   "id": "unitsAutonomous",
+   "class": "territorialUnit",
+   "zh": "民族自治地方",
+   "en": "Ethnic autonomous areas"
+  },
+  {
+   "id": "unitsSpecialRegion",
+   "class": "territorialUnit",
+   "zh": "特别行政区",
+   "en": "Special administrative regions"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencyMobilisation",
+   "class": "emergencyRegime",
+   "zh": "全国总动员或局部动员",
+   "en": "General or partial mobilisation"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "序言；第四条",
+    "quote": "中华人民共和国是全国各族人民共同缔造的统一的多民族国家。 …… 各民族自治地方都是中华人民共和国不可分离的部分。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文用“统一”“不可分离”，没有用“单一制”一词。",
+    "en": "The text says unified and inalienable; it does not use the term unitary state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四条第三款",
+    "quote": "各少数民族聚居的地方实行区域自治，设立自治机关，行使自治权。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "写在总纲里，只限民族区域自治。",
+    "en": "In the General Principles, for regional ethnic autonomy only."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "序言",
+    "quote": "中华人民共和国是全国各族人民共同缔造的统一的多民族国家。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国名含“共和国”。",
+    "en": "The official name contains the word republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "claims": [
+    "CN-12"
+   ],
+   "note": {
+    "zh": "条文写国务院是最高国家行政机关，没有“行政权属于”的句式。",
+    "en": "The text calls the State Council the highest administrative organ; it has no vesting sentence."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partyNamed",
+   "claims": [
+    "CN-32",
+    "CN-33"
+   ],
+   "note": {
+    "zh": "宪法指明的政党。序言另写多党合作和政治协商制度。",
+    "en": "The party named in the constitution. The preamble also mentions multiparty cooperation."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "legislatureReviews",
+   "basis": "law",
+   "claims": [
+    "CN-31",
+    "CN-53",
+    "CN-54"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "常委会解释宪法、监督宪法实施，可以撤销行政法规和地方性法规。对常委会制定的不适当的法律，由大会改变或撤销。宪法没有写法院可以认定法律违宪。",
+    "en": "The Standing Committee interprets the constitution and supervises its enforcement, and may annul administrative and local regulations. The Congress may alter or annul inappropriate laws of the Standing Committee. The constitution gives courts no power to hold laws unconstitutional."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第四十一条第一款、第二款",
+    "quote": "对于任何国家机关和国家工作人员的违法失职行为，有向有关国家机关提出申诉、控告或者检举的权利",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "有关国家机关必须查清事实，负责处理。宪法没有写向法院提出宪法权利诉讼。",
+    "en": "The state organ concerned must establish the facts and deal with it. The constitution does not provide for court action on constitutional rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "claims": [
+    "CN-67"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九十一条",
+    "quote": "国务院设立审计机关，对国务院各部门和地方各级政府的财政收支，对国家的财政金融机构和企业事业组织的财务收支，进行审计监督。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "设在国务院，受总理领导。",
+    "en": "Set up within the State Council under the Premier."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "claims": [
+    "CN-03",
+    "CN-48",
+    "CN-68"
+   ],
+   "note": {
+    "zh": "条文没有用“国家元首”一词。按职能判断：代表国家、接受使节、公布法律、任命总理。",
+    "en": "The text does not use the words head of state. Judged by function: represents the state, receives envoys, promulgates laws and appoints the Premier."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条；十四届一次会议选举和决定任命的办法第五条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写不过半时怎么办。",
+    "en": "The text does not say what happens without a majority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-10"
+   ],
+   "note": {
+    "zh": "大会主席团提名并确定正式候选人名单。",
+    "en": "The presidium nominates and settles the list."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 45,
+   "claims": [
+    "CN-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十九条第三款",
+    "quote": "中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "现行文本（2018年修正）没有届数限制的话，也没有写“不限”。",
+    "en": "The text in force, as amended in 2018, neither limits terms nor says they are unlimited."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十九条第三款",
+    "quote": "中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "现行文本（2018年修正）没有届数限制的话，也没有写“不限”。",
+    "en": "The text in force, as amended in 2018, neither limits terms nor says they are unlimited."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十九条第三款",
+    "quote": "中华人民共和国主席、副主席每届任期同全国人民代表大会每届任期相同。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十三条",
+    "quote": "全国人民代表大会有权罢免下列人员：",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去主席，只能由大会罢免。",
+    "en": "Nobody can dismiss the President by decision; only the Congress can recall."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "claims": [
+    "CN-40"
+   ],
+   "note": {
+    "zh": "由副主席继任。都缺位时由委员长暂代，等待补选。",
+    "en": "The Vice-President succeeds. If both are vacant, the chair of the Standing Committee acts until a by-election."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "claims": [
+    "CN-11"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "CN-11"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-01",
+    "CN-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-01",
+    "CN-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "CN-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写不过半时怎么办。",
+    "en": "The text does not say what happens without a majority."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "CN-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "claims": [
+    "CN-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "CN-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "CN-37",
+    "CN-44"
+   ],
+   "note": {
+    "zh": "与全国人大每届任期相同。",
+    "en": "Same as the term of the Congress."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "CN-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "CN-37"
+   ],
+   "note": {
+    "zh": "条文只限制连续任职。",
+    "en": "The text only limits consecutive terms."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第八十七条第二款",
+    "quote": "总理、副总理、国务委员连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只限制连续任职，没有写累计年数。",
+    "en": "Only consecutive terms are limited; no total in years is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "claims": [
+    "CN-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "claims": [
+    "CN-08"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-07"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-06"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "claims": [
+    "CN-42"
+   ],
+   "note": {
+    "zh": "常委会可以在副总理中决定代理人选。",
+    "en": "The Standing Committee may choose an acting Premier among the vice-premiers."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "claims": [
+    "CN-02",
+    "CN-43"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十三条、第九十二条",
+    "quote": "国务院对全国人民代表大会负责并报告工作；在全国人民代表大会闭会期间，对全国人民代表大会常务委员会负责并报告工作。",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "全文没有“不信任”。罢免个人记在 removalDecider。",
+    "en": "The text has no vote of no confidence. Recall of individuals is recorded under removalDecider."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "claims": [
+    "CN-13",
+    "CN-15"
+   ],
+   "note": {
+    "zh": "闭会期间对常委会负责。",
+    "en": "To the Standing Committee between sessions."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersOther",
+   "claims": [
+    "CN-13",
+    "CN-15"
+   ],
+   "basis": "law",
+   "note": {
+    "zh": "大会闭会期间，对全国人大常委会负责。",
+    "en": "Between sessions of the Congress, to its Standing Committee."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "individualResponsibility",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第八十六条第二款",
+    "quote": "国务院实行总理负责制。各部、各委员会实行部长、主任负责制。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "原文是“总理负责制”“部长、主任负责制”。",
+    "en": "The text gives overall responsibility to the Premier and, in each ministry or commission, to its head."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "CN-16",
+    "CN-17",
+    "CN-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 3000,
+   "claims": [
+    "CN-20"
+   ],
+   "note": {
+    "zh": "条文写的是上限。",
+    "en": "The text gives a maximum."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "CN-45"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "读了第五十七条到第七十八条，没有解散大会的规定。",
+    "en": "Articles 57 to 78 were read; nothing provides for dissolving the Congress."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 20,
+    "max": 160
+   },
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ],
+   "note": {
+    "zh": "不足的名额另行选举，没有写最多几次。",
+    "en": "Seats left unfilled go to a further election; no maximum number is given."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E04"
+   ],
+   "note": {
+    "zh": "31个省级人大各选各的名额。",
+    "en": "Each of the 31 provincial congresses fills its own places."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "basis": "law",
+   "claims": [
+    "CN-52"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ],
+   "note": {
+    "zh": "最多等于应选名额，可以少选。",
+    "en": "Up to the number of places; fewer is allowed."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ],
+   "note": {
+    "zh": "分母是选举单位的全体代表。",
+    "en": "The base is all deputies of the electing congress."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2406,
+   "basis": "law",
+   "claims": [
+    "CN-52",
+    "CN-E03",
+    "CN-E04"
+   ],
+   "note": {
+    "zh": "另有255名由全国人大常委会另行分配，不在这个数里。",
+    "en": "A further 255 seats are allotted separately by the Standing Committee and are not included."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "CN-50"
+   ],
+   "note": {
+    "zh": "政党和人民团体推荐，或代表十人以上联名。",
+    "en": "Parties and people’s organisations recommend, or ten or more deputies jointly."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CN-49"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的累计年数限制。",
+    "en": "Neither the constitution nor the Election Law gives a total in years."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "全国人民代表大会代表受原选举单位的监督。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去代表，只能依程序罢免。",
+    "en": "Nobody can remove a deputy by decision; recall follows a set procedure."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byLocalUnits",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "原选举单位有权依照法律规定的程序罢免本单位选出的代表。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由选出他的省级人大决定，闭会期间由它的常委会决定。",
+    "en": "By the provincial congress that elected the deputy, or its standing committee between sessions."
+   }
+  },
+  {
+   "obj": "npcProvincialSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "sectorVote",
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ],
+   "note": {
+    "zh": "由各选举单位的军人代表大会投票。",
+    "en": "Elected by servicemembers’ congresses of the electing units."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "军队各选举单位分到几名，没有找到公布的数字。",
+    "en": "No published figure was found for each electing unit."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ],
+   "note": {
+    "zh": "不足的名额另行选举，没有写最多几次。",
+    "en": "Seats left unfilled go to a further election; no maximum number is given."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ],
+   "note": {
+    "zh": "最多等于应选名额，可以少选。",
+    "en": "Up to the number of places; fewer is allowed."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ],
+   "note": {
+    "zh": "分母是军人代表大会的全体代表。",
+    "en": "The base is all deputies of the servicemembers’ congress."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 278,
+   "basis": "law",
+   "claims": [
+    "CN-E05",
+    "CN-E08"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CN-49"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的累计年数限制。",
+    "en": "Neither the constitution nor the Election Law gives a total in years."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "全国人民代表大会代表受原选举单位的监督。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去代表，只能依程序罢免。",
+    "en": "Nobody can remove a deputy by decision; recall follows a set procedure."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "原选举单位有权依照法律规定的程序罢免本单位选出的代表。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由原选举单位罢免。具体程序没有查。",
+    "en": "Recalled by the unit that elected the deputy. The detailed procedure was not checked."
+   }
+  },
+  {
+   "obj": "npcMilitarySeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ],
+   "note": {
+    "zh": "选举会议由选举委员会委员中的中国公民组成，行政长官也是成员。成员因原有职务参加，不是由选民为这次选举选出的。",
+    "en": "The conference consists of Chinese citizens on the Election Committee and the Chief Executive. Members sit because of posts they already hold; voters did not choose them for this election."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 36,
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ],
+   "note": {
+    "zh": "不足的名额另行选举，没有写最多几次。",
+    "en": "Seats left unfilled go to a further election; no maximum number is given."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ],
+   "note": {
+    "zh": "每张选票必须选满应选名额。",
+    "en": "Each ballot must fill all places."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选举会议成员。",
+    "en": "The base is members of the electoral conference who vote."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 36,
+   "basis": "law",
+   "claims": [
+    "CN-E06"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CN-49"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的累计年数限制。",
+    "en": "Neither the constitution nor the Election Law gives a total in years."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "全国人民代表大会代表受原选举单位的监督。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去代表，只能依程序罢免。",
+    "en": "Nobody can remove a deputy by decision; recall follows a set procedure."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "原选举单位有权依照法律规定的程序罢免本单位选出的代表。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由原选举单位罢免。具体程序没有查。",
+    "en": "Recalled by the unit that elected the deputy. The detailed procedure was not checked."
+   }
+  },
+  {
+   "obj": "npcHongKongSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ],
+   "note": {
+    "zh": "成员是上一次选举会议的参加者，加上全国政协委员、行政长官选举委员会委员和立法会议员中的中国公民，行政长官也是成员。",
+    "en": "Members are those of the previous conference plus Chinese citizens among CPPCC members, the Chief Executive Election Committee and the Legislative Council, and the Chief Executive."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ],
+   "note": {
+    "zh": "不足的名额另行选举，没有写最多几次。",
+    "en": "Seats left unfilled go to a further election; no maximum number is given."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ],
+   "note": {
+    "zh": "每张选票必须选满应选名额。",
+    "en": "Each ballot must fill all places."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选举会议成员。",
+    "en": "The base is members of the electoral conference who vote."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "CN-E07"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CN-49"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的届数限制。",
+    "en": "Neither the constitution nor the Election Law limits terms of deputies."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条",
+    "quote": "全国人民代表大会每届任期五年。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和选举法没有代表的累计年数限制。",
+    "en": "Neither the constitution nor the Election Law gives a total in years."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "全国人民代表大会代表受原选举单位的监督。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去代表，只能依程序罢免。",
+    "en": "Nobody can remove a deputy by decision; recall follows a set procedure."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第七十七条",
+    "quote": "原选举单位有权依照法律规定的程序罢免本单位选出的代表。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由原选举单位罢免。具体程序没有查。",
+    "en": "Recalled by the unit that elected the deputy. The detailed procedure was not checked."
+   }
+  },
+  {
+   "obj": "npcMacaoSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "CN-44"
+   ]
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写不过半时怎么办。",
+    "en": "The text does not say what happens without a majority."
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条、第六十六条第一款",
+    "quote": "全国人民代表大会常务委员会每届任期同全国人民代表大会每届任期相同，它行使职权到下届全国人民代表大会选出新的常务委员会为止。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第六十条写大会每届五年，常务委员会每届任期相同。",
+    "en": "Article 60 gives the Congress five years and the Standing Committee has the same term."
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续任职。",
+    "en": "The text only limits consecutive service."
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续任职。",
+    "en": "The text only limits consecutive service."
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十五条",
+    "quote": "全国人民代表大会选举并有权罢免全国人民代表大会常务委员会的组成人员。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能由大会罢免。",
+    "en": "Nobody can remove them by decision; only the Congress can recall."
+   }
+  },
+  {
+   "obj": "npcscChairs",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "十四届一次会议选举和决定任命的办法第十二条",
+    "quote": "如获得全体代表过半数赞成票的当选人数少于应选名额时，不足的名额留待第十四届全国人民代表大会第一次会议以后的会议另行选举。",
+    "source": "measures2023"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写当场再投。不足的名额留到以后的会议另选。这是2023年一次会议的办法，每届另定。",
+    "en": "No second vote on the spot is provided. Unfilled places wait for a later session. This is the 2023 session’s method; each Congress adopts its own."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十条、第六十六条第一款",
+    "quote": "全国人民代表大会常务委员会每届任期同全国人民代表大会每届任期相同，它行使职权到下届全国人民代表大会选出新的常务委员会为止。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "第六十条写大会每届五年，常务委员会每届任期相同。",
+    "en": "Article 60 gives the Congress five years and the Standing Committee has the same term."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "秘书长和委员没有写。委员长、副委员长另建一组。",
+    "en": "Nothing is said of the Secretary-General and ordinary members. The Chair and Vice-Chairs are a separate group."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "秘书长和委员没有写。",
+    "en": "Nothing is said of the Secretary-General and ordinary members."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十六条第二款",
+    "quote": "委员长、副委员长连续任职不得超过两届。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "秘书长和委员没有写。",
+    "en": "Nothing is said of the Secretary-General and ordinary members."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十五条",
+    "quote": "全国人民代表大会选举并有权罢免全国人民代表大会常务委员会的组成人员。",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能由大会罢免。",
+    "en": "Nobody can remove them by decision; only the Congress can recall."
+   }
+  },
+  {
+   "obj": "npcscSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-18"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "CN-48"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "第八十条只写主席根据大会和常委会的决定公布法律，没有写能不能退回或拒绝。",
+    "en": "Article 80 only has the President promulgate laws on the decision of the Congress and its Standing Committee; it does not mention return or refusal."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "claims": [
+    "CN-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "claims": [
+    "CN-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "courtsPropose",
+   "claims": [
+    "CN-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "CN-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "CN-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "ordinaryMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "CN-47"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "全国人大议事规则第四十条",
+    "quote": "得票数超过全体代表的半数的，始得当选或者通过。",
+    "source": "rules"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写不过半时怎么办。",
+    "en": "The text does not say what happens without a majority."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "CN-56"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "CN-56"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续任职。",
+    "en": "The text only limits consecutive service."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CN-56"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续任职。",
+    "en": "The text only limits consecutive service."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "人民法院组织法第四十四条第二款",
+    "quote": "各级人民代表大会有权罢免由其选出的人民法院院长。",
+    "source": "courtsLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去最高人民法院院长，只能由大会罢免。",
+    "en": "Nobody can dismiss the President of the Supreme People’s Court by decision; only the Congress can recall."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "CN-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "CN-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "standingOrgan",
+   "claims": [
+    "CN-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第一百二十九条；人民法院组织法第四十二条、第四十四条",
+    "quote": "人民法院院长任期与产生它的人民代表大会每届任期相同。",
+    "source": "courtsLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "任期只写院长。副院长、庭长、审判员没有写。《法官法》没有读。",
+    "en": "Only the court president has a term; none is given for vice-presidents, division heads or judges. The Judges Law was not read."
+   }
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "claims": [
+    "CN-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalOnProposal",
+   "claims": [
+    "CN-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtJudges",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStandingOrgan",
+   "claims": [
+    "CN-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "supervisoryCommission",
+   "attr": "bodyFunction",
+   "state": "stated",
+   "value": "integrityWork",
+   "claims": [
+    "CN-67"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "committeesPropose",
+   "claims": [
+    "CN-34"
+   ],
+   "note": {
+    "zh": "常委会，或五分之一以上的代表。",
+    "en": "The Standing Committee, or at least one fifth of deputies."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "CN-34"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "claims": [
+    "CN-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "claims": [
+    "CN-34",
+    "CN-35"
+   ],
+   "note": {
+    "zh": "第六十四条只写由大会通过，没有公民投票。",
+    "en": "Article 64 only provides for adoption by the Congress, with no popular vote."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "全部内容",
+    "en": "All content"
+   },
+   "claims": [
+    "CN-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "claims": [
+    "CN-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "claims": [
+    "CN-22"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-58"
+   ],
+   "note": {
+    "zh": "由本级人民代表大会选举。",
+    "en": "Elected by the congress at the same level."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "approvalControl",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第八十九条第十四项",
+    "quote": "改变或者撤销地方各级国家行政机关的不适当的决定和命令",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国务院对地方行政机关。",
+    "en": "By the State Council, over local administrative organs."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [
+    "CN-53"
+   ],
+   "note": {
+    "zh": "全国人大常委会可以撤销同宪法、法律和行政法规相抵触的地方性法规。",
+    "en": "The Standing Committee may annul local regulations that contradict the constitution, laws or administrative regulations."
+   }
+  },
+  {
+   "obj": "unitsPrefecture",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "CN-61"
+   ],
+   "note": {
+    "zh": "限城乡建设与管理、生态文明建设、历史文化保护、基层治理等事项。",
+    "en": "Limited to matters such as urban and rural development, the environment, historic heritage and community governance."
+   }
+  },
+  {
+   "obj": "unitsPrefecture",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "CN-22"
+   ]
+  },
+  {
+   "obj": "unitsPrefecture",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "CN-58"
+   ],
+   "note": {
+    "zh": "由本级人民代表大会选举。",
+    "en": "Elected by the people’s congress at the same level."
+   }
+  },
+  {
+   "obj": "unitsPrefecture",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "approvalControl",
+   "basis": "law",
+   "claims": [
+    "CN-61"
+   ],
+   "note": {
+    "zh": "地方性法规报省、自治区人大常委会批准后施行。",
+    "en": "Local regulations need approval by the provincial standing committee."
+   }
+  },
+  {
+   "obj": "unitsCounty",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第九十九条、第一百零七条",
+    "quote": "依照法律规定的权限，通过和发布决议，审查和决定地方的经济建设、文化建设和公共事业建设的计划。",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "《立法法》第八十、八十一条只把地方性法规交给省级、设区的市和自治州。自治县另有自治条例和单行条例，归民族自治地方。",
+    "en": "Articles 80 and 81 of the Legislation Law give local regulations only to provincial units, cities with districts and autonomous prefectures. Autonomous counties have their own regulations and are counted with the autonomous areas."
+   }
+  },
+  {
+   "obj": "unitsCounty",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "CN-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "unitsCounty",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "CN-58"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "claims": [
+    "CN-62"
+   ],
+   "note": {
+    "zh": "自治条例和单行条例须报请批准。",
+    "en": "Autonomous and separate regulations need approval."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "CN-62"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "approvalControl",
+   "claims": [
+    "CN-62"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "unitsSpecialRegion",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "香港基本法第十七条第一款",
+    "quote": "香港特别行政区享有立法权。",
+    "source": "hkBasicLaw2"
+   },
+   "note": {
+    "zh": "法律须报全国人大常委会备案，常委会可以依第十七条第三款发回。澳门基本法没有读。",
+    "en": "Laws are reported to the Standing Committee, which may return them under Article 17(3). The Macao Basic Law was not read."
+   }
+  },
+  {
+   "obj": "unitsSpecialRegion",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CN-63"
+   ],
+   "note": {
+    "zh": "依据第三十一条和第六十二条第十四项，区内制度由全国人大以法律规定。",
+    "en": "Under Articles 31 and 62(14) the National People’s Congress sets the regions’ systems by law."
+   }
+  },
+  {
+   "obj": "unitsSpecialRegion",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "CN-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStandingOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十七条第二十一项",
+    "quote": "决定全国或者个别省、自治区、直辖市进入紧急状态；",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由国家主席依决定宣布（第八十条）。没有写最长期限。",
+    "en": "The President proclaims it on that decision (Article 80). No maximum length is given."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第八十九条第十六项",
+    "quote": "依照法律规定决定省、自治区、直辖市的范围内部分地区进入紧急状态；",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只限省、自治区、直辖市范围内的部分地区。",
+    "en": "Only for parts of a province, autonomous region or municipality."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十七条第二十一项、第八十九条第十六项",
+    "quote": "决定全国或者个别省、自治区、直辖市进入紧急状态；",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六十七、八十、八十九条，没有写另外的批准。",
+    "en": "Articles 67, 80 and 89 were read; no further approval is mentioned."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十二条第十五项",
+    "quote": "决定战争和和平的问题；",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStandingOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十七条第十九项",
+    "quote": "在全国人民代表大会闭会期间，如果遇到国家遭受武装侵犯或者必须履行国际间共同防止侵略的条约的情况，决定战争状态的宣布；",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "只在大会闭会期间。由国家主席依决定宣布（第八十条）。",
+    "en": "Only between sessions of the Congress. The President proclaims it on that decision (Article 80)."
+   }
+  },
+  {
+   "obj": "emergencyMobilisation",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStandingOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第六十七条第二十项",
+    "quote": "决定全国总动员或者局部动员；",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由国家主席依决定发布动员令（第八十条）。",
+    "en": "The President issues the order on that decision (Article 80)."
+   }
+  }
+ ]
+}

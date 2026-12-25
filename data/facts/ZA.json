@@ -1,0 +1,2001 @@
+{
+ "country": "ZA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "南非",
+   "en": "South Africa"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁（总统、副总统和部长）",
+   "en": "Cabinet (President, Deputy President and Ministers)",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "南非议会",
+   "en": "Parliament of South Africa",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblyRegional",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "大区席位",
+   "en": "Regional seats"
+  },
+  {
+   "id": "assemblyCompensatory",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "补偿席位",
+   "en": "Compensatory seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "ncop",
+   "zh": "全国省级事务委员会",
+   "en": "National Council of Provinces",
+   "partOf": "parliament"
+  },
+  {
+   "id": "ncopPermanent",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "常任代表",
+   "en": "Permanent delegates"
+  },
+  {
+   "id": "ncopPremiers",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "省长席位",
+   "en": "Premiers"
+  },
+  {
+   "id": "ncopSpecial",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "其他特别代表",
+   "en": "Other special delegates"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "议会立法程序",
+   "en": "Law-making by Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院审查法律是否合宪",
+   "en": "Constitutional review by the courts",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionAmendment"
+  },
+  {
+   "id": "amendmentByVoteFounding",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改第1条（建国价值）和这一门槛本身",
+   "en": "Amending section 1 (founding values) and its own threshold"
+  },
+  {
+   "id": "amendmentByVoteProvinces",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改权利法案，或涉及全国省级事务委员会和各省",
+   "en": "Amending the Bill of Rights or matters affecting the Council or the provinces"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修改其他条款",
+   "en": "Amending other provisions"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各省",
+   "en": "Provinces",
+   "entity": "provincialLegislatures"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalCouncils",
+   "zh": "各市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "otherStructureWording",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "The Republic of South Africa is one, sovereign, democratic state founded on the following values:",
+    "source": "c1"
+   },
+   "complete": true,
+   "note": {
+    "zh": "原文写“一个”主权国家，没有“单一制”“联邦”的字样。第40条另写政府由国家、省和地方三个层级构成，三者各有特点、相互依存。",
+    "en": "The text says one sovereign state, without the words unitary or federal. Section 40 adds that government consists of national, provincial and local spheres that are distinctive, interdependent and interrelated."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 41(1)(a)",
+    "quote": "preserve the peace, national unity and the indivisibility of the Republic;",
+    "source": "c3"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在合作治理原则一条里：各级政府都须维护“共和国的不可分”。",
+    "en": "In the section on principles of co-operative government: every sphere must preserve the indivisibility of the Republic."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 1",
+    "quote": "The Republic of South Africa is one, sovereign",
+    "source": "c1"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "ZA-05"
+   ],
+   "cite": {
+    "article": "s. 85(1)",
+    "quote": "The executive authority of the Republic is vested in the President.",
+    "source": "c5"
+   },
+   "note": {
+    "zh": "第85条第2款写总统和其他内阁成员一起行使。",
+    "en": "Section 85(2) says the President exercises it together with the other members of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "ZA-38"
+   ],
+   "cite": {
+    "article": "s. 19(1)(a)",
+    "quote": "to form a political party;",
+    "source": "c2"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "ZA-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法法院同时是全国最高法院，对议会法律是否合宪作最后决定。",
+    "en": "The Constitutional Court is also the highest court of the Republic. It makes the final decision on Acts of Parliament."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 172(2)(a)",
+    "quote": "The Supreme Court of Appeal, the High Court of South Africa or a court of similar status may make an order concerning the constitutional validity of an Act of Parliament",
+    "source": "c8"
+   },
+   "complete": true,
+   "note": {
+    "zh": "这类法院可以认定议会法律违宪，但须经宪法法院确认才生效。高等法院以下的法院不得审查立法（第170条）。",
+    "en": "These courts may find an Act invalid, but the order has no force until the Constitutional Court confirms it. Courts below the High Court may not rule on legislation (section 170)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 38",
+    "quote": "Anyone listed in this section has the right to approach a competent court, alleging that a right in the Bill of Rights has been infringed or threatened",
+    "source": "c2"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 167(6)",
+    "quote": "must allow a person, when it is in the interests of justice and with leave of the Constitutional Court— (a) to bring a matter directly to the Constitutional Court;",
+    "source": "c8"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须经宪法法院准许。",
+    "en": "Leave of the Constitutional Court is required."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 188(1)",
+    "quote": "The Auditor-General must audit and report on the accounts, financial statements and financial management of—",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp09.html"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 182(1)(a)",
+    "quote": "to investigate any conduct in state affairs, or in the public administration in any sphere of government, that is alleged or suspected to be improper",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp09.html"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公共保护人。",
+    "en": "Public Protector."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 184(1)",
+    "quote": "The South African Human Rights Commission must— (a) promote respect for human rights and a culture of human rights;",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp09.html"
+   },
+   "complete": true,
+   "note": {
+    "zh": "另设保护文化、宗教和语言社群权利的委员会，以及性别平等委员会。",
+    "en": "There are also commissions for cultural, religious and linguistic communities and for gender equality."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 190(1)(a)",
+    "quote": "manage elections of national, provincial and municipal legislative bodies in accordance with national legislation;",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp09.html"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 224(2)",
+    "quote": "must perform its functions independently and without fear, favour or prejudice",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp13.html"
+   },
+   "complete": true,
+   "note": {
+    "zh": "南非储备银行。",
+    "en": "South African Reserve Bank."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "ZA-24",
+    "ZA-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法事务委员会。",
+    "en": "Judicial Service Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 192",
+    "quote": "National legislation must establish an independent authority to regulate broadcasting in the public interest",
+    "source": "sch3",
+    "url": "https://www.justice.gov.za/constitution/chp09.html"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法要求以法律设立独立的广播监管机构。",
+    "en": "The Constitution requires a law setting up an independent broadcasting regulator."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "ZA-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "ZA-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "ZA-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "ZA-01"
+   ],
+   "note": {
+    "zh": "由国民议会从本院议员中选出，另一院不参加。",
+    "en": "Chosen by the National Assembly from among its members. The other house takes no part."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ZA-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "ZA-02"
+   ],
+   "note": {
+    "zh": "只有一名候选人的，直接宣布当选。",
+    "en": "A sole candidate is declared elected."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-02"
+   ],
+   "note": {
+    "zh": "每轮淘汰得票最少的一人，直到有人过半，没有写上限。",
+    "en": "The lowest candidate drops out each round until someone has a majority. No upper limit is stated."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数。任期到职位出缺或下一任总统就职为止，国民议会每届选举后重新选总统。",
+    "en": "No number of years. The term ends on a vacancy or when the next President takes office, and each new National Assembly elects a President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第88条第2款只写不得超过两届，没有另写连续届数。",
+    "en": "Section 88(2) only caps the total at two terms and sets no separate rule on consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ZA-04"
+   ],
+   "note": {
+    "zh": "补缺当选到下次总统选举之间的时间不算一届。",
+    "en": "Time served after election to fill a vacancy does not count as a term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-01"
+   ],
+   "note": {
+    "zh": "由国民议会选出，没有任命手续。",
+    "en": "Elected by the National Assembly, with no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 89(1)",
+    "quote": "may remove the President from office only on the grounds of—",
+    "source": "c5"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以决定免去总统，只有国民议会的罢免或不信任表决。",
+    "en": "Nobody can dismiss the President by decision. Only the National Assembly can act, by removal or a no-confidence vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "ZA-13",
+    "ZA-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两条路都由国民议会决定：第89条罢免须三分之二，第102条不信任须过半，通过后总统必须辞职。",
+    "en": "Both routes lie with the National Assembly: removal under section 89 by two thirds, and no confidence under section 102 by a majority, after which the President must resign."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-13"
+   ],
+   "note": {
+    "zh": "这是第89条罢免的门槛。",
+    "en": "This is the threshold for removal under section 89."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "ZA-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-01"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，由国民议会选出，记在总统的产生办法里。部长由总统任命，不另表决。",
+    "en": "The President is also head of government and is elected by the National Assembly, which is recorded under how the President is chosen. Ministers are appointed by the President without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "ZA-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任总统的，总统、内阁成员和副部长都必须辞职。",
+    "en": "If the motion targets the President, the President, Cabinet and Deputy Ministers must all resign."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "allMinistersLeave",
+   "basis": "law",
+   "claims": [
+    "ZA-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只不信任内阁、不含总统的，总统须改组内阁，总统本人留任。",
+    "en": "If it targets the Cabinet but not the President, the President stays and must reconstitute the Cabinet."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第102条没有要求先定出接任人。",
+    "en": "Section 102 does not require a successor to be named."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-09",
+    "ZA-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "ZA-07"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ZA-21"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "ZA-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国民议会自己以全体过半决议，总统必须照办。",
+    "en": "The Assembly decides by a majority of its members, and the President must act on it."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ZA-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统出缺后30天内选不出新总统的，代理总统必须解散国民议会，没有选择余地。",
+    "en": "If no President is elected within 30 days of a vacancy, the Acting President must dissolve the Assembly and has no choice."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ZA-18",
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 5,
+    "max": 47
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-E02"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "droopQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "ZA-E03"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "ZA-E04"
+   ],
+   "note": {
+    "zh": "先在各大区内按本区得票分。",
+    "en": "Allocated first within each region on its own votes."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "ZA-E01",
+    "ZA-E08"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "ZA-E02"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ZA-34"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ZA-18"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(3)",
+    "quote": "A person loses membership of the National Assembly if that person—",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第47条第3款列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Section 47(3) lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ZA-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失去参选资格、按议事规则缺席过久、不再是提名政党的成员，都会失去席位。",
+    "en": "A seat is lost on becoming ineligible, on absence for which the rules prescribe loss, or on leaving the nominating party."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ZA-18",
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "ZA-E04"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "droopQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "ZA-E04"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "ZA-E04"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 200,
+   "basis": "law",
+   "claims": [
+    "ZA-E02"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ZA-34"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "ZA-18"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(1)",
+    "quote": "Every citizen who is qualified to vote for the National Assembly is eligible to be a member of the Assembly, except—",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第46至49条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 46 to 49 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E01"
+   ]
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 47(3)",
+    "quote": "A person loses membership of the National Assembly if that person—",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第47条第3款列出失去席位的情形，没有人能以决定免去议员。",
+    "en": "Section 47(3) lists when a seat is lost. Nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblyCompensatory",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ZA-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "失去参选资格、按议事规则缺席过久、不再是提名政党的成员，都会失去席位。",
+    "en": "A seat is lost on becoming ineligible, on absence for which the rules prescribe loss, or on leaving the nominating party."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(1)",
+    "quote": "The National Council of Provinces is composed of a single delegation from each province consisting of ten delegates.",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法第1至14章“dissol”，只写解散国民议会、省议会和市镇议会，没有解散全国省级事务委员会。",
+    "en": "A search of chapters 1 to 14 for dissolution finds rules for the National Assembly, provincial legislatures and municipal councils, but none for the National Council of Provinces."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ],
+   "note": {
+    "zh": "由省议会按政党比例指派。",
+    "en": "Appointed by provincial legislatures in proportion to party strength."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ]
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ]
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 54,
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ]
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(3)(a)",
+    "quote": "immediately before the first sitting of the provincial legislature after its next election",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数，随省议会改选，省议会一届五年（第108条第1款）。",
+    "en": "No number of years. It follows the provincial legislature, which is elected for five years (section 108(1))."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(1)",
+    "quote": "A person nominated as a permanent delegate must be eligible to be a member of the provincial legislature.",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第60至62条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 60 to 62 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(1)",
+    "quote": "A person nominated as a permanent delegate must be eligible to be a member of the provincial legislature.",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第60至62条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 60 to 62 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(1)",
+    "quote": "A person nominated as a permanent delegate must be eligible to be a member of the provincial legislature.",
+    "source": "c4"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第60至62条和全文检索，没有届数或累计年数限制。",
+    "en": "Sections 60 to 62 and a search of the whole text show no limit on terms or total years."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "ZA-30"
+   ],
+   "note": {
+    "zh": "省议会须照各党的提名任命。",
+    "en": "The provincial legislature must appoint in accordance with the parties’ nominations."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(4)(c)–(d)",
+    "quote": "has lost the confidence of the provincial legislature and is recalled by the party that nominated that person; (d) ceases to be a member of the party that nominated that person and is recalled by that party;",
+    "source": "c4"
+   },
+   "note": {
+    "zh": "由提名的政党召回，只限两种情形：失去省议会信任，或不再是该党成员。",
+    "en": "The nominating party recalls the delegate, and only in two cases: loss of the provincial legislature’s confidence, or leaving that party."
+   }
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(4)(c)–(d)",
+    "quote": "is recalled by the party that nominated that person;",
+    "source": "c4"
+   },
+   "complete": true
+  },
+  {
+   "obj": "ncopPermanent",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 62(4)",
+    "quote": "A person ceases to be a permanent delegate if that person—",
+    "source": "c4"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去省议员资格、成为内阁成员，或缺席到议事规则定的程度，即不再是常任代表。",
+    "en": "A delegate ceases to hold office on becoming ineligible, joining the Cabinet, or absence for which the rules prescribe loss."
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "ZA-E06"
+   ]
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "ZA-21",
+    "ZA-E06"
+   ]
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有单独的年数，随省长职位。",
+    "en": "No separate number of years. It follows the office of Premier."
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "席位随省长职位，没有人能单独免去代表身份。",
+    "en": "The seat follows the office of Premier. Nobody can end it separately."
+   }
+  },
+  {
+   "obj": "ncopPremiers",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 60(2)(a)(i)",
+    "quote": "the Premier of the province or, if the Premier is not available, any member of the provincial legislature designated by the Premier",
+    "source": "c4"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不再任省长，就不再是代表。",
+    "en": "The seat ends when the Premier leaves office."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "ZA-E06"
+   ],
+   "note": {
+    "zh": "由省议会按政党比例指派。",
+    "en": "Appointed by provincial legislatures in proportion to party strength."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "ZA-E06"
+   ]
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "largestRemainders",
+   "basis": "law",
+   "claims": [
+    "ZA-E05",
+    "ZA-E07"
+   ]
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ZA-E05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 27,
+   "basis": "law",
+   "claims": [
+    "ZA-21",
+    "ZA-E06"
+   ]
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(4)",
+    "quote": "must designate special delegates, as required from time to time, from among the members of the legislature.",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有任期，由省议会按需要随时指定。",
+    "en": "No term. The provincial legislature designates them as required from time to time."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(4)",
+    "quote": "must designate special delegates, as required from time to time, from among the members of the legislature.",
+    "source": "c4"
+   },
+   "note": {
+    "zh": "没有任期，不谈届数。",
+    "en": "There is no term to count."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(4)",
+    "quote": "must designate special delegates, as required from time to time, from among the members of the legislature.",
+    "source": "c4"
+   },
+   "note": {
+    "zh": "没有任期，不谈届数。",
+    "en": "There is no term to count."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "ZA-E06"
+   ],
+   "note": {
+    "zh": "省议会指定，须省长和有份额的各党领袖同意。",
+    "en": "The legislature designates them with the agreement of the Premier and the leaders of the parties entitled to them."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(4)",
+    "quote": "must designate special delegates, as required from time to time, from among the members of the legislature.",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60、61条没有写怎样撤换，只写按需要随时指定。",
+    "en": "Sections 60 and 61 say nothing on removal, only that designation is made as required."
+   }
+  },
+  {
+   "obj": "ncopSpecial",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 61(4)",
+    "quote": "must designate special delegates, as required from time to time, from among the members of the legislature.",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第60、61条没有写怎样撤换，只写按需要随时指定。",
+    "en": "Sections 60 and 61 say nothing on removal, only that designation is made as required."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "constitutionalReturnOnly",
+   "basis": "law",
+   "claims": [
+    "ZA-32"
+   ],
+   "note": {
+    "zh": "复议后仍有保留的，总统可签署，也可送宪法法院裁定。",
+    "en": "If reservations remain after reconsideration, the President may sign or refer the bill to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 79(2)",
+    "quote": "The joint rules and orders must provide for the procedure for the reconsideration of a Bill by the National Assembly",
+    "source": "c4"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第79条没有另写复议的多数，程序交给两院联合议事规则，手上没有那份规则。",
+    "en": "Section 79 sets no special majority for reconsideration. Procedure is left to the joint rules, which are not at hand."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 172(1)(a)",
+    "quote": "must declare that any law or conduct that is inconsistent with the Constitution is invalid to the extent of its inconsistency;",
+    "source": "c8"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院可限制溯及力，或给主管机关一段时间改正后再失效。",
+    "en": "The court may limit retrospective effect or suspend invalidity so that the defect can be corrected."
+   }
+  },
+  {
+   "obj": "amendmentByVoteFounding",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ],
+   "note": {
+    "zh": "全国省级事务委员会另须九省中至少六省赞成。",
+    "en": "The National Council of Provinces must also approve, with at least six of nine provinces."
+   }
+  },
+  {
+   "obj": "amendmentByVoteFounding",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ]
+  },
+  {
+   "obj": "amendmentByVoteProvinces",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ],
+   "note": {
+    "zh": "全国省级事务委员会另须九省中至少六省赞成。",
+    "en": "The National Council of Provinces must also approve, with at least six of nine provinces."
+   }
+  },
+  {
+   "obj": "amendmentByVoteProvinces",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ],
+   "note": {
+    "zh": "只涉及个别省的，还须那些省的省议会同意（第74条第8款）。",
+    "en": "If only certain provinces are concerned, their legislatures must also agree (section 74(8))."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ],
+   "note": {
+    "zh": "只须国民议会通过。",
+    "en": "Only the National Assembly votes."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "ZA-37"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "ZA-22"
+   ],
+   "note": {
+    "zh": "改变各省权力须修宪，并须至少六省赞成。中央只能按第44条第2款列明的目的介入附表5的事项。",
+    "en": "Changing provincial powers needs a constitutional amendment approved by at least six provinces. Parliament may enter Schedule 5 matters only for the purposes in section 44(2)."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "ZA-21"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "ZA-37"
+   ],
+   "note": {
+    "zh": "九省的权限相同。省可以自订省宪法，但不能因此增加权限（第143条）。",
+    "en": "All nine provinces have the same powers. A province may adopt its own constitution but gains no extra powers from it (section 143)."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "ZA-27"
+   ],
+   "cite": {
+    "article": "s. 156(2)",
+    "quote": "A municipality may make and administer by-laws for the effective administration of the matters which it has the right to administer.",
+    "source": "c7"
+   },
+   "note": {
+    "zh": "与国家或省的法律抵触的地方规章无效。",
+    "en": "A by-law that conflicts with national or provincial legislation is invalid."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 37(1)",
+    "quote": "A state of emergency may be declared only in terms of an Act of Parliament, and only when—",
+    "source": "c2"
+   },
+   "note": {
+    "zh": "由谁宣布写在议会法律里，手上没有那部法律。",
+    "en": "Who declares it is set by an Act of Parliament that is not at hand."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 37(2)(b)",
+    "quote": "for no more than 21 days from the date of the declaration, unless the National Assembly resolves to extend the declaration.",
+    "source": "c2"
+   },
+   "note": {
+    "zh": "第一次延长须全体议员过半，以后每次须60%。",
+    "en": "The first extension needs a majority of all members, and later ones 60 per cent."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 21,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 37(2)(b)",
+    "quote": "for no more than 21 days from the date of the declaration",
+    "source": "c2"
+   },
+   "note": {
+    "zh": "延长每次不超过三个月。",
+    "en": "Each extension is for up to three months."
+   }
+  }
+ ]
+}

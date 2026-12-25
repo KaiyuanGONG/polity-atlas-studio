@@ -1,0 +1,39 @@
+@prefix pa: <urn:polity-atlas:vocab:> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+pa:ClaimShape a sh:NodeShape ; sh:targetClass pa:Claim ;
+  sh:property [ sh:path pa:subject ; sh:class pa:Entity ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:object ; sh:class pa:Entity ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:action ; sh:class pa:Action ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:jurisdiction ; sh:class pa:State ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:cites ; sh:class pa:Citation ; sh:minCount 1 ] ;
+  sh:property [ sh:path pa:after ; sh:class pa:Claim ] ;
+  sh:property [ sh:path pa:mode ; sh:in ("fact" "duty" "power" "option" "bar" "unknown") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:layer ; sh:in ("law" "practice" "event" "classification") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:observedOn ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:validFrom ; sh:datatype xsd:date ; sh:maxCount 1 ; sh:lessThan pa:validTo ] ;
+  sh:property [ sh:path pa:validTo ; sh:datatype xsd:date ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:summary ; sh:uniqueLang true ; sh:languageIn ("zh" "en") ; sh:minCount 2 ; sh:maxCount 2 ] ;
+  sh:property [ sh:path pa:days ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:years ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:maxCount 1 ] .
+pa:CitationShape a sh:NodeShape ; sh:targetClass pa:Citation ;
+  sh:property [ sh:path pa:source ; sh:class pa:SourceVersion ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:locator ; sh:minLength 1 ; sh:minCount 1 ; sh:maxCount 1 ] .
+pa:SourceShape a sh:NodeShape ; sh:targetClass pa:SourceVersion ;
+  sh:property [ sh:path pa:url ; sh:nodeKind sh:IRI ; sh:pattern "^(https://|http://(ips[.]pravo[.]gov[.]ru|www[.]sgg[.]gov[.]ma)/)" ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:grade ; sh:in ("A" "B" "C" "D") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:accessed ; sh:datatype xsd:date ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:version ; sh:minLength 1 ; sh:minCount 1 ] .
+pa:EventShape a sh:NodeShape ; sh:targetClass pa:EventClaim ;
+  sh:property [ sh:path pa:validFrom ; sh:minCount 1 ] ;
+  sh:property [ sh:path pa:validTo ; sh:minCount 1 ] .
+pa:ClassificationShape a sh:NodeShape ; sh:targetClass pa:ClassificationClaim ;
+  sh:property [ sh:path pa:scheme ; sh:minCount 1 ] ;
+  sh:property [ sh:path pa:positionGroup ; sh:minCount 1 ] .
+pa:StepShape a sh:NodeShape ; sh:targetClass pa:Step ;
+  sh:property [ sh:path pa:position ; sh:datatype xsd:integer ; sh:minInclusive 1 ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:operator ; sh:in ("single" "allOf" "oneOf") ; sh:minCount 1 ; sh:maxCount 1 ] ;
+  sh:property [ sh:path pa:member ; sh:class pa:Claim ; sh:minCount 1 ] .
+

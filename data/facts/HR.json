@@ -1,0 +1,2592 @@
+{
+ "country": "HR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "克罗地亚",
+   "en": "Croatia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（一院制）",
+   "en": "Croatian Parliament, a single chamber"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "sabor",
+   "partOf": "parliament",
+   "zh": "克罗地亚议会",
+   "en": "Croatian Parliament (Sabor)"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "十个选区按比例分的席位",
+   "en": "Seats shared out in ten constituencies"
+  },
+  {
+   "id": "soleChamberSeatsMinorities",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "少数民族席位",
+   "en": "National minority seats"
+  },
+  {
+   "id": "soleChamberSeatsAbroad",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "境外选民席位",
+   "en": "Seats for voters living abroad"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByParliament",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "由议会通过的修宪",
+   "en": "Amendment by parliament"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "由公投决定的修宪",
+   "en": "Amendment by referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Counties"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市和市镇",
+   "en": "Towns and municipalities"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencyThreat",
+   "class": "emergencyRegime",
+   "zh": "国家受直接威胁或机关不能运转",
+   "en": "Direct threat to the state or organs unable to work"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 1. st. 1.",
+    "quote": "Republika Hrvatska jedinstvena je i nedjeljiva demokratska i socijalna država.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 4. st. 1.",
+    "quote": "a ograničena je Ustavom zajamčenim pravom na lokalnu i područnu (regionalnu) samoupravu",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在总则性的“基本规定”里：国家权力受地方自治权限制。",
+    "en": "In the basic provisions: state power is limited by the guaranteed right to local and regional self-government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 1. st. 1.",
+    "quote": "Republika Hrvatska jedinstvena je i nedjeljiva demokratska i socijalna država.",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "国名就是共和国，条文没有另写政体名称。",
+    "en": "The country’s name is a republic; no separate name for the regime is given."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "HR-08"
+   ],
+   "cite": {
+    "article": "čl. 107.",
+    "quote": "Vlada Republike Hrvatske obavlja izvršnu vlast u skladu s Ustavom i zakonom.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "HR-23"
+   ],
+   "cite": {
+    "article": "čl. 6. st. 1.",
+    "quote": "Osnivanje političkih stranaka je slobodno.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 37. st. 1.",
+    "quote": "zastat će s postupkom i podnijeti Ustavnom sudu zahtjev za ocjenu suglasnosti zakona",
+    "source": "ccLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院认为法律违宪，须中止案件并提请宪法法院；对低于法律的规定，可以直接适用法律。",
+    "en": "A court that finds a law unconstitutional pauses the case and applies to the Constitutional Court; for lower rules it may apply the law directly."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 29. st. 1.",
+    "quote": "zakonom ustanovljeni neovisni i nepristrani sud pravično i u razumnom roku odluči o njegovim pravima i obvezama",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 62. st. 1.",
+    "quote": "Svatko može podnijeti Ustavnom sudu ustavnu tužbu",
+    "source": "ccLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "一般要先用完其他法律途径。",
+    "en": "Other remedies normally come first."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 93. st. 2.",
+    "quote": "Svatko može podnijeti pritužbu pučkom pravobranitelju",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 46.",
+    "quote": "Svatko ima pravo slati predstavke i pritužbe, davati prijedloge državnim i drugim javnim tijelima i dobiti na njih odgovor.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 53.a",
+    "quote": "Državni ured za reviziju je najviša revizijska institucija Republike Hrvatske, koja je samostalna i neovisna u svom radu.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 53.",
+    "quote": "Hrvatska narodna banka je samostalna i neovisna",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 93. st. 1.",
+    "quote": "za promicanje i zaštitu ljudskih prava i sloboda",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 93. st. 2.",
+    "quote": "uslijed nezakonitog ili nepravilnog rada državnih tijela",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "也由人权监察专员负责。",
+    "en": "Also the People’s Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "HR-21"
+   ],
+   "cite": {
+    "article": "čl. 121. st. 2.",
+    "quote": "samostalno odlučuje o imenovanju, napredovanju, premještaju, razrješenju i stegovnoj odgovornosti sudaca",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 94. st. 1.",
+    "quote": "Predsjednik Republike Hrvatske predstavlja i zastupa Republiku Hrvatsku u zemlji i inozemstvu.",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有用“国家元首”这个称呼。",
+    "en": "The text does not use the title head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ],
+   "cite": {
+    "article": "čl. 95. st. 3.",
+    "quote": "Predsjednik Republike bira se većinom svih birača koji su glasovali.",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "按全部投票人算，不只数有效票。",
+    "en": "Counted against everyone who voted, not only valid votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ],
+   "note": {
+    "zh": "前两名有人退出的，由下一名补上。",
+    "en": "If one of the two withdraws, the next candidate steps in."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "čl. 45. st. 1.",
+    "quote": "Hrvatski državljani s navršenih 18 godina (birači) imaju opće i jednako biračko pravo",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ],
+   "cite": {
+    "article": "čl. 95. st. 2.",
+    "quote": "Nitko ne može biti biran više od dva puta za Predsjednika Republike.",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第95条第2款限制的是一共当选几次，没有单独限制连任。",
+    "en": "Article 95(2) limits the total number of elections, not consecutive terms as such."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ],
+   "cite": {
+    "article": "čl. 95. st. 2.",
+    "quote": "Nitko ne može biti biran više od dva puta za Predsjednika Republike.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第94至106条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 94 to 106; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "HR-02"
+   ],
+   "cite": {
+    "article": "čl. 105. st. 5.",
+    "quote": "Ako Ustavni sud Republike Hrvatske utvrdi njegovu odgovornost, predsjedniku Republike prestaje dužnost po sili Ustava.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HR-02"
+   ],
+   "cite": {
+    "article": "čl. 105. st. 2.",
+    "quote": "može pokrenuti Hrvatski sabor dvotrećinskom većinom svih zastupnika",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "HR-08"
+   ],
+   "cite": {
+    "article": "čl. 108. st. 1.",
+    "quote": "Vladu Republike Hrvatske čine predsjednik, jedan ili više potpredsjednika i ministri.",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有写总理的总职责，按政府组成条款认定。",
+    "en": "The text has no general statement of the Prime Minister’s role; this follows the clause on the government’s composition."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "HR-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "HR-03",
+    "HR-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "HR-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-25"
+   ],
+   "cite": {
+    "article": "čl. 112. st. 1.",
+    "quote": "Vlada je odgovorna Hrvatskom saboru.",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第107至113条，没有写年数，也没有写新议会选出后政府任期怎样结束。",
+    "en": "Read Articles 107 to 113; no number of years, and nothing on how the government’s time ends after an election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-25"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-25"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "HR-03",
+    "HR-04",
+    "HR-05"
+   ],
+   "cite": {
+    "article": "čl. 109. st. 5.",
+    "quote": "Na temelju odluke Hrvatskoga sabora o iskazivanju povjerenja Vladi Republike Hrvatske, rješenje o imenovanju predsjednika Vlade donosi Predsjednik Republike",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "总统先选定组阁人，条文写了标准：要得到全体议员过半数信任。议会表决信任后，总统才签任命。",
+    "en": "The President first picks who forms the government, by a written test: the trust of a majority of all members. The appointment is signed only after the vote of confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "cite": {
+    "article": "čl. 113. st. 7.",
+    "quote": "Ako se izglasa nepovjerenje predsjedniku Vlade ili Vladi u cjelini, predsjednik Vlade i Vlada podnose ostavku.",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第98条和第107至113条，没有写谁能以一纸决定免去总理。不信任通过后由总理自己提出辞职。",
+    "en": "Read Articles 98 and 107 to 113; nothing lets anyone dismiss the Prime Minister by order. After a no-confidence vote the Prime Minister resigns."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "HR-04",
+    "HR-05"
+   ],
+   "cite": {
+    "article": "čl. 109. st. 3.",
+    "quote": "Vlada stupa na dužnost kad joj povjerenje iskaže većina svih zastupnika u Hrvatskom saboru.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HR-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "cite": {
+    "article": "čl. 113. st. 8.",
+    "quote": "može umjesto njega predložiti drugoga člana Hrvatskom saboru da mu izglasa povjerenje ili predsjednik Vlade i Vlada mogu podnijeti ostavku",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总理另提人选，或者和政府一起辞职。",
+    "en": "The Prime Minister proposes a replacement or resigns with the government."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-09",
+    "HR-11"
+   ],
+   "cite": {
+    "article": "čl. 113. st. 5.",
+    "quote": "Odluka o nepovjerenju je donijeta ako je za nju glasovala većina od ukupnog broja zastupnika u Hrvatskom saboru.",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第113条，没有要求先选好继任总理。通过后三十天内新人选没得到信任的，总统解散议会。",
+    "en": "Read Article 113; no successor needs to be chosen first. If no new nominee wins confidence within thirty days, the President dissolves parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 7,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "cite": {
+    "article": "čl. 113. st. 3.",
+    "quote": "prije nego protekne sedam dana od dana dostave prijedloga Hrvatskom saboru",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "HR-10",
+    "HR-12"
+   ],
+   "cite": {
+    "article": "čl. 104. st. 1.",
+    "quote": "na zahtjev Vlade da se izglasa povjerenje, Hrvatski sabor Vladi izglasa nepovjerenje",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统可以按政府提议解散议会；不解散的，政府辞职。",
+    "en": "The President may dissolve parliament on the government’s proposal; otherwise the government resigns."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceBan",
+   "state": "stated",
+   "value": "barSameGround",
+   "basis": "law",
+   "claims": [
+    "HR-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "原来提案的议员六个月内不能再提同一动议。",
+    "en": "The same members may not repeat the same motion for six months."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "HR-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "HR-25"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "čl. 70. st. 1.",
+    "quote": "Hrvatski sabor je predstavničko tijelo građana i nositelj zakonodavne vlasti u Republici Hrvatskoj.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 151,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "note": {
+    "zh": "宪法写100至160人，选举法定为151人。",
+    "en": "The constitution allows 100 to 160; the electoral law sets 151."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "HR-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "HR-12"
+   ],
+   "cite": {
+    "article": "čl. 77. st. 2.",
+    "quote": "Predsjednik Republike može sukladno odredbama članka 104. Ustava, raspustiti Hrvatski sabor.",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "按第104条，要由政府提议、总理副署，总统可以解散，也可以不解散。",
+    "en": "Under Article 104, on the government’s proposal and with the Prime Minister’s countersignature, the President may dissolve but need not."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "HR-07",
+    "HR-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "组不成政府，或不信任案通过后三十天内新政府没得到信任的，总统必须宣布提前选举，不能自己决定。",
+    "en": "If no government can be formed, or none wins confidence within thirty days of a no-confidence vote, the President must call early elections and has no choice."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionProposer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "HR-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "HR-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "HR-11",
+    "HR-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "HR-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "预算提出后120天没通过。",
+    "en": "The budget not adopted within 120 days of being proposed."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "HR-13"
+   ],
+   "cite": {
+    "article": "čl. 77. st. 1.",
+    "quote": "ako to odluči većina svih zastupnika",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会自己决议解散，条文没写条件。",
+    "en": "Parliament’s own decision; no condition is stated."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barDuringProceedings",
+   "basis": "law",
+   "claims": [
+    "HR-12"
+   ],
+   "cite": {
+    "article": "čl. 104. st. 2.",
+    "quote": "dok traje postupak za utvrđivanje njegove odgovornosti za povredu Ustava",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会正在追究总统违宪责任时，总统不能按政府提议解散。",
+    "en": "While parliament is pursuing the President’s liability, no dissolution on the government’s proposal."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 14,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 38. st. 1.",
+    "quote": "u svakoj izbornoj jedinici bira 14 zastupnika u Sabor",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 40.",
+    "quote": "dijeli se brojevima od 1 do zaključno 14",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 41.",
+    "quote": "liste koje na izborima dobiju najmanje 5% važećih glasova birača",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 76.",
+    "quote": "može glasovati za kandidacijsku listu prema mjestu prebivališta ili zatražiti glasački listić za izbor predstavnika nacionalnih manjina",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "少数民族选民只能在本选区名单和民族席位之间选一样；境外选民另有选区。",
+    "en": "A minority voter chooses either the local lists or the minority seats; voters abroad have their own constituency."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 38. st. 3.",
+    "quote": "Birač na glasačkom listiću može označiti jednog kandidata koji ima prednost pred ostalim kandidatima na listi za koju je glasovao (preferirani glas).",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 38. st. 3.",
+    "quote": "Birači mogu glasovati samo za jednu listu kandidata.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 140,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 4. st. 2.",
+    "quote": "Za zastupnika može biti biran hrvatski državljanin s navršenih 18 godina života.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "čl. 45. st. 1.",
+    "quote": "Hrvatski državljani s navršenih 18 godina (birači) imaju opće i jednako biračko pravo",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "čl. 72. st. 1.",
+    "quote": "biraju na vrijeme od četiri godine",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 2. st. 2.",
+    "quote": "Mandat zastupnika nije obvezujući i oni nisu opozivi.",
+    "source": "electionLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第70至76条和选举法第2、9至11条，没有人能以决定免去议员。选举法写明议员不可罢免。",
+    "en": "Read Articles 70 to 76 of the constitution and Articles 2 and 9 to 11 of the electoral law; nobody can dismiss a member by order. The law says members cannot be recalled."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 10.",
+    "quote": "ukoliko je pravomoćnom sudbenom presudom osuđen na bezuvjetnu kaznu zatvora u trajanju duljem od 6 mjeseci",
+    "source": "electionLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院终局剥夺行为能力，或判处六个月以上无条件监禁，任期随即终止。担任不相容职务的，只是中止并由替补代行。",
+    "en": "A final ruling removing legal capacity, or an unconditional prison term over six months, ends the seat. An incompatible post only suspends it, and a substitute sits."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 17.",
+    "quote": "Pripadnici srpske nacionalne manjine biraju tri zastupnika u Sabor",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "塞尔维亚族选三人，其余各民族或民族组合各选一人。",
+    "en": "The Serb minority elects three; each other minority or group of minorities elects one."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 46.",
+    "quote": "za zastupnika izabran kandidat koji je dobio najveći broj glasova birača koji su glasovali",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "得票相同的，重新选举。",
+    "en": "A tie leads to a new election."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "按候选人得票定胜负，不按名单分席位。",
+    "en": "Decided by votes for candidates, not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 76.",
+    "quote": "može glasovati za kandidacijsku listu prema mjestu prebivališta ili zatražiti glasački listić za izbor predstavnika nacionalnih manjina",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "votesPerVoter",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 77.",
+    "quote": "zaokruživanjem rednog broja ispred imena kandidata",
+    "source": "electionLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举法第16、17、46、77条，只写圈候选人的序号，没有写选三名代表的选民可以圈几人。",
+    "en": "Read Articles 16, 17, 46 and 77 of the electoral law: voters circle the candidate’s number, and nothing says how many may be circled where three are elected."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 4. st. 2.",
+    "quote": "Za zastupnika može biti biran hrvatski državljanin s navršenih 18 godina života.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "čl. 45. st. 1.",
+    "quote": "Hrvatski državljani s navršenih 18 godina (birači) imaju opće i jednako biračko pravo",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "čl. 72. st. 1.",
+    "quote": "biraju na vrijeme od četiri godine",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 2. st. 2.",
+    "quote": "Mandat zastupnika nije obvezujući i oni nisu opozivi.",
+    "source": "electionLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第70至76条和选举法第2、9至11条，没有人能以决定免去议员。选举法写明议员不可罢免。",
+    "en": "Read Articles 70 to 76 of the constitution and Articles 2 and 9 to 11 of the electoral law; nobody can dismiss a member by order. The law says members cannot be recalled."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsMinorities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 10.",
+    "quote": "ukoliko je pravomoćnom sudbenom presudom osuđen na bezuvjetnu kaznu zatvora u trajanju duljem od 6 mjeseci",
+    "source": "electionLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院终局剥夺行为能力，或判处六个月以上无条件监禁，任期随即终止。担任不相容职务的，只是中止并由替补代行。",
+    "en": "A final ruling removing legal capacity, or an unconditional prison term over six months, ends the seat. An incompatible post only suspends it, and a substitute sits."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 44.",
+    "quote": "dijeli se brojevima od 1 do zaključno 3",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 41.",
+    "quote": "liste koje na izborima dobiju najmanje 5% važećih glasova birača",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "第41条写“在选区里”，没有把境外选区排除在外。",
+    "en": "Article 41 speaks of a constituency and does not leave out the one for voters abroad."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 41.",
+    "quote": "liste koje na izborima dobiju najmanje 5% važećih glasova birača",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 8.",
+    "quote": "Birači koji nemaju prebivalište u Republici Hrvatskoj imaju pravo na zastupljenost u Saboru i biraju tri zastupnika",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 38. st. 3.",
+    "quote": "Birač na glasačkom listiću može označiti jednog kandidata koji ima prednost pred ostalim kandidatima na listi za koju je glasovao (preferirani glas).",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "第8条写明境外选区也按优先投票的规定办。",
+    "en": "Article 8 applies the preference vote rules to the constituency abroad."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 38. st. 3.",
+    "quote": "Birači mogu glasovati samo za jednu listu kandidata.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 4. st. 2.",
+    "quote": "Za zastupnika može biti biran hrvatski državljanin s navršenih 18 godina života.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "HR-17"
+   ],
+   "cite": {
+    "article": "čl. 45. st. 1.",
+    "quote": "Hrvatski državljani s navršenih 18 godina (birači) imaju opće i jednako biračko pravo",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "cite": {
+    "article": "čl. 72. st. 1.",
+    "quote": "biraju na vrijeme od četiri godine",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“两次”“再次”，限制的是总统、司法委员会和检察委员会成员，没有对议员的限制。",
+    "en": "A search of the constitution for twice and again finds limits for the President and for members of the judicial and prosecutorial councils, none for members of parliament."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 2. st. 2.",
+    "quote": "Mandat zastupnika nije obvezujući i oni nisu opozivi.",
+    "source": "electionLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第70至76条和选举法第2、9至11条，没有人能以决定免去议员。选举法写明议员不可罢免。",
+    "en": "Read Articles 70 to 76 of the constitution and Articles 2 and 9 to 11 of the electoral law; nobody can dismiss a member by order. The law says members cannot be recalled."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Zakon o izborima zastupnika u Hrvatski sabor, čl. 10.",
+    "quote": "ukoliko je pravomoćnom sudbenom presudom osuđen na bezuvjetnu kaznu zatvora u trajanju duljem od 6 mjeseci",
+    "source": "electionLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法院终局剥夺行为能力，或判处六个月以上无条件监禁，任期随即终止。担任不相容职务的，只是中止并由替补代行。",
+    "en": "A final ruling removing legal capacity, or an unconditional prison term over six months, ends the seat. An incompatible post only suspends it, and a substitute sits."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-16"
+   ],
+   "cite": {
+    "article": "čl. 89. st. 1.",
+    "quote": "Predsjednik Republike proglasit će zakone u roku od osam dana od kada su izglasani u Hrvatskom saboru.",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第89条和第94至106条，只写总统八天内公布法律，没有写能不能退回或拒绝。认为违宪的，公布以后可以送宪法法院。",
+    "en": "Read Articles 89 and 94 to 106: the President promulgates within eight days, and nothing says whether the President may return or refuse. A doubt about constitutionality can go to the Constitutional Court after promulgation."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "HR-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "每名议员，也可以由议会党团提出。",
+    "en": "Every member, and also the parliamentary groups."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "HR-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "HR-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "HR-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 8,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "sittingQuorum",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 82. st. 1.",
+    "quote": "donosi odluke većinom glasova ukoliko je na sjednici nazočna većina zastupnika",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "HR-16",
+    "HR-19"
+   ],
+   "cite": {
+    "article": "čl. 89. st. 2.",
+    "quote": "Ako Predsjednik Republike smatra da proglašeni zakon nije u skladu s Ustavom",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "- jedna petina zastupnika Hrvatskoga sabora, - radno tijelo Hrvatskoga sabora, - predsjednik Republike Hrvatske",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 37. st. 1.",
+    "quote": "zastat će s postupkom i podnijeti Ustavnom sudu zahtjev",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "- jedna petina zastupnika Hrvatskoga sabora, - radno tijelo Hrvatskoga sabora, - predsjednik Republike Hrvatske",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "- jedna petina zastupnika Hrvatskoga sabora, - radno tijelo Hrvatskoga sabora, - predsjednik Republike Hrvatske",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "ako pitanje ustavnosti i zakonitosti nastane u postupku vođenim pred tim sudom",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "Pučki pravobranitelj u postupcima iz članka 92. Ustava Republike Hrvatske",
+    "source": "ccLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权监察专员，只限自己经办的事项。",
+    "en": "The People’s Ombudsman, only in its own proceedings."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "localApply",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 36. st. 1.",
+    "quote": "ima pravo podnijeti zahtjev Ustavnom sudu za ocjenu suglasnosti tog zakona ili pojedinih njegovih odredaba s Ustavom",
+    "source": "ccLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限规定地方自治的组织、职权和财政的法律。",
+    "en": "Only for laws on the structure, powers or finances of local units."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "otherApplicant",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "- jedna petina zastupnika Hrvatskoga sabora, - radno tijelo Hrvatskoga sabora, - predsjednik Republike Hrvatske",
+    "source": "ccLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会的工作机构。宪法法院也可以自己启动。任何人都可以“提议”启动，这不是提出请求，没有算进来。政府只能就低于法律的规定提出。",
+    "en": "Working bodies of parliament. The court may also act on its own. Anyone may propose a review, but that is not a request and is not counted. The government may apply only about rules below the level of a law."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "Ustavni zakon o Ustavnom sudu, čl. 35.",
+    "quote": "- jedna petina zastupnika Hrvatskoga sabora, - radno tijelo Hrvatskoga sabora, - predsjednik Republike Hrvatske",
+    "source": "ccLaw"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "HR-19"
+   ],
+   "cite": {
+    "article": "čl. 126. st. 1.",
+    "quote": "Ustavni sud Republike Hrvatske ukinut će zakon ako utvrdi da je neustavan.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 136.",
+    "quote": "Pravo da predloži promjenu Ustava Republike Hrvatske ima najmanje jedna petina zastupnika u Hrvatskom saboru, predsjednik Republike i Vlada Republike Hrvatske.",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "至少五分之一议员。",
+    "en": "At least one fifth of members."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 136.",
+    "quote": "Pravo da predloži promjenu Ustava Republike Hrvatske ima najmanje jedna petina zastupnika u Hrvatskom saboru, predsjednik Republike i Vlada Republike Hrvatske.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 136.",
+    "quote": "Pravo da predloži promjenu Ustava Republike Hrvatske ima najmanje jedna petina zastupnika u Hrvatskom saboru, predsjednik Republike i Vlada Republike Hrvatske.",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 87. st. 3.",
+    "quote": "Hrvatski sabor će raspisati referendum u skladu sa zakonom ako to zatraži deset posto od ukupnog broja birača",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全体选民的一成可以要求就修宪提案公投。",
+    "en": "One tenth of all voters may demand a referendum on a proposed amendment."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 138.",
+    "quote": "O promjeni Ustava odlučuje Hrvatski sabor dvotrećinskom većinom glasova svih zastupnika.",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "启动和确定草案各要全体议员过半数。",
+    "en": "Opening the procedure and settling the draft each need a majority of all members."
+   }
+  },
+  {
+   "obj": "amendmentByParliament",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 138.",
+    "quote": "O promjeni Ustava odlučuje Hrvatski sabor dvotrećinskom većinom glasova svih zastupnika.",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "note": {
+    "zh": "由投票的选民过半数决定，条文没有写议会还要表决修宪内容。",
+    "en": "Decided by a majority of those voting; the text does not require parliament to vote on the content."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "HR-24"
+   ],
+   "cite": {
+    "article": "čl. 87. st. 1.",
+    "quote": "Hrvatski sabor može raspisati referendum o prijedlogu za promjenu Ustava",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "议会可以决定举行，总统也可以按政府提议举行；一成选民要求时必须举行。",
+    "en": "Parliament may call it, as may the President on the government’s proposal; it must be held when one tenth of voters demand it."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "HR-22"
+   ],
+   "cite": {
+    "article": "čl. 129.b st. 1.",
+    "quote": "svojim statutima samostalno urediti unutarnje ustrojstvo i djelokrug svojih tijela",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "在法律范围内用章程规定内部组织和机关职权。事务范围由法律规定。",
+    "en": "Within the law, their statutes settle internal organisation and the remit of their organs. Their tasks are set by law."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "HR-22"
+   ],
+   "cite": {
+    "article": "čl. 129.b st. 1.",
+    "quote": "svojim statutima samostalno urediti unutarnje ustrojstvo i djelokrug svojih tijela",
+    "source": "constCourt"
+   },
+   "note": {
+    "zh": "在法律范围内用章程规定内部组织和机关职权。事务范围由法律规定。",
+    "en": "Within the law, their statutes settle internal organisation and the remit of their organs. Their tasks are set by law."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 100. st. 3.",
+    "quote": "Na temelju odluke Hrvatskoga sabora predsjednik Republike objavljuje rat i zaključuje mir.",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会决定，总统宣布。",
+    "en": "Parliament decides and the President proclaims."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 100. st. 3.",
+    "quote": "objavljuje rat i zaključuje mir",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 17. st. 1.",
+    "quote": "pojedine slobode i prava zajamčena Ustavom mogu se ograničiti",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "要议会全体议员三分之二决定；议会不能开会时，由总统按政府提议、经总理副署决定。",
+    "en": "Decided by two thirds of all members; if parliament cannot meet, by the President on the government’s proposal with the Prime Minister’s countersignature."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 101. st. 1.",
+    "quote": "Za vrijeme trajanja ratnog stanja Predsjednik Republike može donositi uredbe sa zakonskom snagom",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会授权范围内；议会不在会期的，可以规定战争状态所需的一切事项。",
+    "en": "Within powers given by parliament; if it is not in session, on everything the state of war requires."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 76.",
+    "quote": "može se zakonom produžiti samo u slučaju rata ili u slučajevima iz članka 17. i 101. Ustava",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 17. st. 3.",
+    "quote": "Niti u slučaju neposredne opasnosti za opstanak države ne može se ograničiti primjena odredbi ovoga Ustava o pravu na život",
+    "source": "constCourt"
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyDeclarer",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 101. st. 2.",
+    "quote": "Predsjednik Republike može, na prijedlog predsjednika Vlade i uz njegov supotpis, donositi uredbe sa zakonskom snagom",
+    "source": "constCourt"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第17、100、101条，没有写要先由谁宣布这种状态，只写谁能限制权利、谁能发布有法律效力的命令。",
+    "en": "Read Articles 17, 100 and 101; nothing says who declares this state, only who may limit rights and issue decrees with the force of law."
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeInstitutions",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 101. st. 2.",
+    "quote": "kad su tijela državne vlasti onemogućena da redovito obavljaju svoje ustavne dužnosti",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeDisaster",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 17. st. 1.",
+    "quote": "te velikih prirodnih nepogoda",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只涉及限制权利。",
+    "en": "Only for limiting rights."
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "otherEmergencyCause",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 101. st. 2.",
+    "quote": "U slučaju neposredne ugroženosti neovisnosti, jedinstvenosti i opstojnosti države",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家的独立、统一和存续受到直接威胁。",
+    "en": "Direct threat to the state’s independence, unity and existence."
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 17. st. 1.",
+    "quote": "pojedine slobode i prava zajamčena Ustavom mogu se ograničiti",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "要议会全体议员三分之二决定；议会不能开会时，由总统按政府提议、经总理副署决定。",
+    "en": "Decided by two thirds of all members; if parliament cannot meet, by the President on the government’s proposal with the Prime Minister’s countersignature."
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectDecrees",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 101. st. 2.",
+    "quote": "Predsjednik Republike može, na prijedlog predsjednika Vlade i uz njegov supotpis, donositi uredbe sa zakonskom snagom",
+    "source": "constCourt"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会能开会时立即送交确认，不确认就失效。",
+    "en": "Sent to parliament for confirmation as soon as it can meet; without it they lapse."
+   }
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 76.",
+    "quote": "može se zakonom produžiti samo u slučaju rata ili u slučajevima iz članka 17. i 101. Ustava",
+    "source": "constCourt"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyThreat",
+   "attr": "nonDerogableRights",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 17. st. 3.",
+    "quote": "Niti u slučaju neposredne opasnosti za opstanak države ne može se ograničiti primjena odredbi ovoga Ustava o pravu na život",
+    "source": "constCourt"
+   }
+  }
+ ]
+}

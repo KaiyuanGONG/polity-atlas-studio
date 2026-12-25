@@ -1,0 +1,2535 @@
+{
+ "country": "IR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "伊朗",
+   "en": "Iran"
+  },
+  {
+   "id": "highestOffice",
+   "class": "office",
+   "entity": "leader",
+   "zh": "最高领袖",
+   "en": "Leader"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "councilOfMinisters",
+   "zh": "部长会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "electoralAssembly",
+   "class": "electoralAssembly",
+   "entity": "assemblyOfExperts",
+   "zh": "专家会议",
+   "en": "Assembly of Experts"
+  },
+  {
+   "id": "expertsSeats",
+   "class": "seatGroup",
+   "entity": "assemblyOfExpertsMembers",
+   "partOf": "electoralAssembly",
+   "zh": "专家会议成员",
+   "en": "Members of the Assembly of Experts"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法机关",
+   "en": "Legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "majlis",
+   "partOf": "parliament",
+   "zh": "伊斯兰议会",
+   "en": "Islamic Consultative Assembly"
+  },
+  {
+   "id": "majlisSeats",
+   "class": "seatGroup",
+   "entity": "majlisMembers",
+   "partOf": "soleChamber",
+   "zh": "伊斯兰议会的一般席位",
+   "en": "General seats of the Assembly"
+  },
+  {
+   "id": "minoritySeats",
+   "class": "seatGroup",
+   "entity": "minorityMembers",
+   "partOf": "soleChamber",
+   "zh": "伊斯兰议会的宗教少数群体席位",
+   "en": "Seats of recognised religious minorities"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "guardianCouncil",
+   "zh": "宪法监护委员会",
+   "en": "Guardian Council"
+  },
+  {
+   "id": "guardianJurists",
+   "class": "seatGroup",
+   "entity": "guardianJurists",
+   "partOf": "reviewBody",
+   "zh": "宪法监护委员会：六名教法学家",
+   "en": "Guardian Council: six jurists"
+  },
+  {
+   "id": "guardianLawyers",
+   "class": "seatGroup",
+   "entity": "guardianLawyers",
+   "partOf": "reviewBody",
+   "zh": "宪法监护委员会：六名法律专家",
+   "en": "Guardian Council: six lawyers"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "legislativeReview",
+   "zh": "审查议会决议",
+   "en": "Review of legislation"
+  },
+  {
+   "id": "expediencyCouncil",
+   "class": "advisoryBody",
+   "entity": "expediencyCouncil",
+   "zh": "确定国家利益委员会",
+   "en": "Expediency Council"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "courtPresidentSeat",
+   "class": "seatGroup",
+   "partOf": "supremeCourt",
+   "zh": "最高法院院长",
+   "en": "President of the Supreme Court"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "constitutionalRevision",
+   "zh": "修改宪法",
+   "en": "Amending the constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "entity": "revisionReferendum",
+   "partOf": "amendment",
+   "zh": "领袖启动，修订委员会审议，公决",
+   "en": "Leader, revision council, referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省、市、县、区、村",
+   "en": "Provinces, cities, counties, districts and villages"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "宪法规定的特别状态",
+   "en": "Special states under the constitution"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نهم",
+    "quote": "در جمهوری اسلامی ایران، آزادی و استقلال و وحدت و تمامیت ارضی كشور از یكدیگر تفكیك‌ ناپذیرند",
+    "source": "fa"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "第9条说的是自由、独立、统一和领土完整彼此不可分，不是说国家不可分。全文检索没有“联邦”一词。",
+    "en": "Article 9 says freedom, independence, unity and territorial integrity are inseparable from one another, not that the state is indivisible. A search of the full text finds no word for federation."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل اول",
+    "quote": "حكومت ایران جمهوری اسلامی است",
+    "source": "fa"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadWithMinisters",
+   "basis": "law",
+   "claims": [
+    "IR-07"
+   ],
+   "note": {
+    "zh": "条文写由总统和部长行使，直接交给最高领袖的事项除外。总统是政府首脑，不是条文所称的国家元首。",
+    "en": "The text has the President and ministers exercise it, except matters given directly to the Leader. The President is head of government; the text does not call the President head of state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "claims": [
+    "IR-57"
+   ],
+   "note": {
+    "zh": "原文是可以自由活动，不得禁止或强迫参加。没有写自由成立。",
+    "en": "The text says parties are free to operate and that nobody may be barred from or forced into them. It does not speak of freedom to found them."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "IR-42",
+    "IR-43"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第72、96条写由宪法监护委员会判断。全文检索，没有写法院可以认定议会的法律违宪。第170条只让法官不执行违法的政府规章。",
+    "en": "Articles 72 and 96 give this to the Guardian Council. A search of the full text finds no power of courts to hold a law of the Majlis unconstitutional; Article 170 only has judges refuse unlawful government regulations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل سی و چهارم",
+    "quote": "دادخواهی حق مسلّم هر فرد است و هر كس می‌تواند به منظور دادخواهی به دادگاه‌های صالح رجوع نماید.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "没有写专门的宪法权利诉讼。对行政机关另可向行政法院申诉（第173条）。",
+    "en": "There is no separate action for constitutional rights. Complaints against the administration may also go to the Court of Administrative Justice (Article 173)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نودم",
+    "quote": "هر كس شكایتی از طرز كار مجلس یا قوه مجریه یا قوه قضائیه داشته باشد، می‏تواند شكایت خود را كتباً به مجلس شورای اسلامی عرضه كند.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "任何人可以就议会、行政机关或司法机关的工作向议会书面申诉，议会须处理并答复。",
+    "en": "Anyone may complain in writing to the Majlis about the work of the Majlis, the executive or the judiciary, and the Majlis must examine it and reply."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل پنجاه و چهارم، اصل پنجاه و پنجم",
+    "quote": "دیوان محاسبات كشور مستقیماً زیر نظر مجلس شورای اسلامی می‌باشد.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "审计院，直接受议会监督。第55条写它审查各机关账目。",
+    "en": "The Supreme Audit Court, directly under the Majlis. Article 55 has it examine the accounts of state bodies."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و هفتاد و چهارم",
+    "quote": "سازمانی به نام «سازمان بازرسی كل كشور» زیر نظر رئیس قوه قضائیه تشكیل می‌گردد.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "国家总监察组织，监督行政机关是否正确执行法律，受司法机关首长领导。条文没有写“反腐败”。",
+    "en": "The General Inspectorate, which checks that the administration applies the law, under the head of the judiciary. The text does not mention corruption."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "highestOtherOffice",
+   "claims": [
+    "IR-29",
+    "IR-31"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "IR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "specialBodyVote",
+   "claims": [
+    "IR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و هشتم",
+    "quote": "از آن پس هرگونه تغییر و تجدیدنظر در این قانون و تصویب سایر مقررات مربوط به وظایف خبرگان، در صلاحیت خود آنان است.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "第107条只写由专家会议选出，没有写要多少票。会议规则由专家会议自己定，没有读到。",
+    "en": "Article 107 only says the Assembly of Experts chooses the Leader, without a majority. The Assembly makes its own rules, which could not be read."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و هشتم",
+    "quote": "از آن پس هرگونه تغییر و تجدیدنظر در این قانون و تصویب سایر مقررات مربوط به وظایف خبرگان، در صلاحیت خود آنان است.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "第107条没有写。会议规则由专家会议自己定，没有读到。",
+    "en": "Article 107 is silent. The Assembly makes its own rules, which could not be read."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "IR-30"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "第107至111条没有写年数。",
+    "en": "Articles 107 to 111 give no number of years."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و یازدهم",
+    "quote": "تشخیص این امر به عهده خبرگان مذكور در اصل یكصد و هشتم می‌باشد.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去领袖。由专家会议认定，记在 removalDecider。",
+    "en": "Nobody can dismiss the Leader by decision. The Assembly of Experts makes the finding; see removalDecider."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "claims": [
+    "IR-16"
+   ],
+   "note": {
+    "zh": "专家会议。",
+    "en": "The Assembly of Experts."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "不能履行职责，失去资格，或发现原本没有资格",
+    "en": "Unable to perform the duties, loss of a qualification, or found never to have had one"
+   },
+   "claims": [
+    "IR-16"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "tenureBasis",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IR-30"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第107至111条没有写终身。第111条写不能履职或失去资格时，由专家会议认定离任。",
+    "en": "Articles 107 to 111 do not say for life. Under Article 111 the Leader leaves office if the Assembly of Experts finds incapacity or loss of a qualification."
+   }
+  },
+  {
+   "obj": "highestOffice",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "councilStandsIn",
+   "claims": [
+    "IR-17"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "claims": [
+    "IR-07",
+    "IR-34"
+   ],
+   "note": {
+    "zh": "条文没有用国家元首这个词，并写总统位次在领袖之后。",
+    "en": "The text never uses head of state and ranks the President after the Leader. See IR-29."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "IR-01",
+    "IR-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "claims": [
+    "IR-05"
+   ],
+   "note": {
+    "zh": "从没有退出的人中取前两名。",
+    "en": "The top two among those who have not withdrawn."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "IR-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "IR-67"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "highestOffice",
+   "claims": [
+    "IR-06"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "IR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "IR-01"
+   ],
+   "note": {
+    "zh": "条文写只可连续再当选一次。",
+    "en": "Only one consecutive re-election is mentioned."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "IR-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续任职，没有写累计年数。",
+    "en": "The text only limits consecutive terms and gives no total in years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و دهم، بند ۹",
+    "quote": "امضاء حكم ریاست جمهوری پس از انتخاب مردم",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "人选由选民选出，领袖签署任命状。能不能拒签，条文没有写。",
+    "en": "Voters choose the person and the Leader signs the appointment. The text does not say whether the Leader may refuse."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "claims": [
+    "IR-13",
+    "IR-15"
+   ],
+   "note": {
+    "zh": "须先有议会认定不称职，或最高法院认定违法。",
+    "en": "Needs a finding by the Assembly or the Supreme Court first."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byHighestOffice",
+   "claims": [
+    "IR-13",
+    "IR-15"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "IR-13"
+   ],
+   "note": {
+    "zh": "议会认定不称职，或最高法院认定违法，有其中一项即可。",
+    "en": "Either a finding of incompetence by the Majlis or a finding of breach by the Supreme Court is enough."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "IR-14"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "IR-12",
+    "IR-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "claims": [
+    "IR-12",
+    "IR-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل هشتاد و نهم، بند ۲",
+    "quote": "اكثریت دو سوم كل نمایندگان به عدم كفایت رئیس جمهور رأی دادند",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "议会认定总统不称职的票数。最后由最高领袖免职。",
+    "en": "The majority for the Majlis to find the President incompetent. The Leader then decides on dismissal."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "议会认定不称职，或最高法院认定违反法定职责",
+    "en": "Found incompetent by the Assembly or in breach of legal duties by the Supreme Court"
+   },
+   "claims": [
+    "IR-12",
+    "IR-14"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "claims": [
+    "IR-19"
+   ],
+   "note": {
+    "zh": "须经领袖同意。",
+    "en": "With the Leader’s consent."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 50,
+    "unit": "day"
+   },
+   "claims": [
+    "IR-20"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "claims": [
+    "IR-32",
+    "IR-33"
+   ],
+   "note": {
+    "zh": "先组成部长会议，取得信任票以前不能做其他事。条文没有写期限，也没有写不通过怎么办。总统本人不需要这一票。",
+    "en": "The council is formed first and may do nothing else until it wins a vote of confidence. The text gives no deadline and does not say what follows a defeat. The President does not need the vote."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "allMinistersLeave",
+   "basis": "law",
+   "claims": [
+    "IR-35"
+   ],
+   "cite": {
+    "article": "اصل هشتاد و نهم، بند ۱",
+    "quote": "اگر مجلس رأی اعتماد نداد هیئت وزیران یا وزیر مورد استیضاح عزل می‏شود.",
+    "source": "fa"
+   },
+   "complete": true,
+   "note": {
+    "zh": "整个部长会议可以被免。总统不因此离任，另走第89条第2项。",
+    "en": "The whole council of ministers can be removed. The President stays; that is a separate procedure under Article 89(2)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "IR-35"
+   ],
+   "cite": {
+    "article": "اصل هشتاد و نهم، بند ۱",
+    "quote": "اگر مجلس رأی اعتماد نداد هیئت وزیران یا وزیر مورد استیضاح عزل می‏شود.",
+    "source": "fa"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 10,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "claims": [
+    "IR-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "claims": [
+    "IR-34",
+    "IR-73"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersOther",
+   "claims": [
+    "IR-34",
+    "IR-73"
+   ],
+   "basis": "law",
+   "note": {
+    "zh": "部长还向总统负责。总统本人向人民、领袖和议会负责。",
+    "en": "Ministers are also responsible to the President. The President is responsible to the people, the Leader and the Majlis."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "individualResponsibility",
+   "claims": [
+    "IR-73"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "collectiveResponsibility",
+   "claims": [
+    "IR-73"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": false,
+   "claims": [
+    "IR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "IR-72"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "IR-32",
+    "IR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "IR-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 16
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 1",
+    "quote": "استان تهران 16 نماينده؛ …… هر كدام 1 نماينده.",
+    "source": "expertsLaw"
+   },
+   "note": {
+    "zh": "以省为选区，共88名。",
+    "en": "Provinces are the districts, with 88 members in all."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "IR-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 5",
+    "quote": "خبرگان با اكثريت نسبى آراى شركت كنندگان انتخاب مى‌ شوند.",
+    "source": "expertsLaw"
+   },
+   "note": {
+    "zh": "得票多者当选，没有第二轮。票数相同时抽签。",
+    "en": "Most votes win, with no second round. Ties are decided by lot."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-63"
+   ],
+   "note": {
+    "zh": "只有一组席位。",
+    "en": "There is only one group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "专家会议选举法没有写每人投几票。实施细则没有读到。",
+    "en": "The election law does not say how many votes each person has. The implementing rules could not be read."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 88,
+   "claims": [
+    "IR-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "IR-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "IR-67"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 8,
+   "claims": [
+    "IR-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 3",
+    "quote": "خبرگان، براى مدت هشت سال، انتخاب مى ‌شوند",
+    "source": "expertsLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法和专家会议选举法全文没有届数限制。",
+    "en": "Neither the constitution nor the law on electing the Assembly of Experts limits terms."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 3",
+    "quote": "خبرگان، براى مدت هشت سال، انتخاب مى ‌شوند",
+    "source": "expertsLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法和专家会议选举法全文没有届数限制。",
+    "en": "Neither the constitution nor the law on electing the Assembly of Experts limits terms."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 3",
+    "quote": "خبرگان، براى مدت هشت سال، انتخاب مى ‌شوند",
+    "source": "expertsLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法和专家会议选举法全文没有届数限制。",
+    "en": "Neither the constitution nor the law on electing the Assembly of Experts limits terms."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-63"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس خبرگان، ماده 3",
+    "quote": "خبرگان، براى مدت هشت سال، انتخاب مى ‌شوند",
+    "source": "expertsLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能免去成员。",
+    "en": "The text does not say who may remove a member."
+   }
+  },
+  {
+   "obj": "expertsSeats",
+   "attr": "removalDecider",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "查过宪法和专家会议选举法全文，没有写。专家会议的内部规则没有读到。",
+    "en": "The constitution and the election law for the Assembly were searched in full and are silent. The Assembly’s own rules could not be read."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "IR-41"
+   ],
+   "note": {
+    "zh": "另有宪法监护委员会审查议会决议，它不是议院。",
+    "en": "The Guardian Council reviews legislation but is not a chamber."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 290,
+   "claims": [
+    "IR-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "IR-62"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "没有写解散议会。第63条另写国家任何时候都不能没有议会。",
+    "en": "Nothing provides for dissolution. Article 63 also says the country may never be without a Majlis."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "IR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس، ماده ۸",
+    "quote": "حوزه‌های انتخابیه دارای بیش از یک کرسی",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "有一席的，也有多席的选区。选区法没有读到，最多几席不知道。",
+    "en": "Some districts have one seat and some more. The law on districts could not be read, so the maximum is unknown."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "claims": [
+    "IR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "IR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "claims": [
+    "IR-40"
+   ],
+   "note": {
+    "zh": "少数群体各选自己的议员。",
+    "en": "Minorities elect their own members."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 20,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "claims": [
+    "IR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "multipleOfSeatsEnter",
+   "claims": [
+    "IR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "IR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 285,
+   "basis": "law",
+   "claims": [
+    "IR-39",
+    "IR-40"
+   ],
+   "note": {
+    "zh": "290席减去五个宗教少数群体席位。",
+    "en": "290 seats less the five for religious minorities."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "IR-68"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "claims": [
+    "IR-68"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "IR-67"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "IR-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写。议会选举法读了第1至16、30、31条，参选条件里没有届数限制。",
+    "en": "The constitution is silent. Articles 1 to 16, 30 and 31 of the Majlis election law were read; the conditions for candidates include no limit on terms."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写。议会选举法读了第1至16、30、31条，参选条件里没有届数限制。",
+    "en": "The constitution is silent. Articles 1 to 16, 30 and 31 of the Majlis election law were read; the conditions for candidates include no limit on terms."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能免去议员。",
+    "en": "The text does not say who may dismiss a member."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "removalDecider",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "查过宪法和议会选举法第1至16条。只写议会审查当选证书，不予通过的要补选，没有写任期内谁能让议员离任。议会内部规则没有读到。",
+    "en": "The constitution and articles 1 to 16 of the election law were checked. They only have the Majlis verify credentials, with a new election if refused, and do not say who may remove a sitting member. The Majlis rules could not be read."
+   }
+  },
+  {
+   "obj": "majlisSeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "claims": [
+    "IR-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "IR-38",
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و چهارم؛ قانون انتخابات مجلس، تبصره ماده ۲",
+    "quote": "زرتشتیان و کلیمیان هرکدام یک نماینده، مسیحیان آشوری و کلدانی مجموعاً یک نماینده و مسیحیان ارمنی جنوب و شمال هرکدام یک نماینده.",
+    "source": "majlisLaw"
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس، ماده ۹",
+    "quote": "در انتخابات مجلس فرد منتخب در مرحله اول انتخابات باید حداقل بیست درصد (۲۰%) از کل آراء را کسب نماید",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "第9条说的是全部议会选举，没有把少数群体席位除外。第14条只给它们另定选举中心。",
+    "en": "Article 9 covers all Majlis elections and does not exclude the minority seats. Article 14 only sets separate election centres for them."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخابات مجلس، ماده ۱۰",
+    "quote": "انتخابات دومرحله‌ای خواهد شد",
+    "source": "majlisLaw"
+   },
+   "note": {
+    "zh": "第10条说的是全部议会选举，没有把少数群体席位除外。",
+    "en": "Article 10 covers all Majlis elections and does not exclude the minority seats."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "claims": [
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "separateRoll",
+   "claims": [
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "reservedFor",
+   "state": "stated",
+   "value": "forMinorities",
+   "claims": [
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "IR-68"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "IR-67"
+   ]
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "claims": [
+    "IR-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写。议会选举法读了第1至16、30、31条，参选条件里没有届数限制。",
+    "en": "The constitution is silent. Articles 1 to 16, 30 and 31 of the Majlis election law were read; the conditions for candidates include no limit on terms."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写。议会选举法读了第1至16、30、31条，参选条件里没有届数限制。",
+    "en": "The constitution is silent. Articles 1 to 16, 30 and 31 of the Majlis election law were read; the conditions for candidates include no limit on terms."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-38",
+    "IR-40"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل شصت و سوم",
+    "quote": "دوره نمایندگی مجلس شورای اسلامی چهار سال است.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能免去议员。",
+    "en": "The text does not say who may dismiss a member."
+   }
+  },
+  {
+   "obj": "minoritySeats",
+   "attr": "removalDecider",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "查过宪法和议会选举法第1至16条。只写议会审查当选证书，不予通过的要补选，没有写任期内谁能让议员离任。议会内部规则没有读到。",
+    "en": "The constitution and articles 1 to 16 of the election law were checked. They only have the Majlis verify credentials, with a new election if refused, and do not say who may remove a sitting member. The Majlis rules could not be read."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "claims": [
+    "IR-37"
+   ],
+   "note": {
+    "zh": "条文写总统必须签署。",
+    "en": "The President must sign."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "claims": [
+    "IR-65"
+   ],
+   "note": {
+    "zh": "议员提案至少十五人。",
+    "en": "At least fifteen members for a members’ bill."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "IR-65"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "localPropose",
+   "claims": [
+    "IR-65"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfGovernment",
+   "claims": [
+    "IR-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 5,
+    "unit": "day"
+   },
+   "claims": [
+    "IR-66"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "othersPublish",
+   "claims": [
+    "IR-66"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "highestOffice",
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‏شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byHighestOffice",
+   "claims": [
+    "IR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianJurists",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "نیمی از اعضای هر گروه به قید قرعه تغییر می‏یابند",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "条文只写第一届满三年时每组抽签换一半。",
+    "en": "The text only says that half of each group, drawn by lot, changed after three years in the first term."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و یکم، بند ۲؛ اصل شصت و ششم",
+    "quote": "امور مربوط به مذاكرات و انتظامات مجلس به‌وسیله آیین‌نامه داخلی مجلس معین می‌گردد.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "第91条只写由议会投票选出。票数写在议会内部规则里，没有读到官方文本。",
+    "en": "Article 91 only says the Majlis elects them. The majority is in the Majlis rules, whose official text could not be read."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و یکم، بند ۲؛ اصل شصت و ششم",
+    "quote": "امور مربوط به مذاكرات و انتظامات مجلس به‌وسیله آیین‌نامه داخلی مجلس معین می‌گردد.",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "第91条只写由议会投票选出。票数写在议会内部规则里，没有读到官方文本。",
+    "en": "Article 91 only says the Majlis elects them. The majority is in the Majlis rules, whose official text could not be read."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‏شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第110条第6项只让领袖免去教法学家，法律专家没有写。议会内部规则没有读到。",
+    "en": "Article 110(6) lets the Leader dismiss only the jurists of Islamic law; the lawyers are not mentioned. The Majlis rules could not be read."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "اعضای شورای نگهبان برای مدت شش سال انتخاب می‌شوند",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第110条第6项只让领袖免去教法学家，法律专家没有写。议会内部规则没有读到。",
+    "en": "Article 110(6) lets the Leader dismiss only the jurists of Islamic law; the lawyers are not mentioned. The Majlis rules could not be read."
+   }
+  },
+  {
+   "obj": "guardianLawyers",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل نود و دوم",
+    "quote": "نیمی از اعضای هر گروه به قید قرعه تغییر می‏یابند",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "条文只写第一届满三年时每组抽签换一半。",
+    "en": "The text only says that half of each group, drawn by lot, changed after three years in the first term."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "claims": [
+    "IR-42"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "claims": [
+    "IR-42"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "claims": [
+    "IR-42"
+   ],
+   "note": {
+    "zh": "议会的所有决议都须送审。",
+    "en": "All decisions of the Assembly must be submitted."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "backToParliament",
+   "claims": [
+    "IR-42"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "parliamentMayInsist",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "IR-49"
+   ],
+   "note": {
+    "zh": "由确定国家利益委员会判断。",
+    "en": "The Expediency Council then decides."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "IR-52"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "IR-52"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و شصت و دوم",
+    "quote": "آنها را برای مدت پنج سال به این سِمَت منصوب می‌كند.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و شصت و دوم",
+    "quote": "آنها را برای مدت پنج سال به این سِمَت منصوب می‌كند.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写能否连任。",
+    "en": "The text does not say whether members may serve again."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و شصت و دوم",
+    "quote": "آنها را برای مدت پنج سال به این سِمَت منصوب می‌كند.",
+    "source": "fa"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写累计年数。",
+    "en": "No total in years is given."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "claims": [
+    "IR-52"
+   ],
+   "note": {
+    "zh": "司法机关首长须征询最高法院法官。",
+    "en": "The head of the judiciary must consult the judges."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و شصت و چهارم",
+    "quote": "قاضی را نمی‌توان از مقامی كه شاغل آن است بدون محاكمه و ثبوت جرم یا تخلفی كه موجب انفصال است به طور موقت یا دائم منفصل كرد",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "须先经审判并认定有罪或有应免职的过错。条文说的是“法官”，没有单独写院长。",
+    "en": "Only after a trial finds a crime or an offence that warrants dismissal. The text speaks of judges and does not mention the court president separately."
+   }
+  },
+  {
+   "obj": "courtPresidentSeat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل یکصد و شصت و چهارم",
+    "quote": "قاضی را نمی‌توان از مقامی كه شاغل آن است بدون محاكمه و ثبوت جرم یا تخلفی كه موجب انفصال است به طور موقت یا دائم منفصل كرد",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "条文只写要经审判，没有写由哪个法院审。条文说的是“法官”，没有单独写院长。",
+    "en": "The text requires a trial but does not name the court. It speaks of judges and does not mention the court president separately."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "otherOfficePropose",
+   "claims": [
+    "IR-58"
+   ],
+   "note": {
+    "zh": "最高领袖启动。",
+    "en": "Started by the Leader."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "claims": [
+    "IR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedReligion",
+   "claims": [
+    "IR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "claims": [
+    "IR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInVacancy",
+   "claims": [
+    "IR-70"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "IR-58",
+    "IR-59",
+    "IR-60"
+   ],
+   "note": {
+    "zh": "议会不单独表决。",
+    "en": "Parliament does not vote as such."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "claims": [
+    "IR-60"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "claims": [
+    "IR-58",
+    "IR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "IR-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "IR-55"
+   ],
+   "cite": {
+    "article": "اصل دوازدهم",
+    "quote": "مقررات محلی در حدود اختیارات شورا‏ها",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "第12条只在写宗教学派时提到地方规定，范围由普通法律定。第105条写决定不得违反伊斯兰准则和国家法律。",
+    "en": "Article 12 mentions local rules only in a passage on schools of religion; their scope is set by ordinary law. Article 105 says decisions may not breach Islamic criteria or national law."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "voteByElectorate",
+   "claims": [
+    "IR-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitHeadSource",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "IR-56"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "takeoverControl",
+   "claims": [
+    "IR-55"
+   ],
+   "note": {
+    "zh": "偏离法定职责时可以解散，可以起诉。",
+    "en": "A council may be dissolved for leaving its legal duties and may sue."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centralAgentInUnit",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "IR-56"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل هفتاد و نهم",
+    "quote": "دولت حق دارد با تصویب مجلس شورای اسلامی موقتاً محدودیت‌های ضروری را برقرار نماید، ولی مدت آن به هر حال نمی‌تواند بیش از سی روز باشد",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "须先经议会通过，最长三十日，仍有需要时重新取得议会许可。条文同时禁止军事管制。",
+    "en": "The Majlis must approve first, for at most thirty days; if the need continues, new approval is required. The same article forbids martial law."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentBefore",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل هفتاد و نهم",
+    "quote": "دولت حق دارد با تصویب مجلس شورای اسلامی موقتاً محدودیت‏های ضروری را برقرار نماید، ولی مدت آن به هر حال نمی‏تواند بیش از سی روز باشد",
+    "source": "fa"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل هفتاد و نهم",
+    "quote": "دولت حق دارد با تصویب مجلس شورای اسلامی موقتاً محدودیت‏های ضروری را برقرار نماید، ولی مدت آن به هر حال نمی‏تواند بیش از سی روز باشد",
+    "source": "fa"
+   },
+   "note": {
+    "zh": "仍有需要时，政府须重新取得议会许可。",
+    "en": "If the need continues, the government must obtain new approval from the Majlis."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "اصل هفتاد و نهم",
+    "quote": "دولت حق دارد با تصویب مجلس شورای اسلامی موقتاً محدودیت‏های ضروری را برقرار نماید، ولی مدت آن به هر حال نمی‏تواند بیش از سی روز باشد",
+    "source": "fa"
+   }
+  }
+ ]
+}

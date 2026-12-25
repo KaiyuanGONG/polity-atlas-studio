@@ -1,0 +1,1033 @@
+{
+ "name": [
+  "瑞士",
+  "Switzerland"
+ ],
+ "native": "Schweizerische Eidgenossenschaft",
+ "figures": {
+  "seats": {
+   "from": "CH-28",
+   "read": "国民院{}席"
+  },
+  "states": {
+   "from": "CH-29",
+   "read": "联邦院有{}席"
+  },
+  "council": {
+   "from": "CH-25",
+   "read": "{}名联邦委员共同组成"
+  }
+ },
+ "nodes": {
+  "president": {
+   "is": [
+    "president"
+   ],
+   "name": [
+    "联邦主席",
+    "President of the Confederation"
+   ],
+   "native": "Bundespräsidentin oder Bundespräsident",
+   "tag": [
+    "",
+    "President"
+   ],
+   "line": [
+    "每年从七名委员中选出，和其他委员地位平等",
+    "One of the seven Federal Councillors, elected each year, with the same standing as the others.",
+    "CH-02 CH-40 ch176"
+   ]
+  },
+  "pm": {
+   "is": [
+    "federalCouncil",
+    "federalCouncillors",
+    "federalCouncillor"
+   ],
+   "name": [
+    "联邦委员会",
+    "Federal Council"
+   ],
+   "native": "Bundesrat",
+   "line": [
+    "七名委员集体作决定，没有总理",
+    "Seven members decide together. There is no prime minister.",
+    "CH-08 CH-40 ch175 ch177"
+   ],
+   "seats": "council"
+  },
+  "joint": {
+   "is": [
+    "unitedFederalAssembly"
+   ],
+   "name": [
+    "两院联席会议",
+    "United Federal Assembly"
+   ],
+   "native": "Vereinigte Bundesversammlung",
+   "tag": [
+    "",
+    "Joint session"
+   ],
+   "line": [
+    "两院坐到一起，选联邦委员、联邦主席和最高法院法官",
+    "Both chambers sit together to elect the Federal Council, its President and the judges of the Federal Supreme Court.",
+    "CH-21 CH-01 CH-02 CH-45 ch157 ch175 ch168"
+   ]
+  },
+  "assembly": {
+   "is": [
+    "nationalCouncil",
+    "nationalCouncillors"
+   ],
+   "name": [
+    "国民院",
+    "National Council"
+   ],
+   "native": "Nationalrat",
+   "line": [
+    "{seats} 席，直接选举，原则上按比例分席",
+    "Has {seats} seats, filled by direct elections that are normally proportional.",
+    "CH-28 CH-27 ch149"
+   ],
+   "seats": "seats"
+  },
+  "senate": {
+   "is": [
+    "councilOfStates",
+    "councilOfStatesMembers"
+   ],
+   "name": [
+    "联邦院",
+    "Council of States"
+   ],
+   "native": "Ständerat",
+   "line": [
+    "{states} 席，怎么选由各州规定",
+    "Has {states} seats. Each canton decides how its members are elected.",
+    "CH-29 CH-30 ch150"
+   ],
+   "seats": "states"
+  },
+  "council": {
+   "is": [
+    "federalSupremeCourt",
+    "federalJudges"
+   ],
+   "name": [
+    "联邦最高法院",
+    "Federal Supreme Court"
+   ],
+   "native": "Bundesgericht",
+   "line": [
+    "联邦的最高司法机关，必须适用联邦法律",
+    "The highest judicial authority of the Confederation. It must apply federal acts.",
+    "CH-44 CH-47 ch190"
+   ]
+  },
+  "voters": {
+   "is": [
+    "voters"
+   ],
+   "name": [
+    "选民",
+    "Voters"
+   ],
+   "native": "Stimmberechtigte",
+   "line": [
+    "选国民院，也对法律和修宪投票",
+    "Elect the National Council, and vote on laws and constitutional amendments.",
+    "CH-27 CH-31 CH-36 ch149 ch142"
+   ]
+  },
+  "referendum": {
+   "is": [
+    "optionalReferendum",
+    "referendumRequesters"
+   ],
+   "name": [
+    "要求公投",
+    "Optional referendum"
+   ],
+   "native": "Fakultatives Referendum",
+   "tag": [
+    "",
+    "Referendum"
+   ],
+   "line": [
+    "5 万名选民或八个州，可以要求对联邦法律投票",
+    "50,000 voters or eight cantons can demand a popular vote on a federal act.",
+    "CH-32 ch141"
+   ]
+  },
+  "local": {
+   "is": [
+    "cantons"
+   ],
+   "name": [
+    "各州",
+    "Cantons"
+   ],
+   "native": "Kantone",
+   "line": [
+    "没有移交联邦的权利，都由各州行使",
+    "Exercise all rights not transferred to the Confederation.",
+    "CH-49 ch3"
+   ]
+  },
+  "parties": {
+   "is": [
+    "politicalParties"
+   ],
+   "name": [
+    "政党",
+    "Political parties"
+   ],
+   "native": "Politische Parteien",
+   "line": [
+    "参与形成人民的意见和意志",
+    "Take part in forming the opinion and will of the people.",
+    "CH-53 ch137"
+   ]
+  },
+  "revision": {
+   "is": [
+    "constitutionalRevision",
+    "popularInitiative",
+    "totalRevision"
+   ],
+   "name": [
+    "修宪",
+    "Constitutional amendment"
+   ],
+   "native": "Revision der Bundesverfassung",
+   "tag": [
+    "",
+    "Amendment"
+   ],
+   "line": [
+    "要全国有效票过半数，也要州票过半数",
+    "Needs a majority of the popular vote and of the cantonal votes.",
+    "CH-36 ch142"
+   ]
+  }
+ },
+ "relations": {
+  "elect-assembly": {
+   "from": "voters",
+   "to": "assembly",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "CH-27 ch149"
+   ],
+   "say": [
+    "选民直接选举国民院",
+    "Voters directly elect the National Council"
+   ]
+  },
+  "elect-senate": {
+   "from": "local",
+   "to": "senate",
+   "verb": [
+    "各州规定怎么选",
+    "each regulates its own election",
+    "CH-30 ch150"
+   ],
+   "say": [
+    "联邦院怎么选，由各州自己规定",
+    "Each canton regulates its own election to the Council of States"
+   ],
+   "apart": "资料里的对象是联邦院的选举办法，画面上没有单独的零件，线画到联邦院"
+  },
+  "sit-national": {
+   "from": "assembly",
+   "to": "joint",
+   "verb": [
+    "联席开会",
+    "sits jointly",
+    "CH-21 ch157"
+   ],
+   "say": [
+    "办理选举时，国民院和联邦院联席开会",
+    "For elections, the National Council sits jointly with the Council of States"
+   ],
+   "apart": "资料里是国民院和联邦院坐到一起，画面上联席会议有自己的位置，两院各画一条线过去"
+  },
+  "sit-states": {
+   "from": "senate",
+   "to": "joint",
+   "verb": [
+    "联席开会",
+    "sits jointly",
+    "CH-21 ch157"
+   ],
+   "say": [
+    "办理选举时，联邦院和国民院联席开会",
+    "For elections, the Council of States sits jointly with the National Council"
+   ],
+   "apart": "同上，这是联邦院那一条线"
+  },
+  "elect-council": {
+   "from": "joint",
+   "to": "pm",
+   "verb": [
+    "一席一席选出七名委员",
+    "elects seven members, seat by seat",
+    "CH-01 CH-16 chP132 chP130 ch175"
+   ],
+   "say": [
+    "两院联席会议一席一席选出七名联邦委员",
+    "The United Federal Assembly elects the seven Federal Councillors one seat at a time"
+   ]
+  },
+  "elect-president": {
+   "from": "joint",
+   "to": "president",
+   "verb": [
+    "每年选一次",
+    "elects every year",
+    "CH-02 ch176"
+   ],
+   "say": [
+    "两院联席会议每年从七名委员中选一人任联邦主席",
+    "Each year the United Federal Assembly elects one of the seven Federal Councillors as President"
+   ]
+  },
+  "chair": {
+   "from": "president",
+   "to": "pm",
+   "verb": [
+    "主持会议",
+    "chairs",
+    "CH-04 ch176"
+   ],
+   "say": [
+    "联邦主席主持联邦委员会",
+    "The President of the Confederation chairs the Federal Council"
+   ]
+  },
+  "no-dismissal": {
+   "from": "joint",
+   "to": "pm",
+   "verb": [
+    "任期内不能因不信任罢免",
+    "cannot remove it for lack of confidence",
+    "CH-15 ch145"
+   ],
+   "say": [
+    "联邦议会不能在任期内因为失去信任就罢免联邦委员会",
+    "The Federal Assembly cannot remove the Federal Council during its term for lack of confidence"
+   ],
+   "apart": "资料里的主体是联邦议会，画面上没有单独的机构，用两院坐到一起的联席会议代表；这条线画成断开的"
+  },
+  "elect-judges": {
+   "from": "joint",
+   "to": "council",
+   "verb": [
+    "选举法官",
+    "elects the judges",
+    "CH-45 ch168"
+   ],
+   "say": [
+    "两院联席会议选举联邦最高法院法官",
+    "The United Federal Assembly elects the judges of the Federal Supreme Court"
+   ]
+  },
+  "request-voters": {
+   "from": "voters",
+   "to": "referendum",
+   "verb": [
+    "5 万人可以要求",
+    "50,000 can demand it",
+    "CH-32 ch141"
+   ],
+   "say": [
+    "5 万名选民可以要求对联邦法律举行公民投票",
+    "50,000 voters can demand a popular vote on a federal act"
+   ],
+   "apart": "资料里把五万名公民和八个州写成一个主体，画面上分开画，这是选民那一条"
+  },
+  "request-cantons": {
+   "from": "local",
+   "to": "referendum",
+   "verb": [
+    "八个州也可以要求",
+    "eight cantons can demand it",
+    "CH-32 ch141"
+   ],
+   "say": [
+    "八个州也可以要求对联邦法律举行公民投票",
+    "Eight cantons can also demand a popular vote on a federal act"
+   ],
+   "apart": "资料里把五万名公民和八个州写成一个主体，画面上分开画，这是各州那一条"
+  },
+  "initiate": {
+   "from": "voters",
+   "to": "revision",
+   "verb": [
+    "10 万人可以提修宪",
+    "100,000 can propose one",
+    "CH-33 ch139"
+   ],
+   "say": [
+    "10 万名选民可以提出修宪倡议",
+    "100,000 voters can propose an amendment to the Constitution"
+   ]
+  },
+  "cantonal-votes": {
+   "from": "local",
+   "to": "revision",
+   "verb": [
+    "州票也要过半数",
+    "a majority of cantonal votes is needed too",
+    "CH-36 ch142"
+   ],
+   "say": [
+    "修宪文本要全国有效票过半数，也要州票过半数",
+    "An amendment needs a majority of the popular vote and of the cantonal votes"
+   ],
+   "apart": "资料里的主体是人民和各州，画面上从各州画出，整句里写明两个过半数"
+  }
+ },
+ "chapters": {
+  "exec": [
+   [
+    "联邦委员会由七名委员组成，集体作决定。没有总理，也没有单独的国家元首。",
+    "The Federal Council has seven members, who decide together. There is no prime minister and no individual head of state.",
+    "CH-25 CH-08 CH-40 CH-03 ch175 ch177"
+   ],
+   [
+    "两院联席，一席一席选出七名委员，任期四年。每年再从中选一人当联邦主席。",
+    "Both chambers sit together and elect the seven members one seat at a time, for four years. Each year they elect one of the seven as President.",
+    "CH-01 CH-02 chP132 ch175 ch176"
+   ],
+   [
+    "任期之内，联邦议会不能因为失去信任就罢免联邦委员会。",
+    "During its term, the Federal Assembly cannot remove the Federal Council for lack of confidence.",
+    "CH-15 CH-P01 ch145"
+   ]
+  ],
+  "parl": [
+   [
+    "国民院 {seats} 席，联邦院 {states} 席，两院地位平等。",
+    "The National Council has {seats} seats and the Council of States has {states}. The chambers have equal standing.",
+    "CH-28 CH-29 CH-26 ch148 ch149 ch150"
+   ],
+   [
+    "平时两院分开审议，作决定一般要两院都同意。办理选举时，两院坐到一起。",
+    "The chambers normally debate separately, and decisions generally need both to agree. For elections they sit together.",
+    "CH-26 CH-21 ch156 ch157"
+   ],
+   [
+    "联邦委员会不能解散议会。人民同意启动全面修宪时，两院都要重选。",
+    "The Federal Council cannot dissolve Parliament. If the people agree to begin a total revision of the Constitution, both chambers are elected again.",
+    "CH-38 CH-37 ch193"
+   ]
+  ],
+  "elec": [
+   [
+    "国民院每四年全部改选。每个州是一个选区，原则上按比例分席。",
+    "The whole National Council is elected every four years. Each canton is one constituency, and seats are normally shared out proportionally.",
+    "CH-27 CH-28 ch149"
+   ],
+   [
+    "联邦院怎么选，由各州规定。20 个州各选两人，另外 6 个州各选一人。",
+    "Each canton decides how its members of the Council of States are elected. Twenty cantons elect two each and six elect one each.",
+    "CH-30 CH-29 ch150"
+   ],
+   [
+    "普通联邦法律公布以后 100 天内，5 万名选民或八个州可以要求公民投票。",
+    "Within 100 days of the publication of an ordinary federal act, 50,000 voters or eight cantons can demand a popular vote.",
+    "CH-32 ch141"
+   ]
+  ],
+  "jud": [
+   [
+    "联邦最高法院的法官由两院联席选举，任期六年，可以连任。",
+    "Both chambers, sitting together, elect the judges of the Federal Supreme Court for renewable terms of six years.",
+    "CH-45 ch168 ch145"
+   ],
+   [
+    "联邦法律即使被认定违宪，联邦最高法院仍要适用，可以请立法机关修改。",
+    "Even if it finds a federal act unconstitutional, the Federal Supreme Court must apply it. It may invite lawmakers to change it.",
+    "CH-47 ch190"
+   ],
+   [
+    "司法机关审判时独立行事，只受法律约束。",
+    "Judicial authorities decide cases independently and are bound only by the law.",
+    "CH-46 ch191c"
+   ]
+  ],
+  "local": [
+   [
+    "联邦只办宪法交给它的事。没有移交联邦的权利，都由各州行使。",
+    "The Confederation carries out the tasks the Constitution gives it. The cantons exercise all rights not transferred to it.",
+    "CH-49 ch3"
+   ],
+   [
+    "州法和联邦法冲突时，以联邦法为准。",
+    "Where cantonal law conflicts with federal law, federal law prevails.",
+    "CH-50 ch49"
+   ],
+   [
+    "各州自己制定宪法，要经州民同意。不抵触联邦法的，由联邦保障。",
+    "Each canton adopts its own constitution with the approval of its people. The Confederation guarantees it if it is consistent with federal law.",
+    "CH-51 ch51"
+   ]
+  ],
+  "party": [
+   [
+    "政党参与形成人民的意见和意志。",
+    "Political parties take part in forming the opinion and will of the people.",
+    "CH-53 ch137"
+   ],
+   [
+    "倡议公布以后 18 个月内，10 万名选民可以要求修宪。",
+    "100,000 voters can call for an amendment within 18 months of the publication of their initiative.",
+    "CH-33 ch139"
+   ],
+   [
+    "修宪文本要全国有效票过半数，也要州票过半数。州票共 23 张，至少要 12 张。",
+    "An amendment needs a majority of the popular vote and of the cantonal votes. There are 23 cantonal votes, so at least 12 are needed.",
+    "CH-36 ch142"
+   ]
+  ]
+ },
+ "chapterNames": {
+  "exec": {
+   "zh": [
+    "联邦委员会",
+    "The Federal Council"
+   ],
+   "short": [
+    "政府",
+    "Council"
+   ],
+   "q": [
+    "怎么产生，怎么离任",
+    "How they take office, how they leave"
+   ]
+  },
+  "elec": {
+   "zh": [
+    "选举与公投",
+    "Elections and popular votes"
+   ],
+   "q": [
+    "席位怎么选，法律什么时候交公民投票",
+    "How seats are filled, when a law goes to the voters"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "ch": "exec",
+   "t": [
+    "按不成文的惯例，通常依资历先选为副主席，下一年再选为主席。两院仍然要投票。",
+    "By unwritten convention, members are usually elected Vice President by seniority, and President the year after. The vote is still held.",
+    "CH-06"
+   ],
+   "src": [
+    "瑞士议会网站对联邦主席选举的说明",
+    "Swiss Parliament website, on the election of the President"
+   ],
+   "source": "CH.rotation"
+  },
+  {
+   "ch": "elec",
+   "t": [
+    "各州目前都是每四年选一次联邦院议员。汝拉和纳沙泰尔用比例制，其他州用多数制。",
+    "All cantons currently elect their members of the Council of States every four years. Jura and Neuchâtel use proportional representation, and the others use majority elections.",
+    "CH-61"
+   ],
+   "src": [
+    "联邦秘书处手册 Der Bund kurz erklärt，2026 年版",
+    "Federal Chancellery handbook, Der Bund kurz erklärt, 2026"
+   ],
+   "source": "CH.brochure"
+  }
+ ],
+ "lever": {
+  "name": [
+   "选联邦委员会",
+   "Electing the Federal Council"
+  ],
+  "native": "Wahl des Bundesrates",
+  "why": {
+   "say": [
+    "这根拉杆演的是上任和任期：两院坐到一起，一席一席选出七名委员，任期四年。选这一段，因为瑞士没有总理，七名委员地位平等，集体领导政府。",
+    "This lever shows how the Federal Council is elected and how long it serves. Both chambers sit together and elect seven members, one seat at a time, for four years. This part was chosen because Switzerland has no prime minister. The seven have equal standing and govern together.",
+    "CH-01 CH-40 ch175 ch157 ch177"
+   ],
+   "up": [
+    "两院联席开会，一席一席选出七名委员。",
+    "The two chambers meet in joint session and elect the seven members one seat at a time.",
+    "CH-01 ch175 ch157"
+   ],
+   "down": [
+    "委员任期四年。任期之内，议会不能因为失去信任让委员离任。",
+    "Members serve for four years. During that term, parliament cannot remove them for loss of confidence.",
+    "CH-01 CH-15 CH-P01 ch145"
+   ]
+  }
+ },
+ "script": {
+  "ready": {
+   "t": [
+    "把「选联邦委员会」拉到底。",
+    "Pull the election\nof the Federal Council\nall the way down.",
+    "ui"
+   ],
+   "s": [
+    "拉的时候，数一数坐满了几席。",
+    "As you pull, count the seats that fill.",
+    "ui"
+   ]
+  },
+  "join": {
+   "t": [
+    "两院坐到一起。",
+    "Both chambers\nsit together.",
+    "CH-21 ch157"
+   ],
+   "s": [
+    "平时两院分开审议，选举时联席开会。",
+    "They normally debate separately. For elections they hold a joint session.",
+    "CH-26 CH-21 ch156 ch157"
+   ]
+  },
+  "seat": {
+   "t": [
+    "七个席位，一席一席地选。",
+    "Seven seats,\nfilled one\nat a time.",
+    "CH-01 chP132"
+   ],
+   "s": [
+    "秘密投票，有效的非空白票过半数才当选。",
+    "The ballot is secret. Winning takes more than half of the valid, nonblank votes.",
+    "CH-16 chP130"
+   ]
+  },
+  "full": {
+   "t": [
+    "七席坐满，任期四年。",
+    "All seven seats\nare filled,\nfor four years.",
+    "CH-01"
+   ],
+   "s": [
+    "没有总理，七名委员一起作决定。",
+    "There is no prime minister. The seven decide together.",
+    "CH-40 CH-08"
+   ]
+  },
+  "chair": {
+   "t": [
+    "每年从七人里选一人当联邦主席。",
+    "Each year, one\nof the seven is\nelected President.",
+    "CH-02"
+   ],
+   "s": [
+    "主席主持会议，和其他委员地位平等，下一年不能连任。",
+    "The President chairs the meetings, has equal standing with the others and cannot be re-elected for the next year.",
+    "CH-04 CH-40 CH-05"
+   ]
+  },
+  "jam": {
+   "t": [
+    "想把一名委员拉下来，拉不动。",
+    "Try to pull\none member down.\nNothing moves.",
+    "CH-P01 CH-15 CH-07 ch145"
+   ],
+   "s": [
+    "议会网站的说明：任期固定，不能因为失去信任就罢免。",
+    "Parliament’s website explains that the term is fixed. Loss of confidence is no ground for removal.",
+    "CH-15 CH-P01 ch145"
+   ]
+  },
+  "release": {
+   "t": [
+    "松开这一席，让年历往前走。",
+    "Let go of the seat\nand let the years\nmove on.",
+    "ui"
+   ],
+   "s": [
+    "委员的任期是四年，主席的任期是一年。",
+    "Members serve for four years. The President serves for one.",
+    "CH-01 CH-02"
+   ]
+  },
+  "renew": {
+   "t": [
+    "国民院全面改选以后，七席重新选。",
+    "After the National Council\nis renewed, all seven\nseats are elected\nagain.",
+    "CH-01"
+   ],
+   "s": [
+    "中途辞职、去世或被确认无力履职的，补选那一席，任满余下任期。",
+    "If a member resigns, dies or is found incapable mid-term, that seat is filled for the rest of the term.",
+    "CH-07 chP133 chP140a"
+   ]
+  },
+  "done": {
+   "t": [
+    "任期之内，不能靠不信任换掉他们。任期到了，重新选。",
+    "No confidence vote\ncan replace them\nmid-term. When the term\nends, they are\nelected again.",
+    "CH-15 CH-01"
+   ],
+   "s": [
+    "这就是瑞士的联邦委员会，七个人一起作决定。",
+    "That is Switzerland’s Federal Council. Seven people decide together.",
+    "CH-25 CH-08 chR19 ch175"
+   ]
+  },
+  "fail": {
+   "t": [
+    "拉杆还没到底，席位还没坐满。",
+    "The lever is not\nall the way down.\nSome seats are\nstill empty.",
+    "ui"
+   ],
+   "s": [
+    "再拉一次，一直拉到底。",
+    "Pull again, all the way down.",
+    "ui"
+   ]
+  }
+ },
+ "motion": {
+  "jamAt": 0.78,
+  "phases": {
+   "join": [
+    0.03,
+    0.15
+   ],
+   "seat": [
+    0.15,
+    0.6
+   ],
+   "chair": [
+    0.62,
+    0.74
+   ],
+   "renew": [
+    0.8,
+    1
+   ]
+  },
+  "pullDur": 5.4
+ },
+ "story": [
+  "ch175",
+  "ch176",
+  "ch145"
+ ],
+ "articles": {
+  "ch175": {
+   "title": [
+    "联邦委员会的组成和选举",
+    "Composition and election of the Federal Council"
+   ],
+   "gist": [
+    "七名委员，由联邦议会选出，任期四年",
+    "Seven members, elected by the Federal Assembly for four years"
+   ],
+   "zh": "联邦委员会由七名委员组成。国民院每次全部改选后，由联邦议会选举联邦委员会委员。委员从所有可以当选国民院议员的瑞士公民中选出，任期四年。选举时须顾及各地区和各语言区有适当的代表。",
+   "en": "The Federal Council consists of seven members. The Federal Assembly elects the members of the Federal Council after each full renewal of the National Council. They are chosen for a term of four years from among all Swiss citizens who are eligible for the National Council. In doing so, it must be borne in mind that the regions and the language areas should be suitably represented."
+  },
+  "ch176": {
+   "title": [
+    "联邦主席",
+    "Presidency of the Confederation"
+   ],
+   "gist": [
+    "从委员中选出，任期一年，下一年不能连任",
+    "Elected from among the members for one year, and not again for the next"
+   ],
+   "zh": "联邦主席主持联邦委员会。联邦主席和联邦委员会副主席由联邦议会从委员中选出，任期一年。下一年不得连任。联邦主席不得当选为下一年的副主席。",
+   "en": "The President of the Confederation chairs the Federal Council. The Federal Assembly elects the President of the Confederation and the Vice President of the Federal Council from among the members of the Federal Council for a term of one year. Neither may be re-elected for the following year. The President of the Confederation may not be elected Vice President for the following year."
+  },
+  "ch177": {
+   "title": [
+    "集体决定，分部门办事",
+    "Joint decisions, separate departments"
+   ],
+   "gist": [
+    "联邦委员会集体作决定",
+    "The Federal Council decides as a body"
+   ],
+   "para": "第一、二款",
+   "zh": "联邦委员会作为一个集体作决定。为准备和执行，联邦委员会的事务按部门分给各委员。",
+   "en": "The Federal Council decides as a collective body. For preparation and implementation, its business is divided by department among the individual members."
+  },
+  "ch145": {
+   "title": [
+    "任期",
+    "Terms of office"
+   ],
+   "gist": [
+    "国民院、联邦委员会和联邦秘书长四年，最高法院法官六年",
+    "Four years for the National Council, the Federal Council and the Federal Chancellor, six for Federal Supreme Court judges"
+   ],
+   "zh": "国民院议员、联邦委员会委员和联邦秘书长，每届选任四年。联邦最高法院法官任期六年。",
+   "en": "The members of the National Council and of the Federal Council and the Federal Chancellor are elected for terms of four years. Judges of the Federal Supreme Court have a term of six years."
+  },
+  "ch148": {
+   "title": [
+    "联邦议会",
+    "Federal Assembly"
+   ],
+   "gist": [
+    "由两院组成，两院地位平等",
+    "Made up of two chambers with equal standing"
+   ],
+   "zh": "联邦议会在保留人民和各州权利的前提下，行使联邦的最高权力。联邦议会由国民院和联邦院两院组成；两院地位平等。",
+   "en": "Subject to the rights of the people and the cantons, the Federal Assembly exercises the highest power in the Confederation. The Federal Assembly consists of two chambers, the National Council and the Council of States. Both have equal standing."
+  },
+  "ch149": {
+   "title": [
+    "国民院",
+    "National Council"
+   ],
+   "gist": [
+    "二百席，直接选举，比例代表制",
+    "200 seats, directly elected by proportional representation"
+   ],
+   "zh": "国民院由二百名代表人民的议员组成。议员由人民按照比例代表制的原则直接选举产生。每四年全部改选一次。每个州为一个选区。席位按人口分配给各州。每个州至少有一席。",
+   "en": "The National Council consists of 200 representatives of the people. The people elect them directly, on the principle of proportional representation. A full renewal takes place every four years. Each canton is one constituency. The seats are divided among the cantons by population. Each canton has at least one seat."
+  },
+  "ch150": {
+   "title": [
+    "联邦院",
+    "Council of States"
+   ],
+   "gist": [
+    "四十六席，怎么选由各州规定",
+    "46 seats, with election rules set by the cantons"
+   ],
+   "zh": "联邦院由四十六名代表各州的议员组成。上瓦尔登、下瓦尔登、巴塞尔城市、巴塞尔乡村、外阿彭策尔和内阿彭策尔各州，各选一名议员；其余各州各选两名议员。联邦院的选举由各州规定。",
+   "en": "The Council of States consists of 46 representatives of the cantons. The cantons of Obwalden, Nidwalden, Basel-Stadt, Basel-Landschaft, Appenzell Ausserrhoden and Appenzell Innerrhoden each elect one member. The other cantons each elect two. Elections to the Council of States are regulated by the canton."
+  },
+  "ch168": {
+   "title": [
+    "联邦议会选举的职位",
+    "Offices filled by the Federal Assembly"
+   ],
+   "gist": [
+    "委员、联邦秘书长和法官由议会选",
+    "It elects the Federal Council, the Federal Chancellor and the judges"
+   ],
+   "para": "第一款",
+   "zh": "联邦议会选举联邦委员会委员、联邦秘书长、联邦最高法院法官以及将军。",
+   "en": "The Federal Assembly elects the members of the Federal Council, the Federal Chancellor, the judges of the Federal Supreme Court and the General."
+  },
+  "ch193": {
+   "title": [
+    "全面修宪",
+    "Total revision"
+   ],
+   "gist": [
+    "人民同意启动全面修宪时，两院重新选举",
+    "If the people agree to a total revision, both chambers are elected again"
+   ],
+   "para": "第一至三款",
+   "zh": "对联邦宪法的全面修改，可以由人民或者两院中的一院提议，也可以由联邦议会决定。由人民提议，或者两院意见不一致的，由人民决定是否进行全面修改。人民同意全面修改的，两院重新选举。",
+   "en": "A total revision of the Federal Constitution may be proposed by the people or by either chamber, or may be decided on by the Federal Assembly. If the proposal comes from the people, or if the chambers disagree, the people decide whether the total revision is to go ahead. If the people agree to the total revision, both chambers are elected anew."
+  },
+  "ch3": {
+   "title": [
+    "各州的权利",
+    "Rights of the cantons"
+   ],
+   "gist": [
+    "没有移交联邦的权利，都归各州",
+    "All rights not transferred to the Confederation"
+   ],
+   "zh": "各州在联邦宪法没有加以限制的范围内享有主权；没有移交给联邦的权利，都由各州行使。",
+   "en": "The cantons are sovereign as far as the Federal Constitution does not limit their sovereignty. They exercise all rights that are not transferred to the Confederation."
+  },
+  "ch49": {
+   "title": [
+    "联邦法优先",
+    "Precedence of federal law"
+   ],
+   "gist": [
+    "州法和联邦法冲突，以联邦法为准",
+    "Federal law prevails over conflicting cantonal law"
+   ],
+   "zh": "联邦法优先于与它抵触的州法。联邦监督各州遵守联邦法。",
+   "en": "Federal law prevails over cantonal law that conflicts with it. The Confederation watches over the cantons’ compliance with federal law."
+  },
+  "ch51": {
+   "title": [
+    "州宪法",
+    "Cantonal constitutions"
+   ],
+   "gist": [
+    "要经州民同意，并由联邦保障",
+    "They need the approval of the people and a federal guarantee"
+   ],
+   "zh": "每个州自行制定民主的宪法。州宪法须经人民同意，并且在过半数有投票权的公民要求时，必须能够修改。州宪法须由联邦保障。州宪法不违反联邦法的，联邦予以保障。",
+   "en": "Each canton adopts a democratic constitution of its own. This needs the approval of the people, and it must be possible to revise it if a majority of those entitled to vote so demand. Cantonal constitutions need a federal guarantee. The Confederation gives this guarantee if they are not contrary to federal law."
+  },
+  "ch137": {
+   "title": [
+    "政党",
+    "Political parties"
+   ],
+   "gist": [
+    "政党参与形成人民的意见和意志",
+    "They help form the opinion and will of the people"
+   ],
+   "zh": "政党参与形成人民的意见和意志。",
+   "en": "Political parties take part in forming the opinion and will of the people."
+  },
+  "ch139": {
+   "title": [
+    "公民提出部分修宪",
+    "Initiative for a partial revision"
+   ],
+   "gist": [
+    "倡议公布起十八个月内，十万名选民可以要求部分修宪",
+    "100,000 voters, within eighteen months of publication"
+   ],
+   "para": "节录",
+   "zh": "十万名有投票权的公民，可以自其倡议正式公布之日起十八个月内，要求对联邦宪法作部分修改。……以拟好的条文形式提出的倡议，提交人民和各州表决。",
+   "en": "Within eighteen months of the official publication of their initiative, 100,000 persons entitled to vote may demand a partial revision of the Federal Constitution. […] An initiative in the form of a drafted text is put to the vote of the people and the cantons."
+  },
+  "ch141": {
+   "title": [
+    "要求公民投票",
+    "Optional referendum"
+   ],
+   "gist": [
+    "公布后一百天内，五万名选民或八个州可以要求公投",
+    "50,000 voters or eight cantons, within 100 days of publication"
+   ],
+   "para": "第一款节录",
+   "zh": "自法令正式公布之日起一百天内，五万名有投票权的公民或八个州提出要求的，下列事项提交人民表决：a. 联邦法律；……",
+   "en": "If 50,000 persons entitled to vote or eight cantons demand it within 100 days of the official publication of the enactment, the following are put to the vote of the people: a. federal acts; […]"
+  },
+  "ch142": {
+   "title": [
+    "要多少票才通过",
+    "Majorities required"
+   ],
+   "gist": [
+    "人民过半数，州票也过半数；有些州只算半票",
+    "A majority of voters and of cantons. Some cantons have only half a vote"
+   ],
+   "para": "第二至四款",
+   "zh": "提交人民和各州表决的议案，投票者的过半数和各州的过半数都赞成的，即为通过。各州内人民投票的结果，就是该州的州票。上瓦尔登、下瓦尔登、巴塞尔城市、巴塞尔乡村、外阿彭策尔和内阿彭策尔各州，各有半张州票。",
+   "en": "Proposals put to the vote of the people and the cantons are accepted when a majority of those voting and a majority of the cantons are in favour. The result of the popular vote in a canton counts as the vote of that canton. The cantons of Obwalden, Nidwalden, Basel-Stadt, Basel-Landschaft, Appenzell Ausserrhoden and Appenzell Innerrhoden have half a cantonal vote each."
+  },
+  "ch190": {
+   "title": [
+    "必须适用的法律",
+    "Applicable law"
+   ],
+   "gist": [
+    "法院要以联邦法律和国际法为准",
+    "Courts must follow federal acts and international law"
+   ],
+   "zh": "联邦最高法院和其他适用法律的机关，以联邦法律和国际法为准。",
+   "en": "Federal acts and international law are binding on the Federal Supreme Court and the other authorities that apply the law."
+  },
+  "ch191c": {
+   "title": [
+    "司法独立",
+    "Judicial independence"
+   ],
+   "gist": [
+    "审判独立，只受法律约束",
+    "Independent in deciding cases, and bound only by the law"
+   ],
+   "zh": "司法机关审判时独立行事，只受法律约束。",
+   "en": "In deciding cases, the judicial authorities are independent and bound only by the law."
+  },
+  "ch156": {
+   "title": [
+    "两院分开审议",
+    "Separate sittings"
+   ],
+   "gist": [
+    "平时两院分开审议，决议要两院一致",
+    "The chambers normally sit apart, and both must agree to a decision"
+   ],
+   "para": "第一、二款",
+   "zh": "国民院和联邦院分开审议。联邦议会的决议，须两院一致。……",
+   "en": "The National Council and the Council of States deliberate separately. A decision of the Federal Assembly needs the agreement of both. […]"
+  },
+  "ch157": {
+   "title": [
+    "两院联席",
+    "Joint sittings"
+   ],
+   "gist": [
+    "办理选举时，两院联席开会",
+    "For elections the two chambers sit together"
+   ],
+   "zh": "有下列事项时，国民院和联邦院在国民院议长主持下，作为联邦议会两院联席会议共同审议：a. 办理选举；b. 裁决联邦最高机关之间的权限争议；c. 宣告赦免。遇特别场合，或者要听取联邦委员会的声明时，两院联席会议也会集会。",
+   "en": "The National Council and the Council of States sit together as the United Federal Assembly, chaired by the President of the National Council, in order to: a. hold elections; b. settle conflicts of jurisdiction between the highest federal authorities; c. grant pardons. The United Federal Assembly also meets on special occasions and to hear statements by the Federal Council."
+  },
+  "chP130": {
+   "title": [
+    "联邦议会怎样投票选举",
+    "How the Federal Assembly votes in elections"
+   ],
+   "gist": [
+    "秘密投票，过有效票半数才当选，空白票不计",
+    "Secret ballot. More than half of the valid papers is needed, and blank ones do not count"
+   ],
+   "zh": "联邦议会选举时，投票是秘密的。姓名出现在半数以上有效选票上的人当选。计算绝对多数时，空白票和无效票不计。得到绝对多数的候选人多于空缺席位时，得票较少的作为超额者落选。",
+   "en": "Votes in elections held by the Federal Assembly are secret. Those whose names appear on more than half of the valid ballot papers are elected. Blank and invalid papers are left out when the absolute majority is worked out. If more candidates reach the absolute majority than there are vacant seats, those with fewer votes drop out as surplus."
+  },
+  "chP132": {
+   "title": [
+    "联邦委员会全面改选",
+    "Full renewal of the Federal Council"
+   ],
+   "gist": [
+    "席位逐个依次选，现任委员的席位先选",
+    "Seats are filled one after another. Seats of sitting members come first"
+   ],
+   "zh": "联邦委员会委员由联邦议会两院联席会议在国民院全面改选后的那次会期选出。席位逐个、依次填补，次序按原任者的任职资历。现任委员参选的席位先选。前两轮投票中，凡有当选资格的人都可以当选。从第三轮起，不再接受新的候选人。有下列情形的退出选举：a. 从第二轮起，得票少于十票的人；b. 从第三轮起，得票最少的人，但有一人以上同得此票数的除外。",
+   "en": "The United Federal Assembly elects the members of the Federal Council in the session that follows the full renewal of the National Council. The seats are filled singly, one after another, in order of the seniority of the previous holders. Seats for which sitting members are standing come first. In the first two rounds, anyone eligible may be elected. From the third round on, no new candidates are allowed. The following drop out: a. from the second round, anyone with fewer than ten votes; b. from the third round, whoever has the fewest votes, unless more than one person has that number."
+  },
+  "chP133": {
+   "title": [
+    "中途出缺怎样补选",
+    "Filling a vacancy"
+   ],
+   "gist": [
+    "一般在下一次会期补选，两个月内就任",
+    "Normally in the next session, with the new member in office within two months"
+   ],
+   "zh": "席位出缺，一般在收到辞职信、委员意外离任或者确认无力履职之后的那次会期补选。新当选的委员最迟在当选后两个月就任。有几个席位同时出缺的，次序按原任者的任职资历。",
+   "en": "Vacancies are normally filled in the session after the letter of resignation arrives, the member leaves unexpectedly or incapacity is established. The new member takes office no later than two months after being elected. If several seats are vacant, they are filled in order of the seniority of the previous holders."
+  },
+  "chP140a": {
+   "title": [
+    "确认无力履职",
+    "Establishing incapacity"
+   ],
+   "gist": [
+    "委员长期无法履职又没有辞职，可以依法确认",
+    "For a member who cannot serve for a long time and has not resigned"
+   ],
+   "zh": "关于确认联邦委员会委员、联邦秘书长无力履职的申请，由联邦议会决定。有权提出申请的是两院联席会议主席团和联邦委员会。具备下列条件的，应认定为无力履职：a. 本人因严重的健康问题，或因受到阻碍其返回岗位的外力影响，明显不再能履行职务。b. 这种状况预计会持续很久。c. 本人没有在适当期限内作出有效的辞职声明。两院联席会议最迟在申请提出后的下一次会期作出决定。一经确认无力履职，席位即出缺。",
+   "en": "The Federal Assembly decides on requests to establish that a member of the Federal Council or the Federal Chancellor is unable to hold office. Requests may be made by the Bureau of the United Federal Assembly and by the Federal Council. Incapacity is to be accepted if these conditions are met: a. Because of serious health problems, or of influences that keep the person from returning to work, he or she is clearly no longer able to hold office. b. This is expected to last for a long time. c. The person has not validly resigned within a reasonable time. The United Federal Assembly decides no later than the session after the request is made. Once incapacity is established, the seat is vacant."
+  },
+  "chR19": {
+   "title": [
+    "怎样才能作出决定",
+    "What a decision needs"
+   ],
+   "gist": [
+    "至少四人出席，至少三票赞成，平票时主持人一票算两票",
+    "Four members present and three votes in favor. In a tie the chair’s vote counts twice"
+   ],
+   "zh": "联邦委员会至少有四名委员出席，才能有效议事。联邦委员会以多数票作出决定。可以弃权。决议至少得到三名委员赞成才有效。主持会议的委员也参加投票。票数相等时，其一票算两票，选举除外。",
+   "en": "The Federal Council can validly deliberate if at least four of its members are present. It decides by majority vote. Members may abstain. A decision is valid only if at least three members vote for it. The member in the chair also votes. In a tie, that vote counts twice, except in elections."
+  }
+ }
+}

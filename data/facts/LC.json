@@ -1,0 +1,1981 @@
+{
+ "country": "LC",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "圣卢西亚",
+   "en": "Saint Lucia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "君主",
+   "en": "Sovereign"
+  },
+  {
+   "id": "crownRepresentative",
+   "class": "office",
+   "entity": "gg",
+   "zh": "总督",
+   "en": "Governor-General"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "众议院",
+   "en": "House of Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "reps",
+   "partOf": "firstChamber",
+   "zh": "选区议员",
+   "en": "Constituency members"
+  },
+  {
+   "id": "firstChamberSeatsExOfficio",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "因职议员（院外议长、总检察长）",
+   "en": "Ex officio seats (outside Speaker, Attorney General)"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeatsPm",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "总理建议任命的参议员",
+   "en": "Senators appointed on the Prime Minister’s advice"
+  },
+  {
+   "id": "secondChamberSeatsOpposition",
+   "class": "seatGroup",
+   "entity": "senators",
+   "partOf": "secondChamber",
+   "zh": "反对党领袖建议任命的参议员",
+   "en": "Senators appointed on the Opposition Leader’s advice"
+  },
+  {
+   "id": "secondChamberSeatsPersonalChoice",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "总督自行选定的参议员",
+   "en": "Senators chosen by the Governor-General personally"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款的路径",
+   "en": "Route for ordinary provisions"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "第41条、附表一和其中所列条款的路径",
+   "en": "Route for section 41, Schedule 1 and the provisions it lists"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "council",
+   "zh": "选区委员会",
+   "en": "Constituency Councils"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 23",
+    "quote": "There shall be a Parliament of Saint Lucia",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-23"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写单一制、联邦或不可分。",
+    "en": "A search of the full Constitution finds no wording such as unitary, federal or indivisible."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 120",
+    "quote": "This Constitution is the supreme law of Saint Lucia",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-120"
+   },
+   "note": {
+    "zh": "国名是“圣卢西亚”，国名和第一章都没有写共和国或君主国。",
+    "en": "The country is called Saint Lucia. Neither the name nor Chapter I uses the word republic or monarchy."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "LC-03"
+   ],
+   "note": {
+    "zh": "写在君主名下，总督可代为行使，一般须照内阁的建议办。",
+    "en": "Vested in the Sovereign. The Governor-General may exercise it and as a rule must act on the advice of the Cabinet."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "LC-23"
+   ],
+   "note": {
+    "zh": "写在结社自由一条里：可以组建或加入政党。",
+    "en": "Stated in the section on freedom of association: people may form or belong to political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "LC-20"
+   ],
+   "cite": {
+    "article": "s. 16(3)",
+    "quote": "refer the question to the High Court unless, in his or her opinion, the raising of the question is merely frivolous or vexatious",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-16"
+   },
+   "note": {
+    "zh": "高等法院先审，可以上诉到上诉法院和加勒比法院（2023年起取代枢密院）。下级法院遇到基本权利问题，可以移送高等法院，当事人要求时须移送，除非明显无理。",
+    "en": "The High Court hears the case first, with appeal to the Court of Appeal and the Caribbean Court of Justice, which replaced the Privy Council in 2023. Lower courts may refer rights questions to it and must do so if a party asks, unless the question is frivolous."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "LC-20"
+   ],
+   "cite": {
+    "article": "s. 16(1)",
+    "quote": "may apply to the High Court for redress",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-16"
+   },
+   "note": {
+    "zh": "向高等法院申请。被拘留的人可以由别人代为申请。",
+    "en": "By application to the High Court. Someone else may apply for a detained person."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 84(1)–(2)",
+    "quote": "There shall be a Director of Audit whose office shall be a public office.",
+    "source": "constitutionWipo"
+   },
+   "note": {
+    "zh": "审计长每年至少审计一次公共账目。",
+    "en": "The Director of Audit audits public accounts at least once a year."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 110(1), 112(1)",
+    "quote": "There shall be a Parliamentary Commissioner for Saint Lucia",
+    "source": "constitutionWipo"
+   },
+   "note": {
+    "zh": "议会专员，调查政府部门的行政行为。",
+    "en": "The Parliamentary Commissioner investigates administrative action by government departments."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 37, 57(1)",
+    "quote": "There shall be a Constituency Boundaries Commission and an Electoral Commission for Saint Lucia",
+    "source": "constitutionWipo"
+   },
+   "note": {
+    "zh": "选举委员会管选民登记和选举。选区划界另有委员会。东加勒比各国共用的司法和法律服务委员会由《最高法院令》设立，宪法没有设立的专条，所以没有填。",
+    "en": "The Electoral Commission is responsible for registration and elections. A separate commission reviews constituency boundaries. The Judicial and Legal Services Commission shared by Eastern Caribbean states is set up by the Supreme Court Order, not by a section of the Constitution, so it is not entered."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "ss. 118(1), 119(1)",
+    "quote": "The Integrity Commission shall obtain declarations in writing from time to time of their assets, liabilities and income from Senators and members of the House",
+    "source": "constitutionWipo"
+   },
+   "note": {
+    "zh": "廉政委员会，收取议员、部长等人的财产申报。",
+    "en": "The Integrity Commission collects declarations of assets from members of Parliament, ministers and others."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "LC-02",
+    "LC-03"
+   ],
+   "note": {
+    "zh": "宪法没有用“国家元首”一词。条文写总督代表君主行使职权，行政权归君主，所以君主是元首。",
+    "en": "The Constitution does not use the words head of state. The Governor-General acts for the Sovereign, in whom executive authority is vested, so the Sovereign is the head of state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "LC-01"
+   ],
+   "note": {
+    "zh": "继承顺序由王位继承的法律规定，本国宪法没有写。",
+    "en": "The order of succession is set by the laws on succession to the Crown. The Constitution does not state it."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主的任期。",
+    "en": "A search of the full Constitution finds no term for the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写谁能免去君主。",
+    "en": "A search of the full Constitution finds no power to dismiss the Sovereign."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有写君主怎样提前离任。",
+    "en": "A search of the full Constitution finds nothing on the Sovereign leaving early."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "LC-01"
+   ],
+   "note": {
+    "zh": "世袭君主按填法归这一项。条文只写继任者继承称号，没有写年限。",
+    "en": "Hereditary monarchs are recorded here. The text refers to heirs and successors and gives no number of years."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "note": {
+    "zh": "条文写任职多久由君主决定，没有写年数。",
+    "en": "The text has the Governor-General serve at the Sovereign’s pleasure and gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ]
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "note": {
+    "zh": "条文只写由君主任命本国公民，没有写须根据谁的提名或建议。",
+    "en": "The text says the Sovereign appoints a citizen and does not require anyone’s nomination or advice."
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   }
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   },
+   "complete": true
+  },
+  {
+   "obj": "crownRepresentative",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "LC-02"
+   ],
+   "cite": {
+    "article": "s. 19",
+    "quote": "shall hold office during Her Majesty's pleasure",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-19"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "LC-05",
+    "LC-06",
+    "LC-26"
+   ],
+   "note": {
+    "zh": "内阁由总理和其他部长组成，负责向总督提出治理国家的建议，对议会集体负责。其他部长照总理的建议任命。",
+    "en": "The Cabinet, made up of the Prime Minister and other ministers, advises the Governor-General on governing and is collectively responsible to Parliament. Other ministers are appointed on the Prime Minister’s advice."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LC-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-08",
+    "LC-09",
+    "LC-25"
+   ],
+   "note": {
+    "zh": "第60条没有写年数。",
+    "en": "Section 60 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-08",
+    "LC-25"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-08",
+    "LC-25"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "LC-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "LC-04"
+   ],
+   "note": {
+    "zh": "总督自行判断哪位众议员可能得到多数众议员支持。",
+    "en": "The Governor-General judges which member of the House is likely to command the support of a majority of its members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [
+    "LC-08",
+    "LC-09"
+   ],
+   "cite": {
+    "article": "s. 60(7)",
+    "quote": "the Governor General may remove the Prime Minister from office",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-60"
+   },
+   "note": {
+    "zh": "列明两种情形。不信任决议后三天内既不辞职也不建议解散的，必须免职。大选后众议院首次开会前，总督认为总理得不到多数议员支持的，可以免职。",
+    "en": "Two cases are listed. The Prime Minister must be removed on neither resigning nor advising dissolution within three days of a no-confidence resolution. Between a general election and the first sitting, removal is allowed if the Governor-General judges that the Prime Minister cannot command a majority of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "LC-07",
+    "LC-08"
+   ],
+   "note": {
+    "zh": "不信任决议须出席并投票的议员过半数，至少六人投票。总理可以在三天内改为建议解散议会。",
+    "en": "The resolution needs a majority of members present and voting, with at least six taking part. Within three days the Prime Minister may advise dissolution instead."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "LC-09"
+   ],
+   "cite": {
+    "article": "s. 60(7)",
+    "quote": "the Governor General may remove the Prime Minister from office",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-60"
+   },
+   "note": {
+    "zh": "只限大选后、众议院首次开会前，由总督自己判断。",
+    "en": "Only between a general election and the first sitting of the House, on the Governor-General’s own judgment."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "LC-25"
+   ],
+   "note": {
+    "zh": "不因解散而失去议席，或大选后首次开会时不是众议员的，总理职位随之空缺。",
+    "en": "The office falls vacant on loss of the seat other than by dissolution, or if the holder is not a member of the House when it first meets after a dissolution."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "LC-08",
+    "LC-25"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-04",
+    "LC-05",
+    "LC-06"
+   ],
+   "note": {
+    "zh": "第60、61条没有要求议会表决。",
+    "en": "Sections 60 and 61 require no vote in Parliament."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "LC-07",
+    "LC-08",
+    "LC-10"
+   ],
+   "note": {
+    "zh": "总理三天内可以辞职，也可以建议解散；都不做的，总督必须免去总理，也可以自行解散议会。总理因此辞职或被免时，其他部长同时离任。",
+    "en": "Within three days the Prime Minister may resign or advise dissolution. Failing both, the Governor-General must remove the Prime Minister and may also dissolve Parliament. The other ministers leave when the Prime Minister resigns or is removed for this reason."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-07",
+    "LC-08"
+   ],
+   "note": {
+    "zh": "第60条第6款没有要求先选定接任人。",
+    "en": "Section 60(6) does not require a successor to be named."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "note": {
+    "zh": "议会由君主、参议院和众议院组成。",
+    "en": "Parliament consists of the Sovereign, a Senate and a House of Assembly."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LC-10"
+   ],
+   "note": {
+    "zh": "总督照总理的建议解散整个议会，两院同时解散。总督认为不解散也能维持政府运作，而且解散不符合国家利益时，可以拒绝。",
+    "en": "The Governor-General dissolves Parliament, both chambers together, on the Prime Minister’s advice. The Governor-General may refuse if government can carry on and dissolution would not be in the country’s interests."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "LC-10"
+   ],
+   "note": {
+    "zh": "两种情形由总督自己判断：不信任决议后三天内总理既不辞职也不建议解散的，可以解散；总理职位空缺，短期内又没有人可以任命的，必须解散。",
+    "en": "The Governor-General decides personally in two cases. Dissolution is allowed if the Prime Minister neither resigns nor advises it within three days of a no-confidence resolution. It is required if the office of Prime Minister is vacant and cannot be filled in reasonable time."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LC-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LC-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "LC-13"
+   ],
+   "cite": {
+    "article": "Elections Act s. 67",
+    "quote": "announce the candidate to whom most votes have been given to be elected",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/elections-act/section-67"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LC-13"
+   ],
+   "cite": {
+    "article": "Elections Act s. 67",
+    "quote": "announce the candidate to whom most votes have been given to be elected",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/elections-act/section-67"
+   },
+   "note": {
+    "zh": "一轮。得票相同怎么办，手上的条文没有写。",
+    "en": "One round. The sections on hand do not say how a tie is settled."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "手上没有选举法第47、59条和附表里的选票格式。",
+    "en": "Sections 47 and 59 of the Elections Act and the ballot form in its schedules are not on hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "手上没有选举法第47、59条和附表里的选票格式。",
+    "en": "Sections 47 and 59 of the Elections Act and the ballot form in its schedules are not on hand."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 58; House of Assembly (Review of Constituency Boundaries) Order, S.I. 39/1973, para. 2",
+    "quote": "Saint Lucia is hereby divided into 17 constituencies",
+    "source": "constitutionWipo"
+   },
+   "note": {
+    "zh": "每个选区一席，席数由划界命令定。1987年和2001年的命令只改边界，没有改数目。",
+    "en": "One seat for each constituency, with the number set by order. The 1987 and 2001 orders changed boundaries, not the number."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LC-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LC-12"
+   ],
+   "note": {
+    "zh": "议会自解散后首次开会起最长五年，可以提前解散。",
+    "en": "Five years at most from the first sitting after a dissolution. Parliament may be dissolved earlier."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 34(2)",
+    "quote": "if he or she is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-34"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第30至34条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 30 to 34."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 34(2)",
+    "quote": "if he or she is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-34"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第30至34条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 30 to 34."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 34(2)",
+    "quote": "if he or she is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-34"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第30至34条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 30 to 34."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 34(2)",
+    "quote": "if he or she is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-34"
+   },
+   "note": {
+    "zh": "第34条列出失去席位的情形，没有让任何人决定免去议员。",
+    "en": "Section 34 lists how a seat is lost and gives nobody a power to dismiss a member."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 34(2)",
+    "quote": "if he or she is absent from the sittings of the House for such period and in such circumstances as may be prescribed in the rules of procedure of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-34"
+   },
+   "note": {
+    "zh": "出现第34条列明的情形即失去席位，例如失去公民身份、长期缺席。有争议时由高等法院裁判（第39条）。",
+    "en": "The seat is lost when a case listed in section 34 arises, such as loss of citizenship or prolonged absence. Disputes go to the High Court (section 39)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   },
+   "note": {
+    "zh": "两席都不一定有：众议院从议员以外选出议长时有一席，总检察长一职是公务员职位时有一席。院外议长没有表决权（第45条第5款）。",
+    "en": "Neither seat always exists. One arises when the House elects a Speaker from outside its membership, the other while the office of Attorney General is a public office. An outside Speaker has no vote (section 45(5))."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   },
+   "note": {
+    "zh": "席位跟着职务走，第30条没有写年数。",
+    "en": "The seat goes with the office; section 30 gives no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   },
+   "note": {
+    "zh": "第30条没有写谁能单独免去这个席位，席位随职务终止。",
+    "en": "Section 30 gives nobody a power to remove this seat; it ends with the office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   },
+   "note": {
+    "zh": "不再担任该职务，席位随之终止。",
+    "en": "The seat ends when the office ends."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsExOfficio",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "LC-11"
+   ],
+   "cite": {
+    "article": "s. 30(2)–(3)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-30"
+   },
+   "note": {
+    "zh": "担任该职务期间保有席位。",
+    "en": "Held for as long as the person is in the office."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LC-10"
+   ],
+   "note": {
+    "zh": "总督照总理的建议解散整个议会，两院同时解散。总督认为不解散也能维持政府运作，而且解散不符合国家利益时，可以拒绝。",
+    "en": "The Governor-General dissolves Parliament, both chambers together, on the Prime Minister’s advice. The Governor-General may refuse if government can carry on and dissolution would not be in the country’s interests."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "LC-10"
+   ],
+   "note": {
+    "zh": "两种情形由总督自己判断：不信任决议后三天内总理既不辞职也不建议解散的，可以解散；总理职位空缺，短期内又没有人可以任命的，必须解散。",
+    "en": "The Governor-General decides personally in two cases. Dissolution is allowed if the Prime Minister neither resigns nor advises it within three days of a no-confidence resolution. It is required if the office of Prime Minister is vacant and cannot be filled in reasonable time."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LC-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "note": {
+    "zh": "总督须照总理的建议任命。",
+    "en": "The Governor-General must follow the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "总督照总理的建议宣布席位空缺。",
+    "en": "The Governor-General declares the seat vacant on the Prime Minister’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "由总理决定，总督宣布。",
+    "en": "The Prime Minister decides and the Governor-General makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPm",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "出现第27条列明的情形，例如失去英联邦公民身份、长期缺席。",
+    "en": "When a case listed in section 27 arises, such as loss of Commonwealth citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LC-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "note": {
+    "zh": "总督须照反对党领袖的建议任命。反对党领袖职位空缺或来不及征得意见时，总督可以自行判断。",
+    "en": "The Governor-General must follow the Leader of the Opposition’s advice. The Governor-General may decide personally if that office is vacant or its advice cannot be obtained in time."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "总督照反对党领袖的建议宣布席位空缺。",
+    "en": "The Governor-General declares the seat vacant on the Leader of the Opposition’s advice."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "由反对党领袖决定，总督宣布。",
+    "en": "The Leader of the Opposition decides and the Governor-General makes the declaration."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsOpposition",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "出现第27条列明的情形，例如失去英联邦公民身份、长期缺席。",
+    "en": "When a case listed in section 27 arises, such as loss of Commonwealth citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "LC-12"
+   ],
+   "note": {
+    "zh": "参议员在议会解散时离任，议会一届最长五年。",
+    "en": "Senators leave at the dissolution of Parliament, which lasts five years at most."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有届数或年数上限。读了第24至27条。",
+    "en": "A search of the full Constitution finds no limit on terms or years. Read: sections 24 to 27."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "crownRepresentative",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 24(2)(c)",
+    "quote": "acting in his or her own deliberate judgment after he or she has consulted those religious, economic or social bodies or associations",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-24"
+   },
+   "note": {
+    "zh": "须先征求宗教、经济或社会团体的意见，人选由总督自己判断。",
+    "en": "The Governor-General must first consult religious, economic or social bodies but makes the choice personally."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "同样先征求意见，由总督自己判断是否宣布席位空缺。",
+    "en": "After the same consultation, the Governor-General decides personally whether to declare the seat vacant."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "crownDelegate",
+   "basis": "law",
+   "claims": [
+    "LC-14"
+   ],
+   "cite": {
+    "article": "s. 27(2)(e)",
+    "quote": "declares the seat of that Senator to be vacant",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsPersonalChoice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 27(2)(a)–(d)",
+    "quote": "if he or she is absent from the sittings of the Senate for such period and in such circumstances as may be prescribed in the rules of procedure of the Senate",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-27"
+   },
+   "note": {
+    "zh": "出现第27条列明的情形，例如失去英联邦公民身份、长期缺席。",
+    "en": "When a case listed in section 27 arises, such as loss of Commonwealth citizenship or prolonged absence."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-18"
+   ],
+   "cite": {
+    "article": "s. 47(2)",
+    "quote": "he or she shall signify that he or she assents",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-47"
+   },
+   "note": {
+    "zh": "条文只写总督须表示同意，没有给不同意的选择。",
+    "en": "The text says only that the Governor-General shall signify assent and offers no choice to withhold it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LC-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s. 120",
+    "quote": "the other law shall, to the extent of the inconsistency, be void",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constitution-of-saint-lucia/section-120"
+   },
+   "note": {
+    "zh": "只在抵触的范围内无效。",
+    "en": "Void only to the extent of the inconsistency."
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LC-24"
+   ],
+   "note": {
+    "zh": "这是众议院的票数：须全体议员的三分之二，院外议长不计入。参议院用一般表决规则，两个会期都否决的，法案仍可送签。提出和二读之间至少隔90天。",
+    "en": "This is the House vote: two thirds of all members, not counting an outside Speaker. The Senate uses the ordinary rule, and a bill it rejects in two sessions may still go for assent. At least 90 days must pass between introduction and second reading."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "LC-24"
+   ],
+   "note": {
+    "zh": "第41条只要求本条、附表一和其中所列条款经公投。",
+    "en": "Section 41 requires a referendum only for that section, Schedule 1 and the provisions listed there."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LC-24"
+   ],
+   "note": {
+    "zh": "这是众议院的票数：须全体议员的四分之三，院外议长不计入。参议院用一般表决规则，两个会期都否决的，仍可交公投。",
+    "en": "This is the House vote: three quarters of all members, not counting an outside Speaker. The Senate uses the ordinary rule, and a bill it rejects in two sessions may still go to a referendum."
+   }
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LC-24"
+   ],
+   "note": {
+    "zh": "须得有效票过半数。为履行加勒比法院协定或共用法院的国际协定而修改的，不用公投。",
+    "en": "Needs a majority of the valid votes. No referendum is needed for changes that give effect to agreements on the Caribbean Court of Justice or on shared courts."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "LC-22"
+   ],
+   "cite": {
+    "article": "Constituency Councils Act s. 34",
+    "quote": "Local Authorities Ordinance",
+    "source": "elections",
+    "url": "https://attorneygeneralchambers.com/laws-of-saint-lucia/constituency-councils-act/section-34"
+   },
+   "note": {
+    "zh": "宪法没有设立地方单位。普通法律设选区委员会，成员由部长任命，任务是协助提供服务、提出项目建议，手上的条文和法律目录里没有制定附例的权力。旧的地方机关法有这项权力，但2012年的法律废除了它的1957年文本。",
+    "en": "The Constitution creates no local units. An ordinary law sets up Constituency Councils, whose members the Minister appoints. They help deliver services and recommend projects. The sections on hand and the Act’s contents list show no power to make by-laws. The older local authorities law had one, but the 2012 Act repealed its 1957 text."
+   }
+  }
+ ]
+}

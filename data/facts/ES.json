@@ -1,0 +1,2489 @@
+{
+ "country": "ES",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "西班牙",
+   "en": "Spain"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "政府首相",
+   "en": "President of the Government"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Cortes Generales"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "congress",
+   "zh": "众议院",
+   "en": "Congress of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputiesProvinces",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "省选区席位",
+   "en": "Provincial seats in Congress"
+  },
+  {
+   "id": "deputiesCities",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "休达和梅利利亚席位",
+   "en": "Ceuta and Melilla seats in Congress"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senatorsProvinces",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "半岛省参议员",
+   "en": "Senators for mainland provinces"
+  },
+  {
+   "id": "senatorsLargeIslands",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "大岛参议员",
+   "en": "Senators for large islands"
+  },
+  {
+   "id": "senatorsCities",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "休达和梅利利亚参议员",
+   "en": "Senators for Ceuta and Melilla"
+  },
+  {
+   "id": "senatorsSmallIslands",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "小岛参议员",
+   "en": "Senators for small islands"
+  },
+  {
+   "id": "senatorsDesignated",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "自治区指派的参议员",
+   "en": "Senators designated by the regions"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律合宪性审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentOrdinary",
+   "class": "amendmentRoute",
+   "entity": "ordinaryReform",
+   "partOf": "amendment",
+   "zh": "一般修宪",
+   "en": "Ordinary amendment"
+  },
+  {
+   "id": "amendmentAggravated",
+   "class": "amendmentRoute",
+   "entity": "aggravatedReform",
+   "partOf": "amendment",
+   "zh": "全面或核心部分修宪",
+   "en": "Total revision or change to the core parts"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "autonomousCommunities",
+   "zh": "自治区",
+   "en": "Autonomous Communities"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "省和市镇",
+   "en": "Provinces and municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 2",
+    "quote": "la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles",
+    "source": "ce"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在序编第2条，同一句又承认自治权。",
+    "en": "In Article 2 of the Preliminary Title; the same sentence also recognises autonomy."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 2",
+    "quote": "reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran",
+    "source": "ce"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1.3",
+    "quote": "La forma política del Estado español es la Monarquía parlamentaria.",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "ES-29"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "ES-26"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "ES-37"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法院认为适用的法律违宪的，须提请宪法法院，不能自己不适用（第163条）。",
+    "en": "A court that finds an applicable law unconstitutional must refer it to the Constitutional Court (Article 163)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 53.2",
+    "quote": "Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios",
+    "source": "ce"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 53.2",
+    "quote": "a través del recurso de amparo ante el Tribunal Constitucional",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "宪法保护诉讼，限第14至29条和良心拒服兵役。",
+    "en": "The amparo appeal, for Articles 14 to 29 and conscientious objection."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "ES-37"
+   ],
+   "note": {
+    "zh": "法院审案时提请，由法院决定是否移送。",
+    "en": "Raised by the court hearing the case, which decides whether to refer."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 136.1",
+    "quote": "El Tribunal de Cuentas es el supremo órgano fiscalizador de las cuentas y de la gestión económica de Estado, así como del sector público.",
+    "source": "ce"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 54",
+    "quote": "para la defensa de los derechos comprendidos en este Título, a cuyo efecto podrá supervisar la actividad de la Administración",
+    "source": "ce"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官，由议会指派。宪法写它维护权利并监督行政，没有写受理个人申诉。",
+    "en": "The Ombudsman, designated by the Cortes. The Constitution has it defend rights and supervise the administration and does not mention individual complaints."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 122.2",
+    "quote": "El Consejo General del Poder Judicial es el órgano de gobierno del mismo.",
+    "source": "ce"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "ES-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "ES-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "ES-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第56至61条没有写任期。",
+    "en": "Articles 56 to 61 give no term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 57.5 y 59.2",
+    "quote": "Las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán por una ley orgánica.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写谁能免去国王。第59条写经议会认定不能履职时设摄政，王位不变；退位由组织法处理。",
+    "en": "A search of the full text finds nobody who can remove the King. Under Article 59 incapacity recognised by the Cortes leads to a regency; abdication is settled by organic law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 57.5 y 59.2",
+    "quote": "Las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán por una ley orgánica.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有写谁能免去国王。第59条写经议会认定不能履职时设摄政，王位不变；退位由组织法处理。",
+    "en": "A search of the full text finds nobody who can remove the King. Under Article 59 incapacity recognised by the Cortes leads to a regency; abdication is settled by organic law."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "ES-01"
+   ],
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "ES-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "ES-03",
+    "ES-06",
+    "ES-08"
+   ],
+   "note": {
+    "zh": "国王先提出一人，众议院只表决同意或不同意，所以按任命填。不信任动议通过时，动议里写明的人选直接视为已获信任。",
+    "en": "The King names one candidate and Congress votes yes or no, so this is recorded as appointment. If a motion of censure passes, the person named in it is deemed to have confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "ES-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第99至101条没有写年数。大选以后、失去信任或本人辞职去世时离任。",
+    "en": "Articles 99 to 101 give no number of years. Office ends after a general election, on loss of confidence, or on resignation or death."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "ES-03",
+    "ES-08"
+   ],
+   "note": {
+    "zh": "须众议院给予信任。取得信任后国王必须任命，提名和任命由众议院议长副署。",
+    "en": "Congress must grant confidence. Once it does, the King must appoint; the President of Congress countersigns."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 62(d), 114",
+    "quote": "así como poner fin a sus funciones en los términos previstos en la Constitución",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "宪法只写国王照宪法所定情形终止其职务。",
+    "en": "The King ends the functions only as the Constitution provides."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "ES-13",
+    "ES-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任动议通过，或者信任案没有通过。",
+    "en": "By passing a motion of censure or refusing confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "ES-14",
+    "ES-17"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "ES-06",
+    "ES-07"
+   ],
+   "note": {
+    "zh": "首轮须全体众议员过半，48小时后第二轮简单多数即可。",
+    "en": "An absolute majority of members in the first vote; a simple majority 48 hours later."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "ES-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "ES-12",
+    "ES-15"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "ES-13"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ES-12"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ES-30"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 350,
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "ES-18",
+    "ES-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相提议，国王须颁令。两院可以分开解散。",
+    "en": "The President of the Government proposes and the King must decree it. Either house may be dissolved separately."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ES-09",
+    "ES-28"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两种情形必须解散：首次信任投票后两个月没有人获得信任（第99条第5款）；第168条修宪的原则通过后。",
+    "en": "Dissolution is mandatory in two cases: nobody wins confidence within two months of the first vote (Article 99.5), and once the principle of an Article 168 revision is approved."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 38
+   },
+   "basis": "law",
+   "claims": [
+    "ES-E01"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "ES-21",
+    "ES-E03"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E03"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "ES-21",
+    "ES-E03"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "ES-21",
+    "ES-E03"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-E03"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 348,
+   "basis": "law",
+   "claims": [
+    "ES-E01"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "deputiesProvinces",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 22",
+    "quote": "Por decisión judicial firme que anule su elección o su proclamación.",
+    "source": "rcongreso"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或认定丧失行为能力。",
+    "en": "A final judgment annuls the election or declares incapacity."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E01"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ES-E01"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-21"
+   ]
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "deputiesCities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 22",
+    "quote": "Por decisión judicial firme que anule su elección o su proclamación.",
+    "source": "rcongreso"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或认定丧失行为能力。",
+    "en": "A final judgment annuls the election or declares incapacity."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "ES-18",
+    "ES-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "首相提议，国王须颁令。两院可以分开解散。",
+    "en": "The President of the Government proposes and the King must decree it. Either house may be dissolved separately."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "ES-09",
+    "ES-28"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两种情形必须解散：首次信任投票后两个月没有人获得信任（第99条第5款）；第168条修宪的原则通过后。",
+    "en": "Dissolution is mandatory in two cases: nobody wins confidence within two months of the first vote (Article 99.5), and once the principle of an Article 168 revision is approved."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "fewerVotes",
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 188,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 a)",
+    "quote": "La anulación de la elección o de la proclamación de Senador mediante sentencia judicial firme.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或判处剥夺担任公职资格。",
+    "en": "A final judgment annuls the election or disqualifies from public office."
+   }
+  },
+  {
+   "obj": "senatorsProvinces",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 h)",
+    "quote": "La incompatibilidad declarada conforme al artículo 17 del Reglamento.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限参议院认定兼任不相容职务的情形。",
+    "en": "Only where the Senate finds an incompatible office."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "fewerVotes",
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 a)",
+    "quote": "La anulación de la elección o de la proclamación de Senador mediante sentencia judicial firme.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或判处剥夺担任公职资格。",
+    "en": "A final judgment annuls the election or disqualifies from public office."
+   }
+  },
+  {
+   "obj": "senatorsLargeIslands",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 h)",
+    "quote": "La incompatibilidad declarada conforme al artículo 17 del Reglamento.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限参议院认定兼任不相容职务的情形。",
+    "en": "Only where the Senate finds an incompatible office."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 a)",
+    "quote": "La anulación de la elección o de la proclamación de Senador mediante sentencia judicial firme.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或判处剥夺担任公职资格。",
+    "en": "A final judgment annuls the election or disqualifies from public office."
+   }
+  },
+  {
+   "obj": "senatorsCities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 h)",
+    "quote": "La incompatibilidad declarada conforme al artículo 17 del Reglamento.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限参议院认定兼任不相容职务的情形。",
+    "en": "Only where the Senate finds an incompatible office."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-22",
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ],
+   "note": {
+    "zh": "两组席位在不同的地区，一名选民只投其中一组。",
+    "en": "The groups are in different areas and a voter takes part in only one."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "ES-E02"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "ES-E04"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "ES-35"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ]
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 a)",
+    "quote": "La anulación de la elección o de la proclamación de Senador mediante sentencia judicial firme.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或判处剥夺担任公职资格。",
+    "en": "A final judgment annuls the election or disqualifies from public office."
+   }
+  },
+  {
+   "obj": "senatorsSmallIslands",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 h)",
+    "quote": "La incompatibilidad declarada conforme al artículo 17 del Reglamento.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限参议院认定兼任不相容职务的情形。",
+    "en": "Only where the Senate finds an incompatible office."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ],
+   "note": {
+    "zh": "由各自治区议会指派。",
+    "en": "Designated by the assemblies of the autonomous communities."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "seatsPerDistrict",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ]
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "proportionalRule",
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ],
+   "note": {
+    "zh": "宪法只要求保证按比例，算法由各自治章程和本地法律定。",
+    "en": "The Constitution only requires proportionality; the method is set by each statute and regional law."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ],
+   "note": {
+    "zh": "由各自治区章程和本地法律规定，手上没有这些法律。",
+    "en": "Set by each regional statute and regional law, which are not to hand."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "listThreshold",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ],
+   "note": {
+    "zh": "由各自治区章程和本地法律规定，手上没有这些法律。",
+    "en": "Set by each regional statute and regional law, which are not to hand."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ]
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ],
+   "note": {
+    "zh": "由各自治区章程和本地法律规定，手上没有这些法律。",
+    "en": "Set by each regional statute and regional law, which are not to hand."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "seatCount",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-E05"
+   ]
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "ES-22"
+   ],
+   "note": {
+    "zh": "宪法给参议员写四年。有的自治区章程让任期随本地议会结束，参议院议事规则第1条第2款承认两种任期可以不一致。",
+    "en": "The Constitution gives senators four years. Some regional statutes tie the seat to the regional assembly; Article 1.2 of the Senate rules allows for terms that do not match."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 68.4 y 69.6",
+    "quote": "El mandato de los Diputados termina cuatro años después de su elección o el día de la disolución de la Cámara.",
+    "source": "ce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法和选举法全文，没有届数限制。",
+    "en": "A search of the Constitution and the election law finds no limit on terms."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67.2",
+    "quote": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.",
+    "source": "ce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写谁能以决定免去议员。第67条第2款写议员不受强制委托约束。",
+    "en": "Nothing lets anyone dismiss a member. Article 67.2 says members are not bound by instructions."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 a)",
+    "quote": "La anulación de la elección o de la proclamación de Senador mediante sentencia judicial firme.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效判决撤销当选，或判处剥夺担任公职资格。",
+    "en": "A final judgment annuls the election or disqualifies from public office."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 h)",
+    "quote": "La incompatibilidad declarada conforme al artículo 17 del Reglamento.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只限参议院认定兼任不相容职务的情形。",
+    "en": "Only where the Senate finds an incompatible office."
+   }
+  },
+  {
+   "obj": "senatorsDesignated",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byLocalUnits",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 18.1 f)",
+    "quote": "En el caso de los Senadores designados, cuando así proceda y se comunique por las Asambleas legislativas de las Comunidades Autónomas.",
+    "source": "rsenado"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由指派的自治区议会按本区规定决定。",
+    "en": "By the regional assembly that designated the senator, under its own rules."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "ES-34"
+   ],
+   "note": {
+    "zh": "第91条写国王在十五日内批准并公布，没有给他退回或拒绝的权力。",
+    "en": "Article 91 has the King assent within fifteen days and promulgate; no power to return or refuse is given."
+   }
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ES-27"
+   ],
+   "note": {
+    "zh": "两院各五分之三。参议院只有绝对多数时，众议院可用三分之二通过。",
+    "en": "Three fifths of each house. If the Senate reaches only an absolute majority, Congress may adopt it by two thirds."
+   }
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "ES-27"
+   ],
+   "note": {
+    "zh": "通过后十五日内，任一院十分之一议员可以要求。",
+    "en": "One tenth of either house may ask within fifteen days."
+   }
+  },
+  {
+   "obj": "amendmentAggravated",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "ES-28"
+   ],
+   "note": {
+    "zh": "两院各三分之二，先后两次，中间解散改选。",
+    "en": "Two thirds of each house, twice, with an election in between."
+   }
+  },
+  {
+   "obj": "amendmentAggravated",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "ES-28"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "ES-25"
+   ],
+   "cite": {
+    "article": "art. 152.1",
+    "quote": "una Asamblea Legislativa, elegida por sufragio universal",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "第148条和自治章程列出权限。第150条第3款允许中央在必要时用法律协调。",
+    "en": "Powers are listed in Article 148 and the statutes. Article 150.3 lets the State pass harmonising laws where needed."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 147.3 y 152.2",
+    "quote": "La reforma de los Estatutos se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación por las Cortes Generales, mediante ley orgánica.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "权限写在自治章程里。改章程须走章程自己的程序，再由议会通过，中央不能单方面改。",
+    "en": "Powers sit in the statutes of autonomy. A statute changes only through its own procedure plus approval by the Cortes, so the centre cannot act alone."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 137",
+    "quote": "El Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "各自治区各有章程，权限不完全相同，但都能立法。",
+    "en": "Each community has its own statute and powers differ, but all can make laws."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "arts. 137, 140",
+    "quote": "Todas estas entidades gozan de autonomía para la gestión de sus respectivos intereses.",
+    "source": "ce"
+   },
+   "note": {
+    "zh": "宪法只写自主管理自己的事务，没有写规章权。",
+    "en": "The Constitution only speaks of managing their own interests and does not mention rule-making."
+   }
+  }
+ ]
+}

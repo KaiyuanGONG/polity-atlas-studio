@@ -1,0 +1,959 @@
+{
+ "country": "NR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "瑙鲁",
+   "en": "Naoero"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "constituencySeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats",
+   "entity": "members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making laws",
+   "entity": "bills"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court of Naoero"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "最高法院审理宪法问题",
+   "en": "Constitutional questions before the Supreme Court",
+   "entity": "constitutionQuestions"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Altering the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "附表五以外的条款",
+   "en": "Provisions outside the Fifth Schedule"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "entity": "referendumAmendment",
+   "partOf": "amendment",
+   "zh": "附表五列出的条款",
+   "en": "Provisions listed in the Fifth Schedule"
+  },
+  {
+   "id": "amendmentByReview",
+   "class": "amendmentRoute",
+   "entity": "reviewedLaw",
+   "partOf": "amendment",
+   "zh": "公投没通过后由议会重议",
+   "en": "Review by Parliament after a failed referendum"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Naoero is an independent Republic.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称联邦或单一制国家，也没有写地方分权。",
+    "en": "The full text was searched. The country is not called federal or unitary, and decentralisation is not mentioned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Naoero is an independent Republic.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 17(1)",
+    "quote": "The executive authority of Naoero is vested in a Cabinet constituted as provided by this Part",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "内阁由总统、副总统和各部长组成。",
+    "en": "The Cabinet consists of the President, a Vice President and Ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-24"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，只有和平结社的权利，没有提到政党。",
+    "en": "The full text was searched. It protects the right to associate peaceably and does not mention political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "NR-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "别的法院遇到宪法问题，案件须移到最高法院（第54条第2款）。不服的可以向上诉法院上诉。",
+    "en": "A case raising a constitutional question must be removed into the Supreme Court (Art. 54(2)). Its judgments can be appealed to the Court of Appeal."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 14(1)",
+    "quote": "A right or freedom conferred by this Part is enforceable by the Supreme Court at the suit of a person having an interest",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66(1)",
+    "quote": "There shall be an Auditor General, whose office is a public office.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "NR-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索全文，没有“国家元首”的称呼。总统任命法官，并行使赦免权（第80条）。",
+    "en": "The full text was searched and the words head of state do not appear. The President appoints judges and grants pardons (Art. 80)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 22(1)",
+    "quote": "The President shall preside at meetings of the Cabinet.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统主持内阁，任免部长并分配职责（第19、20、23条）。没有另设总理。",
+    "en": "The President presides over the Cabinet and appoints, removes and assigns Ministers (Arts. 19, 20, 23). There is no separate prime minister."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ],
+   "note": {
+    "zh": "宪法没有单写，按第46条第1款的一般规则，出席并投票的议员过半。",
+    "en": "The Constitution sets no separate rule. Under the general rule in Article 46(1), a majority of members present and voting decides."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第16、46条和议事规则中选总统的一条，没有写投几轮。",
+    "en": "Articles 16 and 46 and the Standing Order on electing the President were read; the number of rounds is not given."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "NR-01",
+    "NR-13"
+   ],
+   "note": {
+    "zh": "只有议员能当选总统。",
+    "en": "Only members of Parliament may be elected President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第16条没有写年数，任职到另选他人为总统。每次议会解散后首次开会都要选总统。",
+    "en": "Article 16 gives no number of years. The President serves until another person is elected; an election is held at the first sitting after every dissolution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01"
+   ],
+   "note": {
+    "zh": "由议会选出，没有另外的任命手续。",
+    "en": "Elected by Parliament, with no separate appointment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01",
+    "NR-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第16、24条，没有人能以决定免去总统。",
+    "en": "Articles 16 and 24 give nobody power to dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 16(5)(c)(iii)",
+    "quote": "the President ceases to be a member of Parliament otherwise than by reason only of its dissolution",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会须另选总统。",
+    "en": "Parliament must then elect a President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "NR-02",
+    "NR-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(1)",
+    "quote": "a question before Parliament shall be decided by a majority of the votes of its members present and voting",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "选总统没有单写票数，照一般规则。议长只在票数相等时投票。",
+    "en": "No separate figure is written for electing the President, so the general rule applies. The Speaker votes only to break a tie."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-01",
+    "NR-03"
+   ],
+   "note": {
+    "zh": "总统自己主持政府，由议会选出，记在总统的产生办法里。部长由总统任命，不经议会表决。",
+    "en": "The President heads the Government and is elected by Parliament, which is recorded under how the President is chosen. Ministers are appointed by the President without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统和部长一起被免去，议会另选总统。七天内没选出，议会自动解散。",
+    "en": "The President and Ministers are removed together and Parliament elects a President. If none is elected within seven days, Parliament stands dissolved."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第16、24条，决议不须提名接任人；通过后另行选举。",
+    "en": "Articles 16 and 24 were read. The resolution need not name a successor; an election follows."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ],
+   "note": {
+    "zh": "原文写全体议员至少一半，不要求过半。",
+    "en": "The text requires at least one-half of all members, not more than half."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "NR-06"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第26、28条，议会只写由议员组成。总统是议员。",
+    "en": "Articles 26 and 28 were read; Parliament consists of its members. The President is one of them."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 19,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "NR-08",
+    "NR-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统建议议长解散。议会七天内没有通过不信任决议的，议长必须解散。",
+    "en": "The President advises the Speaker to dissolve. Unless Parliament passes a no-confidence resolution, the Speaker must do so on the seventh day."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任决议后七天内没有选出总统的，议会自动解散；四年届满也自动解散（第41条第7款）。",
+    "en": "Parliament stands dissolved if no President is elected within seven days of a no-confidence resolution, and at the end of four years (Art. 41(7))."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "NR-08"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "NR-07"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "pointsRule",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act 2016 ss 84(2)(b), 85(1)",
+    "quote": "the value of each preference vote being the reciprocal of the number of the preference indicated by the voter",
+    "source": "electoralAct"
+   },
+   "note": {
+    "zh": "第一选择计一分，第二选择计二分之一，第三选择计三分之一，依此类推，总分最高的几人当选。",
+    "en": "A first preference counts as one, a second as one half, a third as one third, and so on. The candidates with the highest totals are elected."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "NR-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats in this chamber."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "rankCandidates",
+   "basis": "law",
+   "claims": [
+    "NR-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 19,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "NR-13"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "NR-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11",
+    "NR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28至32、41条，没有届数或累计年数限制。",
+    "en": "Articles 28 to 32 and 41 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11",
+    "NR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28至32、41条，没有届数或累计年数限制。",
+    "en": "Articles 28 to 32 and 41 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11",
+    "NR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第28至32、41条，没有届数或累计年数限制。",
+    "en": "Articles 28 to 32 and 41 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-11"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(1)",
+    "quote": "A member of Parliament vacates his seat",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第31、32、36条，没有人能以决定免去议员。",
+    "en": "Articles 31, 32 and 36 give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 32(1)",
+    "quote": "A member of Parliament vacates his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失格、连续两个月缺席、失去国籍的，席位空出。",
+    "en": "The seat is vacated on disqualification, two months’ absence or loss of citizenship."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 36",
+    "quote": "Any question that arises concerning the right of a person to be of or to remain a member of Parliament shall be referred to and determined by the Supreme Court.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第27、47条。法律由议长证明通过后生效，没有交总统签署或退回这一步。",
+    "en": "Articles 27 and 47 were read. A law takes effect on the Speaker’s certificate; no step involves the President signing or returning it."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "NR-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2(2)",
+    "quote": "A law inconsistent with this Constitution is, to the extent of the inconsistency, void.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NR-21"
+   ]
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NR-21"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NR-21",
+    "NR-22"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "NR-22"
+   ],
+   "note": {
+    "zh": "有效票至少三分之二赞成。",
+    "en": "At least two-thirds of valid votes must be in favour."
+   }
+  },
+  {
+   "obj": "amendmentByReview",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "NR-23"
+   ],
+   "note": {
+    "zh": "全体议员连同议长一致赞成。",
+    "en": "All members, including the Speaker, must vote in favour."
+   }
+  },
+  {
+   "obj": "amendmentByReview",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "NR-23"
+   ],
+   "note": {
+    "zh": "先前的公投没有通过，但至少四成票赞成的，才能走这条路；不再公投。",
+    "en": "This route is open only after a failed referendum in which at least 40% of votes were in favour. No further referendum is held."
+   }
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "territorialUnit",
+   "cite": {
+    "article": "Art. 28(2)",
+    "quote": "For the purpose of the election of members of Parliament, Naoero shall be divided into constituencies.",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "检索宪法全文，没有设立地方政府或给地方权力的条文，各区只用来划分选区。普通法律有没有另设地方机构，没有查。",
+    "en": "The full text of the Constitution was searched. Nothing sets up or empowers local government, and districts only define constituencies. Whether an ordinary Act sets up local bodies was not checked."
+   }
+  }
+ ]
+}

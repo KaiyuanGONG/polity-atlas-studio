@@ -1,0 +1,1253 @@
+{
+ "country": "VN",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "越南",
+   "en": "Viet Nam"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国家主席",
+   "en": "State President",
+   "entity": "statePresident"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nationalAssembly",
+   "zh": "国会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "国会代表",
+   "en": "Deputies of the National Assembly",
+   "entity": "deputies"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "legislation"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "护宪监督",
+   "en": "Supervision of the Constitution"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "constitutionalAmendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会三分之二通过",
+   "en": "Two-thirds of the National Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省、中央直辖市和乡级单位",
+   "en": "Provinces, centrally run cities and commune-level units",
+   "entity": "localGovernments"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập, có chủ quyền, thống nhất và toàn vẹn lãnh thổ",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "条文写“独立、有主权、统一和领土完整的国家”。",
+    "en": "The text says “an independent, sovereign, unified country with territorial integrity”."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "Nước Cộng hòa xã hội chủ nghĩa Việt Nam là một nước độc lập",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国名写作共和国，正文没有另写政体。",
+    "en": "The country's name says “Republic”; the text does not describe the form of government elsewhere."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "VN-08"
+   ],
+   "cite": {
+    "article": "第94条",
+    "quote": "thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partyNamed",
+   "basis": "law",
+   "claims": [
+    "VN-26"
+   ],
+   "note": {
+    "zh": "宪法指明的政党是领导国家和社会的力量，它的组织和党员在宪法和法律的框架内活动。",
+    "en": "The party named in the Constitution is the force leading the state and society; its organisations and members act within the Constitution and the law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "legislatureReviews",
+   "basis": "law",
+   "claims": [
+    "VN-17",
+    "VN-39",
+    "VN-40"
+   ],
+   "cite": {
+    "article": "第74条",
+    "quote": "giải thích Hiến pháp, luật, pháp lệnh",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国会最高监督宪法的遵守，常务委员会解释宪法。其他国家机关的文件违宪的，国会可以废止；废止对象里没有国会自己制定的法律。法院只能建议主管机关处理（人民法院组织法第29条）。",
+    "en": "The National Assembly has supreme oversight of compliance with the Constitution and its Standing Committee interprets it. The Assembly may annul other state bodies' unconstitutional acts; its own laws are not on that list. Courts may only recommend action to the competent body (art. 29, court organisation law)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第30条第1、2款",
+    "quote": "Mọi người có quyền khiếu nại, tố cáo với cơ quan, tổ chức, cá nhân có thẩm quyền về những việc làm trái pháp luật của cơ quan, tổ chức, cá nhân.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "人民法院组织法第26、28条",
+    "quote": "Tòa án xét xử vụ án hình sự, vụ án hành chính, vụ án dân sự",
+    "source": "courtLaw"
+   },
+   "note": {
+    "zh": "凭法律，宪法没有单独写起诉国家的权利。",
+    "en": "Under statute; the Constitution has no separate right to sue the state."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第118条第1款",
+    "quote": "Kiểm toán nhà nước là cơ quan do Quốc hội thành lập, hoạt động độc lập và chỉ tuân theo pháp luật, thực hiện kiểm toán việc quản lý, sử dụng tài chính, tài sản công.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第117条第1款",
+    "quote": "Hội đồng bầu cử quốc gia là cơ quan do Quốc hội thành lập, có nhiệm vụ tổ chức bầu cử đại biểu Quốc hội",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第86条",
+    "quote": "Chủ tịch nước là người đứng đầu Nhà nước",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "VN-06",
+    "VN-07"
+   ],
+   "note": {
+    "zh": "国会常务委员会提名，代表也可以另提或自荐。",
+    "en": "Nominated by the Standing Committee; deputies may propose others or themselves."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-06",
+    "VN-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "cite": {
+    "article": "国会议事规则第29条第3款",
+    "quote": "người được quá nửa số phiếu hợp lệ tán thành so với tổng số đại biểu Quốc hội và được nhiều phiếu tán thành hơn thì trúng cử",
+    "source": "naRules"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会议事规则第29条第3款",
+    "quote": "thì Quốc hội biểu quyết lại việc bầu chức danh này trong số những người được số phiếu hợp lệ tán thành ngang nhau",
+    "source": "naRules"
+   },
+   "note": {
+    "zh": "在国会代表里选，不记名投票。得票相同时在并列的人里再投一次，仍相同的，年长者当选。",
+    "en": "Chosen from among the deputies by secret ballot. A tie is settled by a second vote among those tied, then by age."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "note": {
+    "zh": "跟国会任期一样。国会届满后，做到新一届国会选出国家主席为止。",
+    "en": "The same as the Assembly's term. The holder stays until the new Assembly elects a State President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-29"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VN-29"
+   ],
+   "note": {
+    "zh": "由国会常务委员会提请。",
+    "en": "On a proposal from the Standing Committee."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-29"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "VN-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "VN-30"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "VN-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "VN-01",
+    "VN-02",
+    "VN-03"
+   ],
+   "note": {
+    "zh": "国家主席提名，代表也可以另提或自荐，由国会选举。",
+    "en": "The State President nominates, deputies may propose others or themselves, and the Assembly elects."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-01",
+    "VN-02",
+    "VN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ],
+   "cite": {
+    "article": "国会议事规则第29条第3款",
+    "quote": "người được quá nửa số phiếu hợp lệ tán thành so với tổng số đại biểu Quốc hội và được nhiều phiếu tán thành hơn thì trúng cử",
+    "source": "naRules"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会议事规则第29条第3款",
+    "quote": "thì Quốc hội biểu quyết lại việc bầu chức danh này trong số những người được số phiếu hợp lệ tán thành ngang nhau",
+    "source": "naRules"
+   },
+   "note": {
+    "zh": "在国会代表里选，不记名投票。得票相同时在并列的人里再投一次，仍相同的，年长者当选。",
+    "en": "Chosen from among the deputies by secret ballot. A tie is settled by a second vote among those tied, then by age."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VN-15"
+   ],
+   "note": {
+    "zh": "政府任期跟国会一样，每届五年，做到新一届政府组成为止。",
+    "en": "The Government's term follows the Assembly's five years; it stays until a new Government is formed."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ],
+   "note": {
+    "zh": "检索宪法全文，并读了国会组织法第8条，没有写最多做几届。",
+    "en": "A search of the whole Constitution and art. 8 of the National Assembly law find no limit on terms."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-12",
+    "VN-13"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去总理，国家主席只能提请国会。",
+    "en": "No one can dismiss the Prime Minister by decision alone; the State President can only ask the Assembly to do so."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VN-12",
+    "VN-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-13"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "fixedYears",
+   "basis": "law",
+   "claims": [
+    "VN-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyStandIn",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-14"
+   ],
+   "note": {
+    "zh": "宪法、国会组织法和政府组织法都没有写总理空缺时由谁代理，只写总理不在时由他委托的一名副总理代行。",
+    "en": "The Constitution and the laws on the Assembly and the Government name no stand-in for a vacancy; they only say a deputy chosen by the Prime Minister acts during an absence."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "VN-03",
+    "VN-04"
+   ],
+   "note": {
+    "zh": "总理由国会选举；其他成员由总理提名、国会批准。",
+    "en": "The Assembly elects the Prime Minister and approves the other members the Prime Minister proposes."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-03",
+    "VN-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "VN-09",
+    "VN-10",
+    "VN-11"
+   ],
+   "cite": {
+    "article": "国会2023年第96号决议第17条",
+    "quote": "Người được bỏ phiếu tín nhiệm có quá nửa tổng số phiếu đánh giá “không tín nhiệm” thì cơ quan hoặc người có thẩm quyền giới thiệu người đó để Quốc hội, Hội đồng nhân dân bầu hoặc phê chuẩn có trách nhiệm trình Quốc hội",
+    "source": "confidenceRules"
+   },
+   "note": {
+    "zh": "信任投票只针对个人，包括总理。不信任票过半时本人不当然离任，原提名人必须提请国会另行表决是否免职。",
+    "en": "The vote concerns individuals, including the Prime Minister. A majority of no-confidence ballots does not itself remove the person: the original nominator must ask the Assembly to vote on dismissal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VN-09"
+   ],
+   "note": {
+    "zh": "常务委员会、民族委员会和各委员会也可以提出。",
+    "en": "The Standing Committee, the Ethnic Council and the committees may also start it."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "VN-08"
+   ],
+   "note": {
+    "zh": "也向国家主席报告工作。",
+    "en": "It also reports to the State President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VN-31"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VN-20"
+   ],
+   "note": {
+    "zh": "国会经常务委员会提议，可以由全体代表至少三分之二赞成缩短自己的任期。检索宪法全文，没有写别的机关可以解散国会。",
+    "en": "On its Standing Committee's proposal, the Assembly may shorten its own term by at least two-thirds of all deputies. A search of the whole Constitution finds no other body that may dissolve it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会代表选举法第10条第4款",
+    "quote": "Mỗi đơn vị bầu cử đại biểu Quốc hội được bầu không quá ba đại biểu.",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "条文只写每个选区不超过三名。",
+    "en": "The law only says no more than three per district."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ],
+   "cite": {
+    "article": "国会代表选举法第78条第2款",
+    "quote": "Người trúng cử phải là người ứng cử đạt số phiếu bầu quá một nửa tổng số phiếu bầu hợp lệ.",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "过半数的人比名额多时，得票多的当选。",
+    "en": "If more candidates pass half than there are seats, those with more votes win."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会代表选举法第79条第3款",
+    "quote": "Nếu bầu cử thêm mà vẫn chưa đủ số lượng đại biểu được bầu đã ấn định cho đơn vị bầu cử thì không tổ chức bầu cử thêm lần thứ hai.",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "名额没有选满时，补选一次，仍要过半数。再选不满就空着。",
+    "en": "If seats are left unfilled, one supplementary vote is held, again needing more than half. Seats still unfilled stay empty."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会代表选举法第74条第1款",
+    "quote": "Phiếu để số người được bầu nhiều hơn số lượng đại biểu được bầu đã ấn định cho đơn vị bầu cử",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "划去不选的候选人，留下的人数不能超过名额。",
+    "en": "Voters cross out candidates they do not choose; those left may not exceed the seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会代表选举法第74条第1款",
+    "quote": "Phiếu để số người được bầu nhiều hơn số lượng đại biểu được bầu đã ấn định cho đơn vị bầu cử",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "最多选到本选区的名额数。",
+    "en": "Up to the number of seats in the district."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会代表选举法第79条第3款",
+    "quote": "Người trúng cử là người được quá một nửa tổng số phiếu bầu hợp lệ và có số phiếu bầu cao hơn.",
+    "source": "electionLaw"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 500,
+   "basis": "law",
+   "claims": [
+    "VN-31"
+   ],
+   "note": {
+    "zh": "法律只写不超过五百人。",
+    "en": "The law sets only a maximum of 500."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "VN-37"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VN-36"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "要全体代表至少三分之二赞成。",
+    "en": "By at least two-thirds of all deputies."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款、第40条第1款",
+    "quote": "Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của Nhân dân thì bị Quốc hội hoặc cử tri bãi nhiệm.",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "程序由国会常务委员会规定。",
+    "en": "Under a procedure set by the Standing Committee."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "国会组织法第39条第3款",
+    "quote": "Đại biểu Quốc hội bị kết tội bằng bản án, quyết định của Tòa án thì đương nhiên mất quyền đại biểu Quốc hội",
+    "source": "naLaw"
+   },
+   "note": {
+    "zh": "被法院定罪的，判决生效时当然失去席位。",
+    "en": "A deputy convicted by a court loses the seat automatically when the judgment takes effect."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-34",
+    "VN-35"
+   ],
+   "note": {
+    "zh": "读了第85、88条。国家主席只能要求国会常务委员会重新审议法令，没有写可以退回国会通过的法律。",
+    "en": "Arts. 85 and 88: the State President may ask the Standing Committee to reconsider an ordinance; nothing lets the President return a law passed by the Assembly."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-35"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VN-39",
+    "VN-40"
+   ],
+   "note": {
+    "zh": "读了宪法第70、74、119条和监督法第15条。国会可以废止其他国家机关违宪的文件，常务委员会可以先停止执行；国会自己制定的法律不在其中，没有写它违宪以后怎样。",
+    "en": "Articles 70, 74 and 119 of the Constitution and Article 15 of the Supervision Law were read. The Assembly may annul unconstitutional acts of other state bodies, and the Standing Committee may first suspend them; the Assembly’s own laws are not covered, and nothing says what follows if one is unconstitutional."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VN-25"
+   ],
+   "note": {
+    "zh": "决定修宪和通过草案各要一次。",
+    "en": "Needed both to decide on amending and to pass the draft."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "VN-25"
+   ],
+   "note": {
+    "zh": "要不要公投由国会决定。",
+    "en": "The Assembly decides whether to hold a referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "VN-43"
+   ],
+   "cite": {
+    "article": "法规制定法第21条第1款",
+    "quote": "Hội đồng nhân dân cấp tỉnh ban hành nghị quyết để quy định",
+    "source": "lawMakingLaw"
+   },
+   "note": {
+    "zh": "宪法写决定法律交给地方的事，规则制定权写在法规制定法。",
+    "en": "The Constitution lets them decide matters set by law; the power to issue rules is in the law on legal documents."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStandingOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第74条第10项、第88条第5项",
+    "quote": "ban bố, bãi bỏ tình trạng khẩn cấp trong cả nước hoặc ở từng địa phương",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国会常务委员会决定，国家主席据此公布。常务委员会不能开会时，由国家主席宣布。",
+    "en": "The Standing Committee decides and the State President announces it. If the committee cannot meet, the State President proclaims it."
+   }
+  }
+ ],
+ "noObjects": []
+}

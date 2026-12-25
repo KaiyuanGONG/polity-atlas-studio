@@ -1,0 +1,865 @@
+{
+  "country": "EE",
+  "entities": {
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Valijad"
+    ],
+    "citizens": [
+      "Group",
+      "年满十八岁的公民",
+      "Citizens aged 18 or over",
+      "Vähemalt 18-aastased Eesti kodanikud"
+    ],
+    "president": [
+      "Office",
+      "共和国总统",
+      "President of the Republic",
+      "Vabariigi President"
+    ],
+    "primeMinister": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Peaminister"
+    ],
+    "government": [
+      "Body",
+      "政府",
+      "Government of the Republic",
+      "Vabariigi Valitsus"
+    ],
+    "riigikogu": [
+      "Chamber",
+      "议会",
+      "Riigikogu (parliament)",
+      "Riigikogu"
+    ],
+    "electoralCollege": [
+      "Body",
+      "总统选举人会议",
+      "Electoral college",
+      "Valimiskogu"
+    ],
+    "deputies": [
+      "Group",
+      "议员",
+      "Members of the Riigikogu",
+      "Riigikogu liikmed"
+    ],
+    "governmentMandate": [
+      "Procedure",
+      "授权组成政府",
+      "Authorisation to form a government",
+      "Volituste andmine valitsuse moodustamiseks"
+    ],
+    "resignation": [
+      "Procedure",
+      "政府辞职",
+      "Resignation of the Government",
+      "Valitsuse tagasiastumine"
+    ],
+    "passedLaw": [
+      "Procedure",
+      "议会通过的法律",
+      "Law passed by the Riigikogu",
+      "Riigikogu vastu võetud seadus"
+    ],
+    "elections": [
+      "Procedure",
+      "议会选举",
+      "Elections to the Riigikogu",
+      "Riigikogu valimised"
+    ],
+    "candidates": [
+      "Group",
+      "议会选举候选人",
+      "Candidates for the Riigikogu",
+      "Riigikogu liikmekandidaadid"
+    ],
+    "electoralCommittee": [
+      "Body",
+      "全国选举委员会",
+      "National Electoral Committee",
+      "Vabariigi Valimiskomisjon"
+    ],
+    "supremeCourt": [
+      "Body",
+      "最高法院",
+      "Supreme Court",
+      "Riigikohus"
+    ],
+    "constitutionalReview": [
+      "Function",
+      "合宪审查",
+      "Constitutional review",
+      "Põhiseaduslik järelevalve"
+    ],
+    "judges": [
+      "Group",
+      "最高法院以外的法官",
+      "Judges other than those of the Supreme Court",
+      "Muud kohtunikud"
+    ],
+    "localAuthorities": [
+      "Body",
+      "乡镇和城市",
+      "Rural municipalities and cities",
+      "Vallad ja linnad"
+    ],
+    "localMatters": [
+      "Function",
+      "地方事务",
+      "Local matters",
+      "Kohaliku elu küsimused"
+    ],
+    "courts": [
+      "Body",
+      "法院",
+      "Courts",
+      "Kohtud"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Erakonnad"
+    ],
+    "amendment": [
+      "Procedure",
+      "修改宪法",
+      "Amending the Constitution",
+      "Põhiseaduse muutmine"
+    ]
+  },
+  "sources": {
+    "const": {
+      "title": "Eesti Vabariigi põhiseadus · Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/akt/111042025003",
+      "lang": "et",
+      "grade": "A",
+      "version": "RT I, 11.04.2025, 3 · terviktekst, kehtib alates 1. 3. 2026",
+      "accessed": "2026-12-23"
+    },
+    "constEn": {
+      "title": "The Constitution of the Republic of Estonia · Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/en/akt/523042025002",
+      "lang": "en",
+      "grade": "B",
+      "version": "Riigi Teataja tõlge, avaldatud 23. 4. 2025, sõnastus alates 1. 3. 2026",
+      "accessed": "2026-12-23"
+    },
+    "electionAct": {
+      "title": "Riigikogu valimise seadus · Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/akt/124052024010",
+      "lang": "et",
+      "grade": "A",
+      "version": "RT I, 24.05.2024, 10 · terviktekst, kehtib alates 1. 10. 2024",
+      "accessed": "2026-12-23"
+    },
+    "implAct": {
+      "title": "Eesti Vabariigi põhiseaduse rakendamise seadus · Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/akt/12847723",
+      "lang": "et",
+      "grade": "A",
+      "version": "RT I 2007, 43, 312 · vastu võetud 28. 6. 1992, kehtiv",
+      "accessed": "2026-12-23"
+    },
+    "rules": {
+      "title": "Riigikogu kodu- ja töökorra seadus · Riigi Teataja",
+      "url": "https://www.riigiteataja.ee/akt/130062026100",
+      "lang": "et",
+      "grade": "A",
+      "version": "RT I, 30.06.2026, 100 · terviktekst, kehtib alates 1. 10. 2026",
+      "accessed": "2026-12-23"
+    }
+  },
+  "claims": [
+    {
+      "id": "EE-01",
+      "s": "riigikogu",
+      "v": "elects",
+      "o": "president",
+      "mode": "power",
+      "path": "term",
+      "zh": "总统由议会秘密投票选出，要全体议员三分之二赞成。最多投三轮，第三轮只在前两名之间选。任期五年，最多连续当两任。",
+      "en": "The Riigikogu elects the President by secret ballot, with two-thirds of all members. There are up to three rounds, the third between the top two. The term is five years, with at most two terms in a row.",
+      "refs": [
+        [
+          "const",
+          "§ 79 lg 1–4; § 80 lg 1"
+        ],
+        [
+          "constEn",
+          "§ 79(1–4); § 80(1)"
+        ]
+      ],
+      "years": 5,
+      "threshold": "twoThirdsOfAllMembers",
+      "when": [
+        "候选人要由至少五分之一议员提名，生来就是爱沙尼亚公民，年满四十岁。",
+        "Candidates are nominated by at least one-fifth of the members, must be Estonian citizens by birth and be at least 40."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-02",
+      "s": "electoralCollege",
+      "v": "elects",
+      "o": "president",
+      "mode": "power",
+      "path": "term",
+      "zh": "议会三轮都没选出，议长在一个月内召集选举人会议。它由全体议员和各地方议会的代表组成，得到投票者过半数就当选。首轮没人过半，当天由前两名再选。",
+      "en": "If three rounds in the Riigikogu elect nobody, its Speaker calls an electoral college within a month. It consists of all members and representatives of the local councils. A majority of those voting elects the President. If nobody has it, the top two stand again the same day.",
+      "refs": [
+        [
+          "const",
+          "§ 79 lg 4–7"
+        ],
+        [
+          "constEn",
+          "§ 79(4–7)"
+        ]
+      ],
+      "after": [
+        "EE-01"
+      ],
+      "threshold": "absoluteMajorityOfVotesCast",
+      "when": [
+        "议会三轮投票都没有人得到三分之二。议会得票最多的两人是候选人，至少二十一名选举人会议成员也可以另提人选。",
+        "No candidate has won two-thirds in three rounds in the Riigikogu. The two who won the most votes there are the candidates, and at least 21 members of the electoral college may nominate others."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-03",
+      "s": "riigikogu",
+      "v": "authorizesProceedingsAgainst",
+      "o": "president",
+      "mode": "power",
+      "path": "term",
+      "zh": "要追究总统的刑事责任，必须由法律总监提出、全体议员过半数同意。有罪判决生效，总统职务就终止。辞职、去世也会让职务提前终止。宪法没写议会可以直接罢免总统。",
+      "en": "The President may be prosecuted only on the proposal of the Chancellor of Justice and with the consent of a majority of all members. The office ends when a conviction takes effect. It also ends early on resignation or death. The Constitution gives the Riigikogu no direct power to remove the President.",
+      "refs": [
+        [
+          "const",
+          "§ 82; § 83; § 85"
+        ],
+        [
+          "constEn",
+          "§ 82; § 83; § 85"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "when": [
+        "总统职务提前终止，最高法院认定总统长期不能履职，或者总统依法暂时不能履职，都由议长代行。职务提前终止，或者连续三个月以上不能履职，议会在十四天内选新总统。",
+        "The Speaker stands in if the office ends early, if the Supreme Court finds the President lastingly unable to serve, or during a temporary absence defined by law. If the office ends early, or the President cannot serve for more than three months in a row, the Riigikogu elects a new President within 14 days."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-04",
+      "s": "president",
+      "v": "proposesCandidateFor",
+      "o": "primeMinister",
+      "mode": "power",
+      "path": "entry",
+      "zh": "政府辞职后十四天内，总统要指定一名总理候选人，请他组成新政府。宪法没写按什么标准挑。",
+      "en": "Within 14 days of the Government's resignation, the President names a candidate for Prime Minister and asks that person to form a new government. The Constitution sets no criterion for the choice.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 1"
+        ],
+        [
+          "constEn",
+          "§ 89(1)"
+        ]
+      ],
+      "days": 14,
+      "branch": "first",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-05",
+      "s": "riigikogu",
+      "v": "votesOn",
+      "o": "governmentMandate",
+      "mode": "power",
+      "path": "entry",
+      "zh": "候选人在十四天内向议会说明打算怎样组成政府，议会不经辩论，公开表决是否授权。赞成票多于反对票就通过。",
+      "en": "Within 14 days the candidate tells the Riigikogu on what basis the government will be formed. The Riigikogu then decides, without debate and by open vote, whether to authorise it. More votes for than against are enough.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 2; § 73"
+        ],
+        [
+          "implAct",
+          "§ 3 (poolthäälte enamus)"
+        ],
+        [
+          "rules",
+          "§ 131 lg 3"
+        ],
+        [
+          "constEn",
+          "§ 89(2); § 73"
+        ]
+      ],
+      "days": 14,
+      "after": [
+        "EE-04"
+      ],
+      "threshold": "simpleMajority",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-06",
+      "s": "president",
+      "v": "formallyAppoints",
+      "o": "primeMinister",
+      "mode": "fact",
+      "path": "entry",
+      "zh": "得到授权的候选人在七天内向总统提交政府名单，总统在三天内任命整个政府。条文没写总统能不能拒绝。以后换部长，由总理提议、总统办理。",
+      "en": "The authorised candidate submits the list of ministers to the President within seven days, and the President appoints the Government within three days. The text does not say whether the President may refuse. Later changes of ministers are made by the President on the Prime Minister's proposal.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 3; § 90"
+        ],
+        [
+          "constEn",
+          "§ 89(3); § 90"
+        ]
+      ],
+      "days": 3,
+      "after": [
+        "EE-05"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-07",
+      "s": "president",
+      "v": "proposesCandidateFor",
+      "o": "primeMinister",
+      "mode": "option",
+      "path": "entry",
+      "zh": "第一个候选人没得到授权，或者没组成政府，总统可以在七天内再提一个人。总统也可以不提。",
+      "en": "If the first candidate is not authorised or does not form a government, the President may name a second candidate within seven days. The President may also choose not to.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 4–5"
+        ],
+        [
+          "constEn",
+          "§ 89(4–5)"
+        ]
+      ],
+      "branch": "second",
+      "days": 7,
+      "after": [
+        "EE-04"
+      ],
+      "when": [
+        "第一个候选人没得到授权、组不成政府或放弃组阁。",
+        "The first candidate is not authorised, cannot form a government or gives up."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-08",
+      "s": "riigikogu",
+      "v": "designates",
+      "o": "primeMinister",
+      "mode": "power",
+      "path": "entry",
+      "zh": "总统没再提人，或者第二个人也没成功，就改由议会自己提出总理候选人。议会党团提人，赞成票多于反对票就得到授权。这个人把政府名单交给总统。",
+      "en": "If the President names nobody else, or the second candidate also fails, the Riigikogu itself nominates a candidate for Prime Minister. Parliamentary groups put names forward, and more votes for than against are enough to authorise one. That person submits the list of ministers to the President.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 5–6"
+        ],
+        [
+          "rules",
+          "§ 132"
+        ],
+        [
+          "constEn",
+          "§ 89(5–6)"
+        ]
+      ],
+      "branch": "parliament",
+      "after": [
+        "EE-07"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "threshold": "simpleMajority"
+    },
+    {
+      "id": "EE-09",
+      "s": "president",
+      "v": "callsExtraElectionTo",
+      "o": "riigikogu",
+      "mode": "duty",
+      "path": "entry",
+      "zh": "提名权转到议会后十四天内，政府名单还没交到总统手上，总统就必须在三天内宣布提前选举议会。选举在宣布后第二十天到第四十天之间举行。",
+      "en": "If no list of ministers reaches the President within 14 days of the Riigikogu gaining the right to nominate, the President must call early elections to the Riigikogu within three days. They are held 20 to 40 days after the call.",
+      "refs": [
+        [
+          "const",
+          "§ 89 lg 6; § 105 lg 4; § 119; § 60 lg 4"
+        ],
+        [
+          "electionAct",
+          "§ 3 lg 1, 3"
+        ],
+        [
+          "constEn",
+          "§ 89(6); § 105(4); § 119; § 60(4)"
+        ]
+      ],
+      "branch": "failed",
+      "days": 14,
+      "after": [
+        "EE-08"
+      ],
+      "when": [
+        "另有两种情况也必须提前选举：预算年度开始两个月后议会还没通过预算，或者交付公投的法案没得到多数赞成。",
+        "Early elections must also be called if the budget is not passed within two months of the start of the budget year, or if a bill put to a referendum fails to win a majority."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-10",
+      "s": "government",
+      "v": "accountableTo",
+      "o": "riigikogu",
+      "mode": "duty",
+      "path": "role",
+      "zh": "行政权属于政府，由总理和部长组成，总理领导政府工作。议会可以对政府或任何一名部长表示不信任。议员可以质询，政府要在二十个会议日内答复。",
+      "en": "Executive power belongs to the Government, which consists of the Prime Minister and the ministers and is led by the Prime Minister. The Riigikogu may vote no confidence in the Government or any minister. Members may put interpellations, which must be answered within 20 sitting days.",
+      "refs": [
+        [
+          "const",
+          "§ 86; § 88; § 93 lg 1; § 97 lg 1; § 74"
+        ],
+        [
+          "constEn",
+          "§ 86; § 88; § 93(1); § 97(1); § 74"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-11",
+      "s": "riigikogu",
+      "v": "declaresNoConfidenceIn",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "zh": "至少五分之一议员书面提出，议会就可以表决对政府、总理或某位部长的不信任案，全体议员过半数赞成才通过，也就是 51 票。不用先选好继任总理。",
+      "en": "On a written motion by at least one-fifth of the members, the Riigikogu may vote no confidence in the Government, the Prime Minister or a minister. It needs a majority of all members, which is 51 votes. No successor has to be chosen first.",
+      "refs": [
+        [
+          "const",
+          "§ 97 lg 1–3, 5–6; § 60 lg 1"
+        ],
+        [
+          "constEn",
+          "§ 97(1–3), (5–6); § 60(1)"
+        ]
+      ],
+      "threshold": "majorityOfMembers",
+      "when": [
+        "提出当天和次日都不表决，最早要再过一天，除非政府要求提前。同一理由要隔三个月才能再提。只对部长不信任，总统只免去这名部长。",
+        "The vote is held no earlier than the second day after the motion, unless the Government asks for it sooner. A motion on the same grounds must wait three months. If only a minister loses confidence, the President releases that minister alone."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-12",
+      "s": "government",
+      "v": "resignsEnMasse",
+      "o": "resignation",
+      "mode": "duty",
+      "path": "exit",
+      "zh": "有四种情况政府要辞职：新一届议会开会，总理辞职或去世，议会对政府或总理表示不信任，或者政府绑定信任问题的法案没通过。",
+      "en": "The Government resigns in four cases: a newly elected Riigikogu meets, the Prime Minister resigns or dies, the Riigikogu votes no confidence in the Government or the Prime Minister, or a bill tied to the question of confidence is not passed.",
+      "refs": [
+        [
+          "const",
+          "§ 92; § 98"
+        ],
+        [
+          "constEn",
+          "§ 92; § 98"
+        ]
+      ],
+      "when": [
+        "新政府就职时，总统才解除旧政府的职务。",
+        "The President releases the old Government only when the new one takes office."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-13",
+      "s": "president",
+      "v": "callsExtraElectionTo",
+      "o": "riigikogu",
+      "mode": "option",
+      "path": "exit",
+      "zh": "议会对政府或总理表示不信任后三天内，政府可以提议提前选举，由总统决定要不要宣布。",
+      "en": "Within three days of a vote of no confidence in the Government or the Prime Minister, the President may call early elections if the Government proposes it.",
+      "refs": [
+        [
+          "const",
+          "§ 97 lg 4; § 83 lg 3"
+        ],
+        [
+          "constEn",
+          "§ 97(4); § 83(3)"
+        ]
+      ],
+      "days": 3,
+      "after": [
+        "EE-11"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "when": [
+        "议长代行总统职务时，要先得到最高法院同意。",
+        "When the Speaker is standing in for the President, the Supreme Court must first agree."
+      ]
+    },
+    {
+      "id": "EE-14",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "term",
+      "zh": "议会只有一院，共 101 名议员，由选民直接选举，按得票比例分配席位，任期四年。全国分十二个选区，政党要在全国拿到至少 5% 的选票才能按名单分席位。",
+      "en": "The Riigikogu has a single chamber of 101 members, directly elected by proportional representation every four years. There are twelve constituencies, and a party needs at least 5% of the national vote to share in the list seats.",
+      "refs": [
+        [
+          "const",
+          "§ 60 lg 1, 3; § 61 lg 1; § 131"
+        ],
+        [
+          "electionAct",
+          "§ 6; § 62 lg 2–4"
+        ],
+        [
+          "constEn",
+          "§ 60(1), (3); § 61(1); § 131"
+        ]
+      ],
+      "years": 4,
+      "when": [
+        "紧急状态或战争状态期间不选举。任期在这期间或结束后三个月内到期的，自动顺延，并在结束后三个月内宣布新选举。",
+        "No elections are held during a state of emergency or war. A term that would end then, or within three months afterwards, is extended, and new elections are called within three months of its end."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-15",
+      "s": "government",
+      "v": "submitsBillsTo",
+      "o": "riigikogu",
+      "mode": "power",
+      "path": "role",
+      "zh": "政府可以提出法案。每一名议员、议会党团和议会委员会也都可以。总统只能提修宪案。",
+      "en": "The Government may introduce bills. So may any member, a parliamentary group or a committee of the Riigikogu. The President may only propose amendments to the Constitution.",
+      "refs": [
+        [
+          "const",
+          "§ 103 lg 1; § 87 p 4"
+        ],
+        [
+          "constEn",
+          "§ 103(1); § 87 no. 4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-16",
+      "s": "president",
+      "v": "vetoes",
+      "o": "passedLaw",
+      "mode": "option",
+      "path": "role",
+      "zh": "总统可以在收到法律后十四天内说明理由，退回议会重新审议。议会原样再通过，总统就要公布，或者请最高法院判断它是否违宪。",
+      "en": "Within 14 days of receiving a law, the President may return it to the Riigikogu with reasons for a new debate. If the Riigikogu passes it again unchanged, the President must promulgate it or ask the Supreme Court to declare it unconstitutional.",
+      "refs": [
+        [
+          "const",
+          "§ 107 lg 2; § 83 lg 3"
+        ],
+        [
+          "constEn",
+          "§ 107(2); § 83(3)"
+        ]
+      ],
+      "days": 14,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "when": [
+        "议长代行总统职务时，要先得到最高法院同意，才能拒绝公布法律。",
+        "When the Speaker is standing in for the President, refusing to promulgate a law needs the Supreme Court's consent."
+      ]
+    },
+    {
+      "id": "EE-17",
+      "s": "president",
+      "v": "promulgates",
+      "o": "passedLaw",
+      "mode": "duty",
+      "path": "role",
+      "zh": "法律由总统公布。最高法院认定退回过的法律合宪，总统就要公布。公投通过的法律，总统要立即公布。",
+      "en": "The President promulgates laws. If the Supreme Court finds a returned law constitutional, the President promulgates it. A law passed by referendum must be promulgated at once.",
+      "refs": [
+        [
+          "const",
+          "§ 107; § 105 lg 3"
+        ],
+        [
+          "constEn",
+          "§ 107; § 105(3)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-18",
+      "s": "citizens",
+      "v": "contributesTo",
+      "o": "elections",
+      "mode": "power",
+      "path": "term",
+      "zh": "年满十八岁的公民有权投票，被法院认定没有行为能力的除外。参选议员要年满二十一岁，并且有投票权。",
+      "en": "Citizens aged 18 or over may vote, except those a court has found to lack legal capacity. To stand for the Riigikogu, a citizen must be at least 21 and have the right to vote.",
+      "refs": [
+        [
+          "const",
+          "§ 57; § 58; § 60 lg 2"
+        ],
+        [
+          "electionAct",
+          "§ 4"
+        ],
+        [
+          "constEn",
+          "§ 57; § 58; § 60(2)"
+        ]
+      ],
+      "when": [
+        "被法院定罪、正在监狱服刑的人，不能投票，也不能参选。现役军人不能参选。",
+        "People convicted by a court and serving a prison sentence may neither vote nor stand. Active members of the armed forces may not stand."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-19",
+      "s": "electoralCommittee",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "duty",
+      "path": "term",
+      "zh": "全国选举委员会登记符合选举法要求的候选人，定期选举最迟在投票日前第四十天完成，提前选举的期限由委员会另定。不予登记，要作出写明理由的决定。",
+      "en": "The National Electoral Committee registers candidates who meet the requirements of the election act, no later than the 40th day before a regular election. For early elections the Committee sets the deadline. A refusal needs a decision stating the reasons.",
+      "refs": [
+        [
+          "electionAct",
+          "§ 26–27; § 29; § 30 lg 3–5; § 32 lg 1, 3–4; § 63 lg 2 p 7"
+        ]
+      ],
+      "when": [
+        "候选人由政党按名单提出，也可以独立参选，都要先交保证金。",
+        "Candidates are put forward on party lists or stand as independents. Both must first pay a deposit."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-20",
+      "s": "supremeCourt",
+      "v": "exercises",
+      "o": "constitutionalReview",
+      "mode": "power",
+      "path": "role",
+      "zh": "最高法院同时负责合宪审查，可以宣告违宪的法律无效。任何法院审案时，都不能适用违宪的法律。",
+      "en": "The Supreme Court is also the court of constitutional review and declares unconstitutional laws invalid. No court may apply an unconstitutional law when deciding a case.",
+      "refs": [
+        [
+          "const",
+          "§ 142; § 149 lg 3; § 152"
+        ],
+        [
+          "constEn",
+          "§ 142; § 149(3); § 152"
+        ]
+      ],
+      "when": [
+        "法律总监认为法律违宪，先请通过它的机关二十天内改正。没改的，再请最高法院宣告无效。",
+        "If the Chancellor of Justice considers a law unconstitutional, the body that passed it is first asked to correct it within 20 days. If it does not, the Chancellor asks the Supreme Court to declare it invalid."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-21",
+      "s": "president",
+      "v": "appoints",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "zh": "最高法院以外的法官，由最高法院提名，总统任命。最高法院院长由总统提名、议会任命，其他最高法院法官由院长提名、议会任命。法官都是终身任职。",
+      "en": "Judges other than those of the Supreme Court are appointed by the President on the Supreme Court's proposal. The Riigikogu appoints the Chief Justice on the President's proposal, and the other Supreme Court justices on the Chief Justice's proposal. Judges are appointed for life.",
+      "refs": [
+        [
+          "const",
+          "§ 150; § 147 lg 1–2; § 78 p 13"
+        ],
+        [
+          "constEn",
+          "§ 150; § 147(1–2); § 78 no. 13"
+        ]
+      ],
+      "when": [
+        "法官只有经法院判决才能被撤职。",
+        "A judge may be removed from office only by a court judgment."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-22",
+      "s": "localAuthorities",
+      "v": "exercises",
+      "o": "localMatters",
+      "mode": "power",
+      "path": "role",
+      "zh": "地方事务都由乡镇和城市依法独立决定和处理。它们有自己的预算，可以依法收税。国家交给它们的任务要有法律依据或经它们同意，法律交办的国家任务由国家预算出钱。",
+      "en": "Rural municipalities and cities independently decide and manage all local matters under the law. They have their own budgets and may levy taxes under the law. The state may give them duties only by law or with their agreement, and state duties imposed by law are paid for from the state budget.",
+      "refs": [
+        [
+          "const",
+          "§ 154; § 155 lg 1; § 156; § 157"
+        ],
+        [
+          "constEn",
+          "§ 154; § 155(1); § 156; § 157"
+        ]
+      ],
+      "when": [
+        "地方议会任期四年。2026 年 3 月起，宪法写明由长期住在当地、年满十六岁的爱沙尼亚公民投票选它，具体条件由法律规定。",
+        "Local councils are elected for four years. Since March 2026 the Constitution has given the vote to Estonian citizens aged 16 or over who live there permanently, on conditions set by law."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-23",
+      "s": "courts",
+      "v": "ordersDissolutionOf",
+      "o": "parties",
+      "mode": "power",
+      "path": "role",
+      "zh": "政党违法，只有法院能终止或暂停它的活动，或者处以罚款。目的或活动是用暴力改变宪法秩序的政党，或者以其他方式违反刑事法律的政党，宪法明文禁止。",
+      "en": "Only a court may end or suspend a party's activities, or fine it, for breaking the law. The Constitution bans parties whose aims or activities are directed at changing the constitutional order by force or otherwise conflict with a criminal law.",
+      "refs": [
+        [
+          "const",
+          "§ 48 lg 1, 3–4; § 84"
+        ],
+        [
+          "constEn",
+          "§ 48(1), (3–4); § 84"
+        ]
+      ],
+      "when": [
+        "只有爱沙尼亚公民能加入政党。总统在任期间，党员身份暂停。",
+        "Only Estonian citizens may belong to parties. The President's party membership is suspended while in office."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "EE-24",
+      "s": "riigikogu",
+      "v": "votesOn",
+      "o": "amendment",
+      "mode": "power",
+      "path": "role",
+      "zh": "至少五分之一议员或总统可以提议修宪，议会要三读。有三条路：交公投，投票者过半数赞成；前后两届议会都通过，前一届要全体过半数，后一届要全体五分之三；或者先加急，赞成票至少是反对票的四倍，再由全体议员三分之二通过。",
+      "en": "At least one-fifth of the members or the President may propose an amendment, which goes through three readings. There are three routes: a referendum, decided by a majority of those voting; adoption by two successive Riigikogus, the first by a majority and the second by three-fifths of all members; or an urgent procedure, which needs at least four times as many votes for as against, followed by adoption by two-thirds of all members.",
+      "refs": [
+        [
+          "const",
+          "§ 161–168; § 105 lg 2"
+        ],
+        [
+          "implAct",
+          "§ 3 (neljaviiendikuline häälteenamus)"
+        ],
+        [
+          "constEn",
+          "§ 161–168; § 105(2)"
+        ]
+      ],
+      "when": [
+        "宪法第一章和第十五章只能用公投修改。交付公投要全体议员五分之三赞成。紧急状态或战争状态期间不能提出，也不能修改。被否决后一年内，不能就同一问题再提。",
+        "Chapters I and XV can be amended only by referendum. Putting an amendment to a referendum takes three-fifths of all members. No amendment may be proposed or made during a state of emergency or war. After a rejection, the same issue cannot be raised again for one year."
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    }
+  ]
+}

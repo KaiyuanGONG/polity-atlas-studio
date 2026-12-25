@@ -1,0 +1,1791 @@
+{
+ "country": "SK",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "斯洛伐克",
+   "en": "Slovakia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会（一院制）",
+   "en": "National Council, a single chamber"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nationalCouncil",
+   "partOf": "parliament",
+   "zh": "国民议会",
+   "en": "National Council"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "议员席位",
+   "en": "Seats in the National Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般修宪",
+   "en": "Ordinary amendment"
+  },
+  {
+   "id": "amendmentStateUnion",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "加入或退出国家联合",
+   "en": "Joining or leaving a union of states"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "自治州",
+   "en": "Self-governing regions"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态和非常状态",
+   "en": "State of war and state of exception"
+  },
+  {
+   "id": "emergencyMain",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 3 ods. 1",
+    "quote": "Územie Slovenskej republiky je jednotné a nedeliteľné.",
+    "source": "ustava"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“单一”“联邦”“分权”，没有对国家结构的说明。第3条只说领土统一、不可分割。",
+    "en": "A search of the constitution for unitary, federal and decentralised finds no description of the state’s structure. Article 3 only says the territory is united and indivisible."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 1 ods. 1",
+    "quote": "Slovenská republika je zvrchovaný, demokratický a právny štát.",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "国名就是共和国，条文没有另写政体名称。",
+    "en": "The country’s name is a republic; no separate name for the regime is given."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "SK-13"
+   ],
+   "cite": {
+    "article": "čl. 108",
+    "quote": "Vláda Slovenskej republiky je vrcholným orgánom výkonnej moci.",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "总统也写在“行政权”这一章里。",
+    "en": "The President is also placed in the chapter on executive power."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "SK-23"
+   ],
+   "cite": {
+    "article": "čl. 29 ods. 2",
+    "quote": "Občania majú právo zakladať politické strany a politické hnutia a združovať sa v nich.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "cite": {
+    "article": "čl. 144 ods. 2",
+    "quote": "konanie preruší a podá návrh na začatie konania na základe čl. 125 ods. 1",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院须中止审理并提请宪法法院，不能自己不适用。",
+    "en": "Ordinary courts must pause the case and apply to the Constitutional Court; they cannot set the law aside themselves."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 46 ods. 1",
+    "quote": "Každý sa môže domáhať zákonom ustanoveným postupom svojho práva na nezávislom a nestrannom súde",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 127 ods. 1",
+    "quote": "Ústavný súd rozhoduje o sťažnostiach fyzických osôb alebo právnických osôb, ak namietajú porušenie svojich základných práv alebo slobôd",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在没有别的法院管辖时。",
+    "en": "Only when no other court protects the right."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 151a ods. 1",
+    "quote": "chráni základné práva a slobody fyzických osôb a právnických osôb v konaní pred orgánmi verejnej správy",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公共权利保护专员。",
+    "en": "The Public Defender of Rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 60 ods. 1",
+    "quote": "Najvyšší kontrolný úrad Slovenskej republiky je nezávislý orgán kontroly hospodárenia",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 56 ods. 1",
+    "quote": "Národná banka Slovenska je nezávislá centrálna banka Slovenskej republiky.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 151a ods. 1",
+    "quote": "Verejný ochranca práv je nezávislý orgán Slovenskej republiky",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 151a ods. 1",
+    "quote": "ak je ich konanie, rozhodovanie alebo nečinnosť v rozpore s právnym poriadkom",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 141a ods. 1",
+    "quote": "Súdna rada Slovenskej republiky je ústavným orgánom sudcovskej legitimity.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SK-13"
+   ],
+   "cite": {
+    "article": "čl. 101 ods. 1",
+    "quote": "Hlavou Slovenskej republiky je prezident.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "cite": {
+    "article": "čl. 101 ods. 4",
+    "quote": "Za prezidenta je zvolený kandidát, ktorý získa nadpolovičnú väčšinu platných hlasov oprávnených voličov.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一万五千人联署。",
+    "en": "15,000 signatures."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十五名议员。",
+    "en": "At least fifteen members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SK-18"
+   ],
+   "cite": {
+    "article": "čl. 101 ods. 2",
+    "quote": "Právo voliť prezidenta majú občania, ktorí majú právo voliť do Národnej rady Slovenskej republiky.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "cite": {
+    "article": "čl. 103 ods. 2",
+    "quote": "Tá istá osoba môže byť zvolená za prezidenta najviac v dvoch po sebe nasledujúcich obdobiach.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "cite": {
+    "article": "čl. 103 ods. 2",
+    "quote": "Tá istá osoba môže byť zvolená za prezidenta najviac v dvoch po sebe nasledujúcich obdobiach.",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第103条第2款只限制连续两届，没有写隔开以后能不能再当。",
+    "en": "Article 103(2) limits only two consecutive terms and does not say whether a later return is possible."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第101至107条，没有累计年数的限制。",
+    "en": "Read Articles 101 to 107; no cap on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-02",
+    "SK-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第105至107条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 105 to 107; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "SK-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体合资格选民过半数赞成。",
+    "en": "More than half of all eligible voters must agree."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "SK-03",
+    "SK-25"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "定罪后失去职位；超过六个月不能履职的，也由它宣告空缺。",
+    "en": "Conviction ends the office; it also declares a vacancy after more than six months of incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SK-02",
+    "SK-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "公投和起诉都先要全体议员五分之三通过。",
+    "en": "Both the recall vote and the charge first need three fifths of all members."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SK-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文没有写总理的总职责，按政府组成条款认定。",
+    "en": "The text has no general statement of the Prime Minister’s role; this follows the clauses on the government’s composition."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SK-13"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SK-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SK-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-08"
+   ],
+   "cite": {
+    "article": "čl. 117",
+    "quote": "Vláda podá demisiu vždy po ustanovujúcej schôdzi novozvolenej Národnej rady Slovenskej republiky",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第108至119条，没有写年数。新议会成立会议后政府必须辞职。",
+    "en": "Read Articles 108 to 119; no number of years. The government must resign after the first meeting of a new National Council."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "SK-04"
+   ],
+   "cite": {
+    "article": "čl. 110 ods. 2",
+    "quote": "Za predsedu vlády môže byť vymenovaný každý občan Slovenskej republiky, ktorý je voliteľný do Národnej rady Slovenskej republiky.",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "只写了资格，没有写挑选标准。任命后须过议会信任。",
+    "en": "Only eligibility is stated, no criterion for the choice. The government must then win confidence."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "SK-07"
+   ],
+   "cite": {
+    "article": "čl. 102 ods. 1 písm. g)",
+    "quote": "predsedu a ostatných členov vlády odvoláva v prípadoch uvedených v čl. 115 a 116",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "议会对总理或政府不信任时总统必须免职，没有写别的免职权。",
+    "en": "The President must dismiss after a vote of no confidence; no other power to dismiss is written."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SK-06",
+    "SK-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "SK-06",
+    "SK-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "SK-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SK-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "SK-06",
+    "SK-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "SK-06",
+    "SK-27"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第88、115、116条只写通过后总统免去政府，没有要求同时定出接任人。",
+    "en": "Articles 88, 115 and 116 say only that the president dismisses the government. They do not require naming a successor at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SK-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "SK-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SK-12"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "SK-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SK-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SK-07",
+    "SK-08"
+   ],
+   "note": {
+    "zh": "因不信任被免的，只能处理条文列明的事务。",
+    "en": "After a no-confidence dismissal it may handle only listed matters."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "cite": {
+    "article": "čl. 72",
+    "quote": "Národná rada Slovenskej republiky je jediným ústavodarným a zákonodarným orgánom Slovenskej republiky.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "四种列明情形下总统可以解散，也可以不解散。",
+    "en": "The President may, but need not, dissolve in four listed cases."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SK-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体议员五分之三决议缩短任期。",
+    "en": "Three fifths of all members may shorten the term."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SK-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "罢免总统的全民投票没有成功时，总统必须在三十天内解散。",
+    "en": "If a recall vote against the President fails, the President must dissolve within thirty days."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "overBudgetOrLaw",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "三个月内没有就与信任挂钩的政府法案作出决议。",
+    "en": "No decision within three months on a government bill tied to confidence."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "inDeadlock",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterPopularVote",
+   "basis": "law",
+   "claims": [
+    "SK-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "chamberResolves",
+   "basis": "law",
+   "claims": [
+    "SK-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会自己决议提前选举。",
+    "en": "The National Council’s own decision to hold early elections."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAtTermEnd",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统任期的最后六个月。",
+    "en": "The last six months of the President’s term."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "SK-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "cite": {
+    "article": "čl. 74 ods. 3",
+    "quote": "Územie Slovenskej republiky tvorí pre voľby do Národnej rady Slovenskej republiky jeden volebný obvod.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "droopQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "cite": {
+    "article": "zákon č. 180/2014 Z. z., § 68 ods. 1, 4",
+    "quote": "vydelí číslom 151",
+    "source": "volby"
+   },
+   "note": {
+    "zh": "除数是151，也就是席位数加一。余下的席位给余数最大的名单。",
+    "en": "The divisor is 151, that is seats plus one. Leftover seats go to the largest remainders."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 7,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "note": {
+    "zh": "两三党联盟7%，四党以上联盟10%。",
+    "en": "7% for two or three parties, 10% for four or more."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "zákon č. 180/2014 Z. z., § 58 ods. 5",
+    "quote": "najviac u štyroch kandidátov uvedených na jednom hlasovacom lístku vyznačiť, ktorému z kandidátov dáva prednosť",
+    "source": "volby"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "note": {
+    "zh": "过线的名单不到两份时，门槛逐次降低一个百分点。",
+    "en": "If fewer than two lists pass, the marks drop one point at a time."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "SK-19"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SK-18"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“届”，有届数限制的是总统、审计院和司法委员会成员等，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms finds limits for the President, the audit office and the Judicial Council, among others, but none for members of the National Council."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“届”，有届数限制的是总统、审计院和司法委员会成员等，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms finds limits for the President, the audit office and the Judicial Council, among others, but none for members of the National Council."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“连续”“届”，有届数限制的是总统、审计院和司法委员会成员等，没有对议员的限制。",
+    "en": "A search of the constitution for consecutive terms finds limits for the President, the audit office and the Judicial Council, among others, but none for members of the National Council."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SK-17"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 81a písm. f)",
+    "quote": "dňom nadobudnutia právoplatnosti rozsudku, ktorým bol poslanec odsúdený za úmyselný trestný čin",
+    "source": "ustava"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第73至81a条，没有人能以决定免去议员。",
+    "en": "Read Articles 73 to 81a; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 81a písm. f)",
+    "quote": "dňom nadobudnutia právoplatnosti rozsudku, ktorým bol poslanec odsúdený za úmyselný trestný čin",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "故意犯罪的判决生效，席位随即终止。丧失参选资格或任职冲突也会终止，条文没写由谁认定。",
+    "en": "A final conviction for an intentional crime ends the seat. Loss of eligibility or incompatibility also ends it; the text does not say who decides."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "SK-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SK-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "SK-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "SK-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "SK-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "najmenej pätina poslancov Národnej rady Slovenskej republiky, b) prezident Slovenskej republiky, c) vláda Slovenskej republiky, d) súd",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 144 ods. 2",
+    "quote": "ktoré sa týka prejednávanej veci",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "najmenej pätina poslancov Národnej rady Slovenskej republiky, b) prezident Slovenskej republiky, c) vláda Slovenskej republiky, d) súd",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "najmenej pätina poslancov Národnej rady Slovenskej republiky, b) prezident Slovenskej republiky, c) vláda Slovenskej republiky, d) súd",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "najmenej pätina poslancov Národnej rady Slovenskej republiky, b) prezident Slovenskej republiky, c) vláda Slovenskej republiky, d) súd",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "najmenej pätina poslancov Národnej rady Slovenskej republiky, b) prezident Slovenskej republiky, c) vláda Slovenskej republiky, d) súd",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 130 ods. 1",
+    "quote": "f) generálny prokurátor",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总检察长；公共权利保护专员和司法委员会主席只限有关事项。",
+    "en": "The Prosecutor General; the Public Defender of Rights and the head of the Judicial Council only on related matters."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "SK-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "committeesPropose",
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ]
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ],
+   "cite": {
+    "article": "čl. 84 ods. 4",
+    "quote": "Na prijatie ústavy, zmenu ústavy, ústavného zákona",
+    "source": "ustava"
+   },
+   "note": {
+    "zh": "读了第72、84、87、93条，修宪只要议会表决，公投只针对国家联合。",
+    "en": "Read Articles 72, 84, 87 and 93: an amendment needs only a parliamentary vote; the referendum concerns only a union of states."
+   }
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "除加入或退出国家联合以外的修宪",
+    "en": "All amendments other than joining or leaving a union of states"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ]
+  },
+  {
+   "obj": "amendmentStateUnion",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ]
+  },
+  {
+   "obj": "amendmentStateUnion",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ],
+   "cite": {
+    "article": "čl. 93 ods. 1",
+    "quote": "Referendom sa potvrdí ústavný zákon o vstupe do štátneho zväzku s inými štátmi alebo o vystúpení z tohto zväzku.",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "amendmentStateUnion",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "以宪法性法律加入或退出与别国组成的国家联合",
+    "en": "A constitutional act on joining or leaving a union with other states"
+   },
+   "basis": "law",
+   "claims": [
+    "SK-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SK-22"
+   ],
+   "cite": {
+    "article": "čl. 68",
+    "quote": "môže obec a vyšší územný celok vydávať všeobecne záväzné nariadenia",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "SK-22"
+   ]
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SK-22"
+   ],
+   "cite": {
+    "article": "čl. 68",
+    "quote": "môže obec a vyšší územný celok vydávať všeobecne záväzné nariadenia",
+    "source": "ustava"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 102 ods. 1 písm. m)",
+    "quote": "môže na návrh vlády Slovenskej republiky nariadiť mobilizáciu ozbrojených síl, vyhlásiť vojnový stav alebo vyhlásiť výnimočný stav a ich skončenie",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须由政府提议。条件、期限和议会的作用写在另一部宪法性法律里，手上没有原文。",
+    "en": "On the government’s proposal. Conditions, time limits and parliament’s role are in a separate constitutional act whose text is not at hand."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 51 ods. 2",
+    "quote": "Podmienky a rozsah obmedzenia základných práv a slobôd a rozsah povinností v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu ustanoví ústavný zákon.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 102 ods. 1 písm. m)",
+    "quote": "môže na návrh vlády Slovenskej republiky nariadiť mobilizáciu ozbrojených síl, vyhlásiť vojnový stav alebo vyhlásiť výnimočný stav a ich skončenie",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 119 písm. n)",
+    "quote": "o vyhlásení a skončení núdzového stavu",
+    "source": "ustava"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条件和期限写在另一部宪法性法律里，手上没有原文。",
+    "en": "Conditions and time limits are in a separate constitutional act whose text is not at hand."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectRights",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 51 ods. 2",
+    "quote": "Podmienky a rozsah obmedzenia základných práv a slobôd a rozsah povinností v čase vojny, vojnového stavu, výnimočného stavu a núdzového stavu ustanoví ústavný zákon.",
+    "source": "ustava"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyTerminator",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "čl. 119 písm. n)",
+    "quote": "o vyhlásení a skončení núdzového stavu",
+    "source": "ustava"
+   },
+   "complete": true
+  }
+ ]
+}

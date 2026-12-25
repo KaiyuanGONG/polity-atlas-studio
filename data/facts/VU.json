@@ -1,0 +1,1518 @@
+{
+ "country": "VU",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "瓦努阿图",
+   "en": "Vanuatu"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "部长会议",
+   "en": "Council of Ministers",
+   "entity": "council"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "一席选区的席位",
+   "en": "Seats in single-member constituencies",
+   "entity": "member"
+  },
+  {
+   "id": "multiSeats",
+   "class": "seatGroup",
+   "zh": "多席选区的席位",
+   "en": "Seats in multi-member constituencies",
+   "partOf": "soleChamber",
+   "entity": "member"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "infringement"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "zh": "要交公投的条文",
+   "en": "Provisions needing a referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "amendmentOrdinary",
+   "class": "amendmentRoute",
+   "zh": "一般条文",
+   "en": "Ordinary provisions",
+   "partOf": "amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "各省",
+   "en": "Provinces"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第82条",
+    "quote": "conscious of the importance of decentralisation to enable the people fully to participate in the government of their Provincial Government Region",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "写在专门的地方分权一章，不在总则里。检索全文，没有自称单一制或联邦。",
+    "en": "In the chapter on decentralisation, not in the general principles. A full-text search finds neither unitary nor federal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条",
+    "quote": "The Republic of Vanuatu is a sovereign democratic state.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "VU-08"
+   ],
+   "note": {
+    "zh": "归总理和部长会议。",
+    "en": "Vested in the Prime Minister and Council of Ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "VU-21"
+   ],
+   "note": {
+    "zh": "要遵守法律规定的限制，先登记才能推出候选人。",
+    "en": "Subject to limits set by law; a party must register before it can put up candidates."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "seatLossOnDefection",
+   "state": "stated",
+   "value": "seatForfeited",
+   "basis": "law",
+   "claims": [
+    "VU-22"
+   ],
+   "note": {
+    "zh": "因不再支持本党被开除的也算。独立议员三个月内没有声明加入议会里的政党，也会失去议席。",
+    "en": "This includes expulsion for ceasing to support the party. Independents also lose the seat if they do not declare affiliation to a party in Parliament within three months."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "VU-18"
+   ],
+   "cite": {
+    "article": "第53条第3款",
+    "quote": "the court shall submit the question to the Supreme Court for its determination",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "下级法院遇到重大宪法解释问题须移送最高法院。总统也可以把法案和法规送最高法院。最高法院一审的案件可以上诉到上诉法院。",
+    "en": "Lower courts must send important constitutional questions to the Supreme Court. The President may also refer bills and regulations to it. Its first-instance decisions can go to the Court of Appeal."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "VU-18"
+   ],
+   "cite": {
+    "article": "第6条第1款",
+    "quote": "apply to the Supreme Court to enforce that right",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "直接向最高法院申请。",
+    "en": "By applying directly to the Supreme Court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第53条第3款",
+    "quote": "When a question concerning the interpretation of the Constitution arises before a subordinate court",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第25条第5款",
+    "quote": "to audit and report to Parliament and the Government on the public accounts of Vanuatu",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第62条第1款",
+    "quote": "upon receiving a complaint from a member of the public",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "监察专员。",
+    "en": "The Ombudsman."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第18条第1款",
+    "quote": "There shall be an Electoral Commission consisting of a chairman and two members appointed by",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "VU-19"
+   ],
+   "cite": {
+    "article": "第48条第2款",
+    "quote": "The Judicial Service Commission shall not be subject to the direction or control of any other person or body in the exercise of its functions.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "第33条写“the head of the Republic”，所在的章名是“国家元首”。",
+    "en": "Art. 33 says “the head of the Republic”; the chapter is headed “Head of State”."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "由全体议员和各省政府议会主席组成的选举团选出。",
+    "en": "By an electoral college of all members of Parliament and the presidents of the provincial councils."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "读了第34条和附表一，没有写没人达到三分之二时再投几次。",
+    "en": "Art. 34 and Schedule 1 do not say how many further votes are held if no one reaches two-thirds."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "分母是选举团全体成员。",
+    "en": "The base is all members of the electoral college."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "读了第33至38条，没有写能不能连任，也没有写次数或年数上限。",
+    "en": "Arts. 33 to 38 do not say whether re-election is allowed and set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "读了第33至38条，没有写能不能连任，也没有写次数或年数上限。",
+    "en": "Arts. 33 to 38 do not say whether re-election is allowed and set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ],
+   "note": {
+    "zh": "读了第33至38条，没有写能不能连任，也没有写次数或年数上限。",
+    "en": "Arts. 33 to 38 do not say whether re-election is allowed and set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-02"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "VU-02"
+   ],
+   "note": {
+    "zh": "由选出总统的同一个选举团决定。",
+    "en": "By the same electoral college that elects the President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "VU-02"
+   ],
+   "note": {
+    "zh": "动议须由选举团至少三分之一成员提出。",
+    "en": "At least one-third of the college must introduce the motion."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VU-02"
+   ],
+   "note": {
+    "zh": "分母是选举团全体成员。",
+    "en": "The base is all members of the electoral college."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "VU-01"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "VU-03",
+    "VU-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ],
+   "note": {
+    "zh": "每轮淘汰得票最少的一人，直到有人过半，没有写上限。",
+    "en": "The last-placed candidate drops out each round until someone has a majority; no upper limit is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ],
+   "note": {
+    "zh": "只剩两名候选人时，得票较多的当选。",
+    "en": "When only two candidates remain, the one with more votes wins."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-03",
+    "VU-07"
+   ],
+   "note": {
+    "zh": "没有写年数。大选后议会开会选新总理时离任。",
+    "en": "No number of years is given. The Prime Minister leaves office when the new Parliament meets to elect one."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-05",
+    "VU-07"
+   ],
+   "note": {
+    "zh": "读了第41至45条，没有人能以一纸决定免去总理。",
+    "en": "Arts. 41 to 45 let no one remove the Prime Minister by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VU-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "VU-07"
+   ],
+   "note": {
+    "zh": "不是因为议会解散而失去议席，或者当选总统、议长，即离任。",
+    "en": "The office ends if the holder loses the seat other than by dissolution, or becomes President or Speaker."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "VU-05"
+   ],
+   "note": {
+    "zh": "动议须有六分之一议员签名。",
+    "en": "The motion must be signed by one-sixth of the members."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "VU-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "VU-05",
+    "VU-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "VU-07"
+   ],
+   "note": {
+    "zh": "总理去世时这样办。没有副总理的，由总统任命一名部长代理。",
+    "en": "This applies on the Prime Minister's death. With no deputy, the President appoints a minister to act."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "VU-03"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "VU-05",
+    "VU-06"
+   ],
+   "note": {
+    "zh": "立即离任，但继续办事到选出新总理。",
+    "en": "They leave office at once but carry on until a new Prime Minister is elected."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-05"
+   ],
+   "note": {
+    "zh": "读了第43条，没有要求同时提出接任人。",
+    "en": "Art. 43 does not require naming a successor."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "VU-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "VU-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "VU-13"
+   ],
+   "note": {
+    "zh": "总统按部长会议的建议解散。",
+    "en": "The President dissolves on the advice of the Council of Ministers."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《议会选区和席位令》第2条",
+    "quote": "Parliament is to consist of 52 members and the seats for those members are to be distributed among",
+    "source": "seatsOrder"
+   },
+   "note": {
+    "zh": "附表列出的六个选区各一席。",
+    "en": "Six constituencies in the schedule have one seat each."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《选举法》第5条第3款",
+    "quote": "each voter casts one vote for a candidate",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "note": {
+    "zh": "每名选民只在自己的选区投票。",
+    "en": "Each voter votes only in their own constituency."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "《选举法》第5条第3款",
+    "quote": "each voter casts one vote for a candidate",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《议会选区和席位令》第2条",
+    "quote": "Parliament is to consist of 52 members and the seats for those members are to be distributed among",
+    "source": "seatsOrder"
+   },
+   "note": {
+    "zh": "附表列出的六个选区各一席。",
+    "en": "Six constituencies in the schedule have one seat each."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "VU-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [
+    "VU-22"
+   ],
+   "note": {
+    "zh": "议员退党，或因不再支持本党被开除，由议长宣布席位空缺。",
+    "en": "The Speaker declares the seat vacant when a member leaves the party or is expelled for ceasing to support it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "VU-22"
+   ],
+   "note": {
+    "zh": "独立议员等三个月内没有声明加入政党，视为已离开席位。席位争议由最高法院审理。",
+    "en": "Independents and similar members who declare no party within three months are deemed to have vacated the seat. The Supreme Court settles disputes over seats."
+   },
+   "complete": true
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 7
+   },
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《议会选区和席位令》第2条",
+    "quote": "Parliament is to consist of 52 members and the seats for those members are to be distributed among",
+    "source": "seatsOrder"
+   },
+   "note": {
+    "zh": "附表列出的十一个选区各二至七席，共四十六席。2019年把维拉港的一席改给埃法特岛，两地各五席。",
+    "en": "Eleven constituencies in the schedule have two to seven seats, 46 in all. In 2019 one seat moved from Port Vila to Efate, giving five each."
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《选举法》第5条第3款",
+    "quote": "each voter casts one vote for a candidate",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "note": {
+    "zh": "每名选民只在自己的选区投票。",
+    "en": "Each voter votes only in their own constituency."
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "《选举法》第5条第3款",
+    "quote": "each voter casts one vote for a candidate",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "《选举法》第5条第3款",
+    "quote": "each voter casts one vote for a candidate",
+    "source": "electoralAct"
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 46,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ],
+   "cite": {
+    "article": "《议会选区和席位令》第2条",
+    "quote": "Parliament is to consist of 52 members and the seats for those members are to be distributed among",
+    "source": "seatsOrder"
+   },
+   "note": {
+    "zh": "附表列出的十一个选区各二至七席，共四十六席。2019年把维拉港的一席改给埃法特岛，两地各五席。",
+    "en": "Eleven constituencies in the schedule have two to seven seats, 46 in all. In 2019 one seat moved from Port Vila to Efate, giving five each."
+   }
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "VU-11"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-10"
+   ]
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第54条",
+    "quote": "whether he has vacated his seat or has become disqualified to hold it shall vest in the Supreme Court",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [
+    "VU-22"
+   ],
+   "note": {
+    "zh": "议员退党，或因不再支持本党被开除，由议长宣布席位空缺。",
+    "en": "The Speaker declares the seat vacant when a member leaves the party or is expelled for ceasing to support it."
+   },
+   "complete": true
+  },
+  {
+   "obj": "multiSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "VU-22"
+   ],
+   "note": {
+    "zh": "独立议员等三个月内没有声明加入政党，视为已离开席位。席位争议由最高法院审理。",
+    "en": "Independents and similar members who declare no party within three months are deemed to have vacated the seat. The Supreme Court settles disputes over seats."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "constitutionalReturnOnly",
+   "basis": "law",
+   "claims": [
+    "VU-17"
+   ],
+   "note": {
+    "zh": "只能以违宪为由送最高法院征求意见，不能因为不赞成内容而退回。",
+    "en": "The President may only refer a bill to the Supreme Court as unconstitutional, not return it for disagreeing with its content."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-17"
+   ],
+   "note": {
+    "zh": "总统不能退回议会，最高法院认为违宪的法案不得公布。",
+    "en": "The President cannot return a bill to Parliament. A bill the Supreme Court finds unconstitutional may not be promulgated."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "VU-17",
+    "VU-18"
+   ],
+   "note": {
+    "zh": "读了第2、6、16、39、53条。只写违宪的法案不得公布，没有写已生效的法律违宪后有什么后果。",
+    "en": "Arts. 2, 6, 16, 39 and 53 say only that an unconstitutional bill may not be promulgated, not what happens to a law already in force."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VU-23",
+    "VU-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "VU-24"
+   ],
+   "note": {
+    "zh": "涉及三种语言的地位、选举制度和议会本身的制度（第86条）。",
+    "en": "Covers the status of the three languages, the electoral system and the system of Parliament (art. 86)."
+   }
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "VU-23"
+   ]
+  },
+  {
+   "obj": "amendmentOrdinary",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "VU-23",
+    "VU-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "VU-20"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第69条",
+    "quote": "the President of the Republic acting on the advice of the Council of Ministers declares a state of emergency",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "由总统按部长会议的建议宣布。",
+    "en": "Declared by the President on the advice of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第70条第1款",
+    "quote": "shall cease to have effect at the end of 1 week unless approved by a resolution of Parliament supported by two-thirds of its members",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "议会开会期间，超过一周须全体议员三分之二赞成；休会期间两周后失效。",
+    "en": "When Parliament is in session, going beyond one week needs two-thirds of all members; otherwise it lapses after two weeks."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 1,
+    "unit": "week"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第70条第1款",
+    "quote": "shall cease to have effect at the end of 1 week unless approved by a resolution of Parliament supported by two-thirds of its members",
+    "source": "constitution"
+   }
+  }
+ ],
+ "noObjects": []
+}

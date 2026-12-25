@@ -1,0 +1,1582 @@
+{
+ "country": "SE",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "瑞典",
+   "en": "Sweden"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "monarch",
+   "zh": "国王或女王",
+   "en": "King or Queen"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "riksdag",
+   "partOf": "parliament",
+   "zh": "议会（Riksdag）",
+   "en": "Riksdag"
+  },
+  {
+   "id": "riksdagFixed",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区固定席位",
+   "en": "Fixed constituency seats"
+  },
+  {
+   "id": "riksdagLevelling",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "补偿席位",
+   "en": "Levelling seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "issueActs",
+   "zh": "法律的颁布",
+   "en": "Promulgation of laws"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "judicialReview",
+   "zh": "法院对法律的审查",
+   "en": "Judicial review of statutes"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改基本法",
+   "en": "Amendment of the fundamental laws"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪路径",
+   "en": "Amendment route"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "大区",
+   "en": "Regions"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "1 kap. 1 §",
+    "quote": "Den förverkligas genom ett representativt och parlamentariskt statsskick och genom kommunal självstyrelse.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文把地方自治写进国家制度的第一条，没有自称单一或联邦。",
+    "en": "Local self-government is written into the opening section; the text does not call the state unitary or federal."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "1 kap. 5 §",
+    "quote": "Konungen eller drottning som enligt successionsordningen innehar Sveriges tron är rikets statschef.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》全文，没有称瑞典为王国或君主国，只写国王或女王是国家元首（第1章第5条）。",
+    "en": "A search of the Instrument of Government finds no description of Sweden as a kingdom or monarchy; it says only that the King or Queen is head of state (chapter 1, section 5)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "SE-29"
+   ],
+   "cite": {
+    "article": "1 kap. 6 §",
+    "quote": "Regeringen styr riket. Den är ansvarig inför riksdagen.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "没有“行政权属于”一句，条文写政府治理国家。",
+    "en": "There is no clause vesting executive power; the text says the Government governs the realm."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedByHolder",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "7 kap. 3 §",
+    "quote": "Regeringsärenden avgörs av regeringen vid regeringssammanträde.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "政府自己开会决定，国王不参加决定。",
+    "en": "The Government decides at its own meetings; the King takes no part in decisions."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 7 §",
+    "quote": "Mandaten fördelas mellan partier som anmält sitt deltagande i valet",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "第2章第1条写结社自由，没有提政党。",
+    "en": "Chapter 2, section 1 guarantees freedom of association without naming parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "SE-26"
+   ],
+   "cite": {
+    "article": "11 kap. 14 §",
+    "quote": "Finner en domstol att en föreskrift står i strid med en bestämmelse i grundlag eller annan överordnad författning får föreskriften inte tillämpas.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "其他公共机关也不得适用违反基本法的规定（第12章第10条）。法律通过前由立法委员会提意见，意见没有约束力（第8章第20至22条）。",
+    "en": "Other public bodies must also set such rules aside (chapter 12, section 10). The Council on Legislation gives non-binding opinions on bills (chapter 8, sections 20 to 22)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "2 kap. 9 §",
+    "quote": "ska han eller hon kunna få frihetsberövandet prövat av domstol utan oskäligt dröjsmål",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "明文写的是被剥夺自由的人可以请法院审查。",
+    "en": "The express clause covers court review of deprivation of liberty."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "13 kap. 7 §",
+    "quote": "Riksrevisionen är en myndighet under riksdagen med uppgift att granska den verksamhet som bedrivs av staten.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "隶属议会，审计长自行决定审什么。",
+    "en": "It is an authority under the Riksdag; the Auditor General decides independently what to audit."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "9 kap. 13 och 15 §§",
+    "quote": "Ingen myndighet får bestämma hur Riksbanken ska besluta i frågor som den ansvarar för enligt 13 §.",
+    "source": "rf"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "13 kap. 6 §",
+    "quote": "ska utöva tillsyn över tillämpningen i offentlig verksamhet av lagar och andra föreskrifter",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "议会监察专员监督公共机关适用法律，条文没有写受理申诉。另设选举审查委员会，裁决选举争议（第3章第12条）。",
+    "en": "The Parliamentary Ombudsmen supervise how public bodies apply the law; complaints are not mentioned. An Election Review Board decides election disputes (chapter 3, section 12)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "11 kap. 6 §",
+    "quote": "Ordinarie domare utnämns av regeringen efter förslag av ett särskilt organ, där en majoritet av ledamöterna är eller har varit ordinarie domare.",
+    "source": "rf"
+   },
+   "from": "2027-04-01",
+   "force": "notYetInForce",
+   "complete": true,
+   "note": {
+    "zh": "2027年4月1日起写进宪法。此前提名委员会只由法律设立。",
+    "en": "Written into the constitution from 1 April 2027. Until then the proposals board exists only under statute."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Successionsrätt till Sveriges tron tillkommer manliga och kvinnliga efterkommande till kronprins Johan Baptist Julii",
+    "source": "so"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Äldre syskon och äldre syskons efterkommande ha därvid företräde framför yngre syskon och yngre syskons efterkommande.",
+    "source": "so"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Successionsrätt till Sveriges tron tillkommer manliga och kvinnliga efterkommande till kronprins Johan Baptist Julii",
+    "source": "so"
+   },
+   "note": {
+    "zh": "王室绝嗣的，由议会选出摄政（第5章第5条）。",
+    "en": "If the royal house dies out, the Riksdag elects a Regent (chapter 5, section 5)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《政府组织法》第5章和《王位继承法》都没有写任期。",
+    "en": "Neither chapter 5 of the Instrument of Government nor the Act of Succession gives a term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "世袭继承，没有任命手续。",
+    "en": "Hereditary succession; nobody appoints."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索两法全文，没有写谁能以决定免去国王。六个月没有履职的情形见罢免一题。",
+    "en": "A search of both laws finds nobody who can dismiss the King by decision. See removal for a six-month failure to serve."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "5 kap. 6 §",
+    "quote": "Riksdagen beslutar om konungen eller drottningen ska anses ha avgått.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国王连续六个月没有履职或不能履职时，由议会决定是否视为退位。",
+    "en": "Only where the monarch has not performed the duties for six consecutive months; the Riksdag then decides whether to treat this as abdication."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "5 kap. 6 §",
+    "quote": "ska regeringen anmäla det till riksdagen",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "政府必须向议会报告。",
+    "en": "The Government must report it to the Riksdag."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "SE-01"
+   ],
+   "cite": {
+    "article": "§ 1",
+    "quote": "Successionsrätt till Sveriges tron tillkommer manliga och kvinnliga efterkommande till kronprins Johan Baptist Julii",
+    "source": "so"
+   },
+   "note": {
+    "zh": "世袭君主，没有届期。",
+    "en": "Hereditary monarch with no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SE-06",
+    "SE-29"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "SE-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "SE-04",
+    "SE-05"
+   ],
+   "cite": {
+    "article": "6 kap. 4 §",
+    "quote": "Riksdagen ska inom fyra dagar, utan beredning i utskott, pröva förslaget genom omröstning.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "议长提出一名人选，由议会表决定下来，议长代表议会签发任命书。",
+    "en": "The Speaker proposes one person, the Riksdag settles it by vote, and the Speaker issues the appointment on the Riksdag’s behalf."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "由议会表决决定，没有选区。",
+    "en": "Decided by a vote in parliament; there are no districts."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "otherWinningRule",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "6 kap. 4 §",
+    "quote": "Om mer än hälften av riksdagens ledamöter röstar mot förslaget, är det förkastat. I annat fall är det godkänt.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "只要反对票没有超过全体议员半数，人选就通过，不要求赞成票过半。",
+    "en": "The nominee is approved unless more than half of all members vote against; no majority in favour is required."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SE-07"
+   ],
+   "note": {
+    "zh": "否决四次后停止提名，等议会选举以后再重新开始。",
+    "en": "After four rejections the procedure stops and resumes only after an election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "bySpeaker",
+   "basis": "law",
+   "claims": [
+    "SE-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "须先同各党团代表和副议长商议。",
+    "en": "After consulting the party groups and the Deputy Speakers."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "soleChamber",
+   "basis": "law",
+   "claims": [
+    "SE-05"
+   ],
+   "note": {
+    "zh": "由议长代表议会签发。",
+    "en": "Issued by the Speaker on the Riksdag’s behalf."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SE-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第6章没有写年数。每次议会选举后要表决首相是否仍有足够支持。",
+    "en": "Chapter 6 gives no number of years. After each election the Riksdag votes on whether the Prime Minister still has enough support."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "任职没有年限。",
+    "en": "The office has no fixed term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "SE-05"
+   ],
+   "note": {
+    "zh": "议会通过人选后，议长签发任命书。",
+    "en": "Once the Riksdag has approved the nominee, the Speaker issues the appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "SE-11",
+    "SE-13"
+   ],
+   "note": {
+    "zh": "首相请辞、议会宣布不信任，或选后表决过半反对时，议长必须免职。条文没有给议长别的免职权。",
+    "en": "The Speaker must dismiss the Prime Minister on request, after a declaration of no confidence, or after a majority vote against in the post-election vote. No other power is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "SE-08",
+    "SE-10",
+    "SE-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任表决后，政府一周内决定提前选举的，不免职。",
+    "en": "There is no dismissal if the Government calls an extra election within a week of a no-confidence vote."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "SE-08",
+    "SE-11"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "SE-04"
+   ],
+   "note": {
+    "zh": "表决的是首相人选，反对不过半即通过。其他大臣由首相任命，不须表决。",
+    "en": "The vote is on the Prime Minister and succeeds unless a majority votes against. Other ministers are appointed by the Prime Minister without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "SE-11",
+    "SE-12",
+    "SE-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "对首相的不信任通过后，首相和全体大臣免职，或由政府在一周内决定提前选举。",
+    "en": "After a vote against the Prime Minister, the whole Government is dismissed, or the Government calls an extra election within a week."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "SE-10",
+    "SE-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只针对一名大臣的，该大臣免职。同样可以改为提前选举。",
+    "en": "When the vote targets one minister, that minister is dismissed, subject to the same option of an extra election."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SE-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第13章第4条没有要求先选出接任人。",
+    "en": "Chapter 13, section 4 does not require a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SE-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "13 kap. 4 §",
+    "quote": "ska väckas av minst en tiondel av riksdagens ledamöter för att tas upp till prövning",
+    "source": "rf"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 2 §",
+    "quote": "Riksdagen består av en kammare med 349 ledamöter.",
+    "source": "rf"
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 349,
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "SE-16",
+    "SE-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "政府决定提前选举。原议员任职到新议会开会，四年一次的定期选举照常举行。选举后三个月内和看守期间不得决定。",
+    "en": "The Government may call an extra election. Members serve until the new Riksdag meets, and regular four-yearly elections still take place. Barred for three months after a new Riksdag first meets and during caretaker periods."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "SE-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会四次否决首相人选的，必须在三个月内举行选举。",
+    "en": "If the Riksdag rejects four nominees for Prime Minister, an election must be held within three months."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 41
+   },
+   "basis": "law",
+   "claims": [
+    "SE-E01"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "modifiedSainteLague",
+   "basis": "law",
+   "claims": [
+    "SE-E02"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "14 kap. 1 §",
+    "quote": "på grundval av resultatet av den slutliga rösträkningen fördela mandaten i riksdagen",
+    "source": "vallag"
+   },
+   "note": {
+    "zh": "按一次投票的最终计票结果分完全部席位。",
+    "en": "All seats are filled from the final count of a single vote."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "SE-19"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "SE-19"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "SE-E02"
+   ],
+   "note": {
+    "zh": "先按本区得票分；一党拿到的多于全国应得总数时，多出的收回，分给同区其他党。",
+    "en": "Allocated first on the votes of the constituency; seats above a party’s national entitlement are withdrawn and go to other parties there."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 7 §",
+    "quote": "Ett parti som har fått färre röster får dock delta i fördelningen av de fasta valkretsmandaten i en valkrets där partiet har fått minst tolv procent av rösterna.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "全国不到4%的政党，在某选区得12%以上的，可以参加该区固定席位的分配。",
+    "en": "A party below 4% nationally may share in the fixed seats of any constituency where it has at least 12%."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 310,
+   "basis": "law",
+   "claims": [
+    "SE-E01"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ]
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ],
+   "note": {
+    "zh": "任期到下一次选出的议会开会为止。提前选举选出的议会只任职到下一次定期选举后的新议会开会。",
+    "en": "Terms run until the next elected Riksdag meets. One elected at an extra election serves only until the next regular election’s Riksdag meets."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "En ledamot eller en ersättare får i annat fall skiljas från uppdraget endast om han eller hon genom brott har visat sig uppenbart olämplig för uppdraget.",
+    "source": "rf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独以决定免去议员，见罢免一题。",
+    "en": "Nobody can dismiss a member by a single decision; see removal."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "genom brott har visat sig uppenbart olämplig för uppdraget. Beslut om detta fattas av domstol.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因犯罪明显不适任的。",
+    "en": "Where a crime shows the member to be manifestly unsuitable."
+   }
+  },
+  {
+   "obj": "riksdagFixed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SE-32"
+   ],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "ska Valprövningsnämnden självmant pröva om en ledamot eller en ersättare är behörig",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举审查委员会宣告没有资格的，随即失去席位。",
+    "en": "A member whom the Election Review Board declares ineligible loses the seat."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 39,
+   "basis": "law",
+   "claims": [
+    "SE-E02"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "modifiedSainteLague",
+   "basis": "law",
+   "claims": [
+    "SE-E02"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "14 kap. 1 §",
+    "quote": "på grundval av resultatet av den slutliga rösträkningen fördela mandaten i riksdagen",
+    "source": "vallag"
+   },
+   "note": {
+    "zh": "按一次投票的最终计票结果分完全部席位。",
+    "en": "All seats are filled from the final count of a single vote."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "SE-19"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "SE-19"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "fullOffset",
+   "basis": "law",
+   "claims": [
+    "SE-E02"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "noOwnVote",
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ],
+   "note": {
+    "zh": "用投给固定席位名单的同一票。",
+    "en": "The same vote as for the fixed seats."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "sharedVote",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SE-E03"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 7 §",
+    "quote": "Ett parti som har fått färre röster får dock delta i fördelningen av de fasta valkretsmandaten i en valkrets där partiet har fått minst tolv procent av rösterna.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "12%的例外只适用于固定席位。",
+    "en": "The 12% exception covers fixed seats only."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 39,
+   "basis": "law",
+   "claims": [
+    "SE-E01"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ]
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SE-18"
+   ],
+   "note": {
+    "zh": "任期到下一次选出的议会开会为止。提前选举选出的议会只任职到下一次定期选举后的新议会开会。",
+    "en": "Terms run until the next elected Riksdag meets. One elected at an extra election serves only until the next regular election’s Riksdag meets."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "3 kap. 10 §",
+    "quote": "Varje val gäller för tiden från det att den nyvalda riksdagen har samlats till dess den närmast därefter valda riksdagen samlas.",
+    "source": "rf"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索《政府组织法》和选举法全文，没有写议员最多连任几届。",
+    "en": "A search of the Instrument of Government and the Elections Act finds no limit on members’ terms."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举产生，没有任命手续。",
+    "en": "Elected; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "En ledamot eller en ersättare får i annat fall skiljas från uppdraget endast om han eller hon genom brott har visat sig uppenbart olämplig för uppdraget.",
+    "source": "rf"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能单独以决定免去议员，见罢免一题。",
+    "en": "Nobody can dismiss a member by a single decision; see removal."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "genom brott har visat sig uppenbart olämplig för uppdraget. Beslut om detta fattas av domstol.",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因犯罪明显不适任的。",
+    "en": "Where a crime shows the member to be manifestly unsuitable."
+   }
+  },
+  {
+   "obj": "riksdagLevelling",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SE-32"
+   ],
+   "cite": {
+    "article": "4 kap. 11 §",
+    "quote": "ska Valprövningsnämnden självmant pröva om en ledamot eller en ersättare är behörig",
+    "source": "rf"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举审查委员会宣告没有资格的，随即失去席位。",
+    "en": "A member whom the Election Review Board declares ineligible loses the seat."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SE-31"
+   ],
+   "cite": {
+    "article": "8 kap. 19 §",
+    "quote": "En beslutad lag ska utfärdas av regeringen så snart som möjligt.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "法律由政府颁布，条文要求尽快办理。国王不参加。",
+    "en": "Laws are promulgated by the Government, which must do so as soon as possible. The King takes no part."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有退回或拒绝法案的权力。",
+    "en": "There is no power to return or refuse a bill."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "SE-26"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "审查法律时要特别考虑议会是人民的首要代表，以及基本法高于法律。",
+    "en": "When reviewing a statute, particular account is taken of the Riksdag’s role as foremost representative of the people and of the precedence of fundamental law."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "SE-21"
+   ],
+   "cite": {
+    "article": "4 kap. 7 §",
+    "quote": "gäller som riksdagens beslut den mening som mer än hälften av de röstande enas om",
+    "source": "rf"
+   },
+   "until": "2027-04-01",
+   "note": {
+    "zh": "两次通过同一文本，中间隔一次全国议会选举。",
+    "en": "The same text must be passed twice, with a national election to the Riksdag in between."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "SE-22"
+   ],
+   "cite": {
+    "article": "8 kap. 14 §",
+    "quote": "Mer än hälften av riksdagens ledamöter måste rösta för det första beslutet och minst två tredjedelar av riksdagens ledamöter måste rösta för det andra beslutet.",
+    "source": "rf"
+   },
+   "from": "2027-04-01",
+   "force": "notYetInForce",
+   "note": {
+    "zh": "第一次须全体议员过半，选举后的第二次须全体议员三分之二。这里填第二次。议会2026年11月4日最终通过，2027年4月1日施行。",
+    "en": "The first vote needs more than half of all members and the second, after an election, two thirds of all members; the second is recorded. Finally adopted on 4 November 2026, in force from 1 April 2027."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "SE-23"
+   ],
+   "note": {
+    "zh": "第一次通过后十五天内由十分之一议员提出，并有三分之一议员赞成。反对者多于赞成者并超过该次议会选举有效票半数的，提案即被否决。",
+    "en": "On a motion by one tenth of members within fifteen days of the first vote, backed by one third. The proposal fails if votes against outnumber votes for and exceed half the valid votes in the election held at the same time."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "interveningElection",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "SE-21"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "SE-21"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SE-27"
+   ],
+   "cite": {
+    "article": "8 kap. 1 §",
+    "quote": "Föreskrifter kan också, efter bemyndigande av riksdagen eller regeringen, meddelas av andra myndigheter än regeringen och av kommuner.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "条文用“kommuner”统称市镇和大区。须有法律或法令授权才能制定规章；平时处理地方和区域事务（第14章第2条）。",
+    "en": "The text uses “kommuner” for both municipalities and regions. Rules may be issued only under authority given by law or ordinance; otherwise they manage local and regional affairs (chapter 14, section 2)."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "SE-27"
+   ],
+   "cite": {
+    "article": "8 kap. 1 §",
+    "quote": "Föreskrifter kan också, efter bemyndigande av riksdagen eller regeringen, meddelas av andra myndigheter än regeringen och av kommuner.",
+    "source": "rf"
+   },
+   "note": {
+    "zh": "条文用“kommuner”统称市镇和大区。须有法律或法令授权才能制定规章；平时处理地方和区域事务（第14章第2条）。",
+    "en": "The text uses “kommuner” for both municipalities and regions. Rules may be issued only under authority given by law or ordinance; otherwise they manage local and regional affairs (chapter 14, section 2)."
+   }
+  }
+ ]
+}

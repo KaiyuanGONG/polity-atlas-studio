@@ -1,0 +1,1384 @@
+{
+ "country": "AL",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "阿尔巴尼亚",
+   "en": "Albania"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "council",
+   "zh": "部长会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（立法机关）",
+   "en": "Assembly as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "议会",
+   "en": "Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "assemblySeats",
+   "class": "seatGroup",
+   "entity": "members",
+   "partOf": "soleChamber",
+   "zh": "议员席位",
+   "en": "Seats in the Assembly"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "Two-thirds vote of the Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localUnits",
+   "zh": "大区和市镇",
+   "en": "Regions and municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencyDisaster",
+   "class": "emergencyRegime",
+   "zh": "自然灾害状态",
+   "en": "State of natural disaster"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 1",
+    "quote": "Republika e Shqipërisë është shtet unitar dhe i pandashëm.",
+    "source": "kushtetuta"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 13",
+    "quote": "Qeverisja vendore në Republikën e Shqipërisë ngrihet në bazë të parimit të decentralizmit të pushtetit dhe ushtrohet sipas parimit të autonomisë vendore.",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在第一编基本原则里。",
+    "en": "In Part One on basic principles."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 1",
+    "quote": "Republika e Shqipërisë është shtet unitar dhe i pandashëm.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "第1条第1款也用“共和国”一词，并说明它的政体。",
+    "en": "Article 1(1) also uses the word republic and describes its form."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "AL-12"
+   ],
+   "cite": {
+    "article": "neni 100",
+    "quote": "Këshilli i Ministrave përcakton drejtimet kryesore të politikës së përgjithshme shtetërore.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "没有“行政权属于”一句。第95、100条写部长会议决定国家总政策，并行使没有交给别的机关的国家职能。",
+    "en": "No clause says where executive power lies. Articles 95 and 100 have the Council of Ministers set general state policy and exercise every state function not given to others."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "AL-23"
+   ],
+   "cite": {
+    "article": "neni 9",
+    "quote": "Partitë politike krijohen lirisht.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "AL-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法官认为法律违宪时不适用它，但要停下案件送宪法法院裁定（第145条第2款），普通法院自己不作认定。",
+    "en": "A judge who finds a law unconstitutional does not apply it, but must stay the case and send it to the Constitutional Court (Article 145(2)); ordinary courts do not rule on it themselves."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "AL-19"
+   ],
+   "cite": {
+    "article": "neni 131",
+    "quote": "gjykimin përfundimtar të ankesave të individëve kundër çdo akti të pushtetit publik ose vendimi gjyqësor që cenon të drejtat dhe liritë themelore të garantuara në Kushtetutë",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "先要用完其他有效救济。",
+    "en": "Once other effective remedies are exhausted."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 42",
+    "quote": "Kushdo, për mbrojtjen e të drejtave, të lirive dhe të interesave të tij kushtetues dhe ligjorë, ose në rastin e akuzave të ngritura kundër tij, ka të drejtën e një gjykimi të drejtë dhe publik",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 162",
+    "quote": "Kontrolli i Lartë i Shtetit është institucioni më i lartë i kontrollit ekonomik e financiar.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 161",
+    "quote": "Ajo ka të drejtën ekskluzive të nxjerrjes e të qarkullimit të monedhës shqiptare, të zbatimit të pavarur të politikës monetare",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 60",
+    "quote": "Avokati i Popullit mbron të drejtat, liritë dhe interesat e ligjshëm të individit nga veprimet ose mosveprimet e paligjshme e të parregullta të organeve të administratës publike.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "监察专员，管行政机关的不当行为。",
+    "en": "The People’s Advocate, dealing with wrongful acts of the administration."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "AL-21"
+   ],
+   "cite": {
+    "article": "neni 147/a",
+    "quote": "emëron, vlerëson, ngre në detyrë dhe transferon gjyqtarët e të gjitha niveleve",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "最高司法委员会；另有司法任命委员会。",
+    "en": "The High Judicial Council; there is also a Justice Appointments Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 86",
+    "quote": "Presidenti i Republikës është Kryetar i Shtetit dhe përfaqëson unitetin e popullit.",
+    "source": "kushtetuta"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "note": {
+    "zh": "前三次表决要五分之三；第四、第五次要超过半数。",
+    "en": "Three fifths in the first three votes; over half in the fourth and fifth."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "note": {
+    "zh": "第五次还选不出，议会解散，由新议会以全体议员过半数选出。",
+    "en": "If the fifth vote fails, the Assembly is dissolved and the next one elects by a majority of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "note": {
+    "zh": "指第四、第五次表决；第五次只在得票最多的两人之间进行。",
+    "en": "For the fourth and fifth votes; the fifth is between the top two."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "note": {
+    "zh": "至少二十名议员提名。",
+    "en": "At least 20 members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "cite": {
+    "article": "neni 88",
+    "quote": "Presidenti i Republikës, në çdo rast, zgjidhet për 5 vjet, me të drejtë rizgjedhjeje vetëm një herë.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "cite": {
+    "article": "neni 88",
+    "quote": "Presidenti i Republikës, në çdo rast, zgjidhet për 5 vjet, me të drejtë rizgjedhjeje vetëm një herë.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "只能再当选一次。",
+    "en": "He may be re-elected only once."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第90、91条只写议会提出、宪法法院认定，没有人能以一人决定免去总统。",
+    "en": "Articles 90 and 91 only provide for a motion of the Assembly and a ruling of the Constitutional Court; no single person can dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "AL-02"
+   ],
+   "cite": {
+    "article": "neni 90",
+    "quote": "Vendimi i Kuvendit i dërgohet Gjykatës Kushtetuese, e cila, kur vërteton fajësinë e Presidentit të Republikës, deklaron shkarkimin e tij nga detyra.",
+    "source": "kushtetuta"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "AL-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AL-02"
+   ],
+   "note": {
+    "zh": "指议会那一步。",
+    "en": "For the vote in the Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "AL-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 102",
+    "quote": "përfaqëson Këshillin e Ministrave dhe kryeson mbledhjet e tij",
+    "source": "kushtetuta"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "AL-03"
+   ],
+   "note": {
+    "zh": "正常路径。前两位总理都没获议会批准时，改由议会自己选出。",
+    "en": "The normal path. If the Assembly rejects two appointees, it elects the Prime Minister itself."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byParty",
+   "basis": "law",
+   "claims": [
+    "AL-03"
+   ],
+   "note": {
+    "zh": "由在议会占多数席位的政党或联盟提出。第二次任命没写由谁提。",
+    "en": "The party or coalition holding most seats proposes. For the second appointment the text names no proposer."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "AL-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AL-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第95至106条没有写年数。",
+    "en": "Articles 95 to 106 give no years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "boundByProposal",
+   "basis": "law",
+   "claims": [
+    "AL-03"
+   ],
+   "cite": {
+    "article": "neni 96",
+    "quote": "emëron Kryeministrin me propozim të partisë ose koalicionit të partive, që ka shumicën e vendeve në Kuvend",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "AL-09"
+   ],
+   "cite": {
+    "article": "neni 105",
+    "quote": "Presidenti i Republikës dekreton shkarkimin e Kryeministrit në detyrë dhe emërimin e Kryeministrit të zgjedhur jo më vonë se 10 ditë nga votimi i mocionit në Kuvend.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "AL-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "AL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "AL-04",
+    "AL-05"
+   ],
+   "note": {
+    "zh": "总统先任命总理，总理十天内把纲领和名单交议会批准。第三次由议会自己选。",
+    "en": "The President appoints first; within ten days the Prime Minister submits the programme and list for approval. On the third attempt the Assembly elects."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AL-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "AL-08",
+    "AL-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任针对总理；选出新总理后要重新提交政府名单（第97、105条）。",
+    "en": "The motion is against the Prime Minister; the newly elected one must submit a new list of the Council (Articles 97 and 105)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AL-08"
+   ],
+   "cite": {
+    "article": "neni 105",
+    "quote": "Kuvendi mund të votojë një mocion mosbesimi ndaj Kryeministrit vetëm duke zgjedhur me votat e më shumë se gjysmës së të gjithë anëtarëve të tij një Kryeministër të ri.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AL-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "otherNoConfidenceResult",
+   "basis": "law",
+   "claims": [
+    "AL-10"
+   ],
+   "note": {
+    "zh": "赞成不到全体议员一半，总理在 48 小时内请总统解散议会，总统须在十天内解散。",
+    "en": "If fewer than half of all members vote for it, the Prime Minister asks the President within 48 hours to dissolve the Assembly, and the President does so within ten days."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "AL-11"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 140,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AL-07"
+   ],
+   "cite": {
+    "article": "neni 96",
+    "quote": "Kur Kuvendi nuk arrin të zgjedhë Kryeministrin e ri, Presidenti i Republikës shpërndan Kuvendin.",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在议会选不出总理时，条文写他解散，没有写可以不解散。",
+    "en": "Only when the Assembly fails to elect a Prime Minister; the text says he dissolves it and gives no option not to."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "AL-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "信任案没过，总理提出请求，总统须在十天内解散。",
+    "en": "After a failed confidence motion the Prime Minister asks and the President must dissolve within ten days."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "cite": {
+    "article": "neni 87",
+    "quote": "Kuvendi shpërndahet",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "五次表决仍选不出总统时。",
+    "en": "When five votes fail to elect a President."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "AL-07"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "AL-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "headNotElected",
+   "basis": "law",
+   "claims": [
+    "AL-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "选不出总统。",
+    "en": "No President is elected."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3,
+    "max": 37
+   },
+   "basis": "law",
+   "claims": [
+    "AL-E01"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "AL-E03"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ],
+   "note": {
+    "zh": "条文只写一次投票。",
+    "en": "The text provides for one vote only."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "AL-E03"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "AL-E03"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "AL-E02",
+    "AL-E04"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "AL-E02"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 140,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AL-15"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、64至71条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45 and 64 to 71 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、64至71条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45 and 64 to 71 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第45、64至71条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 45 and 64 to 71 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AL-14"
+   ]
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第71条列了任期终止的情形，没有写谁能以决定免去议员。",
+    "en": "Article 71 lists when a seat ends; nobody can dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 70",
+    "quote": "Kuvendi vendos për dërgimin e çështjes në Gjykatën Kushtetuese, e cila konstaton papajtueshmërinë",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "认定议员违反不得从国家财产获利等不相容规定。",
+    "en": "It finds that a member breached the incompatibility rules, such as profiting from state property."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 71",
+    "quote": "kur dënohet me vendim gjyqësor të formës së prerë për kryerjen e një krimi",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "终审定罪、无故缺席连续六个月以上等，条文写任期即告终止，没有写由谁决定。",
+    "en": "On final conviction for a crime, unjustified absence of over six months in a row and the like, the text says the seat ends and names no one to decide."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "AL-17"
+   ],
+   "note": {
+    "zh": "只能退一次；修宪法律不能退。",
+    "en": "Only once; amending laws cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AL-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "AL-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "AL-16"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "AL-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两万名选民。",
+    "en": "20,000 voters."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AL-18"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "AL-19"
+   ]
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "AL-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五分之一议员。",
+    "en": "At least one fifth of members."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AL-24"
+   ]
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumOnRequest",
+   "basis": "law",
+   "claims": [
+    "AL-24"
+   ],
+   "cite": {
+    "article": "neni 177",
+    "quote": "Amendamenti kushtetues i miratuar i nënshtrohet referendumit, kur këtë e kërkon një e pesta e të gjithë anëtarëve të Kuvendit.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "五分之一议员要求就要公投；议会也可以全体三分之二决定交公投。",
+    "en": "One fifth of members may demand it; the Assembly may also refer the draft by two thirds of all members."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 113",
+    "quote": "Organet e njësive të qeverisjes vendore nxjerrin urdhëresa, vendime dhe urdhra.",
+    "source": "kushtetuta"
+   },
+   "note": {
+    "zh": "只在本地有效（第116条第2款），须依法律发布（第118条）。大区议会由各市镇派人组成，两级都有这项权力。",
+    "en": "They apply only locally (Article 116(2)) and must be based on law (Article 118). Regional councils are made up of delegates from the municipalities; both levels have this power."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "takeoverControl",
+   "basis": "law",
+   "claims": [
+    "AL-22"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 173",
+    "quote": "Kuvendi, me kërkesë të Këshillit të Ministrave, mund të vendosë në një pjesë ose në të gjithë territorin e shtetit gjendjen e jashtëzakonshme",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 171",
+    "quote": "Presidenti i Republikës, me kërkesë të Këshillit të Ministrave, shpall gjendjen e luftës.",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "遭武装侵略时。他须在 48 小时内把命令交议会，由全体议员过半数决定（第172条）。",
+    "en": "On armed aggression. He submits the decree to the Assembly within 48 hours, which decides by a majority of all members (Article 172)."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 171",
+    "quote": "Kuvendi, me propozim të Presidentit të Republikës, shpall gjendjen e luftës",
+    "source": "kushtetuta"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有外来威胁，或条约规定共同防御时。",
+    "en": "On external threat or where a treaty requires common defence."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 172",
+    "quote": "Kuvendi merr në shqyrtim menjëherë dhe vendos me shumicën e të gjithë anëtarëve për dekretin e Presidentit.",
+    "source": "kushtetuta"
+   }
+  },
+  {
+   "obj": "emergencyDisaster",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "neni 174",
+    "quote": "Këshilli i Ministrave mund të vendosë, për një periudhë jo më të gjatë se 30 ditë, gjendjen e fatkeqësisë natyrore",
+    "source": "kushtetuta"
+   }
+  }
+ ]
+}

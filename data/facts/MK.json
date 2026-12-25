@@ -1,0 +1,1582 @@
+{
+ "country": "MK",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "北马其顿",
+   "en": "North Macedonia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "政府总理",
+   "en": "President of the Government"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（立法机关）",
+   "en": "Assembly as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "议会",
+   "en": "Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "members",
+   "partOf": "soleChamber",
+   "zh": "国内六个选区的议席",
+   "en": "Seats from the six districts in the country"
+  },
+  {
+   "id": "soleChamberSeatsAbroad",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "国外选区的议席",
+   "en": "Seats from the district abroad"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会三分之二通过",
+   "en": "Two-thirds vote of the Assembly"
+  },
+  {
+   "id": "amendmentByDoubleMajority",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "三分之二通过，并须非多数族群议员过半数",
+   "en": "Two-thirds vote including a majority of members from communities not in the majority"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 8",
+    "quote": "локалната самоуправа",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第8条把地方自治列为宪法秩序的基本价值。没有写联邦或单一制；第3条只说领土不可分。",
+    "en": "Article 8 lists local self-government among the fundamental values of the constitutional order. The text does not say federal or unitary; Article 3 only calls the territory indivisible."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Амандман XXXIII",
+    "quote": "заменуваат со зборовите: „Република Северна Македонија“",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "看国名。",
+    "en": "From the name of the state."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "MK-09"
+   ],
+   "cite": {
+    "article": "член 88",
+    "quote": "Владата на Република Македонија е носител на извршната власт.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "MK-22"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MK-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全文检索，没有写普通法院可以自己不适用违宪法律。",
+    "en": "Searched the whole text; nothing lets ordinary courts set aside an unconstitutional law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 50",
+    "quote": "Секој граѓанин може да се повика на заштита на слободите и правата утврдени со Уставот пред судовите и пред Уставниот суд",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "MK-18"
+   ],
+   "cite": {
+    "article": "член 50",
+    "quote": "Секој граѓанин може да се повика на заштита на слободите и правата утврдени со Уставот пред судовите и пред Уставниот суд",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "第110条把宪法法院保护的权利限于信仰、良心、思想表达、政治结社和禁止歧视。",
+    "en": "Article 110 limits the rights protected by the Constitutional Court to belief, conscience, expression, political association and non-discrimination."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 77",
+    "quote": "Народниот правобранител ги штити уставните и законските права на граѓаните",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公民权利保护官，保护公民免受行政机关侵害，修正案十一又加上保护族群不受歧视。",
+    "en": "The Ombudsman protects citizens against the administration; Amendment XI adds protection of communities against discrimination."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 60",
+    "quote": "Народната банка е самостојна и одговорна за стабилноста на валутата",
+    "source": "ustav"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "MK-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法委员会。",
+    "en": "The Judicial Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MK-17"
+   ],
+   "cite": {
+    "article": "член 79",
+    "quote": "Претседателот на Република Македонија ја претставува Ре- публиката.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "全文没有“国家元首”一词。他对外代表国家、签署公布法律的命令、接受外国使节的国书、授予勋章。",
+    "en": "The text never says head of state. He represents the country, signs the decrees promulgating laws, receives foreign credentials and confers honours."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ],
+   "note": {
+    "zh": "第二轮也没选出时，整个选举重来。",
+    "en": "If the second round also fails, the whole election is repeated."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "registeredVoters",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ],
+   "cite": {
+    "article": "Амандман XXXI",
+    "quote": "За претседател е избран кандидатот кој добил мнозинство гласови од избирачите кои гласале, доколку гласале повеќе од 40% од избирачите.",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "第二轮投票率须超过 40%。",
+    "en": "Turnout in the second round must exceed 40%."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ],
+   "cite": {
+    "article": "член 80",
+    "quote": "За претседател на Републиката исто лице може да биде из- брано најмногу два пати.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ],
+   "cite": {
+    "article": "член 80",
+    "quote": "За претседател на Републиката исто лице може да биде из- брано најмногу два пати.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第82、87条只写去世、辞职、不能履职和宪法法院认定责任，没有人能以一人决定免去总统。",
+    "en": "Articles 82 and 87 only cover death, resignation, incapacity and a finding by the Constitutional Court; no single person can dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "MK-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体法官三分之二认定有责任，总统职务即依宪法终止。",
+    "en": "If two thirds of all judges find responsibility, the office ends by force of the Constitution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MK-02"
+   ],
+   "note": {
+    "zh": "须全体议员三分之二。",
+    "en": "By two thirds of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "MK-24"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "MK-07"
+   ],
+   "cite": {
+    "article": "член 89",
+    "quote": "Владата ја сочинуваат претседател и министри.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "政府由总理和部长组成；由他提出政府人选和施政纲领。",
+    "en": "The Government consists of its President and ministers; he proposes its members and programme."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ],
+   "note": {
+    "zh": "议会对组阁人提出的整个政府一并表决。",
+    "en": "The Assembly votes on the whole Government proposed by the nominee."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第90条没有写第一次没选出时怎么办，也没有写最多表决几次。",
+    "en": "Article 90 does not say what follows if the first vote fails, nor how many votes may be held."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "nominators",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MK-03"
+   ],
+   "note": {
+    "zh": "必须交给在议会占多数的政党的候选人。",
+    "en": "He must entrust the candidate of the party or parties with a majority in the Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第88至94条没有写年数。议会解散时政府任期终止。",
+    "en": "Articles 88 to 94 give no years. The Government’s mandate ends when the Assembly is dissolved."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ],
+   "note": {
+    "zh": "由议会选举，没有任命手续。",
+    "en": "Elected by the Assembly; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第92、93条只写不信任、辞职、死亡和议会解散，没有人能以一人决定免去总理。",
+    "en": "Articles 92 and 93 only cover no confidence, resignation, death and dissolution; no single person can dismiss the head of the Government."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MK-05",
+    "MK-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MK-05",
+    "MK-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MK-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "MK-05",
+    "MK-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第92条没有要求同时选出接任人。",
+    "en": "Article 92 does not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MK-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 20,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "MK-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "MK-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "MK-08"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 120,
+    "max": 123
+   },
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "宪法写 120 至 140 席；选举法典定为 120 至 123 席。",
+    "en": "The Constitution sets 120 to 140; the Electoral Code sets 120 to 123."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MK-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只有议会自己，须全体议员过半数。",
+    "en": "Only the Assembly itself, by a majority of all members."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 20,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "条文只写一次投票。",
+    "en": "Only one vote is provided for."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "选举法典第4、127条写了分席办法，没有写名单最少要得多少票。",
+    "en": "Articles 4 and 127 of the Electoral Code set out how seats are shared and give no minimum vote for a list."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "国内选民和国外选民分别在自己的选区投票，各自分席。",
+    "en": "Voters in the country and abroad vote in their own districts, and each district shares its own seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "closedOrder",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 120,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第62、65条写议员不能被召回，只能依法定情形终止或由议会剥夺，没有写谁能以一人决定免去。",
+    "en": "Articles 62 and 65 say members cannot be recalled; a seat ends in listed cases or by decision of the Assembly, and no single person can dismiss a member."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 65",
+    "quote": "Одземањето на мандатот го утврдува Собранието со двотретинско мнозинство гласови од вкупниот број пратеници.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因犯罪不配任职，或无故缺席超过六个月，议会可以三分之二多数剥夺资格。",
+    "en": "The Assembly may withdraw a seat by two thirds for an offence making the member unworthy or for unjustified absence of over six months."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Изборен законик, член 152",
+    "quote": "Мандатот на пратеникот му престанува со денот на настанувањето на условите од ставот (1) алинеи 2, 3, 4 и 5 на овој член, а Собранието тоа го констатира на првата наредна седница.",
+    "source": "ik"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判的罪法定刑五年以上、职务不相容、丧失行为能力等，当天即终止。",
+    "en": "The seat ends at once on conviction for an offence punishable by at least five years, incompatibility, loss of legal capacity and the like."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "国外合为一个选区，最多选三名；票数不够就少选。",
+    "en": "All places abroad form one district electing up to three; fewer if the votes fall short."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "条文只写一次投票。",
+    "en": "Only one vote is provided for."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 1,
+    "of": "otherVoteBase"
+   },
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "cite": {
+    "article": "Изборен законик, член 4",
+    "quote": "освоила најмалку онолкав број на гласови со кои што е избран пратеник со најмал број на гласови во изборните единици",
+    "source": "ik"
+   },
+   "note": {
+    "zh": "不是百分比：名单得票至少要等于上一次议会选举中国内当选议员的最低得票数；第二席、第三席要更多。",
+    "en": "Not a percentage: a list needs at least the lowest number of votes with which a member was elected in the country at the last parliamentary election; more for the second and third seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ],
+   "note": {
+    "zh": "国内选民和国外选民分别在自己的选区投票，各自分席。",
+    "en": "Voters in the country and abroad vote in their own districts, and each district shares its own seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "closedOrder",
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MK-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第22、62至65条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 22 and 62 to 65 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MK-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第62、65条写议员不能被召回，只能依法定情形终止或由议会剥夺，没有写谁能以一人决定免去。",
+    "en": "Articles 62 and 65 say members cannot be recalled; a seat ends in listed cases or by decision of the Assembly, and no single person can dismiss a member."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 65",
+    "quote": "Одземањето на мандатот го утврдува Собранието со двотретинско мнозинство гласови од вкупниот број пратеници.",
+    "source": "ustav"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因犯罪不配任职，或无故缺席超过六个月，议会可以三分之二多数剥夺资格。",
+    "en": "The Assembly may withdraw a seat by two thirds for an offence making the member unworthy or for unjustified absence of over six months."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsAbroad",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Изборен законик, член 152",
+    "quote": "Мандатот на пратеникот му престанува со денот на настанувањето на условите од ставот (1) алинеи 2, 3, 4 и 5 на овој член, а Собранието тоа го констатира на првата наредна седница.",
+    "source": "ik"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判的罪法定刑五年以上、职务不相容、丧失行为能力等，当天即终止。",
+    "en": "The seat ends at once on conviction for an offence punishable by at least five years, incompatibility, loss of legal capacity and the like."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "MK-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "MK-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "MK-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "MK-15"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "MK-15"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少一万名选民。",
+    "en": "At least 10,000 voters."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MK-17"
+   ],
+   "note": {
+    "zh": "公布令由总统和议长共同签署。",
+    "en": "The decree is signed by the President of the Republic and the President of the Assembly."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "MK-18"
+   ],
+   "cite": {
+    "article": "член 112",
+    "quote": "Уставниот суд ќе укине или поништи закон ако утврди дека не е во согласност со Уставот.",
+    "source": "ustav"
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "note": {
+    "zh": "第130、131条把步骤列全，没有公投。",
+    "en": "Articles 130 and 131 set out all the steps, with no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByDoubleMajority",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "note": {
+    "zh": "其中还要有非多数族群议员的过半数。",
+    "en": "It must include a majority of the members from communities not in the majority."
+   }
+  },
+  {
+   "obj": "amendmentByDoubleMajority",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ],
+   "note": {
+    "zh": "第130、131条把步骤列全，没有公投。",
+    "en": "Articles 130 and 131 set out all the steps, with no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByDoubleMajority",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "序言、地方自治各条、第131条和各族群权利的规定",
+    "en": "The Preamble, the articles on local self-government, Article 131 and provisions on the rights of communities"
+   },
+   "basis": "law",
+   "claims": [
+    "MK-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MK-21"
+   ],
+   "cite": {
+    "article": "Закон за локалната самоуправа, член 7",
+    "quote": "Општината го уредува вршењето на своите надлежности со статутот и други прописи.",
+    "source": "lokalna25"
+   },
+   "note": {
+    "zh": "宪法只写市镇独立行使权限，制定规章的权力写在地方自治法里。",
+    "en": "The Constitution only says municipalities exercise their powers independently; the power to make rules is in the Law on Local Self-Government."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [
+    "MK-21"
+   ],
+   "cite": {
+    "article": "член 115",
+    "quote": "надзорот над законитоста на неј- зината работа го врши Републиката",
+    "source": "ustav"
+   },
+   "complete": true
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "takeoverControl",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Закон за локалната самоуправа, член 76",
+    "quote": "ќе донесе решение за распуштање на советот по сила на закон",
+    "source": "lokalna25"
+   },
+   "complete": true,
+   "note": {
+    "zh": "列明情形下政府解散市镇议会，之后重新选举。",
+    "en": "In listed cases the Government dissolves the council and new elections follow."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 125",
+    "quote": "Одлуката со која се утврдува постоењето на вонредна состој- ба се донесува со двотретинско мнозинство гласови од вкупниот број пратеници и има важност најмногу 30 дена.",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "议会不能开会时由总统决定，之后交议会确认。",
+    "en": "If the Assembly cannot meet, the President decides and the Assembly confirms later."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "член 124",
+    "quote": "Воена состојба прогласува Собранието со двотретинско мно- зинство гласови од вкупниот број пратеници",
+    "source": "ustav"
+   },
+   "note": {
+    "zh": "议会不能开会时由总统决定，之后交议会确认。",
+    "en": "If the Assembly cannot meet, the President decides and the Assembly confirms later."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1884 @@
+{
+ "country": "PH",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "菲律宾",
+   "en": "Philippines"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府（总统和各部部长）",
+   "en": "Government (the president and department heads)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "congress",
+   "zh": "国会",
+   "en": "Congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "House of Representatives"
+  },
+  {
+   "id": "houseDistrict",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "representatives",
+   "zh": "众议院选区席位",
+   "en": "House district seats"
+  },
+  {
+   "id": "housePartyList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "representatives",
+   "zh": "众议院政党名单席位",
+   "en": "House party-list seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "partOf": "parliament",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senate",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "参议院席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localGovernments",
+   "zh": "省、市、镇和描笼涯",
+   "en": "Provinces, cities, municipalities and barangays"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "supremeCourt",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国会提出，再经公投",
+   "en": "Proposed by Congress, then a plebiscite"
+  },
+  {
+   "id": "amendmentByConvention",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "制宪会议提出，再经公投",
+   "en": "Proposed by a constitutional convention, then a plebiscite"
+  },
+  {
+   "id": "amendmentByInitiative",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "选民请愿提出，再经公投",
+   "en": "Proposed by voters’ petition, then a plebiscite"
+  },
+  {
+   "id": "unitsAutonomous",
+   "class": "territorialUnit",
+   "zh": "自治区",
+   "en": "Autonomous regions"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "戒严（第七条第18款）",
+   "en": "Martial law (Article VII, Section 18)"
+  },
+  {
+   "id": "emergencyHabeas",
+   "class": "emergencyRegime",
+   "zh": "中止人身保护令（第七条第18款）",
+   "en": "Suspension of the writ of habeas corpus (Article VII, Section 18)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. II, Sec. 25",
+    "quote": "The State shall ensure the autonomy of local governments.",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "写在原则一章。全文没有写联邦或单一制。",
+    "en": "Stated in the chapter on principles. The text does not call the country federal or unitary."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. II, Sec. 1",
+    "quote": "republican State. Sovereignty resides in the people",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "PH-02"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "PH-23"
+   ],
+   "cite": {
+    "article": "Art. IX-C, Sec. 6",
+    "quote": "A free and open party system shall be allowed to evolve according to the free choice of the people",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "原文写允许自由、开放的政党制度发展，没有直接写人人可以组党。登记条件另写。",
+    "en": "The text lets a free and open party system evolve; it does not say in so many words that anyone may found a party. Registration conditions are set separately."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "PH-17"
+   ],
+   "cite": {
+    "article": "Art. VIII, Sec. 5(2)(a)",
+    "quote": "final judgments and orders of lower courts in: (a) All cases in which the constitutionality or validity of any treaty, international or executive agreement, law",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "下级法院可以先判断，条文没有限定级别。最高法院可以复审，并由全体法官审理。",
+    "en": "Lower courts may rule first and no level is specified. The Supreme Court can review and hears such cases with all its judges."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VIII, Sec. 1",
+    "quote": "settle actual controversies involving rights which are legally demandable and enforceable",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. XIII, Sec. 18(1)",
+    "quote": "Investigate, on its own or on complaint by any party, all forms of human rights violations involving civil and political rights",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权委员会受理投诉并调查。监察专员也受理对公职人员的投诉。",
+    "en": "The Commission on Human Rights investigates on complaint. The Ombudsman also acts on complaints against officials."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. III, Sec. 4",
+    "quote": "petition the government for redress of grievances",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只写请愿的权利，没有写机关怎样答复。",
+    "en": "The text gives the right to petition without saying how it must be answered."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. IX-D, Sec. 2(1)",
+    "quote": "The Commission on Audit shall have the power, authority, and duty to examine, audit, and settle all accounts",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计委员会。",
+    "en": "Commission on Audit."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. XI, Sec. 12",
+    "quote": "shall act promptly on complaints filed in any form or manner against public officials or employees of the Government",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员。",
+    "en": "Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. XI, Sec. 5",
+    "quote": "There is hereby created the independent Office of the Ombudsman",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "也由监察专员办公室调查公职人员违法失职。",
+    "en": "Also the Office of the Ombudsman, which investigates misconduct by officials."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. XIII, Sec. 17(1)",
+    "quote": "independent office called the Commission on Human Rights",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人权委员会。",
+    "en": "Commission on Human Rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. XII, Sec. 20",
+    "quote": "an independent central monetary authority",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文要求国会设立独立的中央货币机构。",
+    "en": "The text requires Congress to set up an independent central monetary authority."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VIII, Sec. 8(1)",
+    "quote": "A Judicial and Bar Council is hereby created under the supervision of the Supreme Court",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法与律师理事会，提出法官人选。",
+    "en": "Judicial and Bar Council, which nominates judges."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "PH-23"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "选举委员会。另有文官委员会管理公务员，不在这几类里。",
+    "en": "Commission on Elections. A Civil Service Commission also exists and falls outside these functions."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "PH-16",
+    "PH-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "检索宪法全文，没有用“国家元首”一词。按职能判断：签署法案，任命部长和大使。",
+    "en": "A search of the whole constitution finds no use of the term head of state. Judged by function: signs bills, appoints department heads and ambassadors."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "PH-02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ],
+   "note": {
+    "zh": "最高票并列时，由国会两院分别投票，从中选一人。",
+    "en": "If the top candidates tie, both houses of Congress, voting separately, choose one of them."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PH-20"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ],
+   "note": {
+    "zh": "条文写不得再次当选。",
+    "en": "The text bars any reelection."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "partialTermCounts",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ],
+   "note": {
+    "zh": "只有接任后做满四年以上的才算，以后不能再当选。",
+    "en": "Only if a successor has served more than four years; that person cannot then be elected."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-08",
+    "PH-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第七条第8、11款和第十一条第1至3款，没有人能以一纸决定免去总统，只有弹劾。",
+    "en": "Read Article VII, Sections 8 and 11, and Article XI, Sections 1–3: nobody can remove the president by a single decision; there is only impeachment."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "PH-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PH-07"
+   ],
+   "note": {
+    "zh": "至少三分之一的全体众议员。",
+    "en": "At least a third of all House members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PH-08"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "PH-05"
+   ],
+   "note": {
+    "zh": "副总统接任，做完剩下的任期。两职都空缺时由参议院议长代行，再后是众议院议长。",
+    "en": "The vice-president succeeds for the rest of the term. If both posts are vacant, the Senate president acts, then the House speaker."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-02"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-13"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有不信任投票的条文。",
+    "en": "A search of the whole constitution finds no vote of no confidence."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PH-03",
+    "PH-04"
+   ],
+   "note": {
+    "zh": "由两院议员组成的任命委员会同意，不经全院表决。",
+    "en": "Consent comes from the Commission on Appointments, made up of members of both houses, not from a full vote."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PH-10"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有解散国会或任何一院的条文。",
+    "en": "A search of the whole constitution finds no provision for dissolving Congress or either house."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11",
+    "PH-E07"
+   ],
+   "note": {
+    "zh": "宪法只写众议院不超过250席、法律可以另定。2025年用的是254席，选举委员会第11050号决议只读到民间网站的扫描件。",
+    "en": "The constitution only caps the House at 250 unless law sets another number. The 2025 election used 254. The election commission’s Resolution No. 11050 was read only as a scan on a private website."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01"
+   ],
+   "note": {
+    "zh": "存档里是每个选区一席。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy has one seat per district. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01"
+   ],
+   "note": {
+    "zh": "存档里是选一名参选人。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy has voters choose one candidate. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01"
+   ],
+   "note": {
+    "zh": "存档里是选区一票、名单一票。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy gives one vote for the district and one for a list. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E02"
+   ],
+   "note": {
+    "zh": "存档里是得票最多的当选。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy the candidate with most votes wins. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E02"
+   ],
+   "note": {
+    "zh": "存档里只投一轮。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy has a single round. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "groupLink",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01",
+    "PH-E03"
+   ],
+   "note": {
+    "zh": "存档里两种席位分开算。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy the two kinds of seat are counted separately. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PH-20"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第7款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 7: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第7款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 7: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第13、16、17款，没有人能以一纸决定免去议员。",
+    "en": "Read Article VI, Sections 13, 16 and 17: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 16(3)",
+    "quote": "with the concurrence of two-thirds of all its Members, suspend or expel a Member",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院全体议员三分之二同意才能除名。",
+    "en": "Expulsion needs two thirds of all members of the house."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ],
+   "cite": {
+    "article": "Art. VI, Sec. 17",
+    "quote": "which shall be the sole judge of all contests relating to the election, returns, and qualifications of their respective Members",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院选举裁判庭，由三名最高法院法官和六名议员组成，裁决当选和资格争议。",
+    "en": "The house’s electoral tribunal, three Supreme Court judges and six members, which decides disputes over election and qualifications."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 13",
+    "quote": "during his term without forfeiting his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "任期内担任政府其他职务的，丧失席位。",
+    "en": "Holding another government post during the term forfeits the seat."
+   }
+  },
+  {
+   "obj": "houseDistrict",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11",
+    "PH-E03",
+    "PH-E07"
+   ],
+   "note": {
+    "zh": "宪法写占众议院的20%。2025年用的是63席，选举委员会第11050号决议只读到民间网站的扫描件。",
+    "en": "The constitution sets 20% of the House. The 2025 election used 63. The election commission’s Resolution No. 11050 was read only as a scan on a private website."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E03"
+   ],
+   "note": {
+    "zh": "存档里是全国合在一起算。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy counts the whole country together. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E04"
+   ],
+   "note": {
+    "zh": "存档里是只能选一张名单，不能挑人。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy voters pick one list and cannot choose people on it. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01"
+   ],
+   "note": {
+    "zh": "存档里是选区一票、名单一票。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy gives one vote for the district and one for a list. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E03"
+   ],
+   "note": {
+    "zh": "存档里只投一轮。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy has a single round. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "groupLink",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E01",
+    "PH-E03"
+   ],
+   "note": {
+    "zh": "存档里两种席位分开算。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy the two kinds of seat are counted separately. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E06"
+   ],
+   "note": {
+    "zh": "存档里先给保证席，再按得票比例和名次分，每张名单最多三席。最高法院2009年和2020年的判决也只读到存档。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy guaranteed seats come first, then the rest go by vote share and rank, with at most three per list. The Supreme Court rulings of 2009 and 2020 were also read only in archived copies. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E03",
+    "PH-E06"
+   ],
+   "note": {
+    "zh": "存档里得票2%的名单保证有一席，没到2%的也能分到剩下的席位。最高法院2009年和2020年的判决也只读到存档。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy a list with 2% is guaranteed a seat, and lists below 2% can still get remaining seats. The Supreme Court rulings of 2009 and 2020 were also read only in archived copies. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PH-20"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第7款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 7: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第7款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 7: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第13、16、17款，没有人能以一纸决定免去议员。",
+    "en": "Read Article VI, Sections 13, 16 and 17: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 16(3)",
+    "quote": "with the concurrence of two-thirds of all its Members, suspend or expel a Member",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院全体议员三分之二同意才能除名。",
+    "en": "Expulsion needs two thirds of all members of the house."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ],
+   "cite": {
+    "article": "Art. VI, Sec. 17",
+    "quote": "which shall be the sole judge of all contests relating to the election, returns, and qualifications of their respective Members",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院选举裁判庭，由三名最高法院法官和六名议员组成，裁决当选和资格争议。",
+    "en": "The house’s electoral tribunal, three Supreme Court judges and six members, which decides disputes over election and qualifications."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 13",
+    "quote": "during his term without forfeiting his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "任期内担任政府其他职务的，丧失席位。",
+    "en": "Holding another government post during the term forfeits the seat."
+   }
+  },
+  {
+   "obj": "housePartyList",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "basis": "law",
+   "claims": [
+    "PH-11"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 24,
+   "basis": "law",
+   "claims": [
+    "PH-10"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有解散国会或任何一院的条文。",
+    "en": "A search of the whole constitution finds no provision for dissolving Congress or either house."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 12,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senate",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senate",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 24,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ],
+   "note": {
+    "zh": "存档里是最多选十二人。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy lets voters choose up to twelve. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ],
+   "note": {
+    "zh": "存档里是最多选十二人。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy lets voters choose up to twelve. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ],
+   "note": {
+    "zh": "存档里是得票最多的十二人当选。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "In the archived copy the twelve with most votes win. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ],
+   "note": {
+    "zh": "存档里只投一轮。《综合选举法》和《政党名单制法》只读到互联网档案馆的存档，最高法院电子图书馆到核对日打不开，没有对过。",
+    "en": "The archived copy has a single round. The election code and the party-list act were read only in Internet Archive copies; the Supreme Court E-Library was unreachable on the check date, so they have not been confirmed."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PH-20"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第4款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 4: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第4款，只限制连任，没有限制总届数或累计年数。",
+    "en": "Read Article VI, Section 4: only consecutive terms are limited, not the total number of terms or years."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ]
+  },
+  {
+   "obj": "senate",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第六条第13、16、17款，没有人能以一纸决定免去议员。",
+    "en": "Read Article VI, Sections 13, 16 and 17: nobody can remove a member by a single decision."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 16(3)",
+    "quote": "with the concurrence of two-thirds of all its Members, suspend or expel a Member",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院全体议员三分之二同意才能除名。",
+    "en": "Expulsion needs two thirds of all members of the house."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "PH-21"
+   ],
+   "cite": {
+    "article": "Art. VI, Sec. 17",
+    "quote": "which shall be the sole judge of all contests relating to the election, returns, and qualifications of their respective Members",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院选举裁判庭，由三名最高法院法官和六名议员组成，裁决当选和资格争议。",
+    "en": "The house’s electoral tribunal, three Supreme Court judges and six members, which decides disputes over election and qualifications."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VI, Sec. 13",
+    "quote": "during his term without forfeiting his seat",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "任期内担任政府其他职务的，丧失席位。",
+    "en": "Holding another government post during the term forfeits the seat."
+   }
+  },
+  {
+   "obj": "senate",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "basis": "law",
+   "claims": [
+    "PH-E05"
+   ],
+   "note": {
+    "zh": "每三年改选一半。",
+    "en": "Half every three years."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "PH-16"
+   ],
+   "note": {
+    "zh": "条文写否决并连同理由退回先提出的议院。拨款、税收和关税法案可以只否决个别项目。",
+    "en": "The text says the president vetoes the bill and returns it with objections to the house where it began. In money bills single items may be vetoed."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PH-16"
+   ],
+   "note": {
+    "zh": "两院分别达到。",
+    "en": "Needed in each house separately."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PH-16"
+   ],
+   "note": {
+    "zh": "只限拨款、税收和关税法案。",
+    "en": "Only for appropriation, revenue and tariff bills."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "PH-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "becomesLaw",
+   "basis": "law",
+   "claims": [
+    "PH-16"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第八条第1、4、5款，只写由法院判断和怎样表决，没有写被认定违宪的法律会怎样。",
+    "en": "Read Article VIII, Sections 1, 4 and 5: they cover who rules and by what vote, not what happens to a law found unconstitutional."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. X, Sec. 3",
+    "quote": "allocate among the different local government units their powers, responsibilities, and resources",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法交给国会制定的地方政府法典。宪法自己只写了征税权，那部法典没有收进来。",
+    "en": "Left to the local government code to be enacted by Congress. The constitution itself only grants taxing power; the code has not been collected."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ],
+   "note": {
+    "zh": "没有写两院合并计票还是分开计票。",
+    "en": "The text does not say whether the houses are counted together or separately."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ]
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ],
+   "note": {
+    "zh": "由制宪会议提出。国会只负责召集：全体议员三分之二可以直接召开，过半数可以把要不要召开交给选民。",
+    "en": "Proposed by the convention. Congress only calls it: two thirds of all members may do so directly, and a majority may put the question to voters."
+   }
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ]
+  },
+  {
+   "obj": "amendmentByConvention",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ]
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ],
+   "note": {
+    "zh": "由至少12%的登记选民请愿提出，每个选区至少3%，不经国会表决。五年内最多一次，只能提修正，不能提全面修改。",
+    "en": "Proposed by at least 12% of registered voters, with 3% in every district, and no vote in Congress. At most once in five years, and for amendments only, not a full revision."
+   }
+  },
+  {
+   "obj": "amendmentByInitiative",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PH-24"
+   ]
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. X, Sec. 20",
+    "quote": "the organic act of autonomous regions shall provide for legislative powers over",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "宪法列出九类事项，由国会制定的组织法具体授予。宪法要求设棉兰老穆斯林和科迪勒拉两个自治区，现在设了几个，资料里没有。",
+    "en": "The constitution lists nine subjects, granted in detail by an organic act of Congress. It calls for two regions, in Muslim Mindanao and the Cordilleras; the material does not say how many now exist."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. X, Sec. 18",
+    "quote": "The Congress shall enact an organic act for each autonomous region",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "权限由国会的组织法规定。成立自治区须经当地公投；以后修改组织法要不要公投，宪法没有写。",
+    "en": "Powers are set by an organic act of Congress. Creating a region needs a local plebiscite; the constitution does not say whether later changes to the act do."
+   }
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PH-22"
+   ]
+  },
+  {
+   "obj": "unitsAutonomous",
+   "attr": "residualPower",
+   "state": "stated",
+   "value": "residualToCentre",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. X, Sec. 17",
+    "quote": "not granted by this Constitution or by law to the autonomous regions shall be vested in the National Government",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "he may, for a period not exceeding sixty days, suspend the privilege of the writ of habeas corpus or place the Philippines or any part thereof under martial law",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "限于入侵或叛乱，并且公共安全需要。",
+    "en": "Only on invasion or rebellion and where public safety requires it."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "the Congress may, in the same manner, extend such proclamation or suspension for a period to be determined by the Congress",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总统在四十八小时内向国会报告。国会两院联席，全体议员过半数可以撤销，也可以应总统提议延长。",
+    "en": "The president reports to Congress within forty-eight hours. Congress, voting jointly by a majority of all members, may revoke it or extend it on the president’s initiative."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "for a period not exceeding sixty days",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "emergencyHabeas",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "he may, for a period not exceeding sixty days, suspend the privilege of the writ of habeas corpus or place the Philippines or any part thereof under martial law",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "限于入侵或叛乱，并且公共安全需要。",
+    "en": "Only on invasion or rebellion and where public safety requires it."
+   }
+  },
+  {
+   "obj": "emergencyHabeas",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "the Congress may, in the same manner, extend such proclamation or suspension for a period to be determined by the Congress",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "总统在四十八小时内向国会报告。国会两院联席，全体议员过半数可以撤销，也可以应总统提议延长。",
+    "en": "The president reports to Congress within forty-eight hours. Congress, voting jointly by a majority of all members, may revoke it or extend it on the president’s initiative."
+   }
+  },
+  {
+   "obj": "emergencyHabeas",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 60,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. VII, Sec. 18",
+    "quote": "for a period not exceeding sixty days",
+    "source": "constitution"
+   }
+  }
+ ]
+}

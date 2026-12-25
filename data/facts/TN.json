@@ -1,0 +1,1518 @@
+{
+ "country": "TN",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "突尼斯",
+   "en": "Tunisia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "pres",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "pm",
+   "zh": "政府首脑",
+   "en": "Head of Government"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "gov",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parl",
+   "zh": "议会两院",
+   "en": "The two chambers of Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lower",
+   "zh": "人民代表大会",
+   "en": "Assembly of the Representatives of the People",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputies",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "人民代表",
+   "en": "Assembly members"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "partOf": "parliament",
+   "zh": "全国地区和大区理事会",
+   "en": "National Council of Regions and Districts"
+  },
+  {
+   "id": "membersRegional",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "地区议会选出的席位",
+   "en": "Seats elected by regional councils"
+  },
+  {
+   "id": "membersDistrict",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "大区议会选出的席位",
+   "en": "Seats elected by district councils"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "court",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amend",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "local",
+   "zh": "大区",
+   "en": "Districts"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "总统把修宪草案交公投",
+   "en": "Draft put to a referendum by the President"
+  },
+  {
+   "id": "amendmentByAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "人民代表大会两读通过，不经公投",
+   "en": "Two readings in the Assembly without a referendum"
+  },
+  {
+   "id": "unitsRegional",
+   "class": "territorialUnit",
+   "zh": "地区（省）",
+   "en": "Regions (governorates)"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyException",
+   "class": "emergencyRegime",
+   "zh": "特别措施",
+   "en": "Exceptional measures"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل الرابع",
+    "quote": "تونس دولة موحّدة، ولا يجوز وضع أيّ تشريع يمسّ بوحدتها.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل الثاني",
+    "quote": "نظام الدّولة التّونسيّة هو النّظام الجمهوريّ.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "TN-06"
+   ],
+   "note": {
+    "zh": "第87条的主语是总统，写由政府首脑领导的政府协助。",
+    "en": "The subject of Article 87 is the President, assisted by a government led by the Head of Government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "TN-21"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "TN-18"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "通读了宪法全文142条，没有写普通法院可以认定法律违宪；案件里的抗辩由法院移送宪法法院（第127条）。",
+    "en": "The full text of the constitution (142 articles) was read; no ordinary court may hold a law unconstitutional, and pleas raised in a case are referred to the Constitutional Court (Article 127)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل الخامس والخمسون",
+    "quote": "على كلّ الهيئات القضائيّة أن تحمي هذه الحقوق والحرّيات من أيّ انتهاك.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第124条另写起诉权受保障，没有写专门的权利诉讼。",
+    "en": "Article 124 adds that the right to go to court is guaranteed. No separate rights action is provided."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "TN-18"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل المائة وأربعة وثلاثون",
+    "quote": "تتولّى الهيئة العليا المستقلّة للانتخابات إدارة الانتخابات والاستفتاءات وتنظيمها والإشراف عليها في جميع مراحلها",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "独立最高选举委员会。",
+    "en": "The Independent High Authority for Elections."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "TN-24"
+   ],
+   "cite": {
+    "article": "الفصل المائة وتسعة عشر",
+    "quote": "ويشرف على كلّ صنف من هذه الأقضية مجلس أعلى.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法、行政和财务三类法院各有一个最高委员会。审计法院只在第125条提到，没有专条。",
+    "en": "Judicial, administrative and financial courts each have a supreme council. The Court of Accounts is only mentioned in Article 125 and has no article of its own."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ],
+   "cite": {
+    "article": "الفصل الثّامن والثّمانون",
+    "quote": "رئيس الجمهوريّة هو رئيس الدّولة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第87条写由政府首脑领导政府，所以总统不另填政府首脑。",
+    "en": "Article 87 has the Head of Government lead the government, so the President is not also entered as head of government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ],
+   "cite": {
+    "article": "الفصل 5",
+    "quote": "البالغين من العمر ثماني عشرة سنة كاملة في اليوم السّابق للاقتراع",
+    "source": "elec"
+   },
+   "note": {
+    "zh": "选举法第5条对各种选举用同一条选民规定。",
+    "en": "Article 5 of the election law sets one rule on voters for all elections."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ],
+   "note": {
+    "zh": "连续或间隔都算，辞职也算满一届。",
+    "en": "Consecutive or separate terms both count, and a term ended by resignation counts as a full one."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文142条，没有写谁可以免去总统，也没有弹劾程序。第109条列出缺原因（死亡、辞职、完全失能或其他原因），没有写由谁认定。",
+    "en": "The full text of the constitution (142 articles) was read; nobody is given power to remove the President and there is no impeachment procedure. Article 109 lists the causes of a vacancy (death, resignation, total incapacity or any other cause) without saying who establishes them."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文142条，没有写谁可以免去总统，也没有弹劾程序。第109条列出缺原因（死亡、辞职、完全失能或其他原因），没有写由谁认定。",
+    "en": "The full text of the constitution (142 articles) was read; nobody is given power to remove the President and there is no impeachment procedure. Article 109 lists the causes of a vacancy (death, resignation, total incapacity or any other cause) without saying who establishes them."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TN-06"
+   ],
+   "cite": {
+    "article": "الفصل المائة وثلاثة عشر",
+    "quote": "يسيّر رئيس الحكومة الحكومة وينسّق أعمالها ويتصرّف في دواليب الإدارة.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第87条写政府由政府首脑领导（“يرأسها رئيس حكومة”），第113条写其领导政府、协调政府工作。国家总政策由总统确定（第100条），政府对总统负责（第112条），部长会议平时由总统主持，首脑必要时代为主持（第113条）。",
+    "en": "Article 87 speaks of a Government headed by a Head of Government, and article 113 says that person runs the Government and coordinates its work. The President sets general policy (article 100), the Government answers to the President (article 112), and the President normally chairs the Council of Ministers, with the Head deputising when needed (article 113)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "TN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-05"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文142条，没有写年数。",
+    "en": "The full text of the constitution (142 articles) was read; no number of years is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "TN-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "TN-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TN-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "TN-11",
+    "TN-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任动议以两院全体合计三分之二通过后，首脑递交政府辞呈，由总统接受。同届第二次动议时，总统也可以改为解散议院。",
+    "en": "After a censure motion passes by two thirds of the combined membership, the Head of Government tenders the resignation and the President accepts it. On a second motion in the same term the President may dissolve instead."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "TN-05",
+    "TN-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "TN-05",
+    "TN-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-03"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文142条，任命政府（第101条）没有议会表决这一步。",
+    "en": "The full text of the constitution (142 articles) was read; appointing the government (Article 101) involves no vote in Parliament."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "TN-11",
+    "TN-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "同届第一次动议通过时。",
+    "en": "When a first motion in the term is carried."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "TN-12",
+    "TN-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "同届第二次动议时，由总统选择接受辞职，或解散一院或两院。",
+    "en": "On a second motion in the same term the President chooses between accepting the resignation and dissolving one or both chambers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第115、116条，没有要求先定出接任人。",
+    "en": "Articles 115 and 116 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TN-11"
+   ],
+   "note": {
+    "zh": "两院全体议员合计。",
+    "en": "Of the combined membership of the two chambers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TN-11"
+   ],
+   "note": {
+    "zh": "两院须各有半数议员签署。",
+    "en": "Half the members of each chamber must sign."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TN-07"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 161,
+   "basis": "law",
+   "claims": [
+    "TN-E01"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TN-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在两种情况下：同届第二次不信任动议，或出缺后选出新总统。",
+    "en": "Only in two cases: a second censure motion in the same term, or after a new President is elected to fill a vacancy."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TN-08",
+    "TN-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TN-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TN-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TN-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputies",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "TN-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "TN-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 161,
+   "basis": "law",
+   "claims": [
+    "TN-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文，检索了2014年选举法2025年汇编本，没有届数限制。",
+    "en": "The full constitution was read and the 2025 consolidated text of the 2014 election law searched; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文，检索了2014年选举法2025年汇编本，没有届数限制。",
+    "en": "The full constitution was read and the 2025 consolidated text of the 2014 election law searched; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文，检索了2014年选举法2025年汇编本，没有届数限制。",
+    "en": "The full constitution was read and the 2025 consolidated text of the 2014 election law searched; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-08"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 34",
+    "quote": "حكم قضائي بات",
+    "source": "elec"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第58至66条和选举法第34条，没有人能以决定免去代表。",
+    "en": "Articles 58 to 66 of the constitution and Article 34 of the election law let nobody dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 39 سادسا",
+    "quote": "في صورة تصويت الأغلبيّة المطلقة للمقترعين على سحب الوكالة من النّائب المعنيّ",
+    "source": "elec"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本选区十分之一登记选民联署提出，投票者过半数赞成即失去席位。",
+    "en": "A tenth of the registered voters of the constituency may ask for the vote; the seat is lost if more than half of those voting agree."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 163",
+    "quote": "ويفقد المترشّح المتمتّع بالتّمويل الأجنبي أو مجهول المصدر عضوّيته بالمجلس المنتخب",
+    "source": "elec"
+   },
+   "complete": true,
+   "note": {
+    "zh": "竞选中收受境外或来源不明资金的（第163条），以及被终审剥夺公民和政治权利的（第34条）。",
+    "en": "For foreign or anonymous campaign funding (Article 163), or a final judgment removing civil and political rights (Article 34)."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 77,
+   "basis": "law",
+   "claims": [
+    "TN-E05"
+   ]
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TN-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在两种情况下：同届第二次不信任动议，或出缺后选出新总统。",
+    "en": "Only in two cases: a second censure motion in the same term, or after a new President is elected to fill a vacancy."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "TN-09",
+    "TN-E03",
+    "TN-E04"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "TN-E03"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TN-E03"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TN-E03"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "TN-E03",
+    "TN-E04"
+   ],
+   "note": {
+    "zh": "第10号法令第9条把两组的选举人分开列：一组是地区议会成员，另一组是大区议会成员；第5条不许同时在两级议会任职。宪法第81条只写大区内各地区议会的民选成员互选一人，没有提大区议会。",
+    "en": "Decree-law 10, article 9, lists the electors separately: members of the regional councils for one group, members of the district councils for the other; article 5 bars sitting in more than one council. Article 81 of the Constitution only says the elected members of the regional councils in each district choose one of their number, without mentioning a district council."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "TN-E03"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "TN-E03"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 72,
+   "basis": "law",
+   "claims": [
+    "TN-E03",
+    "TN-E05"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ]
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 38",
+    "quote": "فقدان العضوية بموجب حكم قضائي باتّ يقضي بالحرمان",
+    "source": "reg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第81至86条和第10号法令第38至42条，没有人能以决定免去成员。",
+    "en": "Articles 81 to 86 of the constitution and Articles 38 to 42 of Decree-Law 10 let nobody dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "membersRegional",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 38",
+    "quote": "فقدان العضوية بموجب حكم قضائي باتّ يقضي بالحرمان",
+    "source": "reg"
+   },
+   "note": {
+    "zh": "没有标“已查全”：第41条让撤回委托的规定适用于各级议会和本院，第42条却只列地方、地区和大区三级议会，本院成员能不能被撤回不清楚。",
+    "en": "Not marked complete: Article 41 extends the recall rules to all councils including this chamber, while Article 42 names only local, regional and district councils, so it is unclear whether members of this chamber can be recalled."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "TN-09",
+    "TN-E03",
+    "TN-E04"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ],
+   "note": {
+    "zh": "有竞争时多少票当选，第10号法令第36条没有写；第41条让2014年选举法的规定一并适用，没有说是哪一种选举的。选举委员会2023年第17号、2024年第282号决定没有读到。",
+    "en": "How a contested seat is won: Article 36 of Decree-Law 10 does not say; Article 41 applies the 2014 election law without saying which election’s rules. Authority Decisions 17 of 2023 and 282 of 2024 were not read."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ],
+   "note": {
+    "zh": "投几轮，第10号法令第36条没有写；第41条让2014年选举法的规定一并适用，没有说是哪一种选举的。选举委员会2023年第17号、2024年第282号决定没有读到。",
+    "en": "How many rounds: Article 36 of Decree-Law 10 does not say; Article 41 applies the 2014 election law without saying which election’s rules. Authority Decisions 17 of 2023 and 282 of 2024 were not read."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "listThreshold",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ],
+   "note": {
+    "zh": "当选规则没有查到，不能断定有没有名单门槛。第10号法令第36条没有写；第41条让2014年选举法的规定一并适用，没有说是哪一种选举的。选举委员会2023年第17号、2024年第282号决定没有读到。",
+    "en": "The winning rule was not found, so whether a list threshold exists is unknown. Article 36 of Decree-Law 10 does not say; Article 41 applies the 2014 election law without saying which election’s rules. Authority Decisions 17 of 2023 and 282 of 2024 were not read."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "TN-E03",
+    "TN-E04"
+   ],
+   "note": {
+    "zh": "第10号法令第9条把两组的选举人分开列：一组是地区议会成员，另一组是大区议会成员；第5条不许同时在两级议会任职。宪法第81条只写大区内各地区议会的民选成员互选一人，没有提大区议会。",
+    "en": "Decree-law 10, article 9, lists the electors separately: members of the regional councils for one group, members of the district councils for the other; article 5 bars sitting in more than one council. Article 81 of the Constitution only says the elected members of the regional councils in each district choose one of their number, without mentioning a district council."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "TN-E04"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TN-E04",
+    "TN-E05"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "通读了宪法全文和2023年第10号法令，没有届数限制。",
+    "en": "The full constitution and Decree-Law 10 of 2023 were read; no limit on terms was found."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TN-09"
+   ]
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 38",
+    "quote": "فقدان العضوية بموجب حكم قضائي باتّ يقضي بالحرمان",
+    "source": "reg"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第81至86条和第10号法令第38至42条，没有人能以决定免去成员。",
+    "en": "Articles 81 to 86 of the constitution and Articles 38 to 42 of Decree-Law 10 let nobody dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "membersDistrict",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل 38",
+    "quote": "فقدان العضوية بموجب حكم قضائي باتّ يقضي بالحرمان",
+    "source": "reg"
+   },
+   "note": {
+    "zh": "没有标“已查全”：第41条让撤回委托的规定适用于各级议会和本院，第42条却只列地方、地区和大区三级议会，本院成员能不能被撤回不清楚。",
+    "en": "Not marked complete: Article 41 extends the recall rules to all councils including this chamber, while Article 42 names only local, regional and district councils, so it is unclear whether members of this chamber can be recalled."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "TN-15"
+   ],
+   "note": {
+    "zh": "修宪法律不能退回。",
+    "en": "Laws amending the constitution cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "otherVoteBase"
+   },
+   "basis": "law",
+   "claims": [
+    "TN-15"
+   ],
+   "note": {
+    "zh": "第103条只写“三分之二多数”，没有写按全体、到会还是投票人数算。",
+    "en": "Article 103 only says a two-thirds majority and does not state whether it is counted on all members, those present or votes cast."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "TN-20"
+   ],
+   "note": {
+    "zh": "第133条只写依法处理地方和地区事务，没有写规章权。",
+    "en": "Article 133 only speaks of managing local and regional affairs as the law provides and mentions no regulatory power."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TN-22"
+   ],
+   "note": {
+    "zh": "人民代表大会先以绝对多数决定审议（第137条）；草案本身不交议会表决通过，直接交公投。第二院不参加。",
+    "en": "The Assembly first decides by an absolute majority to take up the draft (Article 137); the draft itself then goes to a referendum without a vote on adoption. The second chamber takes no part."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "TN-22"
+   ],
+   "note": {
+    "zh": "交不交公投由总统决定（第136条）。",
+    "en": "The President decides whether to put the draft to a referendum (Article 136)."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TN-22"
+   ],
+   "note": {
+    "zh": "两读，间隔至少三个月。第二院不参加。",
+    "en": "Two readings at least three months apart. The second chamber takes no part."
+   }
+  },
+  {
+   "obj": "amendmentByAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TN-22"
+   ]
+  },
+  {
+   "obj": "unitsRegional",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "TN-20"
+   ],
+   "note": {
+    "zh": "第133条只写依法处理地方和地区事务，没有写规章权。",
+    "en": "Article 133 only speaks of managing local and regional affairs as the law provides and mentions no regulatory power."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "TN-20"
+   ],
+   "note": {
+    "zh": "第133条只写依法处理地方和地区事务，没有写规章权。",
+    "en": "Article 133 only speaks of managing local and regional affairs as the law provides and mentions no regulatory power."
+   }
+  },
+  {
+   "obj": "emergencyException",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "الفصل السادس والتسعون",
+    "quote": "لرئيس الجمهوريّة، في حالة خطر داهم مهدّد لكيان الجمهوريّة وأمن البلاد واستقلالها، يتعذّر معه السّير العاديّ لدواليب الدّولة، اتّخاذ ما تحتّمه الظّروف من تدابير استثنائيّة",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须先征询政府首脑和两院议长。",
+    "en": "After consulting the Head of Government and the Speakers of both chambers."
+   }
+  }
+ ]
+}

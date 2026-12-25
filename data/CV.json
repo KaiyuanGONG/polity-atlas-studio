@@ -1,0 +1,926 @@
+{
+  "country": "CV",
+  "entities": {
+    "voters": [
+      "Group",
+      "选民",
+      "Voters",
+      "Cidadãos eleitores"
+    ],
+    "president": [
+      "Office",
+      "共和国总统",
+      "President of the Republic",
+      "Presidente da República"
+    ],
+    "pm": [
+      "Office",
+      "总理",
+      "Prime Minister",
+      "Primeiro Ministro"
+    ],
+    "government": [
+      "Body",
+      "政府",
+      "Government",
+      "Governo"
+    ],
+    "assembly": [
+      "Chamber",
+      "国民议会",
+      "National Assembly",
+      "Assembleia Nacional"
+    ],
+    "deputies": [
+      "Group",
+      "国民议会议员",
+      "Deputies",
+      "Deputados"
+    ],
+    "forces": [
+      "Group",
+      "议会内各政治力量",
+      "Political forces represented in the Assembly",
+      "Forças políticas com assento na Assembleia Nacional"
+    ],
+    "court": [
+      "Body",
+      "宪法法院",
+      "Constitutional Court",
+      "Tribunal Constitucional"
+    ],
+    "judges": [
+      "Group",
+      "宪法法院法官",
+      "Constitutional Court judges",
+      "Juízes do Tribunal Constitucional"
+    ],
+    "supreme": [
+      "Body",
+      "最高法院",
+      "Supreme Court of Justice",
+      "Supremo Tribunal de Justiça"
+    ],
+    "district": [
+      "Body",
+      "辖区法院",
+      "District court",
+      "Tribunal de Comarca"
+    ],
+    "candidates": [
+      "Group",
+      "议员候选人",
+      "Candidates for the Assembly",
+      "Candidatos a Deputados"
+    ],
+    "municipalities": [
+      "Group",
+      "市镇",
+      "Municipalities",
+      "Municípios"
+    ],
+    "localRules": [
+      "Function",
+      "地方规章制定权",
+      "Local regulatory authority",
+      "Poder regulamentar próprio"
+    ],
+    "parties": [
+      "Group",
+      "政党",
+      "Political parties",
+      "Partidos políticos"
+    ],
+    "executive": [
+      "Function",
+      "施政与公共行政",
+      "Government policy and administration",
+      "Política geral e Administração Pública"
+    ],
+    "election": [
+      "Procedure",
+      "全国性选举",
+      "National elections",
+      "Eleições nacionais"
+    ],
+    "legislation": [
+      "Procedure",
+      "立法",
+      "Legislation",
+      "Processo legislativo"
+    ],
+    "transition": [
+      "Procedure",
+      "新总理获任并就职",
+      "Appointment and installation of the next Prime Minister",
+      "Nomeação e posse do novo Primeiro Ministro"
+    ],
+    "revision": [
+      "Procedure",
+      "修宪",
+      "Constitutional revision",
+      "Revisão da Constituição"
+    ],
+    "judiciary": [
+      "Body",
+      "法院",
+      "Courts",
+      "Tribunais"
+    ],
+    "speaker": [
+      "Office",
+      "国民议会议长",
+      "President of the National Assembly",
+      "Presidente da Assembleia Nacional"
+    ],
+    "presidency": [
+      "Function",
+      "总统职责",
+      "Presidential functions",
+      "Funções de Presidente da República"
+    ],
+    "presCandidates": [
+      "Group",
+      "总统候选人",
+      "Presidential candidates",
+      "Candidatos a Presidente da República"
+    ],
+    "ministers": [
+      "Group",
+      "部长和国务秘书",
+      "Ministers and secretaries of state",
+      "Ministros e Secretários de Estado"
+    ]
+  },
+  "sources": {
+    "constitution": {
+      "title": "Constituição da República de Cabo Verde — Assembleia Nacional, 4.ª edição",
+      "url": "https://www.wipo.int/wipolex/en/legislation/details/6160",
+      "lang": "pt",
+      "grade": "A",
+      "version": "2.ª revisão ordinária, Lei Constitucional n.º 1/VII/2010, de 3 de maio, retificação no BO n.º 28 de 26 de julho, WIPO Lex 6160",
+      "accessed": "2026-12-23"
+    },
+    "electoral": {
+      "title": "Código Eleitoral — Boletim Oficial, I Série, suplemento ao n.º 9",
+      "url": "https://cne.cv/wp-content/uploads/2020/05/codigo_eleitoral_cv.pdf",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Lei n.º 92/V/99, texto republicado pela Lei n.º 56/VII/2010, de 9 de março",
+      "accessed": "2026-12-23"
+    },
+    "edital2026": {
+      "title": "Comissão Nacional de Eleições · Edital n.º 3/Eleição/2026, mapa com o resultado total da eleição dos Deputados",
+      "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=101625",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Boletim Oficial, II Série, n.º 99, de 29 de maio de 2026",
+      "accessed": "2026-12-24"
+    },
+    "calendario2026": {
+      "title": "Comissão Nacional de Eleições · Deliberação n.º 01/Eleições Legislativas/2026, Calendário Eleitoral",
+      "url": "https://boe.incv.cv/Bulletins/DownloadAct?id=89817",
+      "lang": "pt",
+      "grade": "A",
+      "version": "Boletim Oficial, fevereiro de 2026 · indica o Código Eleitoral com a revisão de 2010 como legislação aplicável",
+      "accessed": "2026-12-24"
+    }
+  },
+  "claims": [
+    {
+      "id": "CV-01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "president",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "境内外登记选民以普遍、直接、秘密投票选出总统。境外票数超过境内票数五分之一时按比例折算至该上限。有效票剔除空白票后须过半，否则前两名决选。任期五年，连续两届后五年内不得竞逐第三届。",
+      "en": "Registered voters at home and abroad elect the President by universal direct secret ballot. Overseas votes are scaled proportionally if they exceed a fifth of the domestic count. A majority of valid non-blank votes is required, otherwise the top two contest a runoff. Terms last five years. Two successive terms bar a third candidacy for five years.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 109.º, 113.º, 114.º n.º 1, 126.º n.º 1 e 134.º n.º 1"
+        ]
+      ],
+      "threshold": "cvValidVotes",
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-02",
+      "s": "supreme",
+      "v": "determinesGroundsForRemoval",
+      "o": "president",
+      "mode": "fact",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统在履职中涉嫌犯罪，由25名议员提议、在任议员三分之二批准，议会请求总检察长提起刑事诉讼。起诉裁定确定后停职，最高法院定罪即免职且不得再当选。总统也可经议会全会向全国宣布辞职，议会知悉时生效，此后十年内不得再参选总统。",
+      "en": "For offences in office, 25 deputies may propose that the Assembly request prosecution by the Prosecutor-General. Two thirds of deputies in office must approve. The President is suspended once the indictment is final. Conviction by the Supreme Court immediately ends the mandate and bars re-election. The President may also resign by addressing the country through the plenary, effective when the Assembly receives the message, and may not stand again for ten years.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 128.º, 132.º n.os 1–3 e 134.º n.º 2"
+        ]
+      ],
+      "threshold": "cvTwoThirds",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-03",
+      "s": "president",
+      "v": "consults",
+      "o": "forces",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统任命总理前须听取在国民议会占有席位的各政治力量的意见。",
+      "en": "Before appointing the Prime Minister the President must hear the political forces represented in the National Assembly.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 135.º n.º 1 i) e 194.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-04",
+      "s": "president",
+      "v": "appoints",
+      "o": "pm",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统任命总理时须考虑选举结果、有无占多数的政治力量以及结盟可能。",
+      "en": "The President appoints the Prime Minister taking account of election results, the existence or absence of a majority political force and possible coalitions or alliances.",
+      "refs": [
+        [
+          "constitution",
+          "Art. 194.º n.º 1"
+        ]
+      ],
+      "after": [
+        "CV-03"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-05",
+      "s": "pm",
+      "v": "submitsProgrammeTo",
+      "o": "assembly",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "政府履职后最多15日内，总理须向国民议会提交经部长会议批准的施政纲领，并同时请求议会仅就总体政策通过信任动议。",
+      "en": "Within 15 days of the Government taking office, the Prime Minister must submit the programme approved by the Council of Ministers to the Assembly and simultaneously seek a vote of confidence solely on general policy.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 191.º, 196.º n.º 2 e 197.º"
+        ]
+      ],
+      "after": [
+        "CV-04"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-06",
+      "s": "assembly",
+      "v": "removesByDenyingConfidence",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "政府未提交纲领或未同时提出信任动议，或信任动议未获通过，政府即须离任。经部长会议决定，政府还可随时就政策方向或重大国家事项请求信任表决，议会开始讨论前可以撤回。",
+      "en": "The Government falls if it fails to submit its programme or the accompanying confidence motion, or if a confidence motion fails. By decision of the Council of Ministers it may also seek confidence at any time on policy or a matter of major national interest, and may withdraw the motion before debate begins.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 180.º c), 200.º n.os 1–2 e 202.º n.º 1 d)–e)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-07",
+      "s": "assembly",
+      "v": "withdrawsConfidenceFrom",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "五分之一议员或任一议会党团可提出有理由的不信任动议。提交后第三日审议，辩论不超过四日。宪法没有为它另定票数，按一般规则以多数票通过，弃权、空白票和废票不计，法律或议事规则可以另作规定。同一届内两次通过，政府即须离任。动议未通过的，签署人在同一年度会期内不得再提。",
+      "en": "One fifth of deputies or any parliamentary group may move a reasoned censure motion. It is considered on the third day after filing, with at most four days of debate. The Constitution sets no special majority for it. Under the general rule more votes in favour than against suffice, leaving out abstentions, blank and invalid votes, unless a law or the rules of procedure provide otherwise. Two successful motions in one legislature bring down the Government. If a motion fails, its signatories may not table another in the same annual session.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 121.º n.os 2–3, 201.º n.os 1–4 e 202.º n.º 1 f)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-08",
+      "s": "president",
+      "v": "dismisses",
+      "o": "government",
+      "mode": "power",
+      "path": "exit",
+      "layer": "law",
+      "zh": "一次不信任动议通过后，总统听取议会内各党和共和国委员会意见即可决定是否解除政府职务。",
+      "en": "After one successful censure motion the President may dismiss the Government after hearing the parties represented in the Assembly and the Council of the Republic.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 135.º n.º 2 c) e 202.º n.º 2"
+        ]
+      ],
+      "after": [
+        "CV-07"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-09",
+      "s": "government",
+      "v": "continuesUntil",
+      "o": "transition",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "新一届议会开始、议会解散、总统接受总理辞职、总理死亡或永久失能，也使政府离任。离任政府留任至新总理获任并就职，其间及议会审议纲领前只处理严格必要的日常事务。",
+      "en": "A new legislature, dissolution, acceptance of the Prime Minister’s resignation, death or permanent incapacity also bring down the Government. It remains until a new Prime Minister is appointed and sworn in. During that interval and before programme review, only strictly necessary routine business is allowed.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 192.º n.os 1–2, 193.º e 202.º n.º 1 a)–c)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-10",
+      "s": "government",
+      "v": "exercises",
+      "o": "executive",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府制定、领导并执行内外总政策，是最高公共行政机关。总理主持部长会议，领导和协调政府工作。",
+      "en": "The Government sets, directs and implements general domestic and foreign policy and heads public administration. The Prime Minister chairs the Council of Ministers and directs and coordinates government activity.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 185.º e 207.º a)–b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-11",
+      "s": "government",
+      "v": "accountableTo",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "role",
+      "layer": "law",
+      "zh": "政府和总理对国民议会负政治责任。副总理、部长对总理负责，并在政府政治责任范围内对议会负责。",
+      "en": "The Government and Prime Minister are politically responsible to the National Assembly. Deputy prime ministers and ministers answer to the Prime Minister and, within the Government’s political responsibility, to the Assembly.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 186.º e 198.º n.os 1–2"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-12",
+      "s": "deputies",
+      "v": "serveIn",
+      "o": "assembly",
+      "mode": "fact",
+      "path": "term",
+      "layer": "law",
+      "zh": "国民议会为一院，宪法定66至72席，选举法定72席。一届五个年度会期，议员自就职至下届议员就职，个人停职或去职除外。解散不立即终止议员任期。",
+      "en": "The single National Assembly has 66 to 72 seats under the Constitution and 72 by statute. A legislature spans five annual sessions. Deputies serve from installation until their successors take office, subject to individual suspension or termination. Dissolution alone does not end their mandates.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 119.º n.º 1, 140.º, 141.º n.º 1, 144.º n.º 3, 150.º, 151.º n.º 1 e 164.º n.º 1"
+        ],
+        [
+          "electoral",
+          "Art. 402.º"
+        ]
+      ],
+      "years": 5,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-13",
+      "s": "president",
+      "v": "dissolves",
+      "o": "assembly",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "发生严重制度危机，几乎没有其他办法保障各机构正常运作时，总统听取议会各党和共和国委员会意见后可以解散议会。议会选出后12个月内、总统任期最后一年、戒严或紧急状态期间及结束后30天内，以及信任或不信任动议提出后到表决后第10天，不得解散。新选举须在解散后90天内举行。",
+      "en": "In a serious institutional crisis with virtually no other way to secure regular functioning, the President may dissolve the Assembly after hearing parliamentary parties and obtaining the opinion of the Council of the Republic. Dissolution is barred within 12 months of the Assembly’s election, in the last year of the President’s term, during a state of siege or emergency and for 30 days afterwards, and from the filing of a confidence or censure motion until the tenth day after the vote. New elections must be held within 90 days.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 108.º n.º 2 b), 135.º n.º 1 e), 143.º n.º 2, 144.º n.º 1 e 254.º n.º 1 a)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review",
+      "days": 90
+    },
+    {
+      "id": "CV-14",
+      "s": "government",
+      "v": "submitsBillsTo",
+      "o": "assembly",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "议员、议会党团、政府和符合法定条件的选民团体均有立法提案权。非政府提案不得增支、减收或以其他方式修改本财政年度预算。",
+      "en": "Deputies, parliamentary groups, the Government and qualifying groups of voters may initiate legislation. Non-government initiatives may not increase spending, reduce revenue or otherwise alter the current fiscal year’s budget.",
+      "refs": [
+        [
+          "constitution",
+          "Art. 157.º n.os 1 e 4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-15",
+      "s": "president",
+      "v": "vetoes",
+      "o": "legislation",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统可在收到送请颁布的文本后30日内行使政治否决权，须附理由退回原通过机关复议。",
+      "en": "The President may exercise a political veto within 30 days of receipt, returning the text to the adopting body with a reasoned request for reconsideration.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 135.º n.º 1 s) e 137.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-16",
+      "s": "president",
+      "v": "promulgates",
+      "o": "legislation",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "总统颁布法律并命令刊登。国民议会在收到退回理由后120日内以在任议员绝对多数确认原决定，总统须在八日内颁布。",
+      "en": "The President promulgates laws and orders publication. If the Assembly reaffirms its decision by an absolute majority of serving deputies within 120 days of receiving the veto message, promulgation is mandatory within eight days.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 135.º n.º 2 b), 137.º n.º 2 e 138.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-17",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "选民每人直选一份选区名单，用顿特法按比例分席，按名单顺序当选。境内选区66席，三个境外选区各两席。",
+      "en": "Each voter directly selects one constituency list. Seats are allocated proportionally by the D’Hondt method in list order. Domestic constituencies have 66 seats and the three overseas constituencies two each.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 104.º–106.º, 115.º n.º 1, 116.º e 141.º n.º 2"
+        ],
+        [
+          "electoral",
+          "Arts. 408.º, 413.º, 414.º n.º 2 e 416.º"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-18",
+      "s": "voters",
+      "v": "useBallot",
+      "o": "election",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "选举日满18岁、在境内外有效登记且无法定失权情形的佛得角公民，可参加总统和国民议会选举。另有国籍本身不使其失去投票资格。",
+      "en": "Cabo Verdean citizens aged 18 by election day, duly registered at home or abroad and not disqualified, may vote in presidential and Assembly elections. Additional nationality alone does not disqualify a voter.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 55.º n.os 2–3 e 95.º n.º 1"
+        ],
+        [
+          "electoral",
+          "Arts. 5.º–7.º, 52.º n.º 2, 369.º e 403.º"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-19",
+      "s": "district",
+      "v": "confirmsEligibility",
+      "o": "candidates",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "具有选民资格且未被法律排除的本国公民可参选议员，由登记政党或联盟提名。辖区法官在提交名单截止后三日内核查程序、文件真伪及资格。收到终局裁定通知后48小时内可向宪法法院上诉。",
+      "en": "Eligible citizen voters may stand for the Assembly on a registered party or coalition list unless disqualified. Within three days of the filing deadline, the district judge checks procedure, document authenticity and eligibility. Final decisions may be appealed to the Constitutional Court within 48 hours of notice.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 95.º n.º 1, 106.º n.os 1 e 3 e 117.º"
+        ],
+        [
+          "electoral",
+          "Arts. 346.º, 350.º, 353.º e 404.º–405.º"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-20",
+      "s": "court",
+      "v": "reviewsLegality",
+      "o": "legislation",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院审查合宪性。颁布前，总统可在收到法律后8日内请求审查；须以特定多数通过的法律，至少15名在任议员或总理也可请求。法院须在20日内答复。颁布后，总统、议长、至少15名议员、总理、总检察长或监察专员可请求抽象审查。法院因违宪拒用规范等裁判可上诉至宪法法院。",
+      "en": "The Constitutional Court reviews constitutionality. Before promulgation the President may refer a law within eight days of receipt and, for laws requiring a qualified majority, so may at least 15 serving deputies or the Prime Minister. The Court has 20 days to rule. Afterwards the President, Speaker, at least 15 deputies, Prime Minister, Prosecutor-General or Ombudsman may request abstract review. Rulings refusing to apply a norm as unconstitutional are among those open to constitutional appeal.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 215.º n.º 1 a), 278.º n.os 1, 3 e 5, 280.º e 281.º n.º 1 a)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-21",
+      "s": "assembly",
+      "v": "elects",
+      "o": "judges",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "宪法法院至少三名法官。专门委员会听证后，须出席议员三分之二赞成，且赞成数须超过在任议员绝对多数。法官任期九年，不得连任，互选院长。",
+      "en": "At least three judges sit on the Constitutional Court. After a specialist committee hearing, election requires two thirds of deputies present, exceeding the absolute majority of deputies in office. Judges serve non-renewable nine-year terms and elect their President.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 181.º n.º 1 a) e 215.º n.os 3–5"
+        ]
+      ],
+      "years": 9,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-22",
+      "s": "municipalities",
+      "v": "conducts",
+      "o": "localRules",
+      "mode": "power",
+      "path": "role",
+      "layer": "law",
+      "zh": "市镇等地方自治单位设民选议会和向其负责的合议执行机关，有独立财政和财产，可在宪法、法律及上级自治单位或监督机关规章范围内制定规章，并可依法获得征税权。国家的行政监督限于检查其是否守法。",
+      "en": "Municipalities and other local authorities have an elected assembly and a collegiate executive answerable to it. They have their own finances and assets, may issue regulations within constitutional, statutory and superior regulatory limits and may have taxing powers under statute. State supervision consists of checking that their organs comply with the law.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 231.º, 233.º n.os 1 e 3, 234.º n.º 1, 235.º e 236.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-23",
+      "s": "judiciary",
+      "v": "ordersDissolutionOf",
+      "o": "parties",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "公民组党、政党合并和结盟无需许可。禁止组建地方性或地区性政党、打算使用颠覆或暴力手段的政党和拥有武装的政党。强制解散须经法院裁判，理由限于严重违反宪法或法律。",
+      "en": "Party creation, merger and coalition require no authorisation. Parties are prohibited if they are regional or local, intend to use subversive or violent means, or have armed forces. Compulsory dissolution requires a judicial decision based on a serious breach of the Constitution or law.",
+      "refs": [
+        [
+          "constitution",
+          "Art. 57.º n.os 1–2, 5 e 8"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-24",
+      "s": "assembly",
+      "v": "votesOn",
+      "o": "revision",
+      "mode": "power",
+      "path": "context",
+      "layer": "law",
+      "zh": "议员发起修宪。上次普通修宪法公布满五年可再普通修宪，在任议员五分之四可随时授权特别修宪。每项修改须在任议员三分之二通过，合为一法，总统不得拒绝颁布。共和政体、普选、法院独立、地方自治和多元政治等不得修改，修宪也不得限制宪法权利。战时、戒严或紧急状态期间不得修宪。",
+      "en": "Deputies initiate revision. Ordinary revision is available five years after publication of the last ordinary revision law. Four fifths of serving deputies may assume extraordinary revision powers at any time. Each change needs two thirds of serving deputies. Changes form one law which the President cannot refuse to promulgate. The republican form, universal suffrage, independent courts, local autonomy and political pluralism, among others, cannot be revised, and constitutional rights cannot be restricted. No revision may take place in wartime or during a state of siege or emergency.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 286.º, 288.º e 290.º–292.º"
+        ]
+      ],
+      "threshold": "cvTwoThirds",
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-25",
+      "s": "presCandidates",
+      "v": "beElectedTo",
+      "o": "president",
+      "mode": "fact",
+      "path": "entry",
+      "layer": "law",
+      "zh": "总统候选人须是原籍佛得角的登记选民，提名时年满35岁，没有其他国籍，此前三年常住国内。候选人由1000至4000名选民提名，最迟在选举前60天向宪法法院提交。",
+      "en": "A presidential candidate must be a registered voter and Cabo Verdean by origin, be aged 35 or over when nominated, hold no other nationality and have lived permanently in the country for the preceding three years. Between 1,000 and 4,000 voters propose the candidacy, which must reach the Constitutional Court at least 60 days before the election.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 95.º n.º 1, 110.º e 111.º"
+        ],
+        [
+          "electoral",
+          "Arts. 370.º, 371.º e 376.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-26",
+      "s": "court",
+      "v": "confirmsEligibility",
+      "o": "presCandidates",
+      "mode": "duty",
+      "path": "entry",
+      "layer": "law",
+      "zh": "提名截止后五日内，宪法法院院长审查总统候选人的手续、文件真伪和资格，驳回没有资格的人。对决定不服，可在24小时内向宪法法院全体会议上诉。",
+      "en": "Within five days of the filing deadline, the President of the Constitutional Court checks the procedure, documents and eligibility of presidential candidates and rejects those who are ineligible. Decisions may be appealed to the full Court within 24 hours.",
+      "refs": [
+        [
+          "electoral",
+          "Arts. 380.º n.os 1, 2 e 4 e 381.º n.º 1"
+        ]
+      ],
+      "after": [
+        "CV-25"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-27",
+      "s": "president",
+      "v": "appoints",
+      "o": "ministers",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "部长和国务秘书由总理提名，总统任命和免职。",
+      "en": "The President appoints and dismisses ministers and secretaries of state on the Prime Minister’s proposal.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 135.º n.º 2 d) e 194.º n.º 2"
+        ]
+      ],
+      "after": [
+        "CV-04"
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-28",
+      "s": "court",
+      "v": "determinesGroundsForRemoval",
+      "o": "president",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统死亡、失能、暂时不能履职或丧失职务，由宪法法院认定。总统离境须事先告知议会，超过15天须经议会批准，议会不在会期时由其常务委员会批准。违反这些规定又没有正当理由的，丧失职务，并不得再参选总统。",
+      "en": "The Constitutional Court establishes the President’s death, incapacity, temporary impediment or loss of office. The President must notify the Assembly before travelling abroad and needs its authorisation, or that of its Standing Committee when it is not sitting, for more than 15 days. Breach without acceptable justification forfeits the office and bars a further candidacy.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 130.º n.os 1, 2 e 4, 134.º n.º 3 e 215.º n.º 1 b)"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-29",
+      "s": "speaker",
+      "v": "temporarilyPerforms",
+      "o": "presidency",
+      "mode": "duty",
+      "path": "exit",
+      "layer": "law",
+      "zh": "总统暂时不能履职、在国外或缺位时，由国民议会议长代理，议长不能代理时由第一副议长代理，直到新总统就职。代理总统不能解散议会、召集全国公投或赦免。缺位后90天内选出新总统，重新起算任期。",
+      "en": "When the President is temporarily unable to act or abroad, or the office is vacant, the President of the National Assembly, or failing that the First Vice-President, takes over until a new President is sworn in. An acting President may not dissolve the Assembly, call a national referendum or grant pardons. A new President is elected within 90 days of a vacancy and begins a new term.",
+      "refs": [
+        [
+          "constitution",
+          "Arts. 126.º n.º 2, 131.º n.º 1 e 139.º n.º 1"
+        ],
+        [
+          "electoral",
+          "Art. 375.º n.º 3"
+        ]
+      ],
+      "days": 90,
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-30",
+      "s": "president",
+      "v": "dissolves",
+      "o": "assembly",
+      "mode": "duty",
+      "path": "context",
+      "layer": "law",
+      "zh": "同一届议会否决两次信任动议，或通过四次不信任动议，议会须解散。",
+      "en": "The Assembly must be dissolved if, within one legislature, it rejects two confidence motions or passes four censure motions.",
+      "refs": [
+        [
+          "constitution",
+          "Art. 143.º n.º 1"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-31",
+      "s": "president",
+      "v": "vetoes",
+      "o": "legislation",
+      "mode": "duty",
+      "path": "role",
+      "layer": "law",
+      "zh": "颁布前，宪法法院认定立法文件含有违宪规范的，总统必须否决，并退回通过它的机关。该机关删去违宪规范，或经在任议员三分之二确认，才可以颁布。",
+      "en": "If the Constitutional Court finds an unconstitutional provision in legislation before promulgation, the President must veto the text and return it to the body that approved it. It can be promulgated only once that body removes the provision or, where applicable, confirms the text by two thirds of deputies in office.",
+      "refs": [
+        [
+          "constitution",
+          "Art. 279.º n.os 3 e 4"
+        ]
+      ],
+      "observedOn": "2026-12-23",
+      "revision": "0.1.0",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-E01",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "国内按岛分选区，圣地亚哥岛分成南北两个，共10个；境外选民分成非洲、美洲、欧洲及其他地区3个选区。2026年选举时，国内各选区选2至19人，境外各选2人。",
+      "en": "At home each island is a constituency, with Santiago divided into north and south, making ten. Voters abroad form three: Africa, the Americas, and Europe with the rest of the world. In the 2026 election constituencies at home had 2 to 19 seats and each one abroad had two.",
+      "refs": [
+        [
+          "electoral",
+          "Arts. 406.º, 408.º e 409.º"
+        ],
+        [
+          "edital2026",
+          "Mapa e lista dos deputados eleitos por círculo"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-E02",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "fact",
+      "path": "context",
+      "layer": "law",
+      "zh": "国内66席按各选区登记选民数分到选区，每区至少2席。选举委员会在投票前65至70天之间公布各区席数。",
+      "en": "The 66 seats at home are distributed among constituencies by registered voters, with at least two each. The National Elections Commission publishes the figures between 65 and 70 days before polling.",
+      "refs": [
+        [
+          "electoral",
+          "Arts. 408.º a 411.º"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    },
+    {
+      "id": "CV-E03",
+      "s": "voters",
+      "v": "directlyElect",
+      "o": "deputies",
+      "mode": "power",
+      "path": "entry",
+      "layer": "law",
+      "zh": "选民在选票上一份名单的方格里画叉，不能选单个候选人。每个选区单独用顿特法分席，没有全国层面的补偿席位。最后一席商数相同的，归得票较少的名单。",
+      "en": "Voters mark a cross beside one list and cannot choose individual candidates. D’Hondt is applied separately in every constituency, with no national compensatory seats. If quotients tie for the last seat, it goes to the list with fewer votes.",
+      "refs": [
+        [
+          "electoral",
+          "Arts. 223.º, n.º 5, 413.º, 414.º, n.º 2, e 416.º"
+        ],
+        [
+          "constitution",
+          "Arts. 115.º, n.º 1, e 116.º"
+        ]
+      ],
+      "observedOn": "2026-12-24",
+      "revision": "0.1.1",
+      "review": "independent-review"
+    }
+  ]
+}

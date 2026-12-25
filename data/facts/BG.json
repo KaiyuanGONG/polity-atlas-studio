@@ -1,0 +1,1447 @@
+{
+ "country": "BG",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "保加利亚",
+   "en": "Bulgaria"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "councilOfMinisters",
+   "zh": "部长会议",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会（立法机关）",
+   "en": "National Assembly as legislature"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "soleChamber",
+   "zh": "国民议会议员席位",
+   "en": "Seats in the National Assembly"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国民议会四分之三通过",
+   "en": "Three quarters of the National Assembly"
+  },
+  {
+   "id": "amendmentByLaterVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国民议会隔期再议，三分之二通过",
+   "en": "Two thirds of the National Assembly at a later reconsideration"
+  },
+  {
+   "id": "amendmentByGrandAssembly",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "大国民议会通过",
+   "en": "Vote of the Grand National Assembly"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "大区",
+   "en": "Regions (oblasti)"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalBodies",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "军事状态或其他紧急状态",
+   "en": "Martial law or other state of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [
+    "BG-22"
+   ],
+   "cite": {
+    "article": "чл. 2, ал. 1",
+    "quote": "Република България е единна държава с местно самоуправление.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [
+    "BG-22"
+   ],
+   "cite": {
+    "article": "чл. 2, ал. 1",
+    "quote": "Република България е единна държава с местно самоуправление.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "同一句写实行地方自治，又写不允许设自治的领土单位。",
+    "en": "The same sentence speaks of local self-government; the article also bars autonomous territorial formations."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 1, ал. 1",
+    "quote": "България е република",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "BG-11"
+   ],
+   "cite": {
+    "article": "чл. 105, ал. 1",
+    "quote": "Министерският съвет ръководи и осъществява вътрешната и външната политика на страната в съответствие с Конституцията и законите.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有“行政权属于”这样一句，按谁决定并执行国家政策认定。",
+    "en": "No sentence vests executive power; this rests on who directs and carries out policy."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "BG-23"
+   ],
+   "note": {
+    "zh": "第11条写政党的作用和禁止的情形，成立办法由法律规定，没有写可以自由成立。",
+    "en": "Article 11 sets out what parties do and which are barred, and leaves their formation to law. It does not say they may be freely formed."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "BG-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "法院认为适用的法律违宪的，提请宪法法院裁判，案件继续审理，终审判决等裁判以后再作（第150条第2款）。没有写法院可以自己不适用。",
+    "en": "A court that doubts a statute refers it to the Constitutional Court; the case goes on, but the final ruling waits (Article 150(2)). No text lets a court set the statute aside itself."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 120, ал. 2",
+    "quote": "Гражданите и юридическите лица могат да обжалват всички административни актове, които ги засягат освен изрично посочените със закон.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第56条另写权利受侵害时有权得到保护，没有写向哪个机关。",
+    "en": "Article 56 also gives a right to protection when rights are breached, without naming the body."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "BG-20"
+   ],
+   "cite": {
+    "article": "чл. 150, ал. 2",
+    "quote": "Всеки съд по искане на страна по делото или по своя инициатива може да сезира Конституционния съд",
+    "source": "const"
+   },
+   "note": {
+    "zh": "由审案法院提请宪法法院，当事人可以要求。",
+    "en": "The court hearing the case refers the question; a party may ask for it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 45",
+    "quote": "Гражданите имат право на жалби, предложения и петиции до държавните органи.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 91, ал. 1",
+    "quote": "Народното събрание избира Сметна палата, която осъществява контрол за изпълнението на бюджета.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 91а, ал. 1",
+    "quote": "Народното събрание избира омбудсман, който се застъпва за правата и свободите на гражданите.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监察专员。条文写它维护公民权利和自由，受不受理申诉由法律规定。",
+    "en": "The Ombudsman. The text says it stands up for citizens’ rights and freedoms; its powers are left to law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "BG-21"
+   ],
+   "cite": {
+    "article": "чл. 129, ал. 1",
+    "quote": "Съдиите, прокурорите и следователите се назначават, повишават, понижават, преместват и освобождават от длъжност от съдийската, съответно прокурорската колегия на Висшия съдебен съвет.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会。",
+    "en": "The Supreme Judicial Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "BG-11"
+   ],
+   "cite": {
+    "article": "чл. 92, ал. 1",
+    "quote": "Президентът е държавен глава.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "turnoutCondition",
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ],
+   "note": {
+    "zh": "首轮须有过半数选民投票。",
+    "en": "More than half of voters must take part in the first round."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BG-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ],
+   "cite": {
+    "article": "чл. 95, ал. 1",
+    "quote": "Президентът и вицепрезидентът могат да бъдат преизбрани на същата длъжност само за още един мандат.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "原文是“只能再当选一届”，没有写“连续”，按总数上限填。",
+    "en": "The text says they may be re-elected for only one more term and does not say consecutive, so it is read as a total cap."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BG-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第97、103条列了离任的情形，没有人能以决定免去总统。",
+    "en": "Articles 97 and 103 list how the term ends early; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "BG-03"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BG-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "BG-03"
+   ],
+   "note": {
+    "zh": "副总统接任到任期结束。",
+    "en": "The Vice President serves out the term."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BG-11"
+   ],
+   "cite": {
+    "article": "чл. 108, ал. 2",
+    "quote": "Министър-председателят ръководи и координира общата политика на правителството и носи отговорност за нея.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BG-04",
+    "BG-05",
+    "BG-06"
+   ],
+   "note": {
+    "zh": "总统最多三次委托人选组阁，成功后提请国民议会选举。每个人选只写表决一次。",
+    "en": "The President may give the task to a candidate up to three times, and each successful one is put to a vote. One vote is written for each."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "fallbackRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BG-07"
+   ],
+   "note": {
+    "zh": "三次都不成的，由总统从列明的现任官员中任命看守总理，并安排新选举。",
+    "en": "If all three attempts fail, the President appoints a caretaker from listed office-holders and calls an election."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第108、111、112条没有写年数。新国民议会选出后，政府向它辞职。",
+    "en": "Articles 108, 111 and 112 give no number of years. The government resigns to each new Assembly."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ],
+   "note": {
+    "zh": "由国民议会选举，没有任命手续。",
+    "en": "Elected by the Assembly; there is no act of appointment."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第84条第6项、第111条只写由国民议会免去或接受辞职。",
+    "en": "Articles 84(6) and 111 only let the Assembly dismiss or accept a resignation."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BG-06",
+    "BG-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "BG-09",
+    "BG-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BG-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "BG-09",
+    "BG-10"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第89、111条没有要求同时选出接任人。",
+    "en": "Articles 89 and 111 do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BG-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 5,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BG-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "BG-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BG-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BG-10"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BG-14"
+   ],
+   "note": {
+    "zh": "另有为制定新宪法等事项专门选出的大国民议会，不计入。",
+    "en": "The Grand National Assembly, elected only for matters such as a new constitution, is not counted."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 240,
+   "basis": "law",
+   "claims": [
+    "BG-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BG-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在三次都组不成政府时。条文写他安排新选举，没有写可以不办。",
+    "en": "Only when three attempts to form a government fail. The text has him call an election and gives no choice not to."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "cite": {
+    "article": "чл. 160, ал. 3",
+    "quote": "С произвеждането на избори за Велико Народно събрание пълномощията на Народното събрание се прекратяват.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国民议会以三分之二决定选举大国民议会的，选举举行时本届职权终止。",
+    "en": "If the Assembly decides by two thirds to elect a Grand National Assembly, its own powers end when that election is held."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "BG-08"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 4
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Изборен кодекс, приложение № 1 към чл. 248, т. 2.2",
+    "quote": "Броят на мандатите в МИР не може да бъде по-малък от 4",
+    "source": "ik"
+   },
+   "note": {
+    "zh": "全国三十一个选区，按人口分席，每区至少四席，最多几席没有写。",
+    "en": "Thirty-one districts share seats by population, with at least four each. No maximum is written."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Изборен кодекс, чл. 297, ал. 1",
+    "quote": "по метода на Хеър-Ниимайер по методика съгласно",
+    "source": "ik"
+   },
+   "note": {
+    "zh": "选举法附件一写用有效票除以席数，余席按余数从大到小分。先在全国分，再分到选区。独立候选人票数达到本选区基数的先得一席。",
+    "en": "Annex 1 divides valid votes by seats and gives the rest by largest remainder, first nationally and then by district. An independent who reaches the district quota takes a seat first."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ],
+   "note": {
+    "zh": "条文只写一次投票。",
+    "en": "Only one vote is provided for."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 4,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ],
+   "note": {
+    "zh": "院里只有一组席位。",
+    "en": "There is only one group of seats."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 240,
+   "basis": "law",
+   "claims": [
+    "BG-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "BG-16"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BG-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64、65、72条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64, 65 and 72 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64、65、72条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64, 65 and 72 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64、65、72条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64, 65 and 72 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BG-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第72条列了提前离任的情形，没有人能以决定任意免去议员。",
+    "en": "Article 72 lists how a seat is lost; nobody can dismiss a member at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 72, ал. 2",
+    "quote": "В случаите на т. 1 и 2 решението се приема от Народното събрание, а в случаите на т. 3 - от Конституционния съд.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因故意犯罪被判监禁且判决生效的，由国民议会作决定。",
+    "en": "The Assembly decides when a final prison sentence for an intentional crime takes effect."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "BG-16"
+   ],
+   "cite": {
+    "article": "чл. 72, ал. 2",
+    "quote": "В случаите на т. 1 и 2 решението се приема от Народното събрание, а в случаите на т. 3 - от Конституционния съд.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有参选资格或兼任不许可的职务，由宪法法院认定。",
+    "en": "The Constitutional Court decides on ineligibility or incompatible office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BG-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BG-18"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "BG-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "BG-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BG-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "BG-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "BG-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "在不同日期表决三次，每次都要达到。",
+    "en": "Needed in each of three votes on different days."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "第153至163条把步骤列全，没有公民投票。",
+    "en": "Articles 153 to 163 set out the steps and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ]
+  },
+  {
+   "obj": "amendmentByLaterVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "首次赞成在三分之二到四分之三之间的，两到五个月后再议。",
+    "en": "Used when the first vote falls between two thirds and three quarters; reconsidered after two to five months."
+   }
+  },
+  {
+   "obj": "amendmentByLaterVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "第153至163条把步骤列全，没有公民投票。",
+    "en": "Articles 153 to 163 set out the steps and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByGrandAssembly",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "分母是大国民议会全体四百人，在不同日期表决三次。先要由国民议会三分之二决定选举大国民议会。",
+    "en": "The base is all 400 members of the Grand National Assembly, in three votes on different days. Two thirds of the National Assembly must first decide to elect it."
+   }
+  },
+  {
+   "obj": "amendmentByGrandAssembly",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ],
+   "note": {
+    "zh": "第153至163条把步骤列全，没有公民投票。",
+    "en": "Articles 153 to 163 set out the steps and include no referendum."
+   }
+  },
+  {
+   "obj": "amendmentByGrandAssembly",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BG-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [
+    "BG-22"
+   ],
+   "cite": {
+    "article": "чл. 143, ал. 2",
+    "quote": "Областният управител се назначава от Министерския съвет.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "大区长官由部长会议任命，负责执行国家政策和行政监督。大区没有自己选出的机关。",
+    "en": "The regional governor is appointed by the Council of Ministers to carry out state policy and administrative control. Regions have no elected body."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BG-22"
+   ],
+   "cite": {
+    "article": "чл. 141, ал. 3",
+    "quote": "Общинският съвет определя размера на местните данъци при условия, по ред и в границите, установени със закон.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法写市议会在法律范围内定地方税，市长按市议会的决定办事（第139条第2款），没有直接写“规章”一词。",
+    "en": "The Constitution lets the council set local taxes within the law and binds the mayor to its acts (Article 139(2)); it does not use the word regulations."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BG-22"
+   ]
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 84, т. 12",
+    "quote": "обявява военно или друго извънредно положение върху цялата територия на страната или върху част от нея по предложение на президента или на Министерския съвет",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "чл. 100, ал. 5",
+    "quote": "военно или друго извънредно положение, когато Народното събрание не заседава",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只在国民议会不开会时，并须立即召集它表态。",
+    "en": "Only when the Assembly is not sitting; it must then be convened at once to decide."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1422 @@
+{
+ "country": "OM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "阿曼",
+   "en": "Oman"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "sultan",
+   "zh": "苏丹",
+   "en": "Sultan"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相（苏丹任命他人主持内阁时）",
+   "en": "Prime Minister (when the Sultan appoints another person to chair the Council of Ministers)"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "council",
+   "zh": "阿曼议会",
+   "en": "Council of Oman"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "shura",
+   "zh": "协商会议",
+   "en": "Shura Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "wilayat",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "各州席位",
+   "en": "Wilayat seats"
+  },
+  {
+   "id": "women",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "各省女性席位",
+   "en": "Women’s seats by governorate"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "stateCouncil",
+   "zh": "国家委员会",
+   "en": "State Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "stateCouncil",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "国家委员会席位",
+   "en": "State Council seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改国家根本法",
+   "en": "Amending the Basic Statute of the State"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "苏丹发布苏丹令",
+   "en": "By royal decree of the Sultan"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省（市政委员会）",
+   "en": "Governorates (municipal councils)"
+  },
+  {
+   "id": "emergencyState",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "سلطنة عمان دولة عربية إسلامية مستقلة ذات سيادة تامة",
+    "source": "basicLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了根本法全部九十八条，没有“联邦”“单一”“分权”一类的用词。",
+    "en": "All 98 articles of the Basic Statute were read; no word such as federal, unitary or decentralised appears."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 5",
+    "quote": "نظام الحكم سلطاني وراثي في الذكور من ذرية السلطان تركي بن سعيد بن سلطان",
+    "source": "basicLaw"
+   },
+   "note": {
+    "zh": "原文是“世袭的苏丹制”，国名也写苏丹国。",
+    "en": "The text says a hereditary sultanate, and the country name is Sultanate."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAndGovernment",
+   "basis": "law",
+   "claims": [
+    "OM-08"
+   ],
+   "note": {
+    "zh": "没有“行政权属于谁”这一句。第49、50条写苏丹指导并制定国家总体政策，由内阁和专门委员会协助；第51条写内阁是负责执行总体政策的机关。",
+    "en": "There is no sentence vesting executive power. Articles 49 and 50 have the Sultan direct and draw up general policy with the help of the Council of Ministers and specialised councils; Article 51 makes the Council of Ministers the body that carries it out."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 40",
+    "quote": "حرية تكوين الجمعيات مكفولة",
+    "source": "basicLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了根本法全部条文，没有提到政党，只写结社自由。社团法不许社团组建政党（主张 OM-23）。",
+    "en": "All articles of the Basic Statute were read; parties are not mentioned, only freedom of association. The associations law bars associations from forming parties (claim OM-23)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-20"
+   ],
+   "note": {
+    "zh": "第85条写由法律指定一个司法机关裁决。2026年的《司法权法》第5至14条没有写是哪个机关，也没有找到另一部指定它的法律。",
+    "en": "Article 85 leaves it to a law to name the judicial body. Articles 5 to 14 of the 2026 Judicial Authority Law do not name it, and no other law naming it was found."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 30",
+    "quote": "التقاضي حق مصون ومكفول للناس كافة",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 41",
+    "quote": "لكل مواطن الحق في مخاطبة السلطات العامة فيما ينوبه شخصيا",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 66",
+    "quote": "يختص بالمتابعة المالية",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国家财务和行政监督机构，隶属苏丹，年度报告抄送内阁和两院。",
+    "en": "The State Financial and Administrative Audit Institution answers to the Sultan and sends its yearly report to the Council of Ministers and both chambers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 71",
+    "quote": "لجنة عليا تتمتع بالاستقلال والحيدة",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监督协商会议选举并裁决选举争议的高级委员会，由最高法院一名副院长主持。",
+    "en": "A high committee, chaired by a deputy president of the Supreme Court, supervises Shura Council elections and decides election complaints."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 82",
+    "quote": "يكون للقضاء مجلس أعلى يشرف على حسن سير العمل في المحاكم",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "otherWatchFunction",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 65",
+    "quote": "تختص بمتابعة وتقييم أداء الوزراء",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "隶属苏丹的委员会，跟踪和评估大臣和公共机构负责人的工作。",
+    "en": "A committee under the Sultan that follows and assesses the work of ministers and heads of public bodies."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "cite": {
+    "article": "المادة 48",
+    "quote": "السلطان رئيس الدولة",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "OM-03"
+   ],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "رئاسة مجلس الوزراء ,أو تعيين من يتولى رئاسته",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "苏丹可以自己主持内阁，也可以任命别人主持；任命了首相的，由首相主持。",
+    "en": "The Sultan may chair the Council of Ministers or appoint someone to do so; if a Prime Minister is appointed, that person chairs."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "note": {
+    "zh": "次序写在第5条：长子、长孙一系优先，没有子嗣的传给兄弟和侄辈。苏丹任命王储，只能任命按这个次序应当继位的人（第7条）。",
+    "en": "The order is set in Article 5: the eldest son and his line first, then brothers and nephews. The Sultan appoints as Crown Prince only the person entitled under that order (Article 7)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第5至11条和第48至50条，没有写任期、退位或免职，只写临时障碍时由王储代行（第8条）。",
+    "en": "Articles 5 to 11 and 48 to 50 mention no term, abdication or dismissal; they only have the Crown Prince act during a temporary impediment (Article 8)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第5至11条和第48至50条，没有写任期、退位或免职，只写临时障碍时由王储代行（第8条）。",
+    "en": "Articles 5 to 11 and 48 to 50 mention no term, abdication or dismissal; they only have the Crown Prince act during a temporary impediment (Article 8)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第5至11条和第48至50条，没有写任期、退位或免职，只写临时障碍时由王储代行（第8条）。",
+    "en": "Articles 5 to 11 and 48 to 50 mention no term, abdication or dismissal; they only have the Crown Prince act during a temporary impediment (Article 8)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "OM-01"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "OM-03",
+    "OM-04"
+   ],
+   "cite": {
+    "article": "المادة 52",
+    "quote": "يتولى رئيس الوزراء رئاسة جلسات المجلس",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ],
+   "note": {
+    "zh": "只在苏丹不自己主持内阁时才有这个职位。",
+    "en": "The post exists only when the Sultan does not chair the Council of Ministers in person."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条和第51至62条，没有写首相的任期，也没有写怎样免去首相；第49条的免职一项只列副首相、大臣和同级官员。",
+    "en": "Articles 49 and 51 to 62 give no term for a Prime Minister and do not say how one is removed; the dismissal item in Article 49 lists only deputy prime ministers, ministers and those of equal rank."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "OM-04"
+   ],
+   "note": {
+    "zh": "须是原始阿曼籍、年满三十岁（第56条），没有写提名或同意。",
+    "en": "The person must be Omani by origin and at least 30 (Article 56); no nomination or consent is mentioned."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "تعيين نواب رئيس مجلس الوزراء والوزراء ومن في حكمهم",
+    "source": "basicLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条和第51至62条，没有写首相的任期，也没有写怎样免去首相；第49条的免职一项只列副首相、大臣和同级官员。",
+    "en": "Articles 49 and 51 to 62 give no term for a Prime Minister and do not say how one is removed; the dismissal item in Article 49 lists only deputy prime ministers, ministers and those of equal rank."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "تعيين نواب رئيس مجلس الوزراء والوزراء ومن في حكمهم",
+    "source": "basicLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条和第51至62条，没有写首相的任期，也没有写怎样免去首相；第49条的免职一项只列副首相、大臣和同级官员。",
+    "en": "Articles 49 and 51 to 62 give no term for a Prime Minister and do not say how one is removed; the dismissal item in Article 49 lists only deputy prime ministers, ministers and those of equal rank."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "تعيين نواب رئيس مجلس الوزراء والوزراء ومن في حكمهم",
+    "source": "basicLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第49条和第51至62条，没有写首相的任期，也没有写怎样免去首相；第49条的免职一项只列副首相、大臣和同级官员。",
+    "en": "Articles 49 and 51 to 62 give no term for a Prime Minister and do not say how one is removed; the dismissal item in Article 49 lists only deputy prime ministers, ministers and those of equal rank."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-04",
+    "OM-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了根本法第49至62条、第68至75条和《阿曼议会法》，没有就任时的议会表决。",
+    "en": "Articles 49 to 62 and 68 to 75 of the Basic Statute and the Council of Oman Law were read; there is no vote in parliament on taking office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了根本法第49至62条、第68至75条和《阿曼议会法》第55至76条。协商会议可以质询大臣，结论由三分之二成员通过后报给苏丹，没有写信任或不信任表决。",
+    "en": "Articles 49 to 62 and 68 to 75 of the Basic Statute and Articles 55 to 76 of the Council of Oman Law were read. The Shura Council may question a minister and report its finding, adopted by two thirds, to the Sultan; no vote of confidence or no confidence is provided."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "OM-16"
+   ],
+   "cite": {
+    "article": "المادة 68",
+    "quote": "يتكون مجلس عمان من الآتي",
+    "source": "basicLaw"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 74,
+    "max": 137
+   },
+   "basis": "law",
+   "claims": [
+    "OM-E02",
+    "OM-E03"
+   ],
+   "note": {
+    "zh": "63个州每州一或两席，加11个省各一名女议员。这是2026年10月修改以后的算法，现届在修改以前选出。",
+    "en": "One or two seats for each of the 63 wilayats plus one woman for each of the 11 governorates. This is the count after the October 2026 amendment; the sitting chamber was elected before it."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "OM-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "wilayat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "OM-10"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "basis": "law",
+   "claims": [
+    "OM-E02"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "OM-E01"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "OM-E01"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "OM-E02",
+    "OM-E03"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "选举法没有写选票样式，2023年的实施细则只有非官方文本，也没有写。",
+    "en": "The election law does not describe the ballot; the 2023 implementing rules, seen only in an unofficial copy, do not either."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-E01"
+   ],
+   "note": {
+    "zh": "选举法第2条只写每次选举投票一次，第46条只写按得票排名，两席的州每人能选几人没有写。",
+    "en": "Article 2 of the election law only says each voter votes once per election and Article 46 only ranks by votes; how many candidates a voter may choose in a two-seat wilayat is not stated."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 63,
+    "max": 126
+   },
+   "basis": "law",
+   "claims": [
+    "OM-E02"
+   ],
+   "note": {
+    "zh": "每州一席或两席，按州内阿曼人口是否超过三万，由大臣在报名开始时公布。",
+    "en": "One or two seats per wilayat, depending on whether its Omani population exceeds 30,000; the minister announces the numbers when nominations open."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخاب أعضاء مجلس الشورى، المادة 17",
+    "quote": "واحدا وعشرين عاما ميلاديا في الأول من شهر يناير من سنة الانتخاب",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "在选举当年一月一日已满二十一岁。",
+    "en": "At least 21 on 1 January of the election year."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ]
+  },
+  {
+   "obj": "wilayat",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "أغلبية ثلثي أعضائه إصدار قرار بإسقاط العضوية عن أحد أعضائه",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第19至21条，没有人能以决定免去协商会议的成员。",
+    "en": "Articles 19 to 21 of the Council of Oman Law let nobody dismiss a Shura Council member by decision."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "أغلبية ثلثي أعضائه إصدار قرار بإسقاط العضوية عن أحد أعضائه",
+    "source": "councilLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去信任和声誉或违反职责的，协商会议以全体三分之二决定。",
+    "en": "For loss of trust and standing or breach of duty, two thirds of all members of the Shura Council decide."
+   }
+  },
+  {
+   "obj": "wilayat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "تسقط العضوية عن عضو مجلس الشورى بحكم القانون إذا فقد أحد شروط العضوية",
+    "source": "councilLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职条件，或一年里连续三次、累计五次缺席会议的，依法当然失去席位。",
+    "en": "Membership ends by law on loss of a qualification, or after three consecutive or five separate absences from meetings within a year."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "winningFormula",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ],
+   "note": {
+    "zh": "内政大臣关于女性席位参选和计票的决定没有找到。《阿曼议会法》第18条只写补缺：由本省得票比例最高的下一名女候选人接替。",
+    "en": "The Interior Minister’s decision on standing and counting for the women’s seats was not found. Article 18 of the Council of Oman Law only covers vacancies: the next woman candidate with the highest share of votes in the governorate takes the seat."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "maxRounds",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ],
+   "note": {
+    "zh": "内政大臣关于女性席位参选和计票的决定没有找到。",
+    "en": "The Interior Minister’s decision on standing and counting for the women’s seats was not found."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "women",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "ballotForm",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ],
+   "note": {
+    "zh": "内政大臣关于女性席位参选和计票的决定没有找到。",
+    "en": "The Interior Minister’s decision on standing and counting for the women’s seats was not found."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "votesPerVoter",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ],
+   "note": {
+    "zh": "内政大臣关于女性席位参选和计票的决定没有找到。",
+    "en": "The Interior Minister’s decision on standing and counting for the women’s seats was not found."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 11,
+   "basis": "law",
+   "claims": [
+    "OM-E03"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون انتخاب أعضاء مجلس الشورى، المادة 17",
+    "quote": "واحدا وعشرين عاما ميلاديا في الأول من شهر يناير من سنة الانتخاب",
+    "source": "electionLaw"
+   },
+   "note": {
+    "zh": "在选举当年一月一日已满二十一岁。",
+    "en": "At least 21 on 1 January of the election year."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第13至24条，没有届数限制；第23条提到成员可以再次参选。",
+    "en": "Articles 13 to 24 of the Council of Oman Law set no limit on terms; Article 23 mentions members standing again."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-11"
+   ]
+  },
+  {
+   "obj": "women",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "أغلبية ثلثي أعضائه إصدار قرار بإسقاط العضوية عن أحد أعضائه",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第19至21条，没有人能以决定免去协商会议的成员。",
+    "en": "Articles 19 to 21 of the Council of Oman Law let nobody dismiss a Shura Council member by decision."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "أغلبية ثلثي أعضائه إصدار قرار بإسقاط العضوية عن أحد أعضائه",
+    "source": "councilLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去信任和声誉或违反职责的，协商会议以全体三分之二决定。",
+    "en": "For loss of trust and standing or breach of duty, two thirds of all members of the Shura Council decide."
+   }
+  },
+  {
+   "obj": "women",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 21",
+    "quote": "تسقط العضوية عن عضو مجلس الشورى بحكم القانون إذا فقد أحد شروط العضوية",
+    "source": "councilLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职条件，或一年里连续三次、累计五次缺席会议的，依法当然失去席位。",
+    "en": "Membership ends by law on loss of a qualification, or after three consecutive or five separate absences from meetings within a year."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 137,
+   "basis": "law",
+   "claims": [
+    "OM-09",
+    "OM-E04"
+   ],
+   "note": {
+    "zh": "这是上限：连主席在内不超过协商会议的人数，协商会议最多137人。实际人数由任命的苏丹令决定，那份苏丹令没有读到。",
+    "en": "This is a ceiling: the number, chair included, may not exceed that of the Shura Council, which has at most 137 members. The actual number depends on the appointing decree, which was not read."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 46",
+    "quote": "إذا حل مجلس الشورى توقفت جلسات مجلس الدولة",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了根本法第68至75条和《阿曼议会法》第5至12条、第24条、第46条：协商会议解散时国家委员会停会，没有写国家委员会本身能被解散。",
+    "en": "Articles 68 to 75 of the Basic Statute and Articles 5 to 12, 24 and 46 of the Council of Oman Law were read: the State Council stops sitting when the Shura Council is dissolved, but nothing says it can itself be dissolved."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "OM-09",
+    "OM-E04"
+   ]
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 137,
+   "basis": "law",
+   "claims": [
+    "OM-09",
+    "OM-E04"
+   ],
+   "note": {
+    "zh": "这是上限，见国家委员会的席数。",
+    "en": "This is a ceiling; see the size of the State Council."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "OM-09"
+   ]
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 8",
+    "quote": "تكون فترة مجلس الدولة أربع سنوات ميلادية",
+    "source": "councilLaw"
+   },
+   "note": {
+    "zh": "不得短于协商会议的任期。",
+    "en": "No shorter than the term of the Shura Council."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-09"
+   ],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 8",
+    "quote": "تكون فترة مجلس الدولة أربع سنوات ميلادية",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第5至12条，没有届数限制。",
+    "en": "Articles 5 to 12 of the Council of Oman Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-09"
+   ],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 8",
+    "quote": "تكون فترة مجلس الدولة أربع سنوات ميلادية",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第5至12条，没有届数限制。",
+    "en": "Articles 5 to 12 of the Council of Oman Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-09"
+   ],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 8",
+    "quote": "تكون فترة مجلس الدولة أربع سنوات ميلادية",
+    "source": "councilLaw"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第5至12条，没有届数限制。",
+    "en": "Articles 5 to 12 of the Council of Oman Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "OM-E04"
+   ],
+   "note": {
+    "zh": "从第6条列出的几类人中选，也可以选苏丹认为合适的其他人；须年满四十岁。没有写提名或同意。",
+    "en": "Chosen from the groups listed in Article 6 or from others the Sultan sees fit; members must be at least 40. No nomination or consent is mentioned."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalInListedCases",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 11",
+    "quote": "وفي جميع الأحوال يجب إعفاء عضو مجلس الدولة إذا فقد أحد شروط العضوية التي عين على أساسها",
+    "source": "councilLaw"
+   },
+   "note": {
+    "zh": "失去任职条件、失去信任和声誉或违反职责的，应当免去；自己请辞的报苏丹。",
+    "en": "A member who loses a qualification or trust and standing, or breaches duties, must be relieved; a member’s own request goes to the Sultan."
+   }
+  },
+  {
+   "obj": "stateCouncil",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "قانون مجلس عمان، المادة 11",
+    "quote": "وفي جميع الأحوال يجب إعفاء عضو مجلس الدولة إذا فقد أحد شروط العضوية التي عين على أساسها",
+    "source": "councilLaw"
+   },
+   "note": {
+    "zh": "成员由苏丹令任命，请辞也报苏丹；免职由谁作决定，条文没有另外写明，所以没有标“已查全”。",
+    "en": "Members are appointed by royal decree and their requests to leave go to the Sultan; the text does not separately say who decides a relief from office, so the list is not marked complete."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "otherBillPower",
+   "basis": "law",
+   "claims": [
+    "OM-17",
+    "OM-18"
+   ],
+   "note": {
+    "zh": "只有议会改动过的草案，苏丹才可以退回，请议会重新考虑那些改动，然后再呈苏丹批准公布。没有写再呈以后苏丹是否必须批准，也没有写可以不批准。",
+    "en": "The Sultan may return a bill only if parliament has amended it, so that it reconsiders those amendments; the bill then goes back to the Sultan for ratification. The text does not say whether the Sultan must then ratify it, nor that ratification may be refused."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-17"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《阿曼议会法》第45、47至50条，只写重新考虑，没有为这次表决另定多数；一般决定要到会成员过半数。",
+    "en": "Articles 45 and 47 to 50 of the Council of Oman Law only call for reconsideration and set no special majority; ordinary decisions need a majority of members present."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "OM-20"
+   ],
+   "note": {
+    "zh": "第85条把这个机关的权限和程序都交给法律，那部法律没有找到。",
+    "en": "Article 85 leaves the body’s powers and procedure to a law that was not found."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 98",
+    "quote": "لا يجرى تعديل هذا النظام إلا بالطريقة ذاتها التي تم بها إصداره",
+    "source": "basicLaw"
+   },
+   "note": {
+    "zh": "这条路里没有议会表决。",
+    "en": "This route has no vote in parliament."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "OM-24"
+   ],
+   "note": {
+    "zh": "只能按颁布时的方式修改，也就是由苏丹发布苏丹令，没有公投。",
+    "en": "It can be amended only in the way it was issued, by royal decree of the Sultan; there is no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "OM-22"
+   ],
+   "note": {
+    "zh": "市政委员会对本省的投资、收费、条例草案和规划提意见，跟踪项目执行；没有写它能制定规章（《市政委员会法》第21条）。根本法把地方管理交给苏丹令和法律（第64条）。",
+    "en": "Municipal councils give opinions on investment, fees, draft regulations and planning in the governorate and follow projects; no rule-making power is given (Municipal Councils Law, Article 21). The Basic Statute leaves local administration to royal decrees and statute (Article 64)."
+   }
+  },
+  {
+   "obj": "emergencyState",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 49",
+    "quote": "إعلان حالة الطوارئ ,والتعبئة العامة ,والحرب",
+    "source": "basicLaw"
+   },
+   "complete": true
+  }
+ ]
+}

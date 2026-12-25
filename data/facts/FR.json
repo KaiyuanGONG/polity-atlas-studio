@@ -1,0 +1,3025 @@
+{
+ "country": "FR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "法国",
+   "en": "France"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "共和国总统",
+   "en": "President of the Republic"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "nationalAssembly",
+   "partOf": "parliament",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "assemblySeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "firstChamber",
+   "zh": "国民议会的直选席位",
+   "en": "Elected seats of the National Assembly"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "partOf": "parliament",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "senateSmall",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位：应选一至两席的省",
+   "en": "Senate seats in departments electing one or two"
+  },
+  {
+   "id": "senateLarge",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位：应选三席以上的省",
+   "en": "Senate seats in departments electing three or more"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "law",
+   "zh": "普通立法程序",
+   "en": "Ordinary legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCouncil",
+   "zh": "宪法委员会",
+   "en": "Constitutional Council"
+  },
+  {
+   "id": "councilByPresident",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "宪法委员会：总统任命的三席",
+   "en": "Council seats named by the President"
+  },
+  {
+   "id": "councilByAssembly",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "宪法委员会：国民议会议长任命的三席",
+   "en": "Council seats named by the President of the National Assembly"
+  },
+  {
+   "id": "councilBySenate",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "宪法委员会：参议院议长任命的三席",
+   "en": "Council seats named by the President of the Senate"
+  },
+  {
+   "id": "councilByOffice",
+   "class": "seatGroup",
+   "partOf": "reviewBody",
+   "zh": "宪法委员会：卸任总统的当然席位",
+   "en": "Council seats of former Presidents"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律合宪审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "revision",
+   "zh": "第八十九条修宪程序",
+   "en": "Amendment under Article 89"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "entity": "revisionReferendum",
+   "partOf": "amendment",
+   "zh": "修宪路径：公民投票",
+   "en": "Amendment route: referendum"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "entity": "congress",
+   "partOf": "amendment",
+   "zh": "修宪路径：两院联席会议",
+   "en": "Amendment route: Congress"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localAuthorities",
+   "zh": "地方单位",
+   "en": "Local authorities"
+  },
+  {
+   "id": "unitsSpecial",
+   "class": "territorialUnit",
+   "zh": "适用第七十四条的海外单位",
+   "en": "Overseas units under Article 74"
+  },
+  {
+   "id": "unitsNewCaledonia",
+   "class": "territorialUnit",
+   "zh": "新喀里多尼亚",
+   "en": "New Caledonia"
+  },
+  {
+   "id": "emergencyArticle16",
+   "class": "emergencyRegime",
+   "zh": "第十六条特别权力",
+   "en": "Article 16 powers"
+  },
+  {
+   "id": "emergencySiege",
+   "class": "emergencyRegime",
+   "zh": "第三十六条戒严",
+   "en": "State of siege under Article 36"
+  },
+  {
+   "id": "emergencyUrgency",
+   "class": "emergencyRegime",
+   "zh": "1955年法律规定的紧急状态",
+   "en": "State of emergency under the 1955 Act"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "claims": [
+    "FR-42"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "claims": [
+    "FR-42"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [
+    "FR-42"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "claims": [
+    "FR-07"
+   ],
+   "note": {
+    "zh": "全文没有“行政权属于”这样一句。依据是第20条，政府决定并执行国家政策。",
+    "en": "No sentence vests executive power. The basis is Article 20: the Government determines and conducts the policy of the nation."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "claims": [
+    "FR-45"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "FR-40",
+    "FR-61"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "通读宪法，只有宪法委员会能判定法律违宪。其他法院把问题移送给它。",
+    "en": "The whole constitution was read. Only the Constitutional Council can hold a law unconstitutional; other courts refer the question to it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "FR-61"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71-1",
+    "quote": "Il peut être saisi, dans les conditions prévues par la loi organique, par toute personne s'estimant lésée par le fonctionnement d'un service public",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "权利保护官。",
+    "en": "The Defender of Rights."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 66",
+    "quote": "L'autorité judiciaire, gardienne de la liberté individuelle, assure le respect de ce principe dans les conditions prévues par la loi.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "只写司法机关保障个人自由，没有写怎样提出。",
+    "en": "The text only has the judicial authority protect individual liberty; it does not say how to apply."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "claims": [
+    "FR-41",
+    "FR-63"
+   ],
+   "note": {
+    "zh": "最高司法委员会，提出部分法官人选并对其他法官任命表示意见。",
+    "en": "The High Council of the Judiciary proposes some judges and gives opinions on the others."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 47-2",
+    "quote": "La Cour des comptes assiste le Parlement dans le contrôle de l'action du Gouvernement.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "审计法院。",
+    "en": "The Court of Accounts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 71-1",
+    "quote": "Le Défenseur des droits veille au respect des droits et libertés par les administrations de l'État",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "权利保护官。",
+    "en": "The Defender of Rights."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "claims": [
+    "FR-02",
+    "FR-55"
+   ],
+   "note": {
+    "zh": "条文没有用“国家元首”一词。按职能判断：任命总理、公布法律。",
+    "en": "The text does not use the words head of state. Judged by function: appoints the Prime Minister and promulgates laws."
+   },
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "FR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "FR-01"
+   ],
+   "basis": "law",
+   "from": "1962-11-09"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "electoralAssemblyVote",
+   "claims": [
+    "FR-11"
+   ],
+   "basis": "law",
+   "until": "1962-11-09"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "FR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "FR-26"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "FR-26",
+    "FR-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "claims": [
+    "FR-26"
+   ],
+   "note": {
+    "zh": "空白票不算有效票。",
+    "en": "Blank ballots are not valid votes."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "claims": [
+    "FR-27"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateChecker",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "claims": [
+    "FR-64"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "FR-58"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "FR-01",
+    "FR-13"
+   ],
+   "basis": "law",
+   "from": "2000-10-03"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "claims": [
+    "FR-11",
+    "FR-12"
+   ],
+   "basis": "law",
+   "until": "2000-10-03"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "FR-01"
+   ],
+   "basis": "law",
+   "from": "2008-07-25"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-01"
+   ],
+   "note": {
+    "zh": "条文只写连续两届。",
+    "en": "The text only mentions two consecutive terms."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 6 al. 2",
+    "quote": "Nul ne peut exercer plus de deux mandats consécutifs.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文只限制连续届数，没有写累计年数。",
+    "en": "The text only limits consecutive terms and gives no total in years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-01"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-51"
+   ],
+   "note": {
+    "zh": "没有人能以决定免去总统，只能由最高特别法庭罢免。",
+    "en": "Nobody can dismiss the President by decision; only the High Court can remove."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialCourt",
+   "claims": [
+    "FR-51"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byParliament",
+   "claims": [
+    "FR-51"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "claims": [
+    "FR-51"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalGround",
+   "state": "stated",
+   "value": {
+    "zh": "违反职责，且明显不宜继续任职",
+    "en": "A breach of duty manifestly incompatible with continuing in office"
+   },
+   "claims": [
+    "FR-51"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "claims": [
+    "FR-52"
+   ],
+   "note": {
+    "zh": "参议院议长。也不能时由政府代行。",
+    "en": "The President of the Senate; if unable, the Government."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyElectionWithin",
+   "state": "stated",
+   "value": {
+    "n": 35,
+    "unit": "day"
+   },
+   "claims": [
+    "FR-52"
+   ],
+   "note": {
+    "zh": "最短二十天。另有延期规定。",
+    "en": "At least 20 days. Extensions are possible."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "claims": [
+    "FR-08"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "claims": [
+    "FR-02",
+    "FR-08"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "FR-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "FR-02"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 8 al. 1",
+    "quote": "Le Président de la République nomme le Premier ministre. Il met fin à ses fonctions sur la présentation par celui-ci de la démission du Gouvernement.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写年数。任期靠国民议会信任和总统任命维持，见第49、50条。",
+    "en": "No number of years. The post lasts while the National Assembly does not withdraw confidence and the President keeps the appointment; see Articles 49 and 50."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有年数限制，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有年数限制，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "claims": [
+    "FR-02",
+    "FR-66"
+   ],
+   "note": {
+    "zh": "共治时期总统按议会多数任命，是惯例，不改变条文。",
+    "en": "During cohabitation the President has followed the parliamentary majority; that is practice and does not change the text."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "claims": [
+    "FR-05"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "claims": [
+    "FR-03",
+    "FR-04"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-02",
+    "FR-18"
+   ],
+   "note": {
+    "zh": "第八条没有要求先经议会。第四十九条第一款写总理就纲领提出责任问题，没有写期限，也没有写不提出会怎样。",
+    "en": "Article 8 requires no prior vote. Article 49(1) has the Prime Minister stake the government’s responsibility on its programme, with no deadline and no consequence for not doing so."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "claims": [
+    "FR-03",
+    "FR-04",
+    "FR-18"
+   ],
+   "basis": "law",
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-03",
+    "FR-04"
+   ],
+   "note": {
+    "zh": "第49、50条列出的条件里没有这一条。",
+    "en": "Articles 49 and 50 do not require one."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "claims": [
+    "FR-03"
+   ],
+   "note": {
+    "zh": "只计赞成票。",
+    "en": "Only votes in favour are counted."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "claims": [
+    "FR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 48,
+    "unit": "hour"
+   },
+   "claims": [
+    "FR-03"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "FR-62"
+   ],
+   "note": {
+    "zh": "除非不信任动议通过，法案视为通过。",
+    "en": "The bill passes unless a censure motion is adopted."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "claims": [
+    "FR-10"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "FR-15"
+   ],
+   "note": {
+    "zh": "依据是 2024 年的做法，不是条文。",
+    "en": "Based on practice in 2024, not on a provision."
+   },
+   "basis": "practice"
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "FR-20",
+    "FR-21"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 577,
+   "claims": [
+    "FR-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "claims": [
+    "FR-24"
+   ],
+   "note": {
+    "zh": "须先咨询总理和两院议长，不需要他们同意。",
+    "en": "The Prime Minister and both speakers must be consulted, but need not agree."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "claims": [
+    "FR-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "claims": [
+    "FR-24",
+    "FR-25"
+   ],
+   "note": {
+    "zh": "解散后的大选举行后一年内不得再次解散。",
+    "en": "Not within a year of an election held after a dissolution."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "claims": [
+    "FR-24",
+    "FR-25"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "claims": [
+    "FR-24",
+    "FR-25"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 40,
+    "unit": "day"
+   },
+   "claims": [
+    "FR-24"
+   ],
+   "note": {
+    "zh": "最短二十天。",
+    "en": "At least 20 days."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "claims": [
+    "FR-28"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "FR-28"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "claims": [
+    "FR-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "FR-28"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-28"
+   ],
+   "note": {
+    "zh": "只有一组经选举产生的席位。",
+    "en": "There is only one elected group."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "claims": [
+    "FR-28",
+    "FR-58"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "claims": [
+    "FR-29"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "registeredShareCondition",
+   "claims": [
+    "FR-29"
+   ],
+   "note": {
+    "zh": "得票须达到登记选民的四分之一。",
+    "en": "Votes must reach a quarter of registered voters."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "shareEnter",
+   "claims": [
+    "FR-30"
+   ],
+   "note": {
+    "zh": "登记选民的 12.5%。达标不足两人时有补足规则。",
+    "en": "12.5% of registered voters, with a rule if fewer than two qualify."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "claims": [
+    "FR-30"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 577,
+   "claims": [
+    "FR-31"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "FR-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "claims": [
+    "FR-58"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "claims": [
+    "FR-56"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25 al. 1",
+    "quote": "Une loi organique fixe la durée des pouvoirs de chaque assemblée, le nombre de ses membres, leur indemnité, les conditions d'éligibilité, le régime des inéligibilités et des incompatibilités.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写届数。选举法典里国民议会选举各条检索过，也没有届数限制。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The constitution sets no limit on terms. The articles on Assembly elections in the electoral code were searched and give none. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25 al. 1",
+    "quote": "Une loi organique fixe la durée des pouvoirs de chaque assemblée, le nombre de ses membres, leur indemnité, les conditions d'éligibilité, le régime des inéligibilités et des incompatibilités.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法没有写届数。选举法典里国民议会选举各条检索过，也没有届数限制。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The constitution sets no limit on terms. The articles on Assembly elections in the electoral code were searched and give none. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 25 al. 1",
+    "quote": "Une loi organique fixe la durée des pouvoirs de chaque assemblée, le nombre de ses membres, leur indemnité, les conditions d'éligibilité",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "同届数一项，也没有写累计年数。",
+    "en": "As with the number of terms, no total in years is given."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-28"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 136",
+    "quote": "La déchéance est constatée par le Conseil constitutionnel",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics_mono.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Nobody can remove a deputy by decision alone. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 136",
+    "quote": "Sera déchu de plein droit de la qualité de membre de l'Assemblée nationale celui dont l'inéligibilité se révélera après la proclamation des résultats et l'expiration du délai pendant lequel elle peut être contestée ou qui, pendant la durée de son mandat, se trouvera dans l'un des cas d'inéligibilité prévus par le présent code. La déchéance est constatée par le Conseil constitutionnel",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics_mono.html"
+   },
+   "note": {
+    "zh": "只限出现不能当选的情形，由宪法委员会认定，不是一般罢免。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Only where a ground of ineligibility appears; the Constitutional Council records it. This is not a general power of removal. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "assemblySeats",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "wholeRenewal",
+   "claims": [
+    "FR-56"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 348,
+   "claims": [
+    "FR-32"
+   ],
+   "note": {
+    "zh": "宪法写的是上限。",
+    "en": "The constitution gives a maximum."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 12 al. 1",
+    "quote": "Le Président de la République peut, après consultation du Premier ministre et des présidents des assemblées, prononcer la dissolution de l'Assemblée nationale.",
+    "source": "constitutionInForce"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "通读全文，解散只写国民议会，没有写参议院，也没有写不得解散参议院。",
+    "en": "The whole text was read. Dissolution is given only for the National Assembly; nothing is said of the Senate either way."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 2
+   },
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "FR-33"
+   ],
+   "cite": {
+    "article": "Art. L. 294",
+    "quote": "Nul n'est élu sénateur au premier tour de scrutin s'il n'a réuni : 1 o La majorité absolue des suffrages exprimés ; 2 o Un nombre de voix égal au quart des électeurs inscrits.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "首轮须过半。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "A majority is needed in the first round. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 294",
+    "quote": "La majorité absolue des suffrages exprimés",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "registeredShareCondition",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 294",
+    "quote": "Un nombre de voix égal au quart des électeurs inscrits.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "首轮得票还须达到登记选举人的四分之一。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The first round also needs votes equal to a quarter of registered electors. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 294",
+    "quote": "Au second tour de scrutin, la majorité relative suffit.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "两组合计最多348席，各占几席还没有查。",
+    "en": "The two groups together have at most 348 seats; the split has not been checked."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 24,
+   "claims": [
+    "FR-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "tieRule",
+   "state": "stated",
+   "value": "tieByAge",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 294",
+    "quote": "En cas d'égalité des suffrages, le plus âgé des candidats est élu.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "FR-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第24、25条和选举法典 L.O. 274 至 L.O. 297 没有写届数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Articles 24 and 25 of the constitution and L.O. 274 to L.O. 297 of the electoral code give no limit on terms. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第24、25条和选举法典 L.O. 274 至 L.O. 297 没有写届数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Articles 24 and 25 of the constitution and L.O. 274 to L.O. 297 of the electoral code give no limit on terms. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "同届数一项，也没有写累计年数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "As with the number of terms, no total in years is given. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296 al. 2",
+    "quote": "Les autres conditions d'éligibilité et les inéligibilités sont les mêmes que pour l'élection à l'Assemblée nationale",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去参议员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Nobody can remove a senator by decision alone. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296 al. 2, L.O. 136",
+    "quote": "Les autres conditions d'éligibilité et les inéligibilités sont les mêmes que pour l'élection à l'Assemblée nationale",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "失去资格依 L.O. 136 由宪法委员会认定。那一条字面写国民议会议员，用于参议员是由 L.O. 296 推出，没有找到另一条明文。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Loss of eligibility is recorded by the Constitutional Council under L.O. 136. That article speaks of deputies; its use for senators follows from L.O. 296, and no separate text was found. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateSmall",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "FR-57"
+   ],
+   "note": {
+    "zh": "每三年改选约一半。",
+    "en": "About half every three years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 3
+   },
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "highestAverages",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 295",
+    "quote": "Dans les départements où sont élus trois sénateurs ou plus, l'élection a lieu à la représentation proportionnelle suivant la règle de la plus forte moyenne, sans panachage ni vote préférentiel",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "L. 295 没有第二轮。L. 294 对一至两席的省写了第二轮，两条对照。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "L. 295 has no second round, while L. 294 gives one for departments with one or two seats. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L. 295",
+    "quote": "l'élection a lieu à la représentation proportionnelle suivant la règle de la plus forte moyenne, sans panachage ni vote préférentiel",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有写最低得票比例。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "No minimum share is given. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "listOrder",
+   "state": "stated",
+   "value": "closedOrder",
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "两组合计最多348席，各占几席还没有查。",
+    "en": "The two groups together have at most 348 seats; the split has not been checked."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 24,
+   "claims": [
+    "FR-59"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "claims": [
+    "FR-57"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第24、25条和选举法典 L.O. 274 至 L.O. 297 没有写届数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Articles 24 and 25 of the constitution and L.O. 274 to L.O. 297 of the electoral code give no limit on terms. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第24、25条和选举法典 L.O. 274 至 L.O. 297 没有写届数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Articles 24 and 25 of the constitution and L.O. 274 to L.O. 297 of the electoral code give no limit on terms. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296",
+    "quote": "Nul ne peut être élu au Sénat s'il n'est âgé de vingt-quatre ans révolus",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "同届数一项，也没有写累计年数。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "As with the number of terms, no total in years is given. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-33"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296 al. 2",
+    "quote": "Les autres conditions d'éligibilité et les inéligibilités sont les mêmes que pour l'élection à l'Assemblée nationale",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去参议员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Nobody can remove a senator by decision alone. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. L.O. 296 al. 2, L.O. 136",
+    "quote": "Les autres conditions d'éligibilité et les inéligibilités sont les mêmes que pour l'élection à l'Assemblée nationale",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics48.html"
+   },
+   "note": {
+    "zh": "失去资格依 L.O. 136 由宪法委员会认定。那一条字面写国民议会议员，用于参议员是由 L.O. 296 推出，没有找到另一条明文。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Loss of eligibility is recorded by the Constitutional Council under L.O. 136. That article speaks of deputies; its use for senators follows from L.O. 296, and no separate text was found. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "senateLarge",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "FR-57"
+   ],
+   "note": {
+    "zh": "每三年改选约一半。",
+    "en": "About half every three years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "claims": [
+    "FR-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-54"
+   ],
+   "note": {
+    "zh": "条文只写议会不得拒绝重新审议，没写要更多票。",
+    "en": "The text only says reconsideration may not be refused."
+   },
+   "basis": "law",
+   "searched": "clause"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "FR-54"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "claims": [
+    "FR-53"
+   ],
+   "note": {
+    "zh": "以总理的名义提出。",
+    "en": "In the name of the Prime Minister."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "FR-53"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "claims": [
+    "FR-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 15,
+    "unit": "day"
+   },
+   "claims": [
+    "FR-55"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "FR-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "FR-35"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "FR-35"
+   ]
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 9,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "FR-38"
+   ],
+   "note": {
+    "zh": "不得续任。补缺不足三年者除外。",
+    "en": "Not renewable, except after filling a vacancy for under three years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文写不得续任，没有写隔开以后能不能再任。1958年第58-1067号法令第12条准许补缺不满三年的人再获任命。",
+    "en": "The term is not renewable; the text does not say whether a later return is possible. Article 12 of Ordinance 58-1067 lets someone who filled a vacancy for under three years be appointed again."
+   }
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写任期九年、不得续任，没有写累计年数。",
+    "en": "The text gives a nine-year term that is not renewable and no total in years."
+   }
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "vetoableChoice",
+   "basis": "law",
+   "claims": [
+    "FR-35"
+   ],
+   "note": {
+    "zh": "两院有关委员会的反对票合计达到有效票五分之三时，不得任命。没有凑够反对票，任命就有效。",
+    "en": "The appointment is barred if negative votes in the competent committees of the two houses add up to three fifths of valid votes. Otherwise it stands."
+   }
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "任命的人不能免去成员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Whoever appoints a member cannot remove them. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10, 11",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil ou qui n'aurait pas la jouissance des droits civils et politiques.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "note": {
+    "zh": "成员担任不得兼任的职务、失去公民权利或永久不能履职时，由宪法委员会自己认定离任。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The Council itself declares a member to have resigned for incompatible activity, loss of civil rights or permanent incapacity. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilByPresident",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "FR-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "FR-36"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 9,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "FR-38"
+   ],
+   "note": {
+    "zh": "不得续任。补缺不足三年者除外。",
+    "en": "Not renewable, except after filling a vacancy for under three years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文写不得续任，没有写隔开以后能不能再任。1958年第58-1067号法令第12条准许补缺不满三年的人再获任命。",
+    "en": "The term is not renewable; the text does not say whether a later return is possible. Article 12 of Ordinance 58-1067 lets someone who filled a vacancy for under three years be appointed again."
+   }
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写任期九年、不得续任，没有写累计年数。",
+    "en": "The text gives a nine-year term that is not renewable and no total in years."
+   }
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "vetoableChoice",
+   "basis": "law",
+   "claims": [
+    "FR-36"
+   ],
+   "note": {
+    "zh": "只由国民议会有关委员会表决。反对票达到五分之三时不得任命。",
+    "en": "Only the competent committee of the National Assembly votes. The appointment is barred if three fifths vote against."
+   }
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "任命的人不能免去成员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Whoever appoints a member cannot remove them. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10, 11",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil ou qui n'aurait pas la jouissance des droits civils et politiques.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "note": {
+    "zh": "成员担任不得兼任的职务、失去公民权利或永久不能履职时，由宪法委员会自己认定离任。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The Council itself declares a member to have resigned for incompatible activity, loss of civil rights or permanent incapacity. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilByAssembly",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "claims": [
+    "FR-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 3,
+   "claims": [
+    "FR-37"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 9,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "claims": [
+    "FR-38"
+   ],
+   "note": {
+    "zh": "不得续任。补缺不足三年者除外。",
+    "en": "Not renewable, except after filling a vacancy for under three years."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "条文写不得续任，没有写隔开以后能不能再任。1958年第58-1067号法令第12条准许补缺不满三年的人再获任命。",
+    "en": "The term is not renewable; the text does not say whether a later return is possible. Article 12 of Ordinance 58-1067 lets someone who filled a vacancy for under three years be appointed again."
+   }
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 1",
+    "quote": "Le Conseil constitutionnel comprend neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只写任期九年、不得续任，没有写累计年数。",
+    "en": "The text gives a nine-year term that is not renewable and no total in years."
+   }
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "vetoableChoice",
+   "basis": "law",
+   "claims": [
+    "FR-37"
+   ],
+   "note": {
+    "zh": "只由参议院有关委员会表决。反对票达到五分之三时不得任命。",
+    "en": "Only the competent committee of the Senate votes. The appointment is barred if three fifths vote against."
+   }
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "任命的人不能免去成员。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Whoever appoints a member cannot remove them. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10, 11",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres qui aurait exercé une activité ou accepté une fonction ou un mandat électif incompatible avec sa qualité de membre du conseil ou qui n'aurait pas la jouissance des droits civils et politiques.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "note": {
+    "zh": "成员担任不得兼任的职务、失去公民权利或永久不能履职时，由宪法委员会自己认定离任。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The Council itself declares a member to have resigned for incompatible activity, loss of civil rights or permanent incapacity. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilBySenate",
+   "attr": "renewalPattern",
+   "state": "stated",
+   "value": "partRenewal",
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law",
+   "searched": "clause",
+   "note": {
+    "zh": "条文写终身，没有年数。",
+    "en": "The text says for life and gives no years."
+   }
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56 al. 2",
+    "quote": "En sus des neuf membres prévus ci-dessus, font de droit partie à vie du Conseil constitutionnel les anciens Présidents de la République.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "终身成员，没有写谁能免去。",
+    "en": "Members for life; the text does not say who could remove them."
+   }
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Ordonnance n° 58-1067, art. 10, 11",
+    "quote": "Le Conseil constitutionnel constate, le cas échéant, la démission d'office de celui de ses membres",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics85.html"
+   },
+   "note": {
+    "zh": "条文说的是“成员”，没有把卸任总统除外。是否用于当然成员，没有找到先例。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The text speaks of members and does not exclude former Presidents. No case applying it to them was found. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "councilByOffice",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "claims": [
+    "FR-38"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "note": {
+    "zh": "前四种用于公布前，法院移送用于诉讼中，组织法必须送审。",
+    "en": "The first four apply before promulgation, referral during a case; organic laws must be submitted."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "claims": [
+    "FR-39",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 60,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "claims": [
+    "FR-39"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "claims": [
+    "FR-40",
+    "FR-61"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "claims": [
+    "FR-46"
+   ],
+   "note": {
+    "zh": "总统须依总理提议。",
+    "en": "The President acts on a proposal by the Prime Minister."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "claims": [
+    "FR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "claims": [
+    "FR-46"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInVacancy",
+   "claims": [
+    "FR-46"
+   ],
+   "note": {
+    "zh": "第7条末款：总统缺位，或认定不能履职到选出继任人之间，不适用第89条。",
+    "en": "Article 7, last paragraph: Article 89 does not apply while the presidency is vacant or between a finding of permanent incapacity and the election of a successor."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendTerritoryHarmed",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89 al. 4",
+    "quote": "Aucune procédure de révision ne peut être engagée ou poursuivie lorsqu'il est porté atteinte à l'intégrité du territoire.",
+    "source": "constitutionInForce"
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89 al. 2",
+    "quote": "Le projet ou la proposition de révision doit être examiné dans les conditions de délai fixées au troisième alinéa de l'article 42 et voté par les deux assemblées en termes identiques. La révision est définitive après avoir été approuvée par référendum.",
+    "source": "constitutionInForce"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "只要求两院通过同一文本，没有写特别多数。",
+    "en": "Both houses must pass the same text; no special majority is given."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "claims": [
+    "FR-47"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "议员提出的修宪案，以及没有交联席会议的总统草案",
+    "en": "Members’ proposals and presidential drafts not sent to Congress"
+   },
+   "claims": [
+    "FR-47"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 5,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "FR-49"
+   ],
+   "note": {
+    "zh": "条文写有效票的五分之三。",
+    "en": "Three fifths of the votes validly cast."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "claims": [
+    "FR-48",
+    "FR-49"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "只限总统依总理提议提出的草案",
+    "en": "Only drafts introduced by the President on the Prime Minister’s proposal"
+   },
+   "claims": [
+    "FR-48"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "claims": [
+    "FR-44"
+   ],
+   "note": {
+    "zh": "大区、省、市镇三级写在同一条里，没有分级写规则权。",
+    "en": "Regions, departments and municipalities are covered by one article that does not separate their powers."
+   },
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "voteByElectorate",
+   "claims": [
+    "FR-44"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "claims": [
+    "FR-44"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "units",
+   "attr": "centralAgentInUnit",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "FR-44"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 74",
+    "quote": "le Conseil d'État exerce un contrôle juridictionnel spécifique sur certaines catégories d'actes de l'assemblée délibérante intervenant au titre des compétences qu'elle exerce dans le domaine de la loi",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "只管第74条的海外单位。议事会可以在原属法律的范围内作规定，但受行政法院审查。新喀里多尼亚另建对象。",
+    "en": "Only overseas units under Article 74. Their assemblies may act in matters otherwise for statute, subject to review by the Council of State. New Caledonia has its own object."
+   }
+  },
+  {
+   "obj": "unitsSpecial",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "claims": [
+    "FR-43"
+   ],
+   "basis": "law",
+   "note": {
+    "zh": "组织法按各单位的利益分别规定权限。",
+    "en": "Organic laws set the powers of each unit separately."
+   }
+  },
+  {
+   "obj": "unitsNewCaledonia",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Loi organique n° 99-209, art. 107",
+    "quote": "Les lois du pays ont force de loi dans le domaine défini à l'article 99.",
+    "source": "councilTexts2026"
+   }
+  },
+  {
+   "obj": "unitsNewCaledonia",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Titre XIII, art. 77",
+    "quote": "Les autres mesures nécessaires à la mise en oeuvre de l'accord mentionné à l'article 76 sont définies par la loi.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "具体权限由国家议会的组织法规定，修宪也不须当地同意，所以填是。第77条另写权限移交是最终的。",
+    "en": "Powers are set by organic law of the national parliament and an amendment needs no local consent, hence yes. Article 77 also says transfers of powers are final."
+   }
+  },
+  {
+   "obj": "unitsNewCaledonia",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Titre XIII, art. 76, 77",
+    "quote": "Les populations de la Nouvelle-Calédonie sont appelées à se prononcer avant le 31 décembre 1998 sur les dispositions de l'accord signé à Nouméa le 5 mai 1998",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "宪法单列一编。",
+    "en": "The constitution gives it a separate title."
+   }
+  },
+  {
+   "obj": "emergencyArticle16",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 16 al. 1",
+    "quote": "le Président de la République prend les mesures exigées par ces circonstances, après consultation officielle du Premier ministre, des présidents des assemblées ainsi que du Conseil constitutionnel.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "只须征询，不须同意。没有写最长期限。满三十日后两院议长、六十名议员或六十名参议员可以请宪法委员会审查，满六十日后它自行审查。",
+    "en": "Consultation is required, not consent. No maximum length is given. After thirty days the presidents of the houses, sixty deputies or sixty senators may ask the Constitutional Council to examine it; after sixty days it does so on its own."
+   }
+  },
+  {
+   "obj": "emergencyArticle16",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentNone",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 16 al. 4",
+    "quote": "Le Parlement se réunit de plein droit.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "议会自动集会，不表决是否同意。",
+    "en": "Parliament meets as of right but does not vote on it."
+   }
+  },
+  {
+   "obj": "emergencyArticle16",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "claims": [
+    "FR-24"
+   ],
+   "basis": "law"
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 36 al. 1",
+    "quote": "L'état de siège est décrété en Conseil des ministres.",
+    "source": "constitutionInForce"
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 36 al. 2",
+    "quote": "Sa prorogation au-delà de douze jours ne peut être autorisée que par le Parlement.",
+    "source": "constitutionInForce"
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 12,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 36 al. 2",
+    "quote": "Sa prorogation au-delà de douze jours ne peut être autorisée que par le Parlement.",
+    "source": "constitutionInForce"
+   },
+   "note": {
+    "zh": "延长须议会授权。",
+    "en": "Parliament must authorise any extension."
+   }
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Loi n° 55-385, art. 2",
+    "quote": "L'état d'urgence est déclaré par décret en Conseil des ministres.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics_mono.html"
+   },
+   "note": {
+    "zh": "依据是1955年4月3日第55-385号法律，宪法没有写这种状态。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "The basis is Act 55-385 of 3 April 1955; the constitution does not mention this state. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Loi n° 55-385, art. 2",
+    "quote": "La prorogation de l'état d'urgence au-delà de douze jours ne peut être autorisée que par la loi.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics_mono.html"
+   },
+   "note": {
+    "zh": "来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  },
+  {
+   "obj": "emergencyUrgency",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 12,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Loi n° 55-385, art. 2",
+    "quote": "La prorogation de l'état d'urgence au-delà de douze jours ne peut être autorisée que par la loi.",
+    "source": "votersCode",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics_mono.html"
+   },
+   "note": {
+    "zh": "延长须由法律授权。来源是参议院《Pouvoirs publics》汇编第16版，更新至2015年8月31日，不是现行合并本。",
+    "en": "Any extension needs a law. Source: the Senate’s Pouvoirs publics collection, 16th edition, updated to 31 August 2015, not the current consolidated text."
+   }
+  }
+ ]
+}

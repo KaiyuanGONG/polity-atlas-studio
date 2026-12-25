@@ -1,0 +1,1546 @@
+{
+ "country": "PY",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "巴拉圭",
+   "en": "Paraguay"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "行政机关（总统和部长）",
+   "en": "Executive (President and ministers)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国会",
+   "en": "Congress",
+   "entity": "congress"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "lower",
+   "zh": "众议院",
+   "en": "Chamber of Deputies",
+   "partOf": "parliament"
+  },
+  {
+   "id": "deputies",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议员席位",
+   "en": "Chamber of Deputies seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "upper",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "senatorsForLife",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "终身参议员",
+   "en": "Senators for life"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "国家立法程序",
+   "en": "National legislation",
+   "entity": "bill"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院（宪法庭）",
+   "en": "Supreme Court of Justice (Constitutional Chamber)"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法律的合宪审查",
+   "en": "Constitutional review of laws",
+   "entity": "review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Changing the constitution"
+  },
+  {
+   "id": "amendmentByEnmienda",
+   "class": "amendmentRoute",
+   "entity": "amendment",
+   "partOf": "amendment",
+   "zh": "修正",
+   "en": "Amendment (enmienda)"
+  },
+  {
+   "id": "amendmentByReforma",
+   "class": "amendmentRoute",
+   "entity": "reform",
+   "partOf": "amendment",
+   "zh": "改革",
+   "en": "Reform (reforma)"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Departments",
+   "entity": "departments"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市",
+   "en": "Municipalities"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Se constituye en Estado social de derecho, unitario, indivisible, y descentralizado en la forma que establecen esta Constitución y las leyes.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "Se constituye en Estado social de derecho, unitario, indivisible, y descentralizado en la forma que establecen esta Constitución y las leyes.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1",
+    "quote": "La República del Paraguay es para siempre libre e independiente.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "PY-05"
+   ],
+   "cite": {
+    "article": "Art. 226",
+    "quote": "El Poder Ejecutivo es ejercido por el Presidente de la República.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "PY-23"
+   ],
+   "cite": {
+    "article": "Art. 125",
+    "quote": "Todos los ciudadanos tienen el derecho de asociarse libremente en partidos",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第126条列有三项禁止，取消法人资格须经法院判决。",
+    "en": "Article 126 lists three prohibitions; legal status may only be cancelled by a court judgment."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "topCourtOnly",
+   "basis": "law",
+   "claims": [
+    "PY-19"
+   ],
+   "cite": {
+    "article": "Art. 132",
+    "quote": "La Corte Suprema de Justicia tiene facultad para declarar la inconstitucionalidad de las normas jurídicas y de las resoluciones judiciales",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在别的法院提出违宪抗辩的，案卷送交最高法院（第260条）。",
+    "en": "When the objection is raised in another court, the file goes up to the Supreme Court (Article 260)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 134",
+    "quote": "podrá promover amparo ante el magistrado competente",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 276",
+    "quote": "cuyas funciones son la defensa de los derechos humanos, la canalización de reclamos populares",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "护民官，没有审判职能。",
+    "en": "The Ombudsman, who has no judicial function."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 281",
+    "quote": "La Contraloría General de la República es el órgano de control de las actividades económicas y financieras del Estado, de los departamentos y de las municipalidades",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 276",
+    "quote": "cuyas funciones son la defensa de los derechos humanos, la canalización de reclamos populares",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "PY-01",
+    "PY-23"
+   ],
+   "cite": {
+    "article": "Art. 273",
+    "quote": "corresponden exclusivamente a la Justicia Electoral",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "moneyWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 285",
+    "quote": "Se establece una Banca Central del Estado, en carácter de organismo técnico.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "PY-20"
+   ],
+   "cite": {
+    "article": "Art. 264",
+    "quote": "proponer las ternas de candidatos para integrar la Corte Suprema de Justicia",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "司法官委员会，只提名单。",
+    "en": "The Council of the Magistracy, which only submits shortlists."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "PY-05",
+    "PY-18"
+   ],
+   "cite": {
+    "article": "Art. 238, num. 1",
+    "quote": "representar al Estado y dirigir la administración general del país",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有称总统为国家元首。总统代表国家，接受使节，颁布法律。",
+    "en": "The text does not call the President head of state. The President represents the state, receives envoys and promulgates laws."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "PY-05"
+   ],
+   "cite": {
+    "article": "Art. 238, num. 1",
+    "quote": "representar al Estado y dirigir la administración general del país",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "没有总理，部长会议由总统召集（第243条）。",
+    "en": "There is no prime minister; the President convenes the Council of Ministers (Article 243)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "PY-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PY-02"
+   ],
+   "cite": {
+    "article": "Art. 230",
+    "quote": "serán elegidos conjunta y directamente por el pueblo, por mayoría simple de votos",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-02"
+   ],
+   "note": {
+    "zh": "全国是一个选区，副总统同一组当选。",
+    "en": "The whole country is one district; the Vice-President is elected on the same ticket."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "PY-02"
+   ],
+   "cite": {
+    "article": "Art. 230",
+    "quote": "por mayoría simple de votos",
+    "source": "const"
+   },
+   "note": {
+    "zh": "原文写“简单多数票”，没有写第二轮，按得票最多的一组当选理解。",
+    "en": "The text says a simple majority of votes and has no second round; it is read as the ticket with the most votes."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "PY-25"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PY-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PY-04"
+   ],
+   "cite": {
+    "article": "Art. 229",
+    "quote": "durarán cinco años improrrogables",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-04"
+   ],
+   "cite": {
+    "article": "Art. 229",
+    "quote": "No podrán ser reelectos en ningún caso.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-04"
+   ],
+   "cite": {
+    "article": "Art. 229",
+    "quote": "No podrán ser reelectos en ningún caso.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-09",
+    "PY-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第225至240条，没有人能以决定免去总统。",
+    "en": "Articles 225 to 240 were read; nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "PY-10"
+   ],
+   "cite": {
+    "article": "Art. 225",
+    "quote": "juzgar en juicio público a los acusados por la Cámara de Diputados y, en su caso, declararlos culpables, al sólo efecto de separarlos de sus cargos",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体参议员三分之二。",
+    "en": "Two thirds of all senators."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "PY-09"
+   ],
+   "cite": {
+    "article": "Art. 225",
+    "quote": "La acusación será formulada por la Cámara de Diputados, por mayoría de dos tercios.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "按出席众议员计算（第185条）。",
+    "en": "Counted on deputies present (Article 185)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-05",
+    "PY-06"
+   ],
+   "note": {
+    "zh": "总统自己领导政府，部长由总统自行任命，不经国会表决。",
+    "en": "The President leads the government and appoints ministers alone, without a vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "PY-08"
+   ],
+   "cite": {
+    "article": "Art. 194",
+    "quote": "podrán emitir un voto de censura en su contra y recomendar su remoción del cargo al Presidente de la República o al superior jerárquico",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只针对个别部长，免不免职由总统决定。总统和副总统不受质询（第193条）。",
+    "en": "Only against an individual minister; the President decides on removal. The President and Vice-President cannot be questioned (Article 193)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PY-08"
+   ],
+   "note": {
+    "zh": "两院各自达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PY-06"
+   ],
+   "cite": {
+    "article": "Art. 238, num. 6",
+    "quote": "nombrar y remover por sí a los ministros del Poder Ejecutivo",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "PY-12"
+   ],
+   "cite": {
+    "article": "Art. 182",
+    "quote": "compuesto de una Cámara de Senadores y otra de Diputados",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 80,
+   "basis": "law",
+   "claims": [
+    "PY-E01",
+    "PY-13"
+   ],
+   "note": {
+    "zh": "宪法只写至少80席，法律可以增加。",
+    "en": "The constitution sets a minimum of 80; a law may raise it."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“disol”“disuel”，全文有两处：婚姻一条；过渡条款第3条写1993年新国会就职以前，当时的国会不得解散。正文没有写谁能提前解散国会，第238条列出的总统职权里也没有。",
+    "en": "A search for “disol” and “disuel” finds two places: the article on marriage, and transitional Article 3, which says the Congress then sitting could not be dissolved before the new one took office in 1993. The main text does not say who may dissolve Congress early, and the presidential powers in Article 238 do not include it."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 20
+   },
+   "basis": "law",
+   "claims": [
+    "PY-E01"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "deputies",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PY-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PY-E02"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 80,
+   "basis": "law",
+   "claims": [
+    "PY-E01",
+    "PY-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PY-15"
+   ],
+   "cite": {
+    "article": "Art. 120",
+    "quote": "que hayan cumplido diez y ocho años",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-13"
+   ]
+  },
+  {
+   "obj": "deputies",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 201",
+    "quote": "no estarán sujetos a mandatos imperativos",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第182至201条，没有人能以决定免去议员。本院免去填在“谁能让其提前离任”。",
+    "en": "Articles 182 to 201 were read; nobody can dismiss a member by decision. Removal by the chamber is recorded under who can end the term early."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 190",
+    "quote": "Por mayoría absoluta podrá removerlo por incapacidad física",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只限最高法院认定的身体或精神上不能履职。第201条还列出违反兼职禁令、不当利用影响力两种丧失资格的情形，没有写由谁决定。",
+    "en": "Only for physical or mental incapacity declared by the Supreme Court. Article 201 adds loss of the seat for breach of incompatibilities or improper use of influence, without saying who decides."
+   }
+  },
+  {
+   "obj": "deputies",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 190",
+    "quote": "declarada por la Corte Suprema de Justicia",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "note": {
+    "zh": "宪法只写至少45席。没有表决权的终身参议员不算在内。",
+    "en": "The constitution sets a minimum of 45. Senators for life, who have no vote, are not counted."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato",
+    "source": "const"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索“disol”“disuel”，全文有两处：婚姻一条；过渡条款第3条写1993年新国会就职以前，当时的国会不得解散。正文没有写谁能提前解散国会，第238条列出的总统职权里也没有。",
+    "en": "A search for “disol” and “disuel” finds two places: the article on marriage, and transitional Article 3, which says the Congress then sitting could not be dissolved before the new one took office in 1993. The main text does not say who may dissolve Congress early, and the presidential powers in Article 238 do not include it."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [
+    "PY-14",
+    "PY-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "dHondt",
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "席位组资料记为条文没写。",
+    "en": "The seat-group file records this as not stated."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senators",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "PY-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "PY-E03"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "PY-15"
+   ],
+   "cite": {
+    "article": "Art. 120",
+    "quote": "que hayan cumplido diez y ocho años",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 187",
+    "quote": "Los legisladores durarán cinco años en su mandato, a partir del primero de julio y podrán ser reelectos.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第187条只写可以再次当选，没有写次数或年数。",
+    "en": "Article 187 only says they may be re-elected and gives no number of terms or years."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 201",
+    "quote": "no estarán sujetos a mandatos imperativos",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第182至201条，没有人能以决定免去议员。本院免去填在“谁能让其提前离任”。",
+    "en": "Articles 182 to 201 were read; nobody can dismiss a member by decision. Removal by the chamber is recorded under who can end the term early."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 190",
+    "quote": "Por mayoría absoluta podrá removerlo por incapacidad física",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只限最高法院认定的身体或精神上不能履职。第201条还列出违反兼职禁令、不当利用影响力两种丧失资格的情形，没有写由谁决定。",
+    "en": "Only for physical or mental incapacity declared by the Supreme Court. Article 201 adds loss of the seat for breach of incompatibilities or improper use of influence, without saying who decides."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 190",
+    "quote": "declarada por la Corte Suprema de Justicia",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ]
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 189",
+    "quote": "electos democráticamente, serán senadores vitalicios",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第189条没有写人数，有几位符合条件的前总统就有几人。他们没有表决权，不算在45席里。",
+    "en": "Article 189 gives no number; it depends on how many former presidents qualify. They have no vote and are not among the 45 seats."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 189",
+    "quote": "electos democráticamente, serán senadores vitalicios",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第189条写终身，没有年数。",
+    "en": "Article 189 says for life and gives no years."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "note": {
+    "zh": "终身任职。",
+    "en": "They serve for life."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "note": {
+    "zh": "终身任职。",
+    "en": "They serve for life."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "note": {
+    "zh": "前总统当然取得，不经任命。",
+    "en": "Former presidents hold the seat by right, without appointment."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第189、190、201条，没有写谁能以决定免去终身参议员。",
+    "en": "Articles 189, 190 and 201 were read; none lets anyone dismiss a senator for life by decision."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 189",
+    "quote": "electos democráticamente, serán senadores vitalicios",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第189条只把经弹劾定责的前总统排除在外。第190条写本院可以因不能履职免去成员，没有写是否包括终身参议员。",
+    "en": "Article 189 only excludes former presidents convicted on impeachment. Article 190 lets the chamber remove a member for incapacity without saying whether this covers senators for life."
+   }
+  },
+  {
+   "obj": "senatorsForLife",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "PY-14"
+   ],
+   "cite": {
+    "article": "Art. 189",
+    "quote": "electos democráticamente, serán senadores vitalicios",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "PY-17"
+   ],
+   "cite": {
+    "article": "Art. 238, num. 4",
+    "quote": "vetar, total o parcialmente, las leyes sancionadas por el Congreso",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PY-17"
+   ],
+   "cite": {
+    "article": "Art. 209",
+    "quote": "Si ésta confirmara la sanción inicial por mayoría absoluta, pasará a la Cámara revisora",
+    "source": "const"
+   },
+   "note": {
+    "zh": "两院先后达到。第185条写明这里的过半数按全体议员计算。",
+    "en": "In each chamber in turn. Article 185 defines this majority as counted on all members."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PY-17"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "setAsideInCase",
+   "basis": "law",
+   "claims": [
+    "PY-19"
+   ],
+   "cite": {
+    "article": "Art. 260, num. 1",
+    "quote": "en fallo que sólo tendrá efecto con relación a ese caso",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentByEnmienda",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "PY-24"
+   ],
+   "cite": {
+    "article": "Art. 290",
+    "quote": "El texto íntegro de la enmienda deberá ser aprobado por mayoría absoluta en la Cámara de origen.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "两院各自达到。",
+    "en": "In each chamber."
+   }
+  },
+  {
+   "obj": "amendmentByEnmienda",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "PY-24"
+   ],
+   "cite": {
+    "article": "Art. 290",
+    "quote": "se convoque a un referéndum",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByEnmienda",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "PY-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReforma",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "PY-37"
+   ],
+   "cite": {
+    "article": "Art. 289",
+    "quote": "La declaración de la necesidad de la reforma sólo será aprobada por mayoría absoluta de dos tercios de los miembros de cada Cámara del Congreso.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "这一票只宣布有必要。文本由选出的制宪会议通过，它的票数没有写。",
+    "en": "This vote only declares the need. An elected convention adopts the text, and its majority is not stated."
+   }
+  },
+  {
+   "obj": "amendmentByReforma",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "PY-37"
+   ],
+   "cite": {
+    "article": "Art. 289",
+    "quote": "Sancionada la nueva Constitución por la Convención Nacional Constituyente, quedará promulgada de pleno derecho.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByReforma",
+   "attr": "specialAmendingBody",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "PY-37"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PY-35"
+   ],
+   "cite": {
+    "article": "Art. 156",
+    "quote": "gozan de autonomía política, administrativa y normativa para la gestión de sus intereses",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写有制定规范的自主权，须在宪法和法律的限度内。省议会的职能由法律规定（第161条）。",
+    "en": "They have rule-making autonomy within the limits of the constitution and the laws. A law sets the functions of the departmental boards (Article 161)."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "PY-22"
+   ],
+   "cite": {
+    "article": "Art. 166",
+    "quote": "tienen autonomía política, administrativa y normativa",
+    "source": "const"
+   }
+  }
+ ]
+}

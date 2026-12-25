@@ -1,0 +1,1412 @@
+{
+ "country": "TO",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "汤加",
+   "en": "Tonga"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "国王",
+   "en": "King",
+   "entity": "king"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "首相",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "立法议会",
+   "en": "Legislative Assembly",
+   "entity": "assembly"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "assembly",
+   "zh": "立法议会",
+   "en": "Legislative Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "peopleSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "人民代表席位",
+   "en": "Seats for representatives of the people",
+   "entity": "peopleReps"
+  },
+  {
+   "id": "nobleSeats",
+   "class": "seatGroup",
+   "entity": "nobleReps",
+   "partOf": "soleChamber",
+   "zh": "贵族代表席位",
+   "en": "Seats for representatives of the nobles"
+  },
+  {
+   "id": "ministerSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "不是当选议员的部长",
+   "en": "Ministers who are not elected members"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts",
+   "entity": "passedBill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "最高法院审理宪法案件",
+   "en": "Constitutional cases before the Supreme Court",
+   "entity": "supremeCourt"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "区和镇",
+   "en": "Districts and towns"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 31",
+    "quote": "The Government of this Kingdom is divided into three Bodies",
+    "source": "constitutionEn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索全文，没有自称联邦或单一制国家，也没有写地方分权。",
+    "en": "The full text was searched. The country is not called federal or unitary, and decentralisation is not mentioned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 30",
+    "quote": "The form of government for this Kingdom is a Constitutional Monarchy",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "TO-12"
+   ],
+   "note": {
+    "zh": "不包括属于国王或枢密院中的国王的权力，也不包括王室特权。",
+    "en": "This excludes powers vested in the King or the King in Council, and the royal prerogatives."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 31",
+    "quote": "The Government of this Kingdom is divided into three Bodies",
+    "source": "constitutionEn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文，没有提到政党。",
+    "en": "The full text of the Constitution was searched and does not mention political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "TO-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "最高法院一审，向上诉法院上诉。世袭地产、爵位和汤加习俗的上诉由枢密院中的国王终审。",
+    "en": "The Supreme Court hears cases first, with appeal to the Court of Appeal. Appeals on hereditary estates, titles and Tongan custom end with the King in Privy Council."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 9",
+    "quote": "The law of the writ of Habeas Corpus shall apply to all people",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "条文写的是人身保护令。依宪法提起的案件由最高法院审理（第90条）。",
+    "en": "The text provides for habeas corpus. The Supreme Court hears cases arising under the Constitution (cl. 90)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 83C(2)",
+    "quote": "The Judicial Appointments and Discipline Panel shall recommend to the King in Privy Council",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "就法官的任命、纪律处分和免职提出建议。检索宪法全文，没有设审计长、监察专员或反腐败机构。",
+    "en": "It advises on appointing, disciplining and dismissing judges. The full text sets up no auditor, ombudsman or anti-corruption body."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 41",
+    "quote": "The King is the Sovereign of all the Chiefs and all the people.",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "宪法英文本没有“国家元首”的称呼。国王签署法律，任命首相，并订立条约（第39、41、50A条）。",
+    "en": "The English text does not use the words head of state. The King signs laws, appoints the Prime Minister and makes treaties (cls. 39, 41, 50A)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ],
+   "note": {
+    "zh": "没有继承人时，由国王经贵族同意指定；仍没有的，由议会里的贵族投票选出。",
+    "en": "With no heir, the King names one with the nobles’ consent. Failing that, the nobles in the Assembly choose by ballot."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32至35条，没有写任期。",
+    "en": "Clauses 32 to 35 were read; no term is stated."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32至49条，没有人能免去国王。",
+    "en": "Clauses 32 to 49 give nobody power to dismiss the King."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32至49条，没有写在位时失位的办法。第35条的条件只在继位时适用。",
+    "en": "Clauses 32 to 49 do not say how a reigning King could lose the throne. The conditions in clause 35 apply on succession."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "TO-01"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 51(2)",
+    "quote": "The Cabinet shall consist of the Prime Minister and such other Ministers who are nominated by the Prime Minister and appointed by the King",
+    "source": "constitutionEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "首相提名部长，分配职责，并就政府事务向国王报告。",
+    "en": "The Prime Minister nominates Ministers, assigns ministries and reports to the King on government matters."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "TO-02",
+    "TO-03"
+   ],
+   "note": {
+    "zh": "由当选的议员投票，不是当选议员的部长不参加。国王任命获推荐的人。",
+    "en": "Elected members vote; ministers who are not elected do not. The King appoints the person recommended."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TO-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "TO-02"
+   ],
+   "note": {
+    "zh": "每隔两天再投一次，每次去掉得票最少的人，直到有人过半。没有写上限。",
+    "en": "Voting resumes every two days, dropping the lowest candidate, until someone has more than half. No limit is stated."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "TO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第50A条没有写年数，任职到另一位首相就任。议会每届四年。",
+    "en": "Clause 50A gives no number of years. The Prime Minister serves until another is appointed; the Assembly’s term is four years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "TO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFormality",
+   "basis": "law",
+   "claims": [
+    "TO-06"
+   ],
+   "note": {
+    "zh": "不信任决议送达国王后，视为已经辞职，任命随之撤销。",
+    "en": "Once the resolution reaches the King, the Prime Minister is deemed to have resigned and the appointment is revoked."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TO-05",
+    "TO-06"
+   ],
+   "note": {
+    "zh": "另外，部长和议员可以由议会弹劾，罪名成立的可以免职（第75条）。",
+    "en": "Ministers and representatives may also be impeached by the Assembly and dismissed if found guilty (cl. 75)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TO-10"
+   ],
+   "note": {
+    "zh": "不再是当选议员或失去资格的，职务终止。",
+    "en": "The office ends if the Prime Minister ceases to be an elected member or becomes ineligible."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "TO-06",
+    "TO-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TO-02"
+   ],
+   "note": {
+    "zh": "附表第1款写“所投票数的一半以上”。",
+    "en": "Schedule (1): more than half of the votes cast."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "electedInParliament",
+   "basis": "law",
+   "claims": [
+    "TO-02",
+    "TO-03"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "TO-06",
+    "TO-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "48小时内没有推荐新首相的，国王必须解散议会。",
+    "en": "If no new Prime Minister is recommended within 48 hours, the King must dissolve the Assembly."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-07"
+   ],
+   "note": {
+    "zh": "不信任条款没有写要先选出接任人。新首相在不信任表决后的48小时内另行推荐。",
+    "en": "The no-confidence clause does not say that a successor must be chosen first. A new Prime Minister is recommended separately, within 48 hours after the vote."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "TO-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TO-14"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 56",
+    "quote": "The King and the Legislative Assembly shall have power to enact laws",
+    "source": "constitutionEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第56、59条。国王同立法议会一起制定法律，但议会的组成里没有写国王。",
+    "en": "Read clauses 56 and 59. The King enacts laws together with the Legislative Assembly, but is not listed among those who compose it."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 26,
+    "max": 30
+   },
+   "basis": "law",
+   "claims": [
+    "TO-04",
+    "TO-14",
+    "TO-15"
+   ],
+   "note": {
+    "zh": "当选议员26人，另有最多4名不是当选议员的部长。",
+    "en": "26 elected members, plus up to 4 ministers who are not elected."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TO-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王可以随时解散，条文没有要求理由或别人的建议。",
+    "en": "The King may dissolve at any time. The text requires neither reasons nor advice."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "TO-08",
+    "TO-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任表决后48小时内没有推荐新首相的，必须解散；大选满四年自动解散。",
+    "en": "Dissolution must follow if no new Prime Minister is recommended within 48 hours of a no-confidence vote, and is automatic four years after the last general election."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "anyTime",
+   "basis": "law",
+   "claims": [
+    "TO-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "TO-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ],
+   "note": {
+    "zh": "得票相同的，抛硬币决定。",
+    "en": "Ties are settled by the toss of a coin."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "note": {
+    "zh": "贵族不参加人民代表的选举，另选自己的代表。",
+    "en": "Nobles do not vote for representatives of the people; they elect their own."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act s 12(4)",
+    "quote": "against the name of the candidate for whom he wishes to vote",
+    "source": "electoralEn"
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 17,
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "TO-16"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 75(1)",
+    "quote": "for the impeachment of any Minister or representative of the nobles or of the people",
+    "source": "constitutionEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第59至77条，没有人能单凭决定免去议员。",
+    "en": "Clauses 59 to 77 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 75(4)",
+    "quote": "If he be found guilty it shall be lawful to dismiss him from office",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "弹劾由议会审理，首席法官主持。",
+    "en": "The Assembly tries impeachments, with the Lord Chief Justice presiding."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Legislative Assembly Act s 6",
+    "quote": "shall cease to be qualified for election",
+    "source": "assemblyAct"
+   },
+   "note": {
+    "zh": "失去参选资格的，席位空出。",
+    "en": "The seat falls vacant on loss of qualification."
+   }
+  },
+  {
+   "obj": "peopleSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act s 12(4)",
+    "quote": "against the name of the candidate for whom he wishes to vote",
+    "source": "electoralEn"
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "peerVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 60",
+    "quote": "There shall be elected by the nobles of the Kingdom from their number nine nobles as representatives of the nobles",
+    "source": "constitutionEn"
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Legislative Assembly Act s 3(2)",
+    "quote": "there shall be elected for Tongatapu 3 representatives of the nobles",
+    "source": "assemblyAct"
+   },
+   "note": {
+    "zh": "汤加塔布3席，哈派和瓦瓦乌各2席，另外两区各1席。",
+    "en": "Three for Tongatapu, two each for Haʻapai and Vavaʻu, and one for each of the other two districts."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act s 16(2)",
+    "quote": "If 2 or more candidates receive the same highest number of votes, the winning candidate shall be selected by the toss of a coin",
+    "source": "electoralEn"
+   },
+   "note": {
+    "zh": "同一款写明也用于贵族代表的选举，抛硬币前可以退出。",
+    "en": "The same subsection covers elections of the nobles’ representatives, who may withdraw before the toss."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act s 16(1)",
+    "quote": "together with the names of the candidates who have been elected",
+    "source": "electoralEn"
+   },
+   "note": {
+    "zh": "计票后即宣布当选人，没有第二轮。",
+    "en": "Results are declared after one count, with no second round."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Electoral Act s 9B",
+    "quote": "shall be in accordance with such Regulations as the Prime Minister with the consent of His Majesty in Council may make",
+    "source": "electoralEn"
+   },
+   "note": {
+    "zh": "交给条例规定，条例没有找到。",
+    "en": "Left to regulations, which have not been found."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "TO-14"
+   ]
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "TO-14"
+   ]
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第59至77条，没有届数或累计年数限制。",
+    "en": "Clauses 59 to 77 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-14",
+    "TO-15"
+   ]
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 75(1)",
+    "quote": "for the impeachment of any Minister or representative of the nobles or of the people",
+    "source": "constitutionEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第59至77条，没有人能单凭决定免去议员。",
+    "en": "Clauses 59 to 77 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 75(4)",
+    "quote": "If he be found guilty it shall be lawful to dismiss him from office",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "弹劾由议会审理，首席法官主持。",
+    "en": "The Assembly tries impeachments, with the Lord Chief Justice presiding."
+   }
+  },
+  {
+   "obj": "nobleSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Legislative Assembly Act s 6",
+    "quote": "shall cease to be qualified for election",
+    "source": "assemblyAct"
+   },
+   "note": {
+    "zh": "失去参选资格的，席位空出。",
+    "en": "The seat falls vacant on loss of qualification."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 59(1)(c)",
+    "quote": "all members of the Cabinet",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "首相提名、国王任命为部长后，当然有席位和表决权，但不能参加对首相的不信任投票。",
+    "en": "Once nominated by the Prime Minister and appointed by the King, they sit and vote, except on no confidence in the Prime Minister."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 4
+   },
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04",
+    "TO-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有另写年数，席位随部长职务。",
+    "en": "No separate term; the seat goes with the ministerial post."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第51、59条，没有届数或年数限制。",
+    "en": "Clauses 51 and 59 were read; they limit neither terms nor years."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第51、59条，没有届数或年数限制。",
+    "en": "Clauses 51 and 59 were read; they limit neither terms nor years."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第51、59条，没有届数或年数限制。",
+    "en": "Clauses 51 and 59 were read; they limit neither terms nor years."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ]
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第51、59条，没有单独免去席位的规定。",
+    "en": "Clauses 51 and 59 do not provide for removing the seat separately."
+   }
+  },
+  {
+   "obj": "ministerSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 51(3)",
+    "quote": "A Minister shall retain his position as Minister until",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "不再是部长，席位随之失去。",
+    "en": "The seat ends with the ministerial post."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "TO-19"
+   ],
+   "note": {
+    "zh": "国王不批准的，议会要到下一会期才能再讨论。",
+    "en": "If the King withholds sanction, the Assembly may not discuss the law again until the next session."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TO-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第41、56、68条，没有写议会能推翻国王的决定。",
+    "en": "Clauses 41, 56 and 68 do not let the Assembly override the King."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "cl. 82",
+    "quote": "that other law shall, to the extent of the inconsistency, be void",
+    "source": "constitutionEn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TO-23"
+   ],
+   "cite": {
+    "article": "cl. 56",
+    "quote": "voted for by a majority three times",
+    "source": "constitutionEn"
+   },
+   "note": {
+    "zh": "第79条只要求通过三次，没有另写多数，按第56条的一般规则。之后还须国王和内阁一致赞成。",
+    "en": "Clause 79 requires passage three times and states no special majority, so clause 56 applies. The King and the Cabinet must then be unanimously in favour."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TO-23"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Government Act s 26",
+    "quote": "such regulations shall not become law until sanctioned by the Cabinet and confirmed by the signature of the Prime Minister",
+    "source": "governmentAct"
+   },
+   "note": {
+    "zh": "区长可以订立村规。没有选出的地方议会。哈派和瓦瓦乌的总督不能制定法律（宪法第55条）。",
+    "en": "District Officers may make village regulations. There is no elected local council. Governors of Haʻapai and Vavaʻu cannot make laws (cl. 55)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,993 @@
+{
+ "country": "LR",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "利比里亚",
+   "en": "Liberia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统和内阁部长",
+   "en": "President and cabinet ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "legislature",
+   "zh": "议会",
+   "en": "Legislature"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "houseConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "众议院选区议员",
+   "en": "House constituency members"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senateCounty",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "各县参议员",
+   "en": "County Senators"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "bill",
+   "zh": "立法程序",
+   "en": "Making of laws"
+  },
+  {
+   "id": "supremeCourt",
+   "class": "court",
+   "entity": "court",
+   "zh": "最高法院",
+   "en": "Supreme Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "review",
+   "zh": "违宪审查",
+   "en": "Judicial review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪",
+   "en": "Constitutional amendment"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会通过，至少一年后公投",
+   "en": "Legislature, then a referendum at least a year later"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "县",
+   "en": "Counties"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [
+    "LR-22"
+   ],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "Liberia is a unitary sovereign state divided into counties for administrative purposes.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 3",
+    "quote": "The form of government is Republican with three separate coordinate branches: the Legislative, the Executive and the Judiciary.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "LR-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "courtsReview",
+   "basis": "law",
+   "claims": [
+    "LR-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第2条写最高法院可以宣告法律违宪，第66条写它是宪法问题的最终裁判者。第26条让人向法院请求宣告违宪，没有写限哪一级。",
+    "en": "Article 2 lets the Supreme Court declare laws unconstitutional and Article 66 makes it final arbiter. Article 26 lets people seek such a judgment from the courts without naming a level."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "LR-20"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "The following Autonomous Public Commissions are hereby established. … GENERAL AUDITING COMMISSION",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计总委员会。第89条只设立这个机构，职权由法律规定。",
+    "en": "The General Auditing Commission. Article 89 only sets it up and leaves its powers to statute."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [
+    "LR-15"
+   ],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "The following Autonomous Public Commissions are hereby established. … ELECTIONS COMMISSION",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举委员会。",
+    "en": "The Elections Commission."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第50条明写总统是政府首脑。",
+    "en": "Article 50 expressly names the President Head of Government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LR-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "LR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "LR-03"
+   ],
+   "note": {
+    "zh": "只有两组参加，得到有效票多数的当选。",
+    "en": "Only two tickets take part, and a majority of the valid votes wins."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "LR-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LR-14"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第50条只限制总届数，没有单写连续几届。",
+    "en": "Article 50 caps the total number of terms and says nothing separate about consecutive ones."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LR-05"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-08",
+    "LR-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第43、50、62、63条，没有人能以一纸决定免去总统。",
+    "en": "Articles 43, 50, 62 and 63 were read. Nobody can dismiss the President by decision."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [
+    "LR-09"
+   ],
+   "note": {
+    "zh": "弹劾由参议院审理。因病不能履职怎样认定，第63条交给法律，那部法律没有读到。",
+    "en": "The Senate tries impeachments. How incapacity through illness is declared is left to statute under Article 63, and that statute was not read."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "LR-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-05",
+    "LR-06"
+   ],
+   "note": {
+    "zh": "总统自己是政府首脑，没有这一步。部长须参议院同意，记在另一题。",
+    "en": "The President is Head of Government, so there is no such step. Ministers need Senate consent, recorded separately."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-07"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 confidence、censure，没有不信任表决。部长的去留由总统决定（第56条）。",
+    "en": "The full text was searched for confidence and censure, with no such vote. Ministers serve at the pleasure of the President (Article 56)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "LR-06"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "LR-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-19"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 dissolve，只有第87条一处，写紧急权力不包括解散议会。没有写谁能解散。",
+    "en": "Dissolve appears once in the full text, in Article 87, which says emergency powers do not include dissolving the Legislature. Nobody is given such a power."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LR-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-E03"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LR-E03"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "LR-E01",
+    "LR-E02"
+   ],
+   "note": {
+    "zh": "每次每区只选一人。",
+    "en": "One member is chosen per district at each election."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 73,
+   "basis": "law",
+   "claims": [
+    "LR-E01"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LR-14"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 6,
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38",
+    "quote": "with the concurrence of two-thirds of the entire membership, may expel a member for cause.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。开除由本院表决。",
+    "en": "Nobody can dismiss a member by decision. Expulsion takes a vote of the house."
+   }
+  },
+  {
+   "obj": "houseConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38",
+    "quote": "with the concurrence of two-thirds of the entire membership, may expel a member for cause.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院全体三分之二可以有理由开除议员。",
+    "en": "Two thirds of the whole house may expel a member for cause."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-19"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "全文检索 dissolve，只有第87条一处，写紧急权力不包括解散议会。没有写谁能解散。",
+    "en": "Dissolve appears once in the full text, in Article 87, which says emergency powers do not include dissolving the Legislature. Nobody is given such a power."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LR-E02"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-E03"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "LR-E03"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "LR-E01",
+    "LR-E02"
+   ],
+   "note": {
+    "zh": "每次每区只选一人。",
+    "en": "One member is chosen per district at each election."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "LR-E02"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "LR-14"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 9,
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12",
+    "LR-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第30、45、46、48条。写可以连选连任，没有写最多几届。",
+    "en": "Articles 30, 45, 46 and 48 were read. Members may be re-elected and no maximum is given."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "LR-12"
+   ]
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38",
+    "quote": "with the concurrence of two-thirds of the entire membership, may expel a member for cause.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。开除由本院表决。",
+    "en": "Nobody can dismiss a member by decision. Expulsion takes a vote of the house."
+   }
+  },
+  {
+   "obj": "senateCounty",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 38",
+    "quote": "with the concurrence of two-thirds of the entire membership, may expel a member for cause.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "本院全体三分之二可以有理由开除议员。",
+    "en": "Two thirds of the whole house may expel a member for cause."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "LR-17"
+   ],
+   "note": {
+    "zh": "可以只退回其中部分条目。",
+    "en": "The President may return only some items."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LR-17"
+   ],
+   "note": {
+    "zh": "两院各自达到。条文写“各院议员的三分之二”，没有写空缺怎么算。",
+    "en": "Required in each House. The text says two thirds of the members in each House and does not address vacancies."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 2",
+    "quote": "Any laws, treaties, statutes, decrees, customs and regulations found to be inconsistent with it shall, to the extent of the inconsistency, be void and of no legal effect.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "LR-24"
+   ],
+   "note": {
+    "zh": "条文写“两院全体议员的三分之二”，没有写明两院分别计算还是合计。也可由一万名公民请愿提出，再经同样多数同意。",
+    "en": "The text says two thirds of the membership of both Houses, without saying whether each House is counted separately. A petition of 10,000 citizens may also start the process and needs the same majority."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "LR-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [
+    "LR-22"
+   ],
+   "note": {
+    "zh": "宪法写县为行政需要划分，县长由总统任命，没有写县的规则权。2018年《地方政府法》设县议会，只找到非官方扫描件，没有采用。",
+    "en": "The Constitution divides the country into counties for administrative purposes, with superintendents appointed by the President, and gives counties no rule-making power. The 2018 Local Government Act sets up county councils, but only an unofficial scan was found and it was not used."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 86(a)",
+    "quote": "The President may, [in] consultation with the Speaker of the House of Representatives and the President Pro Tempore of the Senate, proclaim and declare the existence of a state of emergency",
+    "source": "const"
+   },
+   "note": {
+    "zh": "须先同众议院议长和参议院临时议长协商。",
+    "en": "After consulting the Speaker of the House and the President Pro Tempore of the Senate."
+   }
+  }
+ ]
+}

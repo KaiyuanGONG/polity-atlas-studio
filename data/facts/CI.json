@@ -1,0 +1,2193 @@
+{
+ "country": "CI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "科特迪瓦",
+   "en": "Côte d’Ivoire"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "pm"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "gov"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "assembly",
+   "zh": "国民议会",
+   "en": "National Assembly",
+   "partOf": "parliament"
+  },
+  {
+   "id": "firstChamberSeatsList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "多席选区的国民议会席位",
+   "en": "National Assembly seats in multi-member constituencies",
+   "entity": "deputies"
+  },
+  {
+   "id": "firstChamberSeatsSingle",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "entity": "deputies",
+   "zh": "单席选区的国民议会席位",
+   "en": "National Assembly seats in single-member constituencies"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "secondChamberSeatsElected",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "间接选出的参议员",
+   "en": "Indirectly elected senators",
+   "entity": "senators"
+  },
+  {
+   "id": "secondChamberSeatsAppointed",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "entity": "senators",
+   "zh": "总统指定的参议员",
+   "en": "Senators designated by the President"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "bill"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "联席会议过半数通过后交公投",
+   "en": "Majority vote in Congress, then a referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "大区和市镇",
+   "en": "Regions and communes",
+   "entity": "locals"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "council",
+   "zh": "宪法委员会",
+   "en": "Constitutional Council"
+  },
+  {
+   "id": "amendmentByCongress",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "联席会议三分之二通过",
+   "en": "Two-thirds vote in Congress"
+  },
+  {
+   "id": "emergencySiege",
+   "class": "emergencyRegime",
+   "zh": "戒严",
+   "en": "State of siege"
+  },
+  {
+   "id": "emergencyExceptional",
+   "class": "emergencyRegime",
+   "zh": "特别措施（第73条）",
+   "en": "Exceptional measures (Article 73)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 49",
+    "quote": "La République de Côte d’Ivoire est une et indivisible, laïque, démocratique et sociale.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "总则没有写地方分权。地方自主管理写在第172条地方一章。",
+    "en": "The general principles do not mention decentralisation; local self-administration is in Article 172, in the title on local authorities."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48",
+    "quote": "L’État de Côte d’Ivoire est une République indépendante et souveraine.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "CI-07"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "CI-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "cite": {
+    "article": "Art. 126",
+    "quote": "Le Conseil constitutionnel est juge de la conformité de la loi au bloc de constitutionnalité.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "cite": {
+    "article": "Art. 135",
+    "quote": "Tout plaideur peut, par voie d’exception, soulever l’inconstitutionnalité d'une loi devant toute juridiction.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "法院中止审理，由当事人15天内自行提请宪法委员会。",
+    "en": "The court stays the case and the party has 15 days to apply to the Constitutional Council."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 165",
+    "quote": "Le Médiateur de la République est l’intercesseur gracieux entre l’Administration et les administrés.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "共和国调解专员，免费调解行政机关同公众的关系。",
+    "en": "The Mediator of the Republic intercedes free of charge between the administration and the public."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 152",
+    "quote": "La Cour des Comptes est l’Institution suprême de contrôle des finances publiques.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 51",
+    "quote": "dans les conditions prévues par la loi, est une Autorité administrative indépendante.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "宪法只写有一个负责选举的独立委员会。原委员会已于2026年5月由法令解散。",
+    "en": "The constitution provides for an independent commission in charge of elections. The former commission was dissolved by ordinance in May 2026."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 165",
+    "quote": "Le Médiateur de la République ne reçoit d’instruction d’aucune autorité.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 146",
+    "quote": "examine toutes les questions relatives à l’indépendance de la Magistrature et à la déontologie des magistrats",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 54",
+    "quote": "Le Président de la République est le Chef de l’État.",
+    "source": "c"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "CI-18"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ],
+   "note": {
+    "zh": "原文是“只可再当选一次”。",
+    "en": "The text says re-eligible only once."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 54 à 80, 156 à 161",
+    "quote": "L'empêchement absolu du Président de la République, pour incapacité d'exercer ses fonctions, est constaté immédiatement par le Conseil constitutionnel",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读全文，没有人能以一纸决定免去总统。",
+    "en": "The full text gives nobody the power to dismiss the President by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "CI-02"
+   ],
+   "note": {
+    "zh": "完全不能履职的，由宪法委员会确认。叛国罪由特别高等法院审判，条文没有写定罪后是否免职，所以没有记。",
+    "en": "The Constitutional Council records total incapacity. The High Court of Justice tries high treason, but the text does not say a conviction ends the term, so it is not recorded."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "CI-02"
+   ],
+   "note": {
+    "zh": "申请须经政府过半成员同意。",
+    "en": "The application needs the approval of a majority of the Government."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "deputyStandsIn",
+   "basis": "law",
+   "claims": [
+    "CI-02"
+   ],
+   "note": {
+    "zh": "副总统继任；副总统也空缺的，由总理履职。",
+    "en": "The Vice-President succeeds; if that office is vacant too, the Prime Minister acts."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyOutcome",
+   "state": "stated",
+   "value": "remainderOnly",
+   "basis": "law",
+   "claims": [
+    "CI-02"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 70, 82",
+    "quote": "Le Premier Ministre anime et coordonne l'action gouvernementale.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文称总理为政府首脑。总统独享行政权并主持部长会议。",
+    "en": "The text calls the Prime Minister head of the Government. The President alone holds the executive power and chairs the Council of Ministers."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 70, 81 à 84",
+    "quote": "Le Président de la République nomme le Premier Ministre, Chef du Gouvernement. Il met fin à ses fonctions.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "第70条和第81至84条没有写年数。",
+    "en": "Articles 70 and 81 to 84 give no number of years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "CI-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "CI-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "CI-05"
+   ],
+   "note": {
+    "zh": "政府成员也可由特别高等法院审判，条文没有写定罪后是否离任。",
+    "en": "Members of the Government may be tried by the High Court of Justice; the text does not say a conviction ends the office."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "CI-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 83, 93, 116, 117",
+    "quote": "En la circonstance, le Parlement peut prendre une résolution pour faire des recommandations au Gouvernement.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有上任表决。",
+    "en": "The full text contains no vote on taking office."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 83, 93, 116, 117",
+    "quote": "En la circonstance, le Parlement peut prendre une résolution pour faire des recommandations au Gouvernement.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有不信任表决。议会只能通过决议提建议。",
+    "en": "The full text contains no vote of no confidence. Parliament may only adopt recommendations."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "CI-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "responsibilityForm",
+   "state": "stated",
+   "value": "collectiveResponsibility",
+   "basis": "law",
+   "claims": [
+    "CI-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": false,
+   "basis": "law",
+   "claims": [
+    "CI-04"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "ministerMembership",
+   "state": "stated",
+   "value": "mustLeaveSeat",
+   "basis": "law",
+   "claims": [
+    "CI-04"
+   ],
+   "note": {
+    "zh": "任职期间不得出席议会。",
+    "en": "A member may not sit in Parliament while in the Government."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "CI-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 85 à 90",
+    "quote": "La durée de la législature est de cinq ans pour chacune des deux chambres.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有提前解散的条文。",
+    "en": "The full text contains no provision for early dissolution."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2
+   },
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Les députés sont élus au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage dans les circonscriptions comportant plusieurs sièges.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Les députés sont élus au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage dans les circonscriptions comportant plusieurs sièges.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "票数相同的，15天内重投一次。",
+    "en": "A tie leads to a new ballot within 15 days."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Les députés sont élus au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage dans les circonscriptions comportant plusieurs sièges.",
+    "source": "code"
+   },
+   "note": {
+    "zh": "第65至69条没有写门槛，票最多的名单得全部席位。",
+    "en": "Articles 65 to 69 set no threshold; the leading list takes every seat."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "一个选区要么一席，要么多席，选民只参加其中一种。",
+    "en": "A constituency has either one seat or several, so a voter takes part in only one kind."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Les députés sont élus au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage dans les circonscriptions comportant plusieurs sièges.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Les députés sont élus au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage dans les circonscriptions comportant plusieurs sièges.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "candidateGenderRule",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 78",
+    "quote": "Pour les circonscriptions de plus de deux sièges, les listes doivent comporter au moins trente pour cent (30%) de candidatures féminines.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "议员总数由组织法规定，选区由法令划定，这两份都没有读到。",
+    "en": "An organic law sets the total and a decree draws the constituencies; neither was available."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-13",
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeatsList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "宪法委员会裁决议员是否丧失资格。理由由组织法规定，没有读到。",
+    "en": "The Constitutional Council rules on forfeiture. The grounds are in an organic law that was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "票数相同的，15天内重投一次。",
+    "en": "A tie leads to a new ballot within 15 days."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "otherArea",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "一个选区要么一席，要么多席，选民只参加其中一种。",
+    "en": "A constituency has either one seat or several, so a voter takes part in only one kind."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "allVoters",
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 68",
+    "quote": "Dans les circonscriptions comportant un seul siège, les élections ont lieu au scrutin uninominal à un tour.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ],
+   "note": {
+    "zh": "议员总数由组织法规定，选区由法令划定，这两份都没有读到。",
+    "en": "An organic law sets the total and a decree draws the constituencies; neither was available."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "CI-01"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CI-13"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-13",
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "firstChamberSeatsSingle",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "宪法委员会裁决议员是否丧失资格。理由由组织法规定，没有读到。",
+    "en": "The Constitutional Council rules on forfeiture. The grounds are in an organic law that was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Arts. 85 à 90",
+    "quote": "La durée de la législature est de cinq ans pour chacune des deux chambres.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "通读宪法全文，没有提前解散的条文。",
+    "en": "The full text contains no provision for early dissolution."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "选举团还包括参选人自己。",
+    "en": "The candidates themselves are also electors."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "seatsPerDistrict",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "每个大区和自治区各几席，选举法没有写。",
+    "en": "The electoral code does not give the number for each region and autonomous district."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "topListTakesAll",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "listThreshold",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage.",
+    "source": "code"
+   },
+   "note": {
+    "zh": "第105至108条没有写门槛。",
+    "en": "Articles 105 to 108 set no threshold."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "参议院只有这一组是选出的。",
+    "en": "This is the only elected group in the Senate."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "electorateScope",
+   "state": "stated",
+   "value": "officeHolderElectors",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "au scrutin de liste majoritaire bloquée à un tour, sans vote préférentiel ni panachage.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "参议员总数由组织法规定，没有读到。宪法只写三分之二选出、三分之一指定。",
+    "en": "An organic law, not available, sets the total. The constitution only says two thirds are elected and one third designated."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 112",
+    "quote": "tout ivoirien âgé de 35 ans au moins",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-13",
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsElected",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "宪法委员会裁决议员是否丧失资格。理由由组织法规定，没有读到。",
+    "en": "The Constitutional Council rules on forfeiture. The grounds are in an organic law that was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "seatCount",
+   "state": "open",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "参议员总数由组织法规定，没有读到。宪法只写三分之二选出、三分之一指定。",
+    "en": "An organic law, not available, sets the total. The constitution only says two thirds are elected and one third designated."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 89",
+    "quote": "Le mandat parlementaire est renouvelable.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "只写可以连任，没有写上限。",
+    "en": "The text says the term may be renewed and gives no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "CI-14"
+   ],
+   "note": {
+    "zh": "只要求在规定领域有公认的专长和能力。",
+    "en": "The only condition is recognised expertise in listed fields."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "条文没有让谁以决定免去议员。",
+    "en": "The text gives nobody the power to dismiss a member by decision."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 127",
+    "quote": "la déchéance des députés et des sénateurs.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "宪法委员会裁决议员是否丧失资格。理由由组织法规定，没有读到。",
+    "en": "The Constitutional Council rules on forfeiture. The grounds are in an organic law that was not available."
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "CI-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "seatsFilled",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CI-16"
+   ],
+   "note": {
+    "zh": "两院联席会议，按在任议员计算。",
+    "en": "In Congress, counted on members in office."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "partialReturn",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CI-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "CI-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "CI-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "CI-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 30,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "CI-17"
+   ],
+   "note": {
+    "zh": "紧急的，5天。",
+    "en": "Five days in urgent cases."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDefault",
+   "state": "stated",
+   "value": "othersPublish",
+   "basis": "law",
+   "claims": [
+    "CI-17"
+   ],
+   "note": {
+    "zh": "经任一院议长提请，宪法委员会宣布合宪的法律可以执行。",
+    "en": "At the request of either chamber’s president, the Constitutional Council declares a conforming law enforceable."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "note": {
+    "zh": "人权组织只能就公共自由方面的法律提请，诉讼当事人只能在案件中提出。议会党团也可提请。",
+    "en": "Human-rights associations may apply only on laws about public liberties, and litigants only within a case. Parliamentary groups may also apply."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "note": {
+    "zh": "人权组织只能就公共自由方面的法律提请，诉讼当事人只能在案件中提出。议会党团也可提请。",
+    "en": "Human-rights associations may apply only on laws about public liberties, and litigants only within a case. Parliamentary groups may also apply."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "note": {
+    "zh": "人权组织只能就公共自由方面的法律提请，诉讼当事人只能在案件中提出。议会党团也可提请。",
+    "en": "Human-rights associations may apply only on laws about public liberties, and litigants only within a case. Parliamentary groups may also apply."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "personsApply",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "note": {
+    "zh": "人权组织只能就公共自由方面的法律提请，诉讼当事人只能在案件中提出。议会党团也可提请。",
+    "en": "Human-rights associations may apply only on laws about public liberties, and litigants only within a case. Parliamentary groups may also apply."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "automaticReview",
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ],
+   "note": {
+    "zh": "人权组织只能就公共自由方面的法律提请，诉讼当事人只能在案件中提出。议会党团也可提请。",
+    "en": "Human-rights associations may apply only on laws about public liberties, and litigants only within a case. Parliamentary groups may also apply."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 10,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "CI-19"
+   ]
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 137",
+    "quote": "La loi ou la disposition contraire à la Constitution est nulle à l’égard de tous.",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ],
+   "note": {
+    "zh": "共和政体和国家的世俗性。",
+    "en": "The republican form and the secular character of the State."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedReligion",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ],
+   "note": {
+    "zh": "共和政体和国家的世俗性。",
+    "en": "The republican form and the secular character of the State."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendTerritoryHarmed",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ],
+   "note": {
+    "zh": "依第62条接任总统的副总统或总理也不得动用修宪程序。",
+    "en": "A Vice-President or Prime Minister who has taken over under Article 62 may not use the procedure either."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ],
+   "note": {
+    "zh": "两院联席会议合并计票。公投须有效票过半。",
+    "en": "Votes of both chambers counted together. The referendum needs a majority of valid votes."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "CI-22"
+   ],
+   "note": {
+    "zh": "宪法只写自主管理，权限由法律规定。地方法律没有读到。",
+    "en": "The constitution mentions only self-administration; the statutes that set the powers were not available."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitAssemblySource",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 148",
+    "quote": "Les conseillers régionaux sont élus au suffrage universel direct et au scrutin de liste proportionnel et majoritaire à un tour",
+    "source": "code"
+   },
+   "note": {
+    "zh": "引文是大区议会的规定。",
+    "en": "The quotation is the rule for regional councils."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralAgentInUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "CI-22"
+   ]
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "seatsFilled"
+   },
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ],
+   "note": {
+    "zh": "由总统决定走这条路，按在任议员计算。",
+    "en": "The President decides to use this route; counted on members in office."
+   }
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "amendmentByCongress",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "可以修改的全部内容",
+    "en": "Everything that may be amended"
+   },
+   "basis": "law",
+   "claims": [
+    "CI-24"
+   ]
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "L'état de siège est décrété en Conseil des ministres.",
+    "source": "c"
+   },
+   "note": {
+    "zh": "部长会议由总统主持。",
+    "en": "The President chairs the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentForExtension",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "La prorogation de l'état de siège au-delà de quinze jours ne peut être autorisée que par le Parlement",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDuration",
+   "state": "stated",
+   "value": {
+    "n": 15,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 105",
+    "quote": "La prorogation de l'état de siège au-delà de quinze jours ne peut être autorisée que par le Parlement",
+    "source": "c"
+   }
+  },
+  {
+   "obj": "emergencyExceptional",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 73",
+    "quote": "le Président de la République prend les mesures exceptionnelles exigées par ces circonstances",
+    "source": "c"
+   },
+   "note": {
+    "zh": "须先征询两院议长和宪法委员会主席。",
+    "en": "After consulting the presidents of both chambers and of the Constitutional Council."
+   }
+  }
+ ]
+}

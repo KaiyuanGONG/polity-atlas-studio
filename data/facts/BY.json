@@ -1,0 +1,2100 @@
+{
+ "country": "BY",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "白俄罗斯",
+   "en": "Belarus"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "白俄罗斯共和国总统",
+   "en": "President of the Republic of Belarus"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府（部长会议）",
+   "en": "Government (Council of Ministers)"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "nationalAssembly",
+   "zh": "国民会议（议会）",
+   "en": "National Assembly (Parliament)"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "partOf": "parliament",
+   "zh": "代表院",
+   "en": "House of Representatives"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "entity": "deputies",
+   "partOf": "firstChamber",
+   "zh": "代表院议席",
+   "en": "Seats in the House of Representatives"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "partOf": "parliament",
+   "zh": "共和国院",
+   "en": "Council of the Republic"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "entity": "councilMembers",
+   "partOf": "secondChamber",
+   "zh": "各州和明斯克市选出的席位",
+   "en": "Seats elected from the regions and Minsk"
+  },
+  {
+   "id": "secondChamberSeatsAppointed",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "总统任命的席位",
+   "en": "Seats appointed by the President"
+  },
+  {
+   "id": "secondChamberSeatsFormer",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "前总统的终身席位",
+   "en": "Life seats of former Presidents"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "合宪审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会两次讨论通过",
+   "en": "Two votes of Parliament"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "公投通过",
+   "en": "By referendum"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localCouncils",
+   "zh": "州、明斯克市和基层行政单位",
+   "en": "Regions, Minsk and lower administrative units"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "军事状态",
+   "en": "Martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 1",
+    "quote": "Республика Беларусь – унитарное",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 1",
+    "quote": "Республика Беларусь – унитарное",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有另写政体一句，依据是宪法通篇所用的国名“白俄罗斯共和国”。",
+    "en": "No clause states the form of state; this rests on the name used throughout, the Republic of Belarus."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "BY-12"
+   ],
+   "cite": {
+    "article": "статья 106, часть 1",
+    "quote": "Исполнительную власть в Республике Беларусь осуществляет Правительство – Совет Министров Республики Беларусь",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [
+    "BY-23"
+   ],
+   "cite": {
+    "article": "статья 5, часть 1",
+    "quote": "Политические партии, другие общественные объединения, действуя в рамках Конституции и законов Республики Беларусь, содействуют реализации и защите прав, свобод и интересов человека и гражданина.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第5条没有写可以自由组党；禁止条件也在这一条。",
+    "en": "Article 5 does not state a freedom to form parties; the grounds for a ban are in the same article."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "BY-20"
+   ],
+   "cite": {
+    "article": "статья 112, часть 2",
+    "quote": "ставит в установленном законом порядке перед Конституционным Судом вопрос о проверке конституционности данного нормативного правового акта",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院有疑问时，裁判前须送宪法法院，自己不作认定。",
+    "en": "A court in doubt must refer the question to the Constitutional Court before ruling and does not decide it alone."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 60, часть 1",
+    "quote": "Каждому гарантируется защита его прав и свобод компетентным, независимым и беспристрастным судом",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "BY-20"
+   ],
+   "cite": {
+    "article": "статья 116-1",
+    "quote": "по жалобам граждан на нарушения их конституционных прав и свобод, проверяя конституционность законов, примененных в конкретном деле, если исчерпаны все другие средства судебной защиты",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "BY-20"
+   ],
+   "cite": {
+    "article": "статья 116-1",
+    "quote": "по запросам судов, проверяя конституционность нормативных правовых актов",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 40, часть 1",
+    "quote": "Каждый имеет право направлять личные или коллективные обращения в государственные органы.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 129",
+    "quote": "осуществляет Комитет государственного контроля",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 71, часть 2",
+    "quote": "Систему избирательных комиссий возглавляет Центральная избирательная комиссия.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "第136条写国家银行，没有写它独立，不计入；第125条的检察机关也不计入。",
+    "en": "Article 136 covers the National Bank without saying it is independent, so it is not counted; nor is the Prosecutor’s Office in Article 125."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 79, часть 1",
+    "quote": "Президент Республики Беларусь является Главой государства",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "extraWinningCondition",
+   "state": "stated",
+   "value": "turnoutCondition",
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "登记选民过半数投票，选举才有效。",
+    "en": "More than half of registered voters must vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ],
+   "note": {
+    "zh": "第二轮也要超过投票人的半数。",
+    "en": "The second round also requires more than half of those voting."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "BY-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BY-16"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ],
+   "cite": {
+    "article": "статья 81, часть 1",
+    "quote": "Одно и то же лицо может быть Президентом не более двух сроков.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ],
+   "cite": {
+    "article": "статья 81, часть 1",
+    "quote": "Одно и то же лицо может быть Президентом не более двух сроков.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "从宪法修改后新当选的总统就职那天起生效（第143条）。",
+    "en": "It takes effect from the inauguration of the first President elected after the amendment (Article 143)."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "第87至88-1条没有写谁能以一人决定免去总统。",
+    "en": "Articles 87 to 88-1 let no single person dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "BY-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全白俄罗斯人民大会，因一再或严重违反宪法、叛国或其他重罪。",
+    "en": "The All-Belarusian People’s Assembly, for repeated or gross breach of the Constitution, treason or another grave crime."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "BY-04"
+   ],
+   "cite": {
+    "article": "статья 88, часть 1",
+    "quote": "Решение о досрочном освобождении Президента принимается большинством не менее двух третей голосов от полного состава Палаты представителей",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "因健康长期不能履职，两院各以全体三分之二决定。",
+    "en": "For lasting inability on health grounds, by two thirds of all members of each chamber."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "BY-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只在指控违反宪法时需要。",
+    "en": "Only where the charge is a breach of the Constitution."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "someMembers",
+   "basis": "law",
+   "claims": [
+    "BY-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "代表院至少三分之一议员。",
+    "en": "At least one third of the House of Representatives."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalInitiator",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [
+    "BY-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少 15 万名有选举权的公民。",
+    "en": "At least 150,000 citizens entitled to vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BY-03"
+   ],
+   "note": {
+    "zh": "分母是全白俄罗斯人民大会的全体代表。",
+    "en": "The base is all delegates of the All-Belarusian People’s Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "speakerStandsIn",
+   "basis": "law",
+   "claims": [
+    "BY-04"
+   ],
+   "note": {
+    "zh": "共和国院议长。",
+    "en": "The chair of the Council of the Republic."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "BY-12"
+   ],
+   "cite": {
+    "article": "статья 106, часть 6",
+    "quote": "Работой Правительства руководит Премьер-министр.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BY-05",
+    "BY-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BY-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-10"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第106条没有写年数；政府向新当选的总统交回职权。",
+    "en": "Article 106 gives no years; the Government lays down its powers before a newly elected President."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "BY-05",
+    "BY-06"
+   ],
+   "note": {
+    "zh": "人选由总统自己定；代表院两次不同意，总统可以任命代理总理并解散代表院。",
+    "en": "The President chooses the candidate; after two refusals the President may name an acting Prime Minister and dissolve the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "BY-10"
+   ],
+   "cite": {
+    "article": "статья 106, часть 10",
+    "quote": "Президент вправе по собственной инициативе принять решение об отставке Правительства и освободить от должности любого члена Правительства.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BY-10"
+   ],
+   "cite": {
+    "article": "статья 106, часть 10",
+    "quote": "Президент вправе по собственной инициативе принять решение об отставке Правительства и освободить от должности любого члена Правительства.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "代表院通过不信任后，离任与否也由总统决定。",
+    "en": "After a vote of no confidence it is also the President who decides whether the Government leaves."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "BY-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "BY-05",
+    "BY-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BY-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "censureOnly",
+   "basis": "law",
+   "claims": [
+    "BY-08",
+    "BY-09",
+    "BY-11"
+   ],
+   "cite": {
+    "article": "статья 106, часть 8",
+    "quote": "Правительство заявляет Президенту об отставке в случае выражения Палатой представителей вотума недоверия Правительству.",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "政府须向总统提出辞职，去留由总统决定：可以接受，也可以不接受，政府就继续工作，还可以解散代表院（第94条）。条文没有区分第一次和第二次表决。",
+    "en": "The Government must tender its resignation, and the President decides: accept it, refuse it so that the Government carries on, or dissolve the House (Article 94). The text does not distinguish a first from a second vote."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第94、97、106条没有要求同时选出接任人。",
+    "en": "Articles 94, 97 and 106 do not require a successor to be chosen at the same time."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "BY-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BY-08"
+   ],
+   "note": {
+    "zh": "分母是代表院全体议员。",
+    "en": "The base is all members of the House of Representatives."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "BY-09"
+   ],
+   "note": {
+    "zh": "总统可以在十天内决定政府辞职或解散代表院。不接受辞职的，政府继续工作。",
+    "en": "The President may, within ten days, decide on the Government’s resignation or on dissolving the House. If the resignation is refused, the Government carries on."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "BY-10"
+   ],
+   "note": {
+    "zh": "按总统的委托。",
+    "en": "On the President’s instruction."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 90, часть 2",
+    "quote": "Парламент состоит из двух палат – Палаты представителей и Совета Республики.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 110,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BY-07",
+    "BY-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "先同两院议长正式商量，两个月内决定。",
+    "en": "After official consultations with the chairs of both chambers, within two months."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "BY-11"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "BY-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "两次不同意总理人选。",
+    "en": "After two refusals to consent to a Prime Minister."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "otherCase",
+   "basis": "law",
+   "claims": [
+    "BY-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一再或严重违反宪法，依宪法法院的意见；或因另一院提前结束而一起结束。",
+    "en": "Repeated or gross breach of the Constitution, on an opinion of the Constitutional Court; or together with the other chamber when that one ends early."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ],
+   "note": {
+    "zh": "只有一名候选人时，得票要超过投票人的半数。",
+    "en": "A sole candidate needs more than half of those voting."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ],
+   "note": {
+    "zh": "选举法典没有第二轮。",
+    "en": "The Electoral Code provides for no second round."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 110,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "BY-16"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BY-14"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-14",
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第72、92至94、102条和选举法典第129、143条没有写谁能以一人决定免去议员。",
+    "en": "Articles 72, 92 to 94 and 102 of the Constitution and Articles 129 and 143 of the Electoral Code let no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 141",
+    "quote": "Отозванным считается депутат, если за его отзыв проголосовало более половины избирателей округа, принявших участие в голосовании.",
+    "source": "code"
+   },
+   "note": {
+    "zh": "选民罢免，由至少 20% 选民提出，登记选民过半数投票才有效。选举法典第88条提到还有别的提前终止原因，手上没有议员地位的法律，所以没有标查全。",
+    "en": "Recall by voters, proposed by at least 20% of them and valid only if over half of registered voters vote. Article 88 of the Code mentions other grounds for early termination; the law on the status of members is not at hand, so this is not marked complete."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": {
+    "min": 64
+   },
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "note": {
+    "zh": "六个州和明斯克市各八名，加总统任命的八名，再加人数不定的前总统；州的数目宪法没有写，按来源页面所列六个州执行委员会算。",
+    "en": "Eight each from six regions and Minsk, eight appointed, plus any former Presidents; the Constitution does not give the number of regions; six regional executive committees are listed on the source page."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "BY-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "先同两院议长正式商量，两个月内决定。",
+    "en": "After official consultations with the chairs of both chambers, within two months."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "otherCase",
+   "basis": "law",
+   "claims": [
+    "BY-11"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一再或严重违反宪法，依宪法法院的意见；或因另一院提前结束而一起结束。",
+    "en": "Repeated or gross breach of the Constitution, on an opinion of the Constitutional Court; or together with the other chamber when that one ends early."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "localRepresentativesVote",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 106",
+    "quote": "Избранным считается кандидат в члены Совета Республики, получивший более половины голосов депутатов, принявших участие в голосовании.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 106",
+    "quote": "проводятся повторные выборы в порядке, предусмотренном разделом VI настоящего Кодекса",
+    "source": "code"
+   },
+   "note": {
+    "zh": "没选满时另行重新选举，不算下一轮。",
+    "en": "If seats stay unfilled, a new election is held; this is not a further round."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 56,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "note": {
+    "zh": "七个单位各八名；州的数目宪法没有写，按来源页面所列六个州执行委员会算。",
+    "en": "Eight from each of seven units; the Constitution does not give the number of regions; six regional executive committees are listed on the source page."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-14",
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第72、92至94、102条和选举法典第129、143条没有写谁能以一人决定免去议员。",
+    "en": "Articles 72, 92 to 94 and 102 of the Constitution and Articles 129 and 143 of the Electoral Code let no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byLocalUnits",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 151",
+    "quote": "за отзыв проголосовало более половины депутатов, принявших участие в голосовании",
+    "source": "code"
+   },
+   "note": {
+    "zh": "由选出该席位的基层地方议会议员开会罢免。选举法典第110条提到还有别的提前终止原因，手上没有有关法律，所以没有标查全。",
+    "en": "Recall at a meeting of the local councillors who elect the seat. Article 110 of the Code mentions other grounds for early termination; the law on them is not at hand, so this is not marked complete."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 8,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 30,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "宪法全文检索，第64至72、90至95条没有届数或累计年数限制。",
+    "en": "Searched the whole Constitution; Articles 64 to 72 and 90 to 95 set no limit on terms or years."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Восемь членов Совета Республики назначаются Президентом Республики Беларусь.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 143",
+    "quote": "Порядок отзыва члена Совета Республики, назначенного Президентом Республики Беларусь, устанавливается Президентом Республики Беларусь.",
+    "source": "code"
+   },
+   "note": {
+    "zh": "法典只写罢免程序由总统规定，手上没有总统的规定。",
+    "en": "The Code leaves the recall procedure to be set by the President; that act is not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsAppointed",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 143",
+    "quote": "Порядок отзыва члена Совета Республики, назначенного Президентом Республики Беларусь, устанавливается Президентом Республики Беларусь.",
+    "source": "code"
+   },
+   "note": {
+    "zh": "法典只写罢免程序由总统规定，手上没有总统的规定。",
+    "en": "The Code leaves the recall procedure to be set by the President; that act is not at hand."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Членом Совета Республики пожизненно с его согласия является Президент Республики Беларусь, прекративший исполнение своих полномочий",
+    "source": "const"
+   },
+   "note": {
+    "zh": "任期届满或辞职的前总统，本人同意即为成员。",
+    "en": "A President whose term ended or who resigned becomes a member by consent."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0
+   },
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "note": {
+    "zh": "有几位前总统就有几席。",
+    "en": "As many seats as there are such former Presidents."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "termYears",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Членом Совета Республики пожизненно с его согласия является Президент Республики Беларусь, прекративший исполнение своих полномочий",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身。",
+    "en": "For life."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Членом Совета Республики пожизненно с его согласия является Президент Республики Беларусь, прекративший исполнение своих полномочий",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身任职，没有届数。",
+    "en": "Membership is for life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Членом Совета Республики пожизненно с его согласия является Президент Республики Беларусь, прекративший исполнение своих полномочий",
+    "source": "const"
+   },
+   "note": {
+    "zh": "终身任职，没有届数。",
+    "en": "Membership is for life, with no terms."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ]
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "clause",
+   "note": {
+    "zh": "宪法第72、92至94、102条和选举法典第129、143条没有写谁能以一人决定免去议员。",
+    "en": "Articles 72, 92 to 94 and 102 of the Constitution and Articles 129 and 143 of the Electoral Code let no single person dismiss a member."
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "removalDecider",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Избирательный кодекс, статья 143",
+    "quote": "Не может быть отозван член Совета Республики, осуществляющий свои полномочия пожизненно.",
+    "source": "code"
+   }
+  },
+  {
+   "obj": "secondChamberSeatsFormer",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "BY-15"
+   ],
+   "cite": {
+    "article": "статья 91, часть 2",
+    "quote": "Членом Совета Республики пожизненно с его согласия является Президент Республики Беларусь, прекративший исполнение своих полномочий",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "BY-18"
+   ],
+   "note": {
+    "zh": "也可以只退回其中几条。",
+    "en": "The President may also return only some provisions."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BY-18"
+   ],
+   "note": {
+    "zh": "两院各须三分之二。",
+    "en": "Two thirds in each chamber."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "代表院议员。",
+    "en": "Members of the House of Representatives."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "chamberProposes",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "共和国院。",
+    "en": "The Council of the Republic."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少五万名选民。",
+    "en": "At least 50,000 voters."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "otherSponsor",
+   "basis": "law",
+   "claims": [
+    "BY-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全白俄罗斯人民大会。",
+    "en": "The All-Belarusian People’s Assembly."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "BY-19"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "jointCommittee",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 100, часть 5",
+    "quote": "палаты могут создать согласительную комиссию, формируемую на паритетной основе",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 100, часть 6",
+    "quote": "за него проголосовало не менее двух третей от полного состава Палаты представителей",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "协商不成，总统或受其委托的政府可以要求代表院以全体三分之二最后决定。",
+    "en": "If the committee fails, the President, or the Government on the President’s instruction, may ask the House to decide finally by two thirds of all members."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "BY-20"
+   ],
+   "cite": {
+    "article": "Закон о конституционном судопроизводстве, статья 83",
+    "quote": "не имеет юридической силы",
+    "source": "ccLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "每院至少三分之一议员。",
+    "en": "At least one third of each chamber."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少 15 万名选民。",
+    "en": "At least 150,000 voters."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "otherSponsor",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全白俄罗斯人民大会。",
+    "en": "The All-Belarusian People’s Assembly."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "note": {
+    "zh": "两院各须三分之二，讨论通过两次，相隔至少三个月。",
+    "en": "Two thirds in each chamber, in two votes at least three months apart."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "note": {
+    "zh": "第139、140条把议会通过和公投写成两条路。",
+    "en": "Articles 139 and 140 set out adoption by Parliament and by referendum as separate routes."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "note": {
+    "zh": "公投这条路不经议会表决通过。",
+    "en": "This route does not rest on a parliamentary majority."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ],
+   "note": {
+    "zh": "登记选民过半数参加，投票人过半数赞成。",
+    "en": "Over half of registered voters must take part, and over half of those voting must agree."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "routeScope",
+   "state": "stated",
+   "value": {
+    "zh": "全部条文都可以；第一、二、四、八编只能走这条路",
+    "en": "Any provision; Sections I, II, IV and VIII can be changed only this way"
+   },
+   "basis": "law",
+   "claims": [
+    "BY-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "BY-22"
+   ],
+   "cite": {
+    "article": "статья 122, часть 1",
+    "quote": "на основании действующего законодательства принимают решения, имеющие обязательную силу на соответствующей территории",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "legalityControl",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 122, часть 2",
+    "quote": "Решения местных Советов депутатов, не соответствующие законодательству, отменяются вышестоящими представительными органами.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "units",
+   "attr": "centralSupervision",
+   "state": "stated",
+   "value": "takeoverControl",
+   "basis": "law",
+   "claims": [
+    "BY-22"
+   ],
+   "cite": {
+    "article": "статья 123",
+    "quote": "он может быть распущен Советом Республики",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "一再或严重违反法律时，共和国院可以解散地方议会。",
+    "en": "The Council of the Republic may dissolve a local council for repeated or gross breaches of the law."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 84",
+    "quote": "вводит на территории Республики Беларусь или в отдельных ее местностях чрезвычайное положение с внесением в трехдневный срок принятого решения на утверждение Совета Республики",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 89-3",
+    "quote": "вправе ввести на территории Республики Беларусь чрезвычайное или военное положение при наличии оснований, предусмотренных Конституцией, и в случае бездействия Президента по этим вопросам",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统没有行动时，由全白俄罗斯人民大会宣布。",
+    "en": "If the President does not act, by the All-Belarusian People’s Assembly."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 98, часть 1, пункт 8",
+    "quote": "не позднее чем в трехдневный срок после их внесения принимает соответствующее решение",
+    "source": "const"
+   },
+   "note": {
+    "zh": "由共和国院批准。",
+    "en": "By the Council of the Republic."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 84",
+    "quote": "военное положение, объявляет полную или частичную мобилизацию с внесением в трехдневный срок принятого решения на утверждение Совета Республики",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 89-3",
+    "quote": "вправе ввести на территории Республики Беларусь чрезвычайное или военное положение при наличии оснований, предусмотренных Конституцией, и в случае бездействия Президента по этим вопросам",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "总统没有行动时，由全白俄罗斯人民大会宣布。",
+    "en": "If the President does not act, by the All-Belarusian People’s Assembly."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "статья 98, часть 1, пункт 8",
+    "quote": "не позднее чем в трехдневный срок после их внесения принимает соответствующее решение",
+    "source": "const"
+   },
+   "note": {
+    "zh": "由共和国院批准。",
+    "en": "By the Council of the Republic."
+   }
+  }
+ ]
+}

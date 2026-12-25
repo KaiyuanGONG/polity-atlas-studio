@@ -1,0 +1,1268 @@
+{
+ "country": "GB",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "大不列颠及北爱尔兰联合王国",
+   "en": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "君主",
+   "en": "Monarch",
+   "entity": "monarch"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "首相",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "政府",
+   "en": "Government",
+   "entity": "government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "联合王国议会",
+   "en": "Parliament of the United Kingdom",
+   "entity": "parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "commons",
+   "zh": "下议院",
+   "en": "House of Commons",
+   "partOf": "parliament"
+  },
+  {
+   "id": "commonsConstituency",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "lords",
+   "zh": "上议院",
+   "en": "House of Lords",
+   "partOf": "parliament"
+  },
+  {
+   "id": "lordsLife",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "终身贵族席位",
+   "en": "Life peers"
+  },
+  {
+   "id": "lordsSpiritual",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "主教席位",
+   "en": "Lords Spiritual"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "actsOfParliament"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "法院依《人权法》作不相容声明",
+   "en": "Declarations of incompatibility under the Human Rights Act"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "改变宪制安排",
+   "en": "Constitutional change",
+   "entity": "constitutionalChange"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "由议会以普通法律改变",
+   "en": "Change by ordinary Act of Parliament"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "苏格兰、威尔士、北爱尔兰",
+   "en": "Scotland, Wales and Northern Ireland"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual, Introduction para 4",
+    "quote": "The UK does not have a codified constitution. There is no single document that describes, establishes or regulates the structures of the state and the way in which these relate to the people.",
+    "source": "cabinetManual"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有成文宪法典，也就没有自称国家结构的条文。手上的宪制法律（《王位继承法》、《议会法》、三地分权法的有关条文等）里没有找到“联邦”“单一”一类的自称。",
+    "en": "There is no codified constitution and so no clause naming the structure of the state. The constitutional statutes held locally contain no such self-description."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Representation of the People Act 1983, Sch. 1, Appendix",
+    "quote": "United Kingdom of Great Britain and Northern Ireland",
+    "source": "representation1983sch1"
+   },
+   "note": {
+    "zh": "依据是国名里的“王国”。《内阁手册》第一章也写英国是立宪君主国，但那不是法律。",
+    "en": "The basis is the word Kingdom in the name of the state. The Cabinet Manual, chapter one, also calls the UK a constitutional monarchy, but it is not law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "practice",
+   "claims": [
+    "GB-29"
+   ],
+   "note": {
+    "zh": "惯例：行政权由君主的政府行使。手上的法律里没有“行政权属于”这样一句。",
+    "en": "Convention: executive power is exercised by the Sovereign’s Government. The statutes held locally have no vesting clause."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual, Introduction para 4",
+    "quote": "The UK does not have a codified constitution. There is no single document that describes, establishes or regulates the structures of the state and the way in which these relate to the people.",
+    "source": "cabinetManual"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有成文宪法典。政党写在普通法律里，例如2000年《政党、选举和公投法》第22、28条。",
+    "en": "There is no codified constitution. Parties are dealt with in ordinary law, for example sections 22 and 28 of the Political Parties, Elections and Referendums Act 2000."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "GB-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "《人权法》第4条列出的高等法院一级以上法院，可以宣告议会法律同公约权利不相容，不影响法律效力。最高法院2017年判决说法院没有推翻议会法律的权力。三地议会的法律越权的不是法律，那是另一回事。",
+    "en": "Courts of High Court level and above listed in section 4 of the Human Rights Act may declare an Act incompatible with a Convention right, without affecting its validity. The Supreme Court said in 2017 that courts cannot override Acts of Parliament. Devolved Acts outside competence are not law, which is a separate matter."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Human Rights Act 1998 s. 4(1)–(2)",
+    "quote": "Subsection (2) applies in any proceedings in which a court determines whether a provision of primary legislation is compatible with a Convention right.",
+    "source": "humanRights1998"
+   },
+   "note": {
+    "zh": "写在《人权法》里，不是宪法典。手上只有第4条，直接起诉的第7、8条没有存件。",
+    "en": "This is in the Human Rights Act, not a codified constitution. Only section 4 is held locally; sections 7 and 8 on bringing claims are not."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual, Introduction para 4",
+    "quote": "The UK does not have a codified constitution. There is no single document that describes, establishes or regulates the structures of the state and the way in which these relate to the people.",
+    "source": "cabinetManual"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "没有成文宪法典，监督机构都由普通法律设立，例如选举委员会（2000年《政党、选举和公投法》）。",
+    "en": "There is no codified constitution; oversight bodies are set up by ordinary Acts, for example the Electoral Commission under the 2000 Act."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveUse",
+   "state": "stated",
+   "value": "usedOnAdvice",
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual para 1.5",
+    "quote": "through the advice that they provide to the Sovereign, which he or she is constitutionally bound to follow",
+    "source": "cabinetManual"
+   },
+   "note": {
+    "zh": "惯例：君主的多数特权由大臣行使，或照大臣的建议行使。没有法律条文这样写。",
+    "en": "Convention: most prerogative powers are used by ministers or by the Sovereign on their advice. No statute says so."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "practice",
+   "claims": [
+    "GB-27"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "官方文件《内阁手册》写君主是国家元首，手上的法律没有用这个词。",
+    "en": "The Cabinet Manual, an official document, says the Sovereign is Head of State; the statutes held locally do not use the term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "successionRule",
+   "state": "stated",
+   "value": "succeedEqually",
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ],
+   "note": {
+    "zh": "2011年10月28日以后出生的人，不因性别排序。",
+    "en": "For people born after 28 October 2011, sex does not affect the order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByLaw",
+   "basis": "law",
+   "claims": [
+    "GB-27",
+    "GB-35"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《王位继承法》和2013年《王位继承法》没有写年限。前任去世即继位。",
+    "en": "The Act of Settlement and the Succession to the Crown Act 2013 give no term. The heir succeeds on death."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-35"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《权利法案》《王位继承法》和2013年法只写信奉天主教即失位，没有写谁可以免去君主。",
+    "en": "The Bill of Rights, the Act of Settlement and the 2013 Act only provide for loss of the Crown on becoming Roman Catholic; nobody is given power to dismiss the monarch."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "GB-35"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "君主信奉天主教或与罗马教会共融的，依法失去王位，按去世处理。",
+    "en": "A monarch who becomes Roman Catholic or is in communion with Rome loses the Crown by law, as if dead."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "GB-27"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "practice",
+   "claims": [
+    "GB-29"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：首相是政府的首长。《内阁手册》第3.1段。",
+    "en": "Convention: the Prime Minister is the head of the Government (Cabinet Manual para 3.1)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "practice",
+   "claims": [
+    "GB-01"
+   ],
+   "note": {
+    "zh": "惯例：由君主任命，没有议会选举首相这一步。",
+    "en": "Convention: appointed by the Sovereign, with no election by Parliament."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "practice",
+   "claims": [
+    "GB-01"
+   ],
+   "note": {
+    "zh": "惯例：由君主任命。",
+    "en": "Convention: appointed by the Sovereign."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "GB-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《内阁手册》第2.8段写首相一直任职到自己辞职，没有固定年数。",
+    "en": "Paragraph 2.8 of the Cabinet Manual says Prime Ministers hold office until they resign. No fixed number of years is given."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "practice",
+   "claims": [
+    "GB-01",
+    "GB-02",
+    "GB-03"
+   ],
+   "note": {
+    "zh": "惯例：邀请看来最可能得到下议院信任的人，君主不凭个人意愿挑人。",
+    "en": "Convention: the Sovereign invites the person who appears most likely to command the confidence of the Commons and avoids a personal choice."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "practice",
+   "claims": [
+    "GB-13"
+   ],
+   "note": {
+    "zh": "惯例和官方说明：免去首相属于仍可由君主一人行使的权力，没有列条件。《内阁手册》说上一次这样做是1834年。今天在什么情形下还能用，没有定论。",
+    "en": "Convention and official statements: dismissing the Prime Minister is among the powers the Sovereign can still exercise alone, with no listed conditions. The Cabinet Manual dates the last use to 1834. When it could be used today is unsettled."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "practice",
+   "claims": [
+    "GB-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：在明确的信任表决中失败的，首相辞职或请求解散议会。",
+    "en": "Convention: after losing an explicit confidence vote the Prime Minister resigns or asks for a dissolution."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "practice",
+   "claims": [
+    "GB-13"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "官方文件仍列有这项权力，上次使用是1834年。",
+    "en": "Official documents still list this power; it was last used in 1834."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "practice",
+   "claims": [
+    "GB-05",
+    "GB-06"
+   ],
+   "note": {
+    "zh": "惯例：须得到下议院信任。",
+    "en": "Convention: the Prime Minister must have the confidence of the Commons."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [],
+   "cite": {
+    "article": "Cabinet Manual para 2.8",
+    "quote": "If the Prime Minister resigns on behalf of the Government, the Sovereign will invite the person who appears most likely to be able to command the confidence of the House to serve as Prime Minister and to form a government.",
+    "source": "cabinetManual"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "《内阁手册》第2.7至2.19段和政府2021年答复讲政府怎样组成，没有要求上任前后由议会表决。",
+    "en": "Paragraphs 2.7 to 2.19 of the Cabinet Manual and the Government’s 2021 response describe government formation without any vote on taking office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "practice",
+   "claims": [
+    "GB-06"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：下议院通过针对政府的不信任，或政府在指定的信任表决中失败，首相辞职或请求解散。只批评个别大臣的动议不算。",
+    "en": "Convention: if the Commons votes no confidence in the Government, or the Government loses a designated confidence vote, the Prime Minister resigns or seeks a dissolution. Motions criticising individual ministers do not count."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "practice",
+   "claims": [
+    "GB-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "《解散原则》、政府2021年答复和《内阁手册》第2.7至2.19段没有要求先选出继任人。",
+    "en": "The Dissolution Principles, the 2021 response and paragraphs 2.7 to 2.19 of the Cabinet Manual do not require a successor to be chosen first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "practice",
+   "claims": [
+    "GB-30"
+   ],
+   "note": {
+    "zh": "惯例：政府向两院交代，执政靠下议院的信任。",
+    "en": "Convention: the Government answers to both Houses and governs with the confidence of the Commons."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "GB-31"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GB-31"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 650,
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "practice",
+   "claims": [
+    "GB-07",
+    "GB-08",
+    "GB-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "惯例：由首相请求，君主通常准许。解散权在法律上属于君主。政府说极特殊情形下君主可以拒绝，没有说是哪些。",
+    "en": "Convention: the Prime Minister asks and the Sovereign normally grants it. In law the power is the Sovereign’s. The Government says it could be refused in exceptional circumstances, without saying which."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "GB-16",
+    "GB-E01"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "GB-E01"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markOne",
+   "basis": "law",
+   "claims": [
+    "GB-E01"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "GB-E01"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 650,
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GB-34"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "GB-11"
+   ],
+   "note": {
+    "zh": "最长年数：没有提前解散的，议会在首次开会满五年之日解散。",
+    "en": "Maximum: unless dissolved earlier, Parliament is dissolved at the start of the fifth anniversary of its first meeting."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-34"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了参选年龄、国籍、失格和提名的条文（2006年《选举管理法》第17、18条，1975年《下议院失格法》第1条，《人民代表法》附表1第6至12条），没有届数限制。",
+    "en": "The provisions on age, nationality, disqualification and nomination were read (Electoral Administration Act 2006 ss. 17–18, House of Commons Disqualification Act 1975 s. 1, RPA 1983 Sch. 1 rr. 6–12). None limits the number of terms."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-34"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "同上，没有届数限制。",
+    "en": "As above: no limit on the number of terms."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-34"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "同上，没有累计年数限制。",
+    "en": "As above: no limit on total years."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-16"
+   ]
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-16",
+    "GB-34"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了选举、提名和失格的条文，没有人能以决定免去议员。",
+    "en": "The provisions on election, nomination and disqualification give nobody power to dismiss a member."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "votersBySignature",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Recall of MPs Act 2015, s. 15(1)",
+    "quote": "the recall petition was successful, the MP's seat becomes vacant on the giving of that notice",
+    "source": "recall2015"
+   },
+   "note": {
+    "zh": "出现三种罢免条件之一（被判监禁、被下议院停职达到期限、虚报津贴被定罪）后，由议长通知选区开始联署。选区在册合格选民至少10%签名，席位即空出（第1、5、14、15条）。",
+    "en": "After one of three recall conditions (a custodial sentence, a long enough suspension by the House, or a conviction over allowances), the Speaker’s notice opens a petition in the constituency. If at least 10% of eligible registered electors sign, the seat falls vacant (ss 1, 5, 14 and 15)."
+   }
+  },
+  {
+   "obj": "commonsConstituency",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Commons Disqualification Act 1975, s. 6(1)(b)",
+    "quote": "becomes disqualified by this Act for membership, or for membership for the constituency for which he is sitting, his seat shall be vacated",
+    "source": "disqualification1975s6"
+   },
+   "note": {
+    "zh": "任内失格的，席位空出；被判监禁一年以上的也一样（1981年《人民代表法》第1、2条）。下议院依惯例可以把议员除名，但议事惯例的原文没有读到，所以这一题没有标“已查全”。",
+    "en": "A member who becomes disqualified loses the seat, including on a prison sentence of more than one year (Representation of the People Act 1981, ss 1 and 2). By practice the House may also expel a member, but no text of that practice was read, so the list is not marked complete."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ],
+   "note": {
+    "zh": "上议院成员不经选举，议会解散不会让他们改选或失去席位。",
+    "en": "Members of the Lords are not elected; a dissolution does not lead to their replacement."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ]
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1958年《终身贵族法》第1条没有写人数上限。",
+    "en": "Section 1 of the Life Peerages Act 1958 sets no number."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ]
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1958年《终身贵族法》第1条写爵位终身有效，没有年数。",
+    "en": "Section 1 of the Life Peerages Act 1958 makes the peerage last for life and gives no number of years."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ]
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ]
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "practice",
+   "claims": [
+    "GB-18"
+   ],
+   "note": {
+    "zh": "惯例：照首相建议封授。《内阁手册》第1.5段写君主依宪制须照大臣的建议行事。",
+    "en": "Convention: conferred on the Prime Minister’s advice, which the Sovereign is constitutionally bound to follow (Cabinet Manual para 1.5)."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1958年《终身贵族法》第1条没有写可以撤回爵位；2014年《上议院改革法》第1条只写成员自己辞去。",
+    "en": "Section 1 of the 1958 Act does not provide for withdrawal of a peerage; section 1 of the House of Lords Reform Act 2014 only covers resignation by the member."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Lords (Expulsion and Suspension) Act 2015, s. 1(1)",
+    "quote": "the House of Lords may by resolution— a expel a member of the House of Lords",
+    "source": "lordsExpulsion2015"
+   },
+   "complete": true,
+   "note": {
+    "zh": "上议院依议事规则以决议除名。",
+    "en": "The House may expel a member by resolution under its Standing Orders."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Lords Reform Act 2014, s. 3(1)",
+    "quote": "A member of the House of Lords who is convicted of a serious offence ceases to be a member of the House of Lords.",
+    "source": "lordsReform2014"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判监禁一年以上的，不再是成员；整个会期没有出席也没有请假的，下一会期开始时不再是成员（第2条）。两种情形都以上议院议长的证明为准（第5条）。",
+    "en": "Membership ends on a prison sentence of more than one year, and at the start of the next Session for a peer who did not attend during a whole Session without leave of absence (s 2). Both depend on a certificate of the Lord Speaker (s 5)."
+   }
+  },
+  {
+   "obj": "lordsLife",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "GB-18"
+   ]
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ]
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 26,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ]
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1878年《主教区法》第5条按现任主教职位给席位，没有写年数。",
+    "en": "Section 5 of the Bishoprics Act 1878 ties the seat to holding a see and gives no number of years."
+   }
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ]
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ]
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ],
+   "note": {
+    "zh": "因担任主教当然取得，不需要另行任命。",
+    "en": "The seat follows from holding a see; no separate appointment is made."
+   }
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "1878年《主教区法》第5条和2015年《主教议员（女性）法》没有写免去。",
+    "en": "Section 5 of the Bishoprics Act 1878 and the Lords Spiritual (Women) Act 2015 do not provide for dismissal."
+   }
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySecondChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Lords (Expulsion and Suspension) Act 2015, s. 1(1)",
+    "quote": "the House of Lords may by resolution— a expel a member of the House of Lords",
+    "source": "lordsExpulsion2015"
+   },
+   "complete": true,
+   "note": {
+    "zh": "法律写的是“上议院成员”，包括主教议员。",
+    "en": "The Act speaks of any member of the House, which includes the Lords Spiritual."
+   }
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "House of Lords Reform Act 2014, s. 3(1)",
+    "quote": "A member of the House of Lords who is convicted of a serious offence ceases to be a member of the House of Lords.",
+    "source": "lordsReform2014"
+   },
+   "complete": true,
+   "note": {
+    "zh": "被判监禁一年以上的，不再是成员，以上议院议长的证明为准；第4条第3款提到主教议员。缺席条款（第2条）只写有爵位的成员。卸任主教后离席属于任期，不算免去。",
+    "en": "Membership ends on a prison sentence of more than one year, as certified by the Lord Speaker; section 4(3) mentions the Lords Spiritual. The non-attendance rule (s 2) covers peers only. Leaving the seat on giving up the see is a matter of tenure, not removal."
+   }
+  },
+  {
+   "obj": "lordsSpiritual",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [
+    "GB-E02"
+   ],
+   "note": {
+    "zh": "担任主教期间。",
+    "en": "While holding the see."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-33",
+    "GB-36"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "条文：1967年《王室御准法》第1条只写御准怎样宣告，没有写能不能拒绝，也没有退回程序。惯例：《内阁手册》第3.33段把御准列为君主自己行使或照政府建议行使的权力；今天能否自行拒绝，没有查到文件（GB-36）。",
+    "en": "Text: section 1 of the Royal Assent Act 1967 only says how assent is notified; it does not say whether assent may be refused and has no return procedure. Convention: Cabinet Manual para 3.33 lists assent among powers used by the Sovereign personally or on government advice. No document was found on whether it could be refused today (GB-36)."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "GB-33"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "firstChamberDecides",
+   "basis": "law",
+   "claims": [
+    "GB-19"
+   ],
+   "note": {
+    "zh": "财政法案一个月后，其他公共法案连续两个会期通过后，可以不经上议院。延长议会最长任期的法案除外。",
+    "en": "Money bills after one month, and other public bills passed in two successive sessions, can become law without the Lords. Bills extending the maximum life of Parliament are excluded."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "statementOnly",
+   "basis": "law",
+   "claims": [
+    "GB-21"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "judgment",
+   "claims": [
+    "GB-20"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "没有单独的修宪程序和特别多数。最高法院2017年判决第40、43、60、82段写议会以立法改变宪制安排。",
+    "en": "There is no separate amending procedure and no special majority. Paragraphs 40, 43, 60 and 82 of the 2017 Supreme Court judgment have Parliament change constitutional arrangements by legislation."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "judgment",
+   "claims": [
+    "GB-20",
+    "GB-25"
+   ],
+   "note": {
+    "zh": "判决：由议会通过法律即可，没有普遍的公投要求。《苏格兰法》第63A条和《威尔士政府法》第A1条声明，不经当地选民公投决定，不撤销当地的议会和政府。那是普通法律里的声明，只管这一件事，只由当地选民投票，议会仍可立法改变，所以不另列一条修宪路径。",
+    "en": "Case law: an Act of Parliament is enough and there is no general referendum requirement. Section 63A of the Scotland Act and section A1 of the Government of Wales Act declare that the devolved legislatures and governments are not to be abolished without a decision of local voters in a referendum. That is a declaration in ordinary statutes on one subject, with only local voters taking part, and Parliament can still change it by Act, so it is not listed as a separate route."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [
+    "GB-24"
+   ],
+   "note": {
+    "zh": "授权来自议会法律，限于各自的权限范围。英格兰没有这样的议会。",
+    "en": "The power comes from Acts of Parliament and is limited to each legislature’s competence. England has no such legislature."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GB-25",
+    "GB-26"
+   ],
+   "note": {
+    "zh": "三地权限由普通法律规定，英国议会仍可就各地事务立法。惯例上不经当地议会同意通常不这样做，法院不能强制执行这项惯例。法律另外声明，不经当地公投决定，不撤销苏格兰、威尔士的议会和政府。",
+    "en": "Devolved powers rest on ordinary statutes and the UK Parliament may still legislate for each area. By convention it does not normally do so without the consent of the devolved legislature; courts cannot enforce that convention. Statute also declares that the Scottish and Welsh legislatures and governments are not to be abolished without a local referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "GB-24",
+    "GB-25"
+   ],
+   "note": {
+    "zh": "三地各有专门法律。",
+    "en": "Each has its own Act."
+   }
+  }
+ ]
+}

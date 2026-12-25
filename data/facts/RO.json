@@ -1,0 +1,2914 @@
+{
+ "country": "RO",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "罗马尼亚",
+   "en": "Romania"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of Romania"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "government",
+   "zh": "政府",
+   "en": "Government"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会两院",
+   "en": "The two chambers of parliament"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "chamberOfDeputies",
+   "partOf": "parliament",
+   "zh": "众议院",
+   "en": "Chamber of Deputies"
+  },
+  {
+   "id": "firstChamberSeats",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "按名单比例分的众议员席位",
+   "en": "Deputies’ seats shared among lists"
+  },
+  {
+   "id": "firstChamberSeatsMinorities",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "少数民族组织的众议员席位",
+   "en": "Deputies’ seats for national minority organisations"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "partOf": "parliament",
+   "zh": "参议院",
+   "en": "Senate"
+  },
+  {
+   "id": "secondChamberSeats",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议员席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Legislation"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "entity": "constitutionalReview",
+   "zh": "对法律是否违宪的审查",
+   "en": "Constitutional review of laws"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentByChambers",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院分别通过的修宪",
+   "en": "Amendment passed by each chamber"
+  },
+  {
+   "id": "amendmentByJointVote",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院谈不拢时联席表决的修宪",
+   "en": "Amendment by joint vote when the chambers disagree"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "县",
+   "en": "Counties"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "市镇",
+   "en": "Communes and towns"
+  },
+  {
+   "id": "emergencyWar",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "State of war"
+  },
+  {
+   "id": "emergencySiege",
+   "class": "emergencyRegime",
+   "zh": "戒严状态",
+   "en": "State of siege"
+  },
+  {
+   "id": "emergencyMain",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 1 alin. (1)",
+    "quote": "unitar şi indivizibil",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "分权和地方自治写在第120条地方行政一节，不在总则里。",
+    "en": "Decentralisation and local autonomy appear in Article 120 on local administration, not in the general principles."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 152 alin. (1)",
+    "quote": "forma republicană de guvern",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第1条第2款也写政体是共和国。",
+    "en": "Article 1(2) also names the republic as the form of government."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "RO-10"
+   ],
+   "cite": {
+    "article": "art. 102 alin. (1)",
+    "quote": "potrivit programului său de guvernare acceptat de Parlament, asigură realizarea politicii interne şi externe a ţării şi exercită conducerea generală a administraţiei publice",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有“行政权属于谁”的句子，按谁执行国家政策认定。总统只写代表国家和居间调解。",
+    "en": "No clause says in whom executive power is vested; this follows who carries out national policy. The President represents the state and mediates."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "RO-23"
+   ],
+   "cite": {
+    "article": "art. 40 alin. (1)",
+    "quote": "Cetăţenii se pot asocia liber",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第40条第2款另写哪些政党违宪。",
+    "en": "Article 40(2) says which parties are unconstitutional."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 146 lit. d)",
+    "quote": "hotărăşte asupra excepţiilor de neconstituţionalitate privind legile şi ordonanţele",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "普通法院里提出的违宪异议，也由宪法法院裁决。",
+    "en": "Objections raised in ordinary courts are also decided by the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 21 alin. (1)",
+    "quote": "Orice persoană se poate adresa justiţiei pentru apărarea drepturilor, a libertăţilor şi a intereselor sale legitime.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 146 lit. d)",
+    "quote": "hotărăşte asupra excepţiilor de neconstituţionalitate privind legile şi ordonanţele",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toIndependentBody",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 59 alin. (1)",
+    "quote": "din oficiu sau la cererea persoanelor lezate",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "人民律师受理。",
+    "en": "The Advocate of the People takes the complaint."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 51 alin. (1)",
+    "quote": "Cetăţenii au dreptul să se adreseze autorităţilor publice prin petiţii",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 140 alin. (1)",
+    "quote": "Curtea de Conturi exercită controlul asupra modului de formare, de administrare şi de",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 58 alin. (1)",
+    "quote": "pentru apărarea drepturilor şi libertăţilor persoanelor fizice",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "RO-21"
+   ],
+   "cite": {
+    "article": "art. 134 alin. (1)",
+    "quote": "Consiliul Superior al Magistraturii propune Preşedintelui",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 100 alin. (1)",
+    "quote": "Autoritatea Electorală Permanentă este o instituţie administrativă autonomă cu personalitate juridică şi cu competenţă generală în materie electorală",
+    "source": "L208"
+   },
+   "complete": true,
+   "note": {
+    "zh": "选举期间另设各级选举局。中央银行没有写进宪法，银行法手上没有，没有算进来。",
+    "en": "Electoral bureaus are also set up for each election. The central bank is not in the constitution; its law was not available, so it is not counted."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "RO-10"
+   ],
+   "cite": {
+    "article": "art. 80 alin. (1)",
+    "quote": "şi este garantul independenţei naţionale, al unităţii şi al integrităţii teritoriale a ţării",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文写总统代表国家，没有用“国家元首”这个称呼。",
+    "en": "The text says the President represents the state; it does not use the title head of state."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ],
+   "cite": {
+    "article": "art. 81 alin. (2)",
+    "quote": "majoritatea de voturi ale alegătorilor",
+    "source": "const"
+   },
+   "note": {
+    "zh": "按全部登记选民算，不是按投票人算。",
+    "en": "Counted against all registered voters, not those who vote."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "registeredVoters",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffEntry",
+   "state": "stated",
+   "value": "topTwoEnter",
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ],
+   "cite": {
+    "article": "art. 81 alin. (3)",
+    "quote": "Este declarat ales candidatul care a obţinut cel mai mare număr de voturi.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 35,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "art. 36 alin. (1)",
+    "quote": "Cetăţenii au drept de vot de la v",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ],
+   "note": {
+    "zh": "战争或灾难时可以用组织法延长。",
+    "en": "May be extended by organic law in war or catastrophe."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ],
+   "cite": {
+    "article": "art. 81 alin. (4)",
+    "quote": "Acestea pot fi şi succesive.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ],
+   "cite": {
+    "article": "art. 81 alin. (4)",
+    "quote": "pentru cel mult două mandate",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80至100条，没有人能以一纸决定免去总统。",
+    "en": "Read Articles 80 to 100; nobody can dismiss the President by order."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "RO-02",
+    "RO-03"
+   ],
+   "cite": {
+    "article": "art. 95 alin. (3)",
+    "quote": "se organizează un referendum pentru demiterea Preşedintelui",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "RO-02"
+   ],
+   "cite": {
+    "article": "art. 96 alin. (4)",
+    "quote": "Preşedintele este demis de drept la data",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "限叛国罪，由最高法院审理，有罪判决生效时去职。",
+    "en": "Only for high treason: tried by the High Court, and removal follows when the conviction is final."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "RO-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "公投前，两院联席会议以全体议员过半数停止其职务；叛国罪要全体三分之二同意起诉。",
+    "en": "Before the referendum a joint sitting suspends the President by a majority of all members; a treason charge needs two thirds."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "RO-02"
+   ],
+   "cite": {
+    "article": "art. 146 lit. h)",
+    "quote": "dă aviz consultativ pentru propunerea de suspendare din funcţie",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只是咨询意见，限停职那条路。",
+    "en": "Advisory only, and only on suspension."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "RO-10"
+   ],
+   "cite": {
+    "article": "art. 107 alin. (1)",
+    "quote": "Primul-ministru conduce Guvernul şi coordonează activitatea membrilor acestuia",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "holderStructure",
+   "state": "stated",
+   "value": "oneHolder",
+   "basis": "law",
+   "claims": [
+    "RO-10"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "RO-04",
+    "RO-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "RO-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-09"
+   ],
+   "cite": {
+    "article": "art. 110 alin. (2)",
+    "quote": "Guvernul este demis la data retragerii de către Parlament",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第102至110条，没有写年数，只写政府任到议会大选结果确认之日。",
+    "en": "Read Articles 102 to 110; no number of years, only that the government serves until the general election is validated."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-09"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "RO-04",
+    "RO-05",
+    "RO-06"
+   ],
+   "cite": {
+    "article": "art. 85 alin. (1)",
+    "quote": "desemnează un candidat pentru funcţia de prim-ministru şi numeşte Guvernul pe baza votului de",
+    "source": "const"
+   },
+   "note": {
+    "zh": "总统要先同议会政党协商，但条文没写必须选谁。",
+    "en": "The President must first consult the parties in parliament; the text does not say who must be chosen."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-07"
+   ],
+   "cite": {
+    "article": "art. 107 alin. (2)",
+    "quote": "poate revoca pe primul-ministru",
+    "source": "const"
+   },
+   "note": {
+    "zh": "条文写明总统不能罢免总理。",
+    "en": "The text says the President cannot dismiss the Prime Minister."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "RO-08",
+    "RO-09"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "RO-05",
+    "RO-06"
+   ],
+   "cite": {
+    "article": "art. 103 alin. (3)",
+    "quote": "cu votul majorităţii deputaţilor şi senatorilor",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "RO-05"
+   ],
+   "note": {
+    "zh": "两院联席会议，按两院全体议员合计。",
+    "en": "A joint sitting, counted against all members of both chambers."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "RO-08",
+    "RO-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-08",
+    "RO-09"
+   ],
+   "cite": {
+    "article": "art. 110 alin. (3)",
+    "quote": "sunt aplicabile prevederile articolului 103",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第110、113、114条，没有要求先选好继任总理；政府下台后按第103条重新组阁。",
+    "en": "Read Articles 110, 113 and 114; no successor needs to be chosen first. A new government is then formed under Article 103."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceNotice",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "confidenceMotionEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ],
+   "cite": {
+    "article": "art. 114 alin. (2)",
+    "quote": "Guvernul este demis dacă o moţiune de cenzură, depusă",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "政府担责后，三天内有人提出不信任案并获通过才下台；没有的，法案视为通过。",
+    "en": "After staking its survival the government falls only if a censure motion tabled within three days passes; otherwise the bill counts as passed."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceBan",
+   "state": "stated",
+   "value": "barPerSession",
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "签过名的议员同一会期不能再提；政府以去留担责时除外。",
+    "en": "Members who signed a failed motion may not table another in the same session, unless the government stakes its survival."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "billConfidenceLink",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "RO-08"
+   ],
+   "note": {
+    "zh": "没有不信任案通过的，法案视为通过。",
+    "en": "Unless a censure motion passes, the bill counts as passed."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "RO-11"
+   ],
+   "cite": {
+    "article": "art. 109 alin. (1)",
+    "quote": "Guvernul răspunde politic numai",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "leavesAtNewParliament",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "RO-09"
+   ],
+   "note": {
+    "zh": "议会大选结果确认之日任期结束。",
+    "en": "The government’s time ends when the general election is validated."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "caretaker",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "RO-09"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "RO-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 5 alin. (6)",
+    "quote": "sunt prevăzute în anexa nr. 1",
+    "source": "L208"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "选举法附件一定了312席，另加少数民族组织席位，后一部分没有写总数。",
+    "en": "Annex 1 of the electoral law sets 312 seats; seats for minority organisations come on top, and no total is given for them."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "cite": {
+    "article": "art. 89 alin. (1)",
+    "quote": "poate să dizolve Parlamentul, dacă acesta nu a acordat votul de",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两院一起解散。总统先征求两院议长和各党团领袖意见。",
+    "en": "Both chambers are dissolved together. The President first consults the speakers and group leaders."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "六十天内没有给出信任票，并且至少否决了两次。",
+    "en": "No confidence vote within 60 days, and at least two requests rejected."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一年内只能解散一次。",
+    "en": "Only once in a year."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAtTermEnd",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统任期最后六个月。",
+    "en": "The last six months of the President’s term."
+   }
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "basis": "law",
+   "claims": [
+    "RO-25"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 4,
+    "max": 29
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, anexa nr. 1",
+    "quote": "Denumirea, numerotarea şi numărul de mandate",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (7)",
+    "quote": "se împarte la 1, 2, 3, 4 etc.",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "选区里先按选举商数给整席，剩下的席位拿全国剩余票按1、2、3、4相除分配。",
+    "en": "Whole quotas are filled in each constituency; the remaining seats are shared nationwide by dividing unused votes by 1, 2, 3, 4."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. a)",
+    "quote": "5% din totalul voturilor valabil exprimate la nivel naţional sau 20% din totalul voturilor valabil exprimate în cel puţin 4 circumscripţii electorale",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "或者在至少四个选区各得百分之二十。",
+    "en": "Or 20 per cent in at least four constituencies."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeEither",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. a)",
+    "quote": "5% din totalul voturilor valabil exprimate la nivel naţional sau 20% din totalul voturilor valabil exprimate în cel puţin 4 circumscripţii electorale",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 8,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. b)",
+    "quote": "pentru al doilea membru al alianţei, 3% din voturile valabil exprimate pe întreaga ţară",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "两个成员8%，以后每多一个成员加1%，最高10%。",
+    "en": "8 per cent for two members, plus 1 per cent for each further member, up to 10 per cent."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 56 alin. (1)",
+    "quote": "care nu au obţinut în alegeri cel puţin un mandat de deputat sau de senator au dreptul",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "先分普通席位，不看少数民族席位的结果。",
+    "en": "Ordinary seats are allotted first, without looking at the minority seats."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (6) lit. c)",
+    "quote": "în ordinea înscrierii candidaţilor pe listă",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "在名单或独立候选人的格子里盖章，名单内按排定的次序当选。",
+    "en": "Voters stamp the box of a list or an independent; seats go down the list in its fixed order."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 3 alin. (1)",
+    "quote": "Fiecare alegător are dreptul la un singur vot pentru alegerea Senatului şi la un singur vot pentru alegerea Camerei Deputaţilor.",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (5)",
+    "quote": "precum şi candidaţii independenţi care au obţinut un număr de",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "独立候选人达到本选区选举商数就当选。",
+    "en": "An independent wins by reaching the constituency quota."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 312,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, anexa nr. 1",
+    "quote": "Denumirea, numerotarea şi numărul de mandate",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "43个选区席数相加。",
+    "en": "The sum of the 43 constituencies."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 23,
+   "basis": "law",
+   "claims": [
+    "RO-19"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "art. 36 alin. (1)",
+    "quote": "Cetăţenii au drept de vot de la v",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "note": {
+    "zh": "动员、战争、戒严或紧急状态期间自动延长。",
+    "en": "Extended automatically during mobilisation, war, siege or emergency."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 69 alin. (2)",
+    "quote": "Orice mandat imperativ este nul.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第69至72条，没有人能以决定免去议员。",
+    "en": "Read Articles 69 to 72 of the constitution; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "firstChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 70 alin. (2)",
+    "quote": "de pierdere a drepturilor electorale, de incompatibilitate ori de deces",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第36条写选举权由法院终局判决剥夺。职务冲突由谁认定，要看议员地位法，手上没有。",
+    "en": "Under Article 36 electoral rights are lost by final court ruling. Who establishes an incompatibility is in the members’ statute, which was not available."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (12)",
+    "quote": "este atribuit la nivel naţional de către Biroul Electoral Central pentru fiecare minoritate naţională în parte",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "全国计票，每个民族一席。",
+    "en": "Votes are counted nationwide, one seat for each minority."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (12)",
+    "quote": "a câştigat cele mai multe voturi valabil exprimate la nivel naţional",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "同一民族的几个组织里得票最多的，还要过一条较低的得票线。",
+    "en": "The organisation with most votes within the same minority, which must also pass a lower vote mark."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "note": {
+    "zh": "按一个民族一席给，不按名单比例分。得票线是选一名众议员平均票数的5%。",
+    "en": "One seat for each minority, not shared in proportion. The vote mark is 5 per cent of the average vote for one deputy."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "triggeredByOther",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 56 alin. (1)",
+    "quote": "care nu au obţinut în alegeri cel puţin un mandat de deputat sau de senator au dreptul",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "在普通分席里一席都没得到的，才给这一席。",
+    "en": "Given only to an organisation that won no seat in the ordinary allocation."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (6) lit. c)",
+    "quote": "în ordinea înscrierii candidaţilor pe listă",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "在名单或独立候选人的格子里盖章，名单内按排定的次序当选。",
+    "en": "Voters stamp the box of a list or an independent; seats go down the list in its fixed order."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 3 alin. (1)",
+    "quote": "Fiecare alegător are dreptul la un singur vot pentru alegerea Senatului şi la un singur vot pentru alegerea Camerei Deputaţilor.",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "seatCount",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (12)",
+    "quote": "este atribuit la nivel naţional de către Biroul Electoral Central pentru fiecare minoritate naţională în parte",
+    "source": "L208"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第62条和选举法第56、94、118条及附件一：每个民族最多一席。算哪些民族，看少数民族委员会里有哪些民族，法律没有列名单，也没有写总数或上限。",
+    "en": "Read Article 62 of the constitution and Articles 56, 94 and 118 and Annex 1 of the election law: each minority gets at most one seat. Which minorities count depends on who sits on the Council of National Minorities. The law gives no list, total or cap."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 23,
+   "basis": "law",
+   "claims": [
+    "RO-19"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "art. 36 alin. (1)",
+    "quote": "Cetăţenii au drept de vot de la v",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "note": {
+    "zh": "动员、战争、戒严或紧急状态期间自动延长。",
+    "en": "Extended automatically during mobilisation, war, siege or emergency."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 69 alin. (2)",
+    "quote": "Orice mandat imperativ este nul.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第69至72条，没有人能以决定免去议员。",
+    "en": "Read Articles 69 to 72 of the constitution; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "firstChamberSeatsMinorities",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 70 alin. (2)",
+    "quote": "de pierdere a drepturilor electorale, de incompatibilitate ori de deces",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第36条写选举权由法院终局判决剥夺。职务冲突由谁认定，要看议员地位法，手上没有。",
+    "en": "Under Article 36 electoral rights are lost by final court ruling. Who establishes an incompatibility is in the members’ statute, which was not available."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 136,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, anexa nr. 1",
+    "quote": "Denumirea, numerotarea şi numărul de mandate",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "43个选区席数相加。",
+    "en": "The sum of the 43 constituencies."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "cite": {
+    "article": "art. 89 alin. (1)",
+    "quote": "poate să dizolve Parlamentul, dacă acesta nu a acordat votul de",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "两院一起解散。总统先征求两院议长和各党团领袖意见。",
+    "en": "Both chambers are dissolved together. The President first consults the speakers and group leaders."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterFailedFormation",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "六十天内没有给出信任票，并且至少否决了两次。",
+    "en": "No confidence vote within 60 days, and at least two requests rejected."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAfterElection",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "一年内只能解散一次。",
+    "en": "Only once in a year."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barAtTermEnd",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统任期最后六个月。",
+    "en": "The last six months of the President’s term."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barInEmergency",
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionBan",
+   "state": "stated",
+   "value": "barWhileActing",
+   "basis": "law",
+   "claims": [
+    "RO-25"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "electionAfterDissolution",
+   "state": "stated",
+   "value": {
+    "n": 3,
+    "unit": "month"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-12"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 13
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, anexa nr. 1",
+    "quote": "Denumirea, numerotarea şi numărul de mandate",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaThenAverages",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (7)",
+    "quote": "se împarte la 1, 2, 3, 4 etc.",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "选区里先按选举商数给整席，剩下的席位拿全国剩余票按1、2、3、4相除分配。",
+    "en": "Whole quotas are filled in each constituency; the remaining seats are shared nationwide by dividing unused votes by 1, 2, 3, 4."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 5,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. a)",
+    "quote": "5% din totalul voturilor valabil exprimate la nivel naţional sau 20% din totalul voturilor valabil exprimate în cel puţin 4 circumscripţii electorale",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "或者在至少四个选区各得百分之二十。",
+    "en": "Or 20 per cent in at least four constituencies."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeEither",
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. a)",
+    "quote": "5% din totalul voturilor valabil exprimate la nivel naţional sau 20% din totalul voturilor valabil exprimate în cel puţin 4 circumscripţii electorale",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "coalitionThreshold",
+   "state": "stated",
+   "value": {
+    "num": 8,
+    "den": 100,
+    "of": "validVotes"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (2) lit. b)",
+    "quote": "pentru al doilea membru al alianţei, 3% din voturile valabil exprimate pe întreaga ţară",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "两个成员8%，以后每多一个成员加1%，最高10%。",
+    "en": "8 per cent for two members, plus 1 per cent for each further member, up to 10 per cent."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "note": {
+    "zh": "全院只有一组席位。",
+    "en": "The chamber has a single group of seats."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (6) lit. c)",
+    "quote": "în ordinea înscrierii candidaţilor pe listă",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "在名单或独立候选人的格子里盖章，名单内按排定的次序当选。",
+    "en": "Voters stamp the box of a list or an independent; seats go down the list in its fixed order."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 3 alin. (1)",
+    "quote": "Fiecare alegător are dreptul la un singur vot pentru alegerea Senatului şi la un singur vot pentru alegerea Camerei Deputaţilor.",
+    "source": "L208"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, art. 94 alin. (5)",
+    "quote": "precum şi candidaţii independenţi care au obţinut un număr de",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "独立候选人达到本选区选举商数就当选。",
+    "en": "An independent wins by reaching the constituency quota."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 136,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "cite": {
+    "article": "Legea nr. 208/2015, anexa nr. 1",
+    "quote": "Denumirea, numerotarea şi numărul de mandate",
+    "source": "L208"
+   },
+   "note": {
+    "zh": "43个选区席数相加。",
+    "en": "The sum of the 43 constituencies."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 33,
+   "basis": "law",
+   "claims": [
+    "RO-19"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "RO-18"
+   ],
+   "cite": {
+    "article": "art. 36 alin. (1)",
+    "quote": "Cetăţenii au drept de vot de la v",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "note": {
+    "zh": "动员、战争、戒严或紧急状态期间自动延长。",
+    "en": "Extended automatically during mobilisation, war, siege or emergency."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索宪法全文“任期”和“连任”，限制的是总统、宪法法院法官、审计委员和最高司法委员会主席，没有对议员的限制。",
+    "en": "A search of the constitution for terms and renewal finds limits for the President, constitutional judges, audit counsellors and the head of the judicial council, none for members of parliament."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-17"
+   ]
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 69 alin. (2)",
+    "quote": "Orice mandat imperativ este nul.",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第69至72条，没有人能以决定免去议员。",
+    "en": "Read Articles 69 to 72 of the constitution; nobody can dismiss a member by order."
+   }
+  },
+  {
+   "obj": "secondChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 70 alin. (2)",
+    "quote": "de pierdere a drepturilor electorale, de incompatibilitate ori de deces",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第36条写选举权由法院终局判决剥夺。职务冲突由谁认定，要看议员地位法，手上没有。",
+    "en": "Under Article 36 electoral rights are lost by final court ruling. Who establishes an incompatibility is in the members’ statute, which was not available."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "RO-15"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "RO-15"
+   ],
+   "cite": {
+    "article": "art. 77 alin. (2)",
+    "quote": "o singură dată, reexaminarea legii",
+    "source": "const"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "第77条只写总统可以要求重新审议一次，没有写重新通过要多少票。",
+    "en": "Article 77 lets the President ask once for the law to be re-examined and names no majority for passing it again."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "governmentProposes",
+   "basis": "law",
+   "claims": [
+    "RO-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "RO-14"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "billInitiators",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "RO-14"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少十万人，税收、国际事务、大赦和特赦除外。",
+    "en": "At least 100,000, but not on taxes, international affairs, amnesty or pardon."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgator",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "RO-16"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "promulgationDeadline",
+   "state": "stated",
+   "value": {
+    "n": 20,
+    "unit": "day"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-16"
+   ],
+   "note": {
+    "zh": "要求重审或送合宪审查以后是十天。",
+    "en": "Ten days after re-examination or constitutional review."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "chamberDisagreement",
+   "state": "stated",
+   "value": "otherDisagreement",
+   "basis": "law",
+   "claims": [
+    "RO-13"
+   ],
+   "cite": {
+    "article": "art. 75 alin. (3)",
+    "quote": "se trimite celeilalte Camere care va decide definitiv",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "后审的一院最后决定。哪一院先审看法案内容，多数法案先交参议院。",
+    "en": "The chamber that takes the bill second decides. Which goes first depends on the subject; most bills start in the Senate."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "ordinaryMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "thosePresent",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 76 alin. (2)",
+    "quote": "se adoptă cu votul majorităţii membrilor prezenţi din fiecare Cameră",
+    "source": "const"
+   },
+   "note": {
+    "zh": "组织法要各院全体议员过半数。",
+    "en": "Organic laws need a majority of all members of each chamber."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "sittingQuorum",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 67",
+    "quote": "şi moţiuni",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "beforePromulgation",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewTiming",
+   "state": "stated",
+   "value": "afterPromulgation",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withoutCase",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewOccasion",
+   "state": "stated",
+   "value": "withinCase",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "headApplies",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "speakerApplies",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "governmentApplies",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "membersApply",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 146 lit. a)",
+    "quote": "a unui număr de cel puţin 50 de deputaţi sau de cel puţin 25 de senatori, precum şi, din oficiu",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "courtsRefer",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "公布前只有最高法院能提请；公布后，案件中提出的违宪异议也由法院送来。",
+    "en": "Before promulgation only the High Court may apply; later, objections raised in a case also reach the court."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewApplicants",
+   "state": "stated",
+   "value": "watchdogApplies",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "review",
+   "attr": "reviewMinorityShare",
+   "state": "stated",
+   "value": {
+    "num": 50,
+    "den": null,
+    "of": "fixedNumber"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 146 lit. a)",
+    "quote": "a unui număr de cel puţin 50 de deputaţi sau de cel puţin 25 de senatori, precum şi, din oficiu",
+    "source": "const"
+   },
+   "note": {
+    "zh": "五十名众议员，或者二十五名参议员。",
+    "en": "Fifty deputies, or twenty-five senators."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 147 alin. (1)",
+    "quote": "ncetează efectele juridice la 45 de zile de la publicarea deciziei Curţii Constituţionale",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "生效中的条款先停用，四十五天内没改正就失效。",
+    "en": "Provisions in force are suspended at once and lapse if not corrected within 45 days."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "backToParliament",
+   "basis": "law",
+   "claims": [
+    "RO-20"
+   ],
+   "cite": {
+    "article": "art. 147 alin. (2)",
+    "quote": "Parlamentul este obligat să reexamineze dispoziţiile respective",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "公布以前判定违宪的，议会必须改到合宪。",
+    "en": "If found before promulgation, parliament must bring the text into line."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "headProposes",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "要按政府提议。",
+    "en": "On the government’s proposal."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "membersPropose",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "至少四分之一众议员或参议员。",
+    "en": "At least one quarter of deputies or senators."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentProposers",
+   "state": "stated",
+   "value": "votersPropose",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 150 alin. (1)",
+    "quote": "precum şi de cel puţin 500.000 de cetăţeni cu drept de vot",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedForm",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 152 alin. (1)",
+    "quote": "forma republicană de guvern",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedStructure",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 152 alin. (1)",
+    "quote": "caracterul naţional, independent, unitar şi indivizibil al statului",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedRights",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "unamendableContent",
+   "state": "stated",
+   "value": "protectedPrinciples",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 152 alin. (1)",
+    "quote": "integritatea teritoriului, independenţa justiţiei, pluralismul politic şi limba oficială nu pot forma obiectul revizuirii",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "领土完整、司法独立、政治多元和官方语言。",
+    "en": "Territorial integrity, judicial independence, political pluralism and the official language."
+   }
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "noAmendInEmergency",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendment",
+   "attr": "amendmentTimeBan",
+   "state": "stated",
+   "value": "otherAmendmentBar",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "议会任满或解散后，到新议会开会以前。",
+    "en": "From the end or dissolution of one parliament until the next one meets."
+   }
+  },
+  {
+   "obj": "amendmentByChambers",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 151 alin. (1)",
+    "quote": "cu o majoritate de cel puţin două treimi din numărul membrilor fiecărei Camere",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByChambers",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 151 alin. (3)",
+    "quote": "Revizuirea este definitivă după aprobarea ei prin referendum",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "amendmentByJointVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 3,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 151 alin. (2)",
+    "quote": "cu votul a cel puţin trei pătrimi din numărul deputaţilor şi senatorilor",
+    "source": "const"
+   },
+   "note": {
+    "zh": "两院联席会议，按两院全体议员合计。",
+    "en": "A joint sitting, counted against all members of both chambers."
+   }
+  },
+  {
+   "obj": "amendmentByJointVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "RO-24"
+   ],
+   "cite": {
+    "article": "art. 151 alin. (3)",
+    "quote": "Revizuirea este definitivă după aprobarea ei prin referendum",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "RO-22"
+   ],
+   "cite": {
+    "article": "art. 122 alin. (1)",
+    "quote": "pentru coordonarea activităţii consiliilor comunale şi orăşeneşti",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法没有写县议会能制定规章。地方行政的组织法手上没有。",
+    "en": "The constitution does not say county councils may make rules. The organic law on local administration was not available."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "RO-22"
+   ],
+   "cite": {
+    "article": "art. 121 alin. (2)",
+    "quote": "ca autorităţi administrative autonome şi rezolvă treburile publice din comune şi din oraşe",
+    "source": "const"
+   },
+   "note": {
+    "zh": "宪法没有写市镇能制定规章。地方行政的组织法手上没有。",
+    "en": "The constitution does not say communes and towns may make rules. The organic law on local administration was not available."
+   }
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byJointVote",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65 alin. (2) lit. d)",
+    "quote": "declararea stării de război",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyGround",
+   "state": "stated",
+   "value": "causeWar",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 65 alin. (2) lit. d)",
+    "quote": "declararea stării de război",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "emergencyWar",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [
+    "RO-12",
+    "RO-17"
+   ],
+   "note": {
+    "zh": "议会任期自动延长，不能解散议会，也不能修宪。",
+    "en": "Parliament’s term is extended automatically; no dissolution and no amendment of the constitution."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 93 alin. (1)",
+    "quote": "instituie, potrivit legii, starea de asediu sau starea de urgenţă",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由总理副署。",
+    "en": "Countersigned by the Prime Minister."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 93 alin. (1)",
+    "quote": "solicită Parlamentului",
+    "source": "const"
+   },
+   "note": {
+    "zh": "最迟五天内请议会同意。",
+    "en": "Parliament’s consent must be sought within five days."
+   }
+  },
+  {
+   "obj": "emergencySiege",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [
+    "RO-12",
+    "RO-17"
+   ],
+   "note": {
+    "zh": "议会任期自动延长，不能解散议会，也不能修宪。",
+    "en": "Parliament’s term is extended automatically; no dissolution and no amendment of the constitution."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 93 alin. (1)",
+    "quote": "instituie, potrivit legii, starea de asediu sau starea de urgenţă",
+    "source": "const"
+   },
+   "complete": true,
+   "note": {
+    "zh": "由总理副署。",
+    "en": "Countersigned by the Prime Minister."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "art. 93 alin. (1)",
+    "quote": "solicită Parlamentului",
+    "source": "const"
+   },
+   "note": {
+    "zh": "最迟五天内请议会同意。",
+    "en": "Parliament’s consent must be sought within five days."
+   }
+  },
+  {
+   "obj": "emergencyMain",
+   "attr": "emergencyEffects",
+   "state": "stated",
+   "value": "effectTerms",
+   "basis": "law",
+   "claims": [
+    "RO-12",
+    "RO-17"
+   ],
+   "note": {
+    "zh": "议会任期自动延长，不能解散议会，也不能修宪。",
+    "en": "Parliament’s term is extended automatically; no dissolution and no amendment of the constitution."
+   }
+  }
+ ]
+}

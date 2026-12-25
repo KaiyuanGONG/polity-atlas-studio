@@ -1,0 +1,1129 @@
+{
+ "country": "AZ",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "阿塞拜疆",
+   "en": "Azerbaijan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "共和国总统",
+   "en": "President of the Republic",
+   "entity": "president"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "zh": "总理",
+   "en": "Prime Minister",
+   "entity": "primeMinister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet of Ministers",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "国民议会",
+   "en": "Milli Majlis"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "milliMajlis",
+   "zh": "国民议会",
+   "en": "Milli Majlis (parliament)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区议员席位",
+   "en": "District seats",
+   "entity": "deputies"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪审查",
+   "en": "Constitutional review",
+   "entity": "constitutionalReview"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "改动条文须经公投",
+   "en": "Changes to the text by referendum"
+  },
+  {
+   "id": "amendmentByAddition",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "以宪法性法律作补充",
+   "en": "Additions by constitutional law"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "区和市（地方行政长官辖区）",
+   "en": "Districts and cities under local executive heads"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalities",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "unitsNakhchivan",
+   "class": "territorialUnit",
+   "zh": "纳希切万自治共和国",
+   "en": "Nakhchivan Autonomous Republic"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "战争状态",
+   "en": "Martial law"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedUnitary",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条第1款",
+    "quote": "unitar respublikadır",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条第1款",
+    "quote": "Azərbaycan dövləti demokratik, hüquqi, dünyəvi, unitar respublikadır.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "AZ-12"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "AZ-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "AZ-20"
+   ],
+   "note": {
+    "zh": "法院只能请宪法法院解释涉及人权的宪法和法律条文，没有写法院可以自己认定（第130条第6款）。",
+    "en": "Courts may only ask the Constitutional Court to interpret provisions on rights; nothing lets them decide themselves (art. 130(VI))."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "directToReviewer",
+   "basis": "law",
+   "claims": [
+    "AZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第60条",
+    "quote": "Hər kəsin hüquq və azadlıqlarının inzibati qaydada və məhkəmədə müdafiəsinə təminat verilir.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第60条第4款",
+    "quote": "inzibati qaydada və məhkəməyə şikayət edə bilər.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "同一款写可以走行政申诉。",
+    "en": "The same paragraph allows administrative complaints."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "rightsWork",
+   "basis": "law",
+   "claims": [
+    "AZ-20"
+   ],
+   "cite": {
+    "article": "第95条第1款第6项",
+    "quote": "İnsan hüquqları üzrə müvəkkilinin seçilməsi",
+    "source": "const"
+   },
+   "note": {
+    "zh": "人权专员。审计院只写由国民议会设立（第92条），没有写职能，不计入。",
+    "en": "Commissioner for Human Rights. The Chamber of Accounts is only named as set up by the Milli Majlis (art. 92) with no functions given, so it is not counted."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第8条第1款",
+    "quote": "Azərbaycan dövlətinin başçısı Azərbaycan Respublikasının Prezidentidir.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ],
+   "note": {
+    "zh": "要参加投票的人过半数。",
+    "en": "More than half of those voting."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AZ-15"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ],
+   "cite": {
+    "article": "第100、101条",
+    "quote": "Azərbaycan Respublikasının Prezidenti ümumi, bərabər və birbaşa seçki hüququ əsasında sərbəst, şəxsi və gizli səsvermə yolu ilə 7 il müddətinə seçilir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了第100、101条，没有写能当几届，也没有写不限。",
+    "en": "Arts. 100 and 101 say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ],
+   "cite": {
+    "article": "第100、101条",
+    "quote": "Azərbaycan Respublikasının Prezidenti ümumi, bərabər və birbaşa seçki hüququ əsasında sərbəst, şəxsi və gizli səsvermə yolu ilə 7 il müddətinə seçilir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了第100、101条，没有写能当几届，也没有写不限。",
+    "en": "Arts. 100 and 101 say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ],
+   "cite": {
+    "article": "第100、101条",
+    "quote": "Azərbaycan Respublikasının Prezidenti ümumi, bərabər və birbaşa seçki hüququ əsasında sərbəst, şəxsi və gizli səsvermə yolu ilə 7 il müddətinə seçilir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了第100、101条，没有写能当几届，也没有写不限。",
+    "en": "Arts. 100 and 101 say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-03"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "AZ-03"
+   ],
+   "note": {
+    "zh": "决定还须宪法法院院长签署，宪法法院一周内不支持就不生效。因健康不能履职的，由宪法法院认定（第104条）。",
+    "en": "The decision also needs the signature of the Constitutional Court's president and lapses if the Court does not back it within a week. Incapacity through ill health is decided by the Constitutional Court (art. 104)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [
+    "AZ-03"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "AZ-03"
+   ],
+   "note": {
+    "zh": "最高法院出具意见。",
+    "en": "The Supreme Court gives an opinion."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 95,
+    "den": 125,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AZ-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第117条",
+    "quote": "Nazirlər Kabinetinin iclaslarına, bir qayda olaraq, Azərbaycan Respublikasının Baş naziri sədrlik edir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "内阁会议通常由总理主持，必要时由总统主持（第109条第5项）。内阁隶属总统。",
+    "en": "The Prime Minister normally chairs Cabinet meetings, the President when necessary (art. 109(5)). The Cabinet is subordinate to the President."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "AZ-05",
+    "AZ-06",
+    "AZ-07"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-08",
+    "AZ-09"
+   ],
+   "note": {
+    "zh": "没有写年数。总统可以免职，新总统就职当天内阁辞职。",
+    "en": "No number of years. The President may dismiss, and the Cabinet resigns on the day a new President takes office."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "AZ-06"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "consentNeeded",
+   "basis": "law",
+   "claims": [
+    "AZ-06",
+    "AZ-07"
+   ],
+   "note": {
+    "zh": "须国民议会同意。三次不同意，或程序没有得到遵守，总统可以不经同意任命。",
+    "en": "Needs the Milli Majlis's consent. After three refusals, or if the procedure is not followed, the President may appoint without it."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "AZ-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AZ-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "AZ-08"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "approvedBefore",
+   "basis": "law",
+   "claims": [
+    "AZ-05",
+    "AZ-06",
+    "AZ-07"
+   ],
+   "note": {
+    "zh": "只就总理人选表决。",
+    "en": "The vote concerns the Prime Minister only."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "resultNotWritten",
+   "basis": "law",
+   "claims": [
+    "AZ-10"
+   ],
+   "note": {
+    "zh": "一年内两次不信任内阁，总统解散国民议会（第98-1条）。",
+    "en": "Two votes of no confidence in the Cabinet within a year lead the President to dissolve the Milli Majlis (art. 98-1)."
+   },
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 63,
+    "den": 125,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AZ-10"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "AZ-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "AZ-11"
+   ],
+   "note": {
+    "zh": "只限条文列明的情形。",
+    "en": "Only in the cases listed."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ],
+   "note": {
+    "zh": "得票相同的，本选区选举算没有完成，要重新选。",
+    "en": "If the vote is tied, the election in that district is treated as not completed."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 125,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "AZ-15"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第84条第3款；另读第85、89条",
+    "quote": "deputatlarının səlahiyyət müddəti Azərbaycan Respublikası Milli Məclisinin çağırışının səlahiyyət müddəti ilə məhdudlaşır.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第84条第3款；另读第85、89条",
+    "quote": "deputatlarının səlahiyyət müddəti Azərbaycan Respublikası Milli Məclisinin çağırışının səlahiyyət müddəti ilə məhdudlaşır.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第84条第3款；另读第85、89条",
+    "quote": "deputatlarının səlahiyyət müddəti Azərbaycan Respublikası Milli Məclisinin çağırışının səlahiyyət müddəti ilə məhdudlaşır.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第89条第1款",
+    "quote": "Milli Məclisinin deputatlığından məhrumetmə haqqında qərar qanunla müəyyən edilmiş qaydada qəbul edilir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第89条第1款",
+    "quote": "Milli Məclisinin deputatlığından məhrumetmə haqqında qərar qanunla müəyyən edilmiş qaydada qəbul edilir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "只限条文列明的失去席位情形，由谁决定交给法律规定。那部法律没有读。",
+    "en": "Only for the listed grounds; who decides is left to a law that has not been read."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "AZ-18"
+   ],
+   "note": {
+    "zh": "宪法性法律没有总统签署就不生效，不能推翻。",
+    "en": "Constitutional laws do not take effect without the President's signature and cannot be passed over a refusal."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 83,
+    "den": 125,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AZ-18"
+   ],
+   "note": {
+    "zh": "这是原来要63票的一般法律。原来要83票的，再通过要95票。",
+    "en": "This is for ordinary laws first passed by 63 votes. Laws that first need 83 votes need 95."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "AZ-20"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "AZ-24"
+   ],
+   "note": {
+    "zh": "总统可以直接提出，议会表决不是必经的一步。",
+    "en": "The President may propose changes directly, so a parliamentary vote is not a required step."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "AZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByAddition",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 95,
+    "den": 125,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "AZ-24"
+   ],
+   "note": {
+    "zh": "要表决两次，中间隔六个月。",
+    "en": "Two votes, six months apart."
+   }
+  },
+  {
+   "obj": "amendmentByAddition",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "AZ-24"
+   ]
+  },
+  {
+   "obj": "amendmentByAddition",
+   "attr": "passagesNeeded",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "AZ-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第124条",
+    "quote": "Yerlərdə icra hakimiyyətini yerli icra hakimiyyətlərinin başçıları həyata keçirirlər.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "行政长官由总统任免，权限由总统规定。",
+    "en": "The heads are appointed, dismissed and given their powers by the President."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "AZ-22"
+   ],
+   "cite": {
+    "article": "第150条第2款",
+    "quote": "Bələdiyyələrin qəbul etdiyi aktın icrası onun ərazisində yaşayan vətəndaşlar və onun ərazisində yerləşən hüquqi şəxslər üçün məcburidir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "可以决定地方税费等事项，须符合法律，受宪法法院审查（第130条第3款第5项）。",
+    "en": "May decide local taxes and similar matters, subject to law and to review by the Constitutional Court (art. 130(III)(5))."
+   }
+  },
+  {
+   "obj": "unitsNakhchivan",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLaws",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第138条",
+    "quote": "Bu maddədə göstərilən məsələlərə dair Naxçıvan Muxtar Respublikasının Ali Məclisi qanunlar qəbul edir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "限选举、税收、经济、社会保障、环保、旅游、卫生科学文化等列明事项，不得同国家宪法和法律抵触。",
+    "en": "For listed matters such as elections, taxes, the economy, welfare, environment, tourism, health and culture; must not conflict with national law."
+   }
+  },
+  {
+   "obj": "unitsNakhchivan",
+   "attr": "centreMayChangeDivision",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第152条；另读第134、138条",
+    "quote": "mətnində dəyişikliklər yalnız referendumla qəbul edilə bilər",
+    "source": "const"
+   },
+   "note": {
+    "zh": "权限写在宪法里，修宪靠全国公投，不需要自治共和国单独同意。",
+    "en": "Its powers are in the Constitution, which is changed by a national referendum without separate consent of the Autonomous Republic."
+   }
+  },
+  {
+   "obj": "unitsNakhchivan",
+   "attr": "specialStatusUnit",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第134条第1款",
+    "quote": "Naxçıvan Muxtar Respublikası Azərbaycan Respublikasının tərkibində muxtar dövlətdir.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第111条",
+    "quote": "bütün ərazisində və ayrı-ayrı yerlərində hərbi vəziyyət elan edir və bu barədə qəbul etdiyi fərmanı 24 saat müddətində Azərbaycan Respublikası Milli Məclisinin təsdiqinə verir.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第111条",
+    "quote": "bütün ərazisində və ayrı-ayrı yerlərində hərbi vəziyyət elan edir və bu barədə qəbul etdiyi fərmanı 24 saat müddətində Azərbaycan Respublikası Milli Məclisinin təsdiqinə verir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "命令须在二十四小时内送国民议会批准。",
+    "en": "The decree goes to the Milli Majlis for approval within 24 hours."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第112条",
+    "quote": "fövqəladə vəziyyət tətbiq edir və bu barədə qəbul etdiyi fərmanı 24 saat müddətində Azərbaycan Respublikası Milli Məclisinin təsdiqinə verir.",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyApproval",
+   "state": "stated",
+   "value": "consentAfter",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第112条",
+    "quote": "fövqəladə vəziyyət tətbiq edir və bu barədə qəbul etdiyi fərmanı 24 saat müddətində Azərbaycan Respublikası Milli Məclisinin təsdiqinə verir.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "命令须在二十四小时内送国民议会批准。",
+    "en": "The decree goes to the Milli Majlis for approval within 24 hours."
+   }
+  }
+ ],
+ "noObjects": []
+}

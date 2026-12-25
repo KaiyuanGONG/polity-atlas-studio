@@ -1,0 +1,1774 @@
+{
+ "country": "MT",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "马耳他",
+   "en": "Malta"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "president",
+   "zh": "总统",
+   "en": "President of Malta"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "总理",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁",
+   "en": "Cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Division seats"
+  },
+  {
+   "id": "soleChamberSeatsProportion",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "按政党得票补足的席位（第52条）",
+   "en": "Seats added to match party votes (Article 52)"
+  },
+  {
+   "id": "soleChamberSeatsGender",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "性别比例补足席位（第52A条）",
+   "en": "Seats added for the under-represented sex (Article 52A)"
+  },
+  {
+   "id": "soleChamberSeatsSpeaker",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "院外议长",
+   "en": "Speaker from outside the House"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "违宪审查程序",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "第66条修宪程序",
+   "en": "Amendment under Article 66"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "localCouncils",
+   "zh": "地方（由地方议会管理）",
+   "en": "Localities, run by Local Councils"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "amendmentByMajority",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条文",
+   "en": "Other provisions"
+  },
+  {
+   "id": "amendmentByTwoThirds",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "列明的重要条文",
+   "en": "Listed provisions"
+  },
+  {
+   "id": "amendmentWithReferendum",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "议会任期和公投规则",
+   "en": "Length of Parliament and the referendum rule"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "公共紧急时期（第47条）",
+   "en": "Period of public emergency (Article 47)"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 115A",
+    "quote": "The State shall adopt a system of local government",
+    "source": "constEn"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索了宪法全文，读了第1条和第115A条，没有单一制、联邦制或分权一类的用词。",
+    "en": "The whole Constitution was searched and Articles 1 and 115A were read. No wording such as unitary, federal or decentralised is used."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 1(1)",
+    "quote": "Malta is a democratic republic founded on work",
+    "source": "constEn"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "MT-10"
+   ],
+   "cite": {
+    "article": "Art. 78(1)",
+    "quote": "The executive authority of Malta is vested in the President.",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "内阁掌管政府的总体方向，总统一般按内阁建议办。",
+    "en": "The Cabinet has general direction and control of the Government, and the President normally acts on its advice."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesMentioned",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(1)",
+    "quote": "a political party (hereinafter referred to in this article as the \"absolute majority party\")",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "在选举、反对党领袖和广播条文里提到。组党自由写在普通法律里。",
+    "en": "Mentioned in the articles on elections, the Leader of the Opposition and broadcasting. Freedom to form parties is stated in ordinary law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "everyCourt",
+   "basis": "law",
+   "claims": [
+    "MT-19"
+   ],
+   "cite": {
+    "article": "Art. 95(2)(e)",
+    "quote": "appeals from decisions of any court of original jurisdiction in Malta on questions as to the validity of laws",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "一审法院先判。涉及基本权利的，由民事法院第一庭一审。",
+    "en": "Courts of first instance decide first. Fundamental-rights cases start in the Civil Court, First Hall."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "MT-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "宪法法院受理上诉，由三名高等法院法官组成。",
+    "en": "The Constitutional Court hears appeals; it is made up of three judges of the Superior Courts."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [
+    "MT-19"
+   ],
+   "cite": {
+    "article": "Art. 46(1)",
+    "quote": "apply to the Civil Court, First Hall, for redress",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "不服的可以上诉到宪法法院。",
+    "en": "Appeal lies to the Constitutional Court."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 46(3)",
+    "quote": "that court shall refer the question to the Civil Court, First Hall",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "在其他法院的诉讼里提出基本权利受侵害的，该院须移送民事法院第一庭，明显无理取闹的除外。",
+    "en": "If a breach of fundamental rights is raised in another court, that court must refer it to the Civil Court, First Hall, unless it is merely frivolous or vexatious."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 108",
+    "quote": "There shall be an Auditor General whose office shall be a public office",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "审计长。",
+    "en": "Auditor General."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 60",
+    "quote": "There shall be an Electoral Commission for Malta.",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "选举委员会。",
+    "en": "Electoral Commission."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "complaintWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 64A",
+    "quote": "There shall be a Commissioner for Administrative Investigations to be called the Ombudsman",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "监察专员。",
+    "en": "Ombudsman."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 96A, 101A",
+    "quote": "There shall be a Commission for the Administration of Justice",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "司法行政委员会，另有司法任命委员会。",
+    "en": "Commission for the Administration of Justice, with a separate Judicial Appointments Committee."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "mediaWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 118",
+    "quote": "There shall be a Broadcasting Authority for Malta",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "广播管理局。",
+    "en": "Broadcasting Authority."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [
+    "MT-03",
+    "MT-17"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "条文没有用“国家元首”一词。总统任命总理和部长，对法案表示同意。",
+    "en": "The text does not use the words Head of State. The President appoints the Prime Minister and ministers and assents to bills."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "chosenByParliament",
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ],
+   "note": {
+    "zh": "众议院以决议决定人选。",
+    "en": "Settled by a resolution of the House."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "setShare",
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ],
+   "note": {
+    "zh": "全体议员至少三分之二。",
+    "en": "At least two thirds of all members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48条，没有写最多表决几次。票数不够时，现任一直留任。",
+    "en": "Article 48 was read and sets no number of votes. Until two thirds is reached, the incumbent stays in office."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ],
+   "note": {
+    "zh": "选不出继任者时继续留任。",
+    "en": "The incumbent stays until a successor is chosen."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(3)(a)",
+    "quote": "on the expiration of five years from the date of the appointment to that office",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48、49条，没有写连任次数。",
+    "en": "Articles 48 and 49 were read. They set no limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(3)(a)",
+    "quote": "on the expiration of five years from the date of the appointment to that office",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48、49条，没有写总届数。",
+    "en": "Articles 48 and 49 were read. They set no limit on a total number of terms."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 48(3)(a)",
+    "quote": "on the expiration of five years from the date of the appointment to that office",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48、49条，没有写累计年数。",
+    "en": "Articles 48 and 49 were read. They set no limit on a total number of years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-02"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第48条，只有众议院可以要求免职。",
+    "en": "Article 48 was read. Only an address by the House leads to removal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MT-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "全体议员至少三分之二，理由是经证明不能履职或行为不当。",
+    "en": "At least two thirds of all members, for proved inability or misbehaviour."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 79(1)",
+    "quote": "There shall be a Cabinet for Malta which shall consist of the Prime Minister and such number of other Ministers",
+    "source": "constEn"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "MT-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "MT-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 81(2)(a)",
+    "quote": "the Prime Minister is informed by the President that the President is about to re-appoint him as Prime Minister or to appoint another person as Prime Minister",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第80、81条，没有写年数，靠众议院多数支持维持。",
+    "en": "Articles 80 and 81 were read. No years are given; office depends on majority support in the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "criterionBound",
+   "basis": "law",
+   "claims": [
+    "MT-03"
+   ],
+   "note": {
+    "zh": "总统判断谁最能得到众议院多数支持。",
+    "en": "The President judges who is best able to command majority support in the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalNeedsConsent",
+   "basis": "law",
+   "claims": [
+    "MT-05",
+    "MT-06"
+   ],
+   "note": {
+    "zh": "要先有不信任决议，再过三天。总统也可以改为解散议会。",
+    "en": "Only after a no-confidence resolution and three days; the President may dissolve Parliament instead."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MT-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [
+    "MT-07"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不再是众议员时，职位空出。",
+    "en": "The office falls vacant on ceasing to be a member of the House."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "MT-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "MT-05",
+    "MT-07"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第79至81条，没有要求众议院表决。",
+    "en": "Articles 79 to 81 were read and require no vote in the House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "eitherLeaveOrDissolve",
+   "basis": "law",
+   "claims": [
+    "MT-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总理三天内辞职或建议解散。都没有做的，由总统决定解散议会还是免去总理。",
+    "en": "The Prime Minister resigns or advises dissolution within three days. Failing both, the President decides between dissolving Parliament and removing the Prime Minister."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-05"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第76、81条，没有要求同时提出接任人。",
+    "en": "Articles 76 and 81 were read and do not require a successor to be named."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MT-12",
+    "MT-13"
+   ],
+   "note": {
+    "zh": "议会由总统和众议院组成。",
+    "en": "Parliament consists of the President and the House."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byGovernmentLead",
+   "basis": "law",
+   "claims": [
+    "MT-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统认为不解散也能继续施政、解散不符合马耳他利益的，可以拒绝总理的建议（第76条第5款但书(c)）。",
+    "en": "The President may refuse the Prime Minister’s advice if government can be carried on without a dissolution and one would not be in Malta’s interests (Article 76(5), proviso (c))."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "MT-09"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限不信任决议后三天内总理没有行动，或总理空缺又无人能得到多数。",
+    "en": "Only if the Prime Minister does not act within three days of a no-confidence resolution, or the office is vacant and nobody can command a majority."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "quotaTransfer",
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ],
+   "note": {
+    "zh": "排序选票一次投完。",
+    "en": "Ranked ballots are cast once."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不按名单分席位。",
+    "en": "Seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(1)",
+    "quote": "in equal proportions from the electoral divisions",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "选区席位先定，再看要不要补席。",
+    "en": "Division seats are settled first; added seats follow if needed."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "rankCandidates",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 56(1)",
+    "quote": "proportional representation by means of the single transferable vote",
+    "source": "constEn"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 65,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ],
+   "cite": {
+    "article": "Kap. 354, art. 17(2)",
+    "quote": "il-Kamra tkun magħmula minn ħamsa u sittin membru, u kull distrett elettorali jtella’ ħames membri",
+    "source": "elezz"
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55、63条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 55 and 63 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 63(b)",
+    "quote": "any member of the House has vacated his seat therein",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位，由宪法法院裁定。",
+    "en": "The Constitutional Court decides whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)",
+    "quote": "if any circumstances arise that if he were not a member of the House of Representatives, would cause him to be disqualified for election thereto",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去国籍或选民资格、按议事规则缺席过久、失格等情形一出现，席位就空出（第55条第1款）。",
+    "en": "The seat falls vacant on loss of citizenship or voter status, prolonged absence under standing orders, disqualification and similar events (Article 55(1))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "fromLosers",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "cite": {
+    "article": "Art. 52(1)",
+    "quote": "were credited by the Electoral Commission at the last count with the highest or next higher number of votes without being elected, irrespective of the division",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "从该党没有当选的候选人里，按末轮得票多少补入。",
+    "en": "Filled from the party’s unelected candidates in order of last-count votes."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不分选区补入。",
+    "en": "Filled without regard to divisions."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "cite": {
+    "article": "Art. 52(1)",
+    "quote": "were credited by the Electoral Commission at the last count with the highest or next higher number of votes without being elected, irrespective of the division",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "在该党没有当选的候选人里，末轮得票多的先补。",
+    "en": "Among the party’s unelected candidates, those with more last-count votes come first."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不另外投票。",
+    "en": "There is no separate vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不按名单分席位。",
+    "en": "Seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "triggeredByOther",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0
+   },
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "note": {
+    "zh": "没有固定席数，补到席位比例和首轮得票比例相称为止。",
+    "en": "No fixed number; seats are added until the party’s share matches its first-count votes."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ],
+   "note": {
+    "zh": "用的是大选的选票。",
+    "en": "The general-election ballots are used."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55、63条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 55 and 63 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 63(b)",
+    "quote": "any member of the House has vacated his seat therein",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位，由宪法法院裁定。",
+    "en": "The Constitutional Court decides whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsProportion",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)",
+    "quote": "if any circumstances arise that if he were not a member of the House of Representatives, would cause him to be disqualified for election thereto",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去国籍或选民资格、按议事规则缺席过久、失格等情形一出现，席位就空出（第55条第1款）。",
+    "en": "The seat falls vacant on loss of citizenship or voter status, prolonged absence under standing orders, disqualification and similar events (Article 55(1))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "fromLosers",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "cite": {
+    "article": "Art. 52A(2)",
+    "quote": "were credited by the Electoral Commission at the last count with the highest or next higher number of votes without being elected",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "从该党没有当选的候选人里，按末轮得票多少补入。",
+    "en": "Filled from the party’s unelected candidates in order of last-count votes."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不分选区补入。",
+    "en": "Filled without regard to divisions."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "cite": {
+    "article": "Art. 52A(2)",
+    "quote": "were credited by the Electoral Commission at the last count with the highest or next higher number of votes without being elected",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "在该党没有当选的候选人里，末轮得票多的先补。",
+    "en": "Among the party’s unelected candidates, those with more last-count votes come first."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不另外投票。",
+    "en": "There is no separate vote."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "listThreshold",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "不按名单分席位。",
+    "en": "Seats are not shared among lists."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "triggeredByOther",
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 12
+   },
+   "basis": "law",
+   "claims": [
+    "MT-14"
+   ],
+   "note": {
+    "zh": "最多12席，补后较少的性别不超过四成。",
+    "en": "At most 12, and the under-represented sex may not exceed 40% as a result."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 16,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ],
+   "note": {
+    "zh": "用的是大选的选票。",
+    "en": "The general-election ballots are used."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "MT-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写连任次数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a limit on consecutive terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写总届数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of terms."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "检索了宪法全文，读了第52至59条，没有写累计年数。",
+    "en": "The whole Constitution was searched and Articles 52 to 59 were read. They do not set a total number of years."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55、63条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 55 and 63 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 63(b)",
+    "quote": "any member of the House has vacated his seat therein",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位，由宪法法院裁定。",
+    "en": "The Constitutional Court decides whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsGender",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)",
+    "quote": "if any circumstances arise that if he were not a member of the House of Representatives, would cause him to be disqualified for election thereto",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去国籍或选民资格、按议事规则缺席过久、失格等情形一出现，席位就空出（第55条第1款）。",
+    "en": "The seat falls vacant on loss of citizenship or voter status, prolonged absence under standing orders, disqualification and similar events (Article 55(1))."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "byOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(2)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House in addition to the other members",
+    "source": "constEn"
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": {
+    "min": 0,
+    "max": 1
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(2)",
+    "quote": "by virtue of holding the office of Speaker, be a member of the House in addition to the other members",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "议长不是从议员里选出时才有。",
+    "en": "Only when the Speaker is chosen from outside the House."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(2)",
+    "quote": "by virtue of holding the office of Speaker",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52、59条，议长的席位随议长职务，没有写年数。",
+    "en": "Articles 52 and 59 were read. The seat follows the office of Speaker and no years are given."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "note": {
+    "zh": "没有任期年限，不适用。",
+    "en": "There is no fixed term, so this does not apply."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 55(1)(a)",
+    "quote": "upon the next dissolution of Parliament after his election",
+    "source": "constEn"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第55、63条。席位只在列明情形下空出，没有人能随意免去。",
+    "en": "Articles 55 and 63 were read. Seats fall vacant only in listed cases; nobody may dismiss at will."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byReviewCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 63(b)",
+    "quote": "any member of the House has vacated his seat therein",
+    "source": "constEn"
+   },
+   "complete": true,
+   "note": {
+    "zh": "是否已失去席位，由宪法法院裁定。",
+    "en": "The Constitutional Court decides whether a seat has been vacated."
+   }
+  },
+  {
+   "obj": "soleChamberSeatsSpeaker",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "withOtherOffice",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Art. 52(2)",
+    "quote": "by virtue of holding the office of Speaker",
+    "source": "constEn"
+   },
+   "note": {
+    "zh": "担任议长期间保有席位。",
+    "en": "The seat is held while serving as Speaker."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-17"
+   ],
+   "cite": {
+    "article": "Art. 72(2)",
+    "quote": "he shall without delay signify that he assents",
+    "source": "constEn"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "MT-17"
+   ],
+   "note": {
+    "zh": "总统没有退回法案的权力。",
+    "en": "The President has no power to return a bill."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [
+    "MT-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "抵触的部分无效。",
+    "en": "Void to the extent of the inconsistency."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "MT-22"
+   ],
+   "cite": {
+    "article": "Kap. 363, art. 34(1)",
+    "quote": "Kunsill Lokali jista’ jagħmel, jemenda jew jirrevoka bye- laws",
+    "source": "lokali"
+   },
+   "note": {
+    "zh": "宪法只写按法律设立和运作，细则权来自普通法律。",
+    "en": "The Constitution only says councils operate under law; the by-law power comes from ordinary law."
+   }
+  },
+  {
+   "obj": "amendmentByMajority",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "more": true,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ]
+  },
+  {
+   "obj": "amendmentByMajority",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ]
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ]
+  },
+  {
+   "obj": "amendmentByTwoThirds",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ]
+  },
+  {
+   "obj": "amendmentWithReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "MT-24"
+   ],
+   "note": {
+    "zh": "众议院通过后三到六个月之间举行，投票者过半数赞成。",
+    "en": "Held three to six months after passage; a majority of those voting must approve."
+   }
+  }
+ ]
+}

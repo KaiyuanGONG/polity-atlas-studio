@@ -1,0 +1,967 @@
+{
+ "country": "SA",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "沙特阿拉伯",
+   "en": "Saudi Arabia"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁（大臣会议）",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "协商会议",
+   "en": "Shura Council"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "shura",
+   "zh": "协商会议",
+   "en": "Shura Council",
+   "partOf": "parliament"
+  },
+  {
+   "id": "shuraMembersAppointed",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "协商会议成员",
+   "en": "Members of the Shura Council"
+  },
+  {
+   "id": "shuraChair",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "协商会议主席",
+   "en": "Chair of the Shura Council"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修改《治国基本法》",
+   "en": "Amending the Basic Law of Governance"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "国王发布王室命令",
+   "en": "By royal order of the King"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "entity": "municipalCouncils",
+   "zh": "市政委员会",
+   "en": "Municipal councils"
+  },
+  {
+   "id": "emergencyState",
+   "class": "emergencyRegime",
+   "zh": "紧急状态",
+   "en": "State of emergency"
+  },
+  {
+   "id": "unitsRegions",
+   "class": "territorialUnit",
+   "zh": "地区",
+   "en": "Regions"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "المملكة العربية السعودية، دولة إسلامية، ذات سيادة تامة",
+    "source": "basicLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》全部八十三条，没有“联邦”“单一”“分权”一类的用词。",
+    "en": "All 83 articles of the Basic Law of Governance were read; no word such as federal, unitary or decentralised appears."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 5",
+    "quote": "نظام الحكم في المملكة العربية السعودية، ملكي",
+    "source": "basicLaw"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "SA-10",
+    "SA-11"
+   ],
+   "note": {
+    "zh": "《大臣会议法》第19条写内阁有行政权；内阁决定要国王同意才最后生效，国王是各项权力的最终依归（《治国基本法》第44条）。",
+    "en": "Article 19 of the Council of Ministers Law gives the Council the executive power; its decisions become final with the King’s approval, and the King is the final reference of all powers (Basic Law, Article 44)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 39",
+    "quote": "ويُحظر ما يؤدي إلى الفتنة، أو الانقسام",
+    "source": "basicLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》全部条文和《协商会议法》《大臣会议法》，没有提到政党，也没有写结社。",
+    "en": "All of the Basic Law, the Shura Council Law and the Council of Ministers Law were read; none mentions parties or association."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-18"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《治国基本法》第44至55条和《司法法》关于最高法院的第10至14条，没有写由谁审查法律是否违反《治国基本法》。第48条只写法院适用教法和不与它抵触的法律。",
+    "en": "Articles 44 to 55 of the Basic Law and Articles 10 to 14 of the Judiciary Law on the Supreme Court do not say who reviews laws against the Basic Law. Article 48 only has courts apply Islamic law and the laws that do not conflict with it."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 47",
+    "quote": "حق التقاضي مكفول بالتساوي للمواطنين والمُقيمين في المملكة",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 43",
+    "quote": "لكل من له شكوى أو مظلمة، ومن حق كل فرد مخاطبة السلطات العامة",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "国王和王储的接见会对有申诉的公民开放。",
+    "en": "The audiences of the King and the Crown Prince are open to citizens with a complaint."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 79",
+    "quote": "ويبين النظام جهاز الرقابة المختص بذلك وارتباطه، واختصاصه",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "事后监督国家收支和财产，每年向首相报告；机构由法律规定。",
+    "en": "After-the-fact control of state revenue, spending and property, with a yearly report to the Prime Minister; the body is set by law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "integrityWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 80",
+    "quote": "ويتم التحقيق في المخالفات المالية والإدارية",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "监督政府机关，调查财务和行政上的违规；机构由法律规定。",
+    "en": "Monitors government bodies and investigates financial and administrative breaches; the body is set by law."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 52",
+    "quote": "بناءً على اقتراح من المجلس الأعلى للقضاء",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "最高司法委员会，法官的任命和免职由它提出。",
+    "en": "The Supreme Judicial Council proposes the appointment and removal of judges."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "functionalHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 63",
+    "quote": "يستقبل الملك، مُلوك الدول ورؤساءها، ويُعين ممثليه لدى الدول، ويقبل اعتماد ممثلي الدول لديه",
+    "source": "basicLaw"
+   },
+   "complete": true,
+   "note": {
+    "zh": "条文没有“国家元首”一词。国王接受使节、颁布法律、任命大臣、授予勋章（第57、63、64、70条）。第56条写国王就是首相，2022年的王室命令让王储任首相，作为例外。",
+    "en": "The text does not use the term head of state. The King receives envoys, issues laws, appoints ministers and grants honours (Articles 57, 63, 64 and 70). Article 56 makes the King Prime Minister; a 2022 royal order made the Crown Prince Prime Minister as an exception."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirByCouncil",
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ],
+   "note": {
+    "zh": "只在开国国王的儿子和儿子的儿子中传承，由最合适的人受拥戴。2017年第 أ/256 号王室命令给第5条加了一句：开国国王的儿子一代以后，国王和王储不能出自同一支。拥立国王和选定王储都按《效忠委员会法》办理；只读到它的第10、11条，国王和委员会在选定王储时怎样分工没有读到。",
+    "en": "Rule stays among the sons and grandsons of the founding King, and the most fit of them receives the pledge. Royal Order A/256 of 2017 added to Article 5 that, after the generation of the founder’s sons, the King and the Crown Prince may not come from the same branch. The pledge and the choice of the Crown Prince follow the Allegiance Council Law; only its Articles 10 and 11 were read, so how the King and the Council share the choice of heir was not checked."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》第5至8条、第44至71条，没有写任期、退位或免职。",
+    "en": "Articles 5 to 8 and 44 to 71 of the Basic Law mention no term, abdication or dismissal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》第5至8条、第44至71条，没有写任期、退位或免职。",
+    "en": "Articles 5 to 8 and 44 to 71 of the Basic Law mention no term, abdication or dismissal."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "bySpecialBody",
+   "basis": "law",
+   "claims": [
+    "SA-03"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "效忠委员会，要有法定医疗委员会的报告认定国王因健康永久不能行使权力。",
+    "en": "The Allegiance Council, on a report by the legal medical committee that the King is permanently unable to exercise power for health reasons."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "SA-01",
+    "SA-02"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "SA-04",
+    "SA-05"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王出席的内阁会议由国王主持。",
+    "en": "The King chairs the sittings of the Council that he attends."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SA-05"
+   ],
+   "note": {
+    "zh": "2022年的王室命令任命王储为首相，写明是第56条的例外。第56条本身写国王就是首相，没有另写任命首相的程序。",
+    "en": "A 2022 royal order appointed the Crown Prince as Prime Minister, stated as an exception to Article 56. Article 56 itself makes the King Prime Minister and gives no procedure for appointing one."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SA-05"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SA-09"
+   ],
+   "note": {
+    "zh": "这是上限：内阁每届不超过四年（回历），期间要用王室命令重新组成。",
+    "en": "This is an upper limit: a Council of Ministers lasts no more than four Hijri years and must be re-formed by royal order within them."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《大臣会议法》第1至12条和第29至32条，没有届数限制。",
+    "en": "Articles 1 to 12 and 29 to 32 of the Council of Ministers Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《大臣会议法》第1至12条和第29至32条，没有届数限制。",
+    "en": "Articles 1 to 12 and 29 to 32 of the Council of Ministers Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-09"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《大臣会议法》第1至12条和第29至32条，没有届数限制。",
+    "en": "Articles 1 to 12 and 29 to 32 of the Council of Ministers Law set no limit on terms."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "SA-05"
+   ],
+   "note": {
+    "zh": "没有提名或同意的要求。",
+    "en": "No nomination or consent is required."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "SA-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SA-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "国王可以解散内阁并重新组成，也可以用王室命令免去内阁成员。",
+    "en": "The King may dissolve and re-form the Council and may relieve its members by royal order."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-05",
+    "SA-06"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》第56至58条、第68条和《大臣会议法》《协商会议法》全部条文，没有就任时的协商会议表决。",
+    "en": "Articles 56 to 58 and 68 of the Basic Law and all of the Council of Ministers Law and the Shura Council Law were read; there is no Shura Council vote on taking office."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-07"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《治国基本法》第56至58条、第68条和《大臣会议法》《协商会议法》全部条文，没有信任或不信任表决。",
+    "en": "Articles 56 to 58 and 68 of the Basic Law and all of the Council of Ministers Law and the Shura Council Law were read; there is no vote of confidence or no confidence."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ]
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 151,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "note": {
+    "zh": "主席一人，成员一百五十人。",
+    "en": "One chair and 150 members."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SA-13"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SA-12",
+    "SA-E01"
+   ]
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 150,
+   "basis": "law",
+   "claims": [
+    "SA-12",
+    "SA-E01"
+   ]
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ]
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ]
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "note": {
+    "zh": "从有学识、经验和专长的人中选，女性不少于百分之二十，还须满足第4条的条件。没有写提名或同意。",
+    "en": "Chosen from people of knowledge, experience and expertise, with at least 20 per cent women and the conditions of Article 4. No nomination or consent is mentioned."
+   }
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "نظام مجلس الشورى، المادة 6",
+    "quote": "إذا أخل عضو مجلس الشورى بواجبات عمله، يتم التحقيق معه ومحاكمته وفق قواعد وإجراءات تصدر بأمر ملكي",
+    "source": "shuraLaw"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "读了《协商会议法》全部条文。第10条的免职只写主席、副主席、主席助理和秘书长；普通成员只写辞职（第5条）和违反职责时受审（第6条）。",
+    "en": "All of the Shura Council Law was read. Relief from office in Article 10 covers only the chair, the deputy, the assistant and the secretary-general; for ordinary members there are only resignation (Article 5) and trial for breach of duty (Article 6)."
+   }
+  },
+  {
+   "obj": "shuraMembersAppointed",
+   "attr": "removalDecider",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "نظام مجلس الشورى، المادة 6",
+    "quote": "إذا أخل عضو مجلس الشورى بواجبات عمله، يتم التحقيق معه ومحاكمته وفق قواعد وإجراءات تصدر بأمر ملكي",
+    "source": "shuraLaw"
+   },
+   "note": {
+    "zh": "成员违反职责的，按王室命令发布的规则调查和审判，那套规则没有读到，不知道由谁决定。",
+    "en": "Members in breach of duty are investigated and tried under rules issued by royal order; those rules were not read, so who decides is not known."
+   }
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "SA-12",
+    "SA-E02"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "SA-12",
+    "SA-E01"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了《协商会议法》全部条文，没有届数限制。第13条要求每次换届至少一半是新成员。",
+    "en": "All of the Shura Council Law was read; it sets no limit on terms. Article 13 requires at least half of each new Council to be new members."
+   }
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "SA-E02"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "SA-E02"
+   ]
+  },
+  {
+   "obj": "shuraChair",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "SA-E02"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "refuseAssent",
+   "basis": "law",
+   "claims": [
+    "SA-16",
+    "SA-17"
+   ],
+   "note": {
+    "zh": "协商会议和内阁意见一致的，也要国王同意才发布；不一致的退回协商会议再议，再由国王决定。",
+    "en": "Even when the Shura Council and the Council of Ministers agree, the King’s approval is needed; when they differ, the matter goes back to the Shura Council and then to the King to decide."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "excluded",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "SA-16"
+   ],
+   "note": {
+    "zh": "协商会议再议以后，仍由国王按自己的意见决定。",
+    "en": "After the Shura Council reconsiders, the King still decides as he sees fit."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 83",
+    "quote": "لا يجري تعديل هذا النظام إلاَّ بنفس الطريقة التي تم بها إصداره",
+    "source": "basicLaw"
+   },
+   "note": {
+    "zh": "这条路里没有议会表决。",
+    "en": "This route has no vote in parliament."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "SA-23"
+   ],
+   "note": {
+    "zh": "只能按颁布时的方式修改，也就是由国王发布王室命令，没有公投。",
+    "en": "It can be amended only in the way it was issued, by royal order of the King; there is no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "SA-21"
+   ],
+   "note": {
+    "zh": "市政委员会批准本地的市政计划、预算和决算，监督市政机关；没有写它能制定规章。依据是普通法律。",
+    "en": "Municipal councils approve local plans, budgets and accounts and supervise the municipality; no rule-making power is given. The basis is statute."
+   }
+  },
+  {
+   "obj": "emergencyState",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 61",
+    "quote": "يُعلن الملك حالة الطوارئ، والتعبئة العامة، والحرب",
+    "source": "basicLaw"
+   },
+   "complete": true
+  },
+  {
+   "obj": "unitsRegions",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "centralBranchOnly",
+   "basis": "law",
+   "claims": [
+    "SA-22"
+   ],
+   "note": {
+    "zh": "长官由国王任命，向内政大臣负责；地区委员会成员都由任命产生。",
+    "en": "The governor is appointed by the King and answers to the Interior Minister; all members of the regional council are appointed."
+   }
+  }
+ ],
+ "noObjects": [
+  {
+   "class": "reviewOrgan",
+   "claims": [
+    "SA-18"
+   ],
+   "note": {
+    "zh": "《治国基本法》和《司法法》里没有写由哪个机构审查法律是否违反《治国基本法》。",
+    "en": "Neither the Basic Law nor the Judiciary Law names a body that reviews laws against the Basic Law."
+   }
+  }
+ ]
+}

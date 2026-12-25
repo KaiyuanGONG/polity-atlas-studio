@@ -1,0 +1,1210 @@
+{
+ "country": "KI",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "基里巴斯",
+   "en": "Kiribati"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President (Beretitenti)",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "内阁",
+   "en": "Cabinet",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会",
+   "en": "Parliament (Maneaba ni Maungatabu)",
+   "entity": "parliament"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "parliament",
+   "zh": "议会",
+   "en": "Parliament (Maneaba ni Maungatabu)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "constituencySeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区席位",
+   "en": "Constituency seats"
+  },
+  {
+   "id": "banabanSeat",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "巴纳巴人代表席位",
+   "en": "Banaban representative seat"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Making Acts of Parliament",
+   "entity": "bills"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "高等法院审理宪法问题",
+   "en": "Constitutional questions before the High Court",
+   "entity": "constitutionQuestions"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Altering the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentGeneral",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "一般条款",
+   "en": "Ordinary provisions"
+  },
+  {
+   "id": "amendmentRights",
+   "class": "amendmentRoute",
+   "entity": "rightsAmendment",
+   "partOf": "amendment",
+   "zh": "基本权利一章",
+   "en": "The chapter on fundamental rights"
+  },
+  {
+   "id": "amendmentBanaba",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "关于巴纳巴的条文",
+   "en": "The provisions on Banaba"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "地方议会",
+   "en": "Local councils",
+   "entity": "localCouncils"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1",
+    "quote": "Kiribati is a sovereign democratic Republic.",
+    "source": "constitution"
+   },
+   "searched": "fullText",
+   "note": {
+    "zh": "检索1995年合订本全文，没有自称联邦或单一制国家，也没有写地方分权。",
+    "en": "The full 1995 consolidation was searched. The country is not called federal or unitary, and decentralisation is not mentioned."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 1",
+    "quote": "Kiribati is a sovereign democratic Republic.",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedGovernment",
+   "basis": "law",
+   "claims": [
+    "KI-11"
+   ],
+   "note": {
+    "zh": "总统、副总统、部长和总检察长组成内阁（第40条）。",
+    "en": "The Cabinet consists of the President, the Vice President, the Ministers and the Attorney-General (s 40)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-24"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "检索1995年合订本全文，只有结社自由，没有提到政党。",
+    "en": "The full 1995 consolidation was searched. It protects freedom of association and does not mention political parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "fromHigherCourts",
+   "basis": "law",
+   "claims": [
+    "KI-20"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第17、88条写向高等法院申请。下级法院遇到重大宪法问题须移送高等法院（第89条第2款）。",
+    "en": "Applications go to the High Court under sections 17 and 88. Subordinate courts must refer substantial constitutional questions to it (s 89(2))."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 17(1)",
+    "quote": "apply to the High Court for redress",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 114(4)",
+    "quote": "shall not be subject to the direction or control of any other person or authority",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计长。",
+    "en": "The Auditor General."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 62(1)",
+    "quote": "There shall be an Electoral Commission consisting of a Chief Electoral Commissioner and not less than two nor more than four Commissioners.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 30(2)",
+    "quote": "The Beretitenti shall be the Head of State and the Head of Government.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 30(2)",
+    "quote": "The Beretitenti shall be the Head of State and the Head of Government.",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KI-01",
+    "KI-02"
+   ],
+   "note": {
+    "zh": "候选人由议会从议员里提名三至四人。",
+    "en": "Parliament nominates three or four candidates from among its members."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-02"
+   ],
+   "note": {
+    "zh": "宪法第32条交给法律规定。议会议事规则的附录只印了《总统选举法》第4、5条，讲提名；得票和计票的条文没有找到。",
+    "en": "Section 32 leaves this to law. The Rules of Procedure reprint only sections 4 and 5 of the Election of the Beretitenti Act, on nomination; the provisions on votes and counting have not been found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-02"
+   ],
+   "note": {
+    "zh": "宪法第32条交给法律规定。议会议事规则的附录只印了《总统选举法》第4、5条，讲提名；得票和计票的条文没有找到。",
+    "en": "Section 32 leaves this to law. The Rules of Procedure reprint only sections 4 and 5 of the Election of the Beretitenti Act, on nomination; the provisions on votes and counting have not been found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "ballotForm",
+   "state": "deferred",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-02"
+   ],
+   "note": {
+    "zh": "宪法第32条交给法律规定。议会议事规则的附录只印了《总统选举法》第4、5条，讲提名；得票和计票的条文没有找到。",
+    "en": "Section 32 leaves this to law. The Rules of Procedure reprint only sections 4 and 5 of the Election of the Beretitenti Act, on nomination; the provisions on votes and counting have not been found."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "KI-01",
+    "KI-15"
+   ],
+   "note": {
+    "zh": "候选人只能是议员，议员最低21岁。",
+    "en": "Candidates must be members of Parliament, for whom the minimum age is 21."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KI-02",
+    "KI-14"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第33条没有写年数，任职到下次大选后选出的总统就任。大选随议会每届四年举行。",
+    "en": "Section 33 gives no number of years. The President stays until the person elected after the next general election takes over; elections follow Parliament’s four-year term."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-03"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "第32条第5款只写总共当选就任不超过三次。",
+    "en": "Section 32(5) limits only the total, to three occasions."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "stated",
+   "value": 3,
+   "basis": "law",
+   "claims": [
+    "KI-03"
+   ],
+   "note": {
+    "zh": "因出缺接任的，以后最多再当选就任两次。",
+    "en": "Someone who took over a vacancy may assume office after election no more than twice afterwards."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-03",
+    "KI-04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第32、33条，没有累计年数限制。",
+    "en": "Sections 32 and 33 were read; there is no limit on total years."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第33、34条，没有人能以决定免去总统。",
+    "en": "Sections 33 and 34 give nobody power to dismiss the President."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "不信任案通过、总统声明的信任事项被否决，或医疗委员会报告后议会认定不能履职，都须过半数。前两种以全体议员计，后一种不计总统。",
+    "en": "A no-confidence motion, defeat on a matter the President made one of confidence, or a finding of incapacity after a Medical Board reports. All need a majority of all members, excluding the President for incapacity."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 33(2)(d)",
+    "quote": "if he ceases to be a member of the Maneaba otherwise than by reason of a dissolution of the Maneaba",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "KI-04",
+    "KI-05"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-02",
+    "KI-09"
+   ],
+   "note": {
+    "zh": "总统由选民选出，部长由总统任命，没有这一步。",
+    "en": "The President is elected by voters and appoints the Ministers, so there is no such step."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "总统和部长离任，议会也同时解散。大选后选出新总统以前，由国务委员会行使职权（第35、49条）。",
+    "en": "The President and Ministers leave office and Parliament is dissolved as well. A Council of State acts until a new President is elected after the general election (ss 35, 49)."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第33、35、78条，不信任动议不须提名接任人。",
+    "en": "Sections 33, 35 and 78 were read. The motion need not name a successor."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersParliament",
+   "basis": "law",
+   "claims": [
+    "KI-11"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ]
+  },
+  {
+   "obj": "parliament",
+   "attr": "parliamentIncludesHead",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52、53条，没有把总统写成议会的组成部分。总统仍保留议员席位（第53条第2款）。",
+    "en": "Sections 52 and 53 do not make the President a component of Parliament. The President keeps their own seat as a member (s 53(2))."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 45,
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ],
+   "note": {
+    "zh": "按议会网站现在的名单，含兰比岛理事会提名的一席。宪法原写35名民选议员，可经复查变动。1995年合订本第53条还写总检察长不是民选议员时当然任议员；这一项2016年改过，改后的文字没有拿到，名单里也没有总检察长，所以没有计入。",
+    "en": "From the current list on the parliament website, including one member nominated by the Rabi Council. The Constitution originally set 35 elected members, which reviews can change. Section 53 in the 1995 consolidation also made the Attorney-General a member ex officio if not elected; that item was amended in 2016, the new wording is not held, and the list shows no Attorney-General, so no such seat is counted."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "没有人能单独下令解散。不信任案通过，或总统声明的信任事项被全体议员过半否决，议会即告解散；四年届满也自动解散。",
+    "en": "Nobody can order a dissolution. Parliament stands dissolved when a no-confidence motion passes or a matter the President made one of confidence is rejected by a majority of all members, and at the end of four years."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionCondition",
+   "state": "stated",
+   "value": "afterLostConfidence",
+   "basis": "law",
+   "claims": [
+    "KI-05",
+    "KI-12"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "KI-E01"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "KI-14",
+    "KI-E03"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "KI-E03"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markSeveral",
+   "basis": "law",
+   "claims": [
+    "KI-E02"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "equalVotes",
+   "basis": "law",
+   "claims": [
+    "KI-E02"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 44,
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-E01"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "KI-15"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "KI-14"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至60、78条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 60 and 78 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至60、78条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 60 and 78 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-15"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第52至60、78条，没有届数或累计年数限制。",
+    "en": "Sections 52 to 60 and 78 were read; they limit neither terms nor total years."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-13"
+   ]
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-16"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第57至60条，没有人能单凭决定免去议员。",
+    "en": "Sections 57 to 60 give nobody power to dismiss a member by decision."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "KI-16"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "当选半年后，选区过半数登记选民联名请愿，再由有权投票的人过半数赞成。",
+    "en": "After six months, on a petition by a majority of the district’s registered electors and a vote of a majority of those entitled to vote."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 57",
+    "quote": "the seat of an elected member of the Maneaba ni Maungatabu shall become vacant",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "缺席、失去国籍、失格或服刑等情形下席位空出。",
+    "en": "The seat falls vacant on absence, loss of citizenship, disqualification or serving a sentence."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 60(1)(b)",
+    "quote": "any elected member of the Maneaba has vacated his seat therein",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "有争议的由高等法院裁定。",
+    "en": "The High Court decides disputed cases."
+   }
+  },
+  {
+   "obj": "constituencySeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "validVotes",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "KI-14",
+    "KI-E03"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "delegatedByUnits",
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-E04"
+   ],
+   "note": {
+    "zh": "由兰比岛理事会提名派出，不经选民投票。",
+    "en": "Sent by the Rabi Council of Leaders without a popular vote."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "seatsPerDistrict",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "winningFormula",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "maxRounds",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "ballotForm",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "votesPerVoter",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": []
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "KI-13",
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 21,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "votingAge",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ]
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 117(4)(b)",
+    "quote": "in any of the circumstances specified in paragraphs ( a ), ( b ), ( c ), ( e ) and ( f ) of section 57",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "席位随议会解散空出，议会每届四年。",
+    "en": "The seat falls vacant when Parliament is dissolved, and Parliament’s term is four years."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117条，没有届数或累计年数限制。",
+    "en": "Section 117 was read; it limits neither terms nor total years."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117条，没有届数或累计年数限制。",
+    "en": "Section 117 was read; it limits neither terms nor total years."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117条，没有届数或累计年数限制。",
+    "en": "Section 117 was read; it limits neither terms nor total years."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "formalityOnly",
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ],
+   "note": {
+    "zh": "人选由兰比岛理事会提名，选举委员会照此宣布。",
+    "en": "The Rabi Council nominates and the Electoral Commission declares that person the member."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-E04"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第117条，没有写理事会可以撤回提名。",
+    "en": "Section 117 does not say the Council may withdraw its nominee."
+   }
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 117(4)",
+    "quote": "The seat of the nominated member shall become vacant",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "banabanSeat",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 117(5)",
+    "quote": "the nominated member has vacated his seat in the Maneaba",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "constitutionalReturnOnly",
+   "basis": "law",
+   "claims": [
+    "KI-19"
+   ],
+   "note": {
+    "zh": "第二次送来仍认为违宪的，须交高等法院判断。",
+    "en": "If the President still finds the Bill unconstitutional when it is presented again, the High Court must decide."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "KI-19"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第66条，退回后是修改再送，没有写要更高票数。",
+    "en": "Section 66 was read. A returned Bill is amended and presented again; no higher majority is stated."
+   }
+  },
+  {
+   "obj": "review",
+   "attr": "reviewEffect",
+   "state": "stated",
+   "value": "lawFalls",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 2",
+    "quote": "that other law shall, to the extent of the inconsistency, be void",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KI-22"
+   ]
+  },
+  {
+   "obj": "amendmentGeneral",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "KI-22"
+   ]
+  },
+  {
+   "obj": "amendmentRights",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "KI-22",
+    "KI-23"
+   ]
+  },
+  {
+   "obj": "amendmentRights",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "KI-23"
+   ],
+   "note": {
+    "zh": "须有权投票的全部登记选民至少三分之二赞成。",
+    "en": "At least two-thirds of all persons entitled to vote must support it."
+   }
+  },
+  {
+   "obj": "amendmentBanaba",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 124(3)",
+    "quote": "either the nominated member or a Banaba elected member votes against the Bill",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "兰比岛理事会提名的议员或巴纳巴选出的议员投反对票，就不能通过。",
+    "en": "It cannot pass if the member nominated by the Rabi Council or a member elected for Banaba votes against it."
+   }
+  },
+  {
+   "obj": "amendmentBanaba",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "s 124(1)",
+    "quote": "shall not be passed by the Maneaba in Maungatabu except in accordance with this section",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "Local Government Act 1984 s 50(1)",
+    "quote": "A council may from time to time make and having made amend, vary or cancel bye-laws, having the force of law in the area of authority of the council",
+    "source": "lga1984"
+   },
+   "note": {
+    "zh": "附则须经部长批准才生效（第51条第4款）。只有巴纳巴岛议会写进宪法（第121条）。1995年和2013年的修正没有拿到。",
+    "en": "Bye-laws take effect only with the Minister’s approval (s 51(4)). Only the Banaba Island Council is provided for in the Constitution (s 121). The 1995 and 2013 amendments were not obtained."
+   }
+  }
+ ]
+}

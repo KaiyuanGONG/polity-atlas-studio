@@ -1,0 +1,934 @@
+{
+ "country": "TM",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "土库曼斯坦",
+   "en": "Turkmenistan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "zh": "总统",
+   "en": "President",
+   "entity": "president"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "zh": "总统主持的内阁",
+   "en": "Cabinet of Ministers chaired by the President",
+   "entity": "cabinet"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "zh": "议会（梅吉利斯）",
+   "en": "Mejlis (parliament)"
+  },
+  {
+   "id": "soleChamber",
+   "class": "soleChamber",
+   "entity": "mejlis",
+   "zh": "议会（梅吉利斯）",
+   "en": "Mejlis (parliament)",
+   "partOf": "parliament"
+  },
+  {
+   "id": "soleChamberSeats",
+   "class": "seatGroup",
+   "partOf": "soleChamber",
+   "zh": "选区议员席位",
+   "en": "District seats",
+   "entity": "deputies"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "zh": "立法程序",
+   "en": "Law-making procedure",
+   "entity": "passedLaw"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "由议会认定是否合宪",
+   "en": "Constitutionality decided by the Mejlis"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "zh": "修改宪法",
+   "en": "Amending the Constitution",
+   "entity": "amendment"
+  },
+  {
+   "id": "amendmentByVote",
+   "class": "amendmentRoute",
+   "zh": "议会三分之二通过",
+   "en": "Adoption by two-thirds of the Mejlis",
+   "partOf": "amendment"
+  },
+  {
+   "id": "amendmentByReferendum",
+   "class": "amendmentRoute",
+   "zh": "全民公投通过",
+   "en": "Adoption by referendum",
+   "partOf": "amendment"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "州、区、市",
+   "en": "Provinces, districts and cities"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "zh": "根格什（镇、村地方自治）",
+   "en": "Gengeshes (local self-government)",
+   "entity": "gengeshes"
+  },
+  {
+   "id": "emergency",
+   "class": "emergencyRegime",
+   "zh": "紧急状态和战时状态",
+   "en": "State of emergency and martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "stated",
+   "value": "wordedDecentralised",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第7条",
+    "quote": "Türkmenistanda ýerli öz-özüňi dolandyryş ykrar edilýär we kepillendirilýär.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "第1条只写主权和领土统一、不可分，没有写单一制国家。所用文本：2016年宪法，含2023年1月21日修改。",
+    "en": "Art. 1 calls only the sovereignty and territory united and indivisible, not the state unitary. Text used: the 2016 Constitution as amended on 21 January 2023."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedRepublic",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第1条第1款",
+    "quote": "onda döwlet dolandyryşy prezident respublikasy görnüşinde amala aşyrylýar",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "TM-05"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "TM-23"
+   ],
+   "note": {
+    "zh": "第44条写公民有权组建政党。",
+    "en": "Art. 44 gives citizens the right to form parties."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "legislatureReviews",
+   "basis": "law",
+   "claims": [
+    "TM-19"
+   ],
+   "note": {
+    "zh": "只写国家机关的规范性文件。没有设宪法法院。",
+    "en": "Covers normative acts of state bodies. There is no constitutional court."
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第60条",
+    "quote": "Her bir adamyň döwlet edaralarynyň, jemgyýetçilik birleşikleriniň, ýerli öz-özüňi dolandyryş edaralarynyň we wezipeli adamlaryň çözgütlerine we hereketlerine kazyýete şikaýat etmäge hukugy bardyr.",
+    "source": "const"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第81条第8项；另读第138条",
+    "quote": "Türkmenistanda adam hukuklary boýunça ygtyýarly wekil - Adalatçyny saýlaýar",
+    "source": "const"
+   },
+   "note": {
+    "zh": "检索宪法全文。人权专员只写由议会选举；中央银行写了职能，没有写独立；没有审计机关、选举委员会或法官委员会的专条。",
+    "en": "Search of the whole Constitution. The human rights commissioner appears only as elected by the Mejlis; the Central Bank has functions but no stated independence; no article sets up an audit office, election commission or judicial council."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "TM-05"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "TM-05"
+   ],
+   "note": {
+    "zh": "总统亲自担任内阁主席，没有另设总理。",
+    "en": "The President chairs the Cabinet; there is no separate prime minister."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ],
+   "note": {
+    "zh": "候选人不超过两人又没人过半的，要重新选举。",
+    "en": "With no more than two candidates and no majority, a new election is held."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ],
+   "note": {
+    "zh": "分母是参加投票的选民。",
+    "en": "The base is voters taking part."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 40,
+   "basis": "law",
+   "claims": [
+    "TM-02"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TM-13"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 7,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ],
+   "cite": {
+    "article": "第69、70条",
+    "quote": "Türkmenistanyň Prezidenti Türkmenistanyň halky tarapyndan gös-göni ýedi ýyl möhlete saýlanýar",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了宪法第69、70条和《总统法》，没有写能当几届，也没有写不限。",
+    "en": "Arts. 69 and 70 and the Law on the President say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ],
+   "cite": {
+    "article": "第69、70条",
+    "quote": "Türkmenistanyň Prezidenti Türkmenistanyň halky tarapyndan gös-göni ýedi ýyl möhlete saýlanýar",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了宪法第69、70条和《总统法》，没有写能当几届，也没有写不限。",
+    "en": "Arts. 69 and 70 and the Law on the President say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ],
+   "cite": {
+    "article": "第69、70条",
+    "quote": "Türkmenistanyň Prezidenti Türkmenistanyň halky tarapyndan gös-göni ýedi ýyl möhlete saýlanýar",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了宪法第69、70条和《总统法》，没有写能当几届，也没有写不限。",
+    "en": "Arts. 69 and 70 and the Law on the President say nothing about how many terms, nor that there is no limit."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-03"
+   ],
+   "note": {
+    "zh": "没有人能以一纸决定免去，只能走罢免程序。",
+    "en": "No one can remove the holder by a simple decision; only the removal procedure applies."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TM-03"
+   ],
+   "cite": {
+    "article": "第16条第3项",
+    "quote": "Bu ýagdaýda Türkmenistanyň Mejlisi Türkmenistanyň Prezidentine ynamsyzlyk bildirip biler",
+    "source": "pres"
+   },
+   "note": {
+    "zh": "只见《总统法》：总统违反宪法和法律时职权终止，议会可以对其表示不信任。没有写票数、步骤和效力。宪法原第75条在2023年废止。",
+    "en": "Only in the Law on the President: powers end if the President breaches the Constitution and laws, and the Mejlis may then express no confidence. No majority, steps or effect are given. Art. 75 of the Constitution was repealed in 2023."
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "vacancyStandIn",
+   "state": "stated",
+   "value": "otherStandIn",
+   "basis": "law",
+   "claims": [
+    "TM-04"
+   ],
+   "note": {
+    "zh": "人民委员会主席，由总统任免。",
+    "en": "The Chair of the Halk Maslahaty, appointed and dismissed by the President."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-06",
+    "TM-10"
+   ],
+   "note": {
+    "zh": "总统自己组成并主持内阁。纲领交议会审议，没有写不赞成的后果。内务、司法两部长的任免要议会同意。",
+    "en": "The President forms and chairs the Cabinet. Its programme goes to the Mejlis, with no stated consequence if not approved. The interior and justice ministers need the Mejlis's consent."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-10"
+   ],
+   "note": {
+    "zh": "检索宪法、内阁法和议会法，没有对内阁的不信任表决。《总统法》写的对总统表示不信任，记在总统的罢免一格。",
+    "en": "A search of the Constitution, the Cabinet law and the Mejlis law finds no vote of no confidence in the Cabinet. The one aimed at the President is recorded under the President's removal."
+   },
+   "searched": "fullText"
+  },
+  {
+   "obj": "government",
+   "attr": "governmentAnswersTo",
+   "state": "stated",
+   "value": "answersHead",
+   "basis": "law",
+   "claims": [
+    "TM-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "ministersNeedConsent",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "TM-06"
+   ],
+   "note": {
+    "zh": "只限内务部长和司法部长，其余人选由总统决定（第71条第16项、第81条第7项）。",
+    "en": "Only for the interior and justice ministers; the President decides on the rest (Articles 71(16) and 81(7))."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ],
+   "note": {
+    "zh": "人民委员会是单独的代表机关，不是议会的一院。",
+    "en": "The Halk Maslahaty is a separate representative body, not a chamber of parliament."
+   }
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "TM-15"
+   ],
+   "note": {
+    "zh": "自行解散，要全体议员至少三分之二。",
+    "en": "Self-dissolution by at least two-thirds of all deputies."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byVoters",
+   "basis": "law",
+   "claims": [
+    "TM-15"
+   ],
+   "note": {
+    "zh": "全民公投决定。",
+    "en": "By referendum."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "TM-14"
+   ],
+   "note": {
+    "zh": "只限六个月内没有产生议会领导层。",
+    "en": "Only if the Mejlis has not formed its leadership within six months."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "overHalf",
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ],
+   "note": {
+    "zh": "候选人不超过两人又没人当选的，重新选举。",
+    "en": "With no more than two candidates and no winner, a new election is held."
+   }
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "groupLink",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "firstRoundShare",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "votesGiven",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "runoffRule",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 125,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "candidateMinAge",
+   "state": "stated",
+   "value": 25,
+   "basis": "law",
+   "claims": [
+    "TM-12"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "TM-13"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 5,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第78、86条",
+    "quote": "Türkmenistanyň Mejlisi 125 deputatdan ybarat bolup, olar saýlawçylarynyň sany takmynan deň bolan saýlaw okruglary boýunça bäş ýyl möhlete saýlanýarlar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第78、86条",
+    "quote": "Türkmenistanyň Mejlisi 125 deputatdan ybarat bolup, olar saýlawçylarynyň sany takmynan deň bolan saýlaw okruglary boýunça bäş ýyl möhlete saýlanýarlar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第78、86条",
+    "quote": "Türkmenistanyň Mejlisi 125 deputatdan ybarat bolup, olar saýlawçylarynyň sany takmynan deň bolan saýlaw okruglary boýunça bäş ýyl möhlete saýlanýarlar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "读了议员的资格、任期和失去席位各条，没有届数或年数上限。",
+    "en": "The articles on members' eligibility, term and loss of seat set no limit on terms or years."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-11"
+   ]
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第78、86条",
+    "quote": "Türkmenistanyň Mejlisi 125 deputatdan ybarat bolup, olar saýlawçylarynyň sany takmynan deň bolan saýlaw okruglary boýunça bäş ýyl möhlete saýlanýarlar.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "没有人能以一纸决定免去议员。",
+    "en": "No one can remove a member by a simple decision."
+   },
+   "searched": "clause"
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第86条",
+    "quote": "Deputat deputatlyk ygtyýarlyklaryndan diňe Türkmenistanyň Mejlisi tarapyndan mahrum edilip bilner.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "要全体议员至少三分之二。没有写理由。",
+    "en": "By at least two-thirds of all deputies. No grounds are given."
+   },
+   "complete": true
+  },
+  {
+   "obj": "soleChamberSeats",
+   "attr": "removalMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第86条",
+    "quote": "umumy sanynyň üçden iki böleginden az bolmadyk sesleriniň köplügi bilen kabul edilýär",
+    "source": "const"
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "TM-17"
+   ],
+   "note": {
+    "zh": "制定和修改宪法的法律不能退回。",
+    "en": "Laws adopting or amending the Constitution cannot be returned."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TM-17"
+   ]
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "TM-24"
+   ],
+   "note": {
+    "zh": "提议要先由人民委员会审议并赞成。",
+    "en": "The proposal must first be approved by the Halk Maslahaty."
+   }
+  },
+  {
+   "obj": "amendmentByVote",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "TM-24"
+   ]
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentMajority",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "TM-24"
+   ],
+   "note": {
+    "zh": "公投由议会决定举行，三分之二议员或二十五万选民可以提议。没有写修宪案本身要议会先通过。",
+    "en": "The Mejlis calls the referendum on a proposal by two-thirds of deputies or 250,000 voters. Nothing says the Mejlis must first pass the change itself."
+   }
+  },
+  {
+   "obj": "amendmentByReferendum",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumMust",
+   "basis": "law",
+   "claims": [
+    "TM-24"
+   ]
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "TM-26"
+   ],
+   "cite": {
+    "article": "第110条",
+    "quote": "Welaýat, etrap we şäher halk maslahatlarynyň kabul eden kararlary degişli çäkde ýerine ýetirmek üçin hökmanydyr.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "民选的人民委员会作决定，行政首长由总统任免。",
+    "en": "Elected people's councils decide; the executive heads are appointed and dismissed by the President."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "makesLocalRules",
+   "basis": "law",
+   "claims": [
+    "TM-22"
+   ],
+   "cite": {
+    "article": "第116条",
+    "quote": "Geňeşiň öz ygtyýarlylygynyň çäklerinde kabul eden çözgütleri degişli çäkde ýerine ýetirmek üçin hökmanydyr.",
+    "source": "const"
+   },
+   "note": {
+    "zh": "可以设定地方税费。",
+    "en": "May set local taxes and fees."
+   }
+  },
+  {
+   "obj": "emergency",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "第71条第19项",
+    "quote": "adatdan daşary we harby ýagdaýlaryň düzgünini girizýär",
+    "source": "const"
+   }
+  }
+ ],
+ "noObjects": []
+}

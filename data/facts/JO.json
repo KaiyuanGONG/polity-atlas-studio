@@ -1,0 +1,1724 @@
+{
+ "country": "JO",
+ "objects": [
+  {
+   "id": "state",
+   "class": "state",
+   "zh": "约旦",
+   "en": "Jordan"
+  },
+  {
+   "id": "headOfState",
+   "class": "office",
+   "entity": "king",
+   "zh": "国王",
+   "en": "King"
+  },
+  {
+   "id": "headOfGovernment",
+   "class": "office",
+   "entity": "primeMinister",
+   "zh": "首相",
+   "en": "Prime Minister"
+  },
+  {
+   "id": "government",
+   "class": "governmentBody",
+   "entity": "cabinet",
+   "zh": "内阁（大臣会议）",
+   "en": "Council of Ministers"
+  },
+  {
+   "id": "parliament",
+   "class": "legislature",
+   "entity": "nationalAssembly",
+   "zh": "国民议会",
+   "en": "National Assembly"
+  },
+  {
+   "id": "firstChamber",
+   "class": "firstChamber",
+   "entity": "house",
+   "zh": "众议院",
+   "en": "House of Representatives",
+   "partOf": "parliament"
+  },
+  {
+   "id": "localCompetitive",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "地方选区竞争席位",
+   "en": "Local competitive seats"
+  },
+  {
+   "id": "localReserved",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "地方选区保留席位",
+   "en": "Local reserved seats"
+  },
+  {
+   "id": "nationalList",
+   "class": "seatGroup",
+   "partOf": "firstChamber",
+   "zh": "全国政党名单席位",
+   "en": "National party list seats"
+  },
+  {
+   "id": "secondChamber",
+   "class": "secondChamber",
+   "entity": "senate",
+   "zh": "参议院",
+   "en": "Senate",
+   "partOf": "parliament"
+  },
+  {
+   "id": "senators",
+   "class": "seatGroup",
+   "partOf": "secondChamber",
+   "zh": "参议院席位",
+   "en": "Senate seats"
+  },
+  {
+   "id": "lawMaking",
+   "class": "legislativeProcedure",
+   "entity": "legislation",
+   "zh": "立法程序",
+   "en": "Law-making procedure"
+  },
+  {
+   "id": "reviewBody",
+   "class": "reviewOrgan",
+   "entity": "constitutionalCourt",
+   "zh": "宪法法院",
+   "en": "Constitutional Court"
+  },
+  {
+   "id": "review",
+   "class": "reviewProcedure",
+   "zh": "合宪性审查",
+   "en": "Constitutional review"
+  },
+  {
+   "id": "amendment",
+   "class": "amendmentProcedure",
+   "entity": "amendment",
+   "zh": "修宪程序",
+   "en": "Amendment procedure"
+  },
+  {
+   "id": "amendmentRoute",
+   "class": "amendmentRoute",
+   "partOf": "amendment",
+   "zh": "两院各三分之二通过并由国王批准",
+   "en": "Two thirds of each House and ratification by the King"
+  },
+  {
+   "id": "units",
+   "class": "territorialUnit",
+   "zh": "省",
+   "en": "Governorates"
+  },
+  {
+   "id": "unitsMunicipal",
+   "class": "territorialUnit",
+   "entity": "municipalCouncils",
+   "zh": "市镇",
+   "en": "Municipalities"
+  },
+  {
+   "id": "emergencyDefence",
+   "class": "emergencyRegime",
+   "zh": "国防法",
+   "en": "Defence law"
+  },
+  {
+   "id": "emergencyMartial",
+   "class": "emergencyRegime",
+   "zh": "军事管制",
+   "en": "Martial law"
+  }
+ ],
+ "values": [
+  {
+   "obj": "state",
+   "attr": "structureSelfDescription",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "searched": "fullText",
+   "note": {
+    "zh": "第1条只说国土不可分割、任何部分不得让与，主语是领土，不是国家或国民。全文没有“单一制”“联邦”或“地方分权”一类的自称。",
+    "en": "Article 1 only says that the territory is indivisible and no part of it may be ceded; the subject is the territory, not the state or the people. Nowhere does the text call the country unitary, federal or decentralised."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "regimeWording",
+   "state": "stated",
+   "value": "wordedMonarchy",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 1",
+    "quote": "ونظام الحكم فيها نيابي ملكي وراثي",
+    "source": "constitution"
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "executiveVestedIn",
+   "state": "stated",
+   "value": "vestedHeadAlone",
+   "basis": "law",
+   "claims": [
+    "JO-10"
+   ],
+   "note": {
+    "zh": "由国王通过大臣行使。",
+    "en": "Exercised through his ministers."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "partyProvision",
+   "state": "stated",
+   "value": "partiesFree",
+   "basis": "law",
+   "claims": [
+    "JO-23"
+   ]
+  },
+  {
+   "obj": "state",
+   "attr": "reviewLocus",
+   "state": "stated",
+   "value": "separateOrganReviews",
+   "basis": "law",
+   "claims": [
+    "JO-19"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "读了第58至61条和司法一章，没有写普通法院可以认定法律违宪；法院认为抗辩有理的，移送宪法法院（第60条）。",
+    "en": "Articles 58 to 61 and the chapter on the judiciary give ordinary courts no power to hold a law unconstitutional; a court that finds the plea serious refers it to the Constitutional Court (Article 60)."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toOrdinaryCourt",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 101",
+    "quote": "المحاكم مفتوحة للجميع ومصونة من التدخل في شؤونها",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "只写法院向所有人开放，没有写专门的权利诉讼。",
+    "en": "The text only says that courts are open to all; no separate rights action is provided."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "throughCourtReferral",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 60",
+    "quote": "يجوز لأي من أطراف الدعوى إثارة الدفع بعدم الدستورية",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "state",
+   "attr": "rightsRemedy",
+   "state": "stated",
+   "value": "toStateOrgan",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 17",
+    "quote": "للأردنيين الحق في مخاطبة السلطات العامة فيما ينوبهم من أمور شخصية",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "可以就本人的事或公共事务向公权机关陈情，条件由法律规定。",
+    "en": "People may address public authorities on personal or public matters, as the law provides."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "auditWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 119",
+    "quote": "يشكل بقانون ديوان محاسبة لمراقبة ايراد الدولة ونفقاتها وطرق صرفها",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "审计署。",
+    "en": "The Audit Bureau."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "electionWork",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 67",
+    "quote": "إدارة الانتخابات النيابية والبلدية وأي انتخابات عامة وفقا لأحكام القانون",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "独立选举委员会，也管政党登记。反腐败机构只在第84条的表决规则里提到，没有专条。",
+    "en": "The Independent Election Commission, which also handles party registration. An anti-corruption body is only mentioned in the voting rule of Article 84 and has no article of its own."
+   }
+  },
+  {
+   "obj": "state",
+   "attr": "oversightBodies",
+   "state": "stated",
+   "value": "judgesWork",
+   "basis": "law",
+   "claims": [
+    "JO-21"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "司法委员会。",
+    "en": "The Judicial Council."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "namedHeadOfState",
+   "basis": "law",
+   "claims": [
+    "JO-10"
+   ],
+   "cite": {
+    "article": "المادة 30",
+    "quote": "الملك هو رأس الدولة",
+    "source": "constitution"
+   },
+   "complete": true
+  },
+  {
+   "obj": "headOfState",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "heirNamed",
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ],
+   "note": {
+    "zh": "平时传给长子，国王也可以从兄弟中选一人做王储，还可以用王令排除不适合的人。没有继承人时由国民议会从创始家族中选。",
+    "en": "The throne normally passes to the eldest son; the King may choose one of his brothers as heir and may exclude an unsuitable person by decree. If there is no heir the National Assembly chooses from the founding family."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第28至40条，只写世袭继承，没有写任期年数和退位。",
+    "en": "Articles 28 to 40 provide only for hereditary succession and mention no number of years and no abdication."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ]
+  },
+  {
+   "obj": "headOfState",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ],
+   "searched": "fullText",
+   "note": {
+    "zh": "读了第28至40条，只写世袭继承，没有写任期年数和退位。",
+    "en": "Articles 28 to 40 provide only for hereditary succession and mention no number of years and no abdication."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byParliament",
+   "basis": "law",
+   "claims": [
+    "JO-02"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "只限精神疾病得到确凿证明的情形。",
+    "en": "Only where mental illness is conclusively established."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "removalNeedsFirst",
+   "state": "stated",
+   "value": "byCabinet",
+   "basis": "law",
+   "claims": [
+    "JO-02"
+   ],
+   "note": {
+    "zh": "内阁先核实，再召集国民议会。",
+    "en": "The Council of Ministers first verifies the condition and convenes the National Assembly."
+   }
+  },
+  {
+   "obj": "headOfState",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "forLife",
+   "basis": "law",
+   "claims": [
+    "JO-01"
+   ],
+   "note": {
+    "zh": "条文没有写任期年数，按世袭在位。",
+    "en": "The text gives no number of years; the post is held by hereditary succession."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "officeRole",
+   "state": "stated",
+   "value": "headOfGovernmentRole",
+   "basis": "law",
+   "claims": [
+    "JO-07",
+    "JO-10"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "第45条把国内外事务的管理交给内阁，内阁由首相主持（第41条）。",
+    "en": "Article 45 entrusts the administration of affairs to the Council of Ministers, which the Prime Minister heads (Article 41)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "JO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "JO-03"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "termYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-08"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第35条和第41至57条，没有写年数。",
+    "en": "Articles 35 and 41 to 57 give no number of years."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxConsecutiveTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "maxTotalTerms",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "JO-03"
+   ],
+   "note": {
+    "zh": "条文没有写人选标准。不信任或解散众议院之后，原首相不能接着受命组阁（第54、74条）。",
+    "en": "The text sets no criterion for the person. After a no-confidence vote or a dissolution the outgoing Prime Minister may not form the next government (Articles 54 and 74)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "JO-08"
+   ]
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "JO-06",
+    "JO-08"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "众议院在任期最后四个月以前被解散的，政府也须在一周内辞职（第74条）。",
+    "en": "The government must also resign within a week if the House is dissolved before the last four months of its term (Article 74)."
+   }
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [
+    "JO-06",
+    "JO-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "atPleasure",
+   "basis": "law",
+   "claims": [
+    "JO-06",
+    "JO-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "headOfGovernment",
+   "attr": "tenureBasis",
+   "state": "stated",
+   "value": "duringConfidence",
+   "basis": "law",
+   "claims": [
+    "JO-06",
+    "JO-08"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "investitureRule",
+   "state": "stated",
+   "value": "votedAfter",
+   "basis": "law",
+   "claims": [
+    "JO-05"
+   ],
+   "note": {
+    "zh": "组成后一个月内请求信任，须众议院全体过半数。",
+    "en": "Confidence must be requested within one month and needs a majority of all members of the House."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "wholeGovernmentLeaves",
+   "basis": "law",
+   "claims": [
+    "JO-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceEffect",
+   "state": "stated",
+   "value": "ministerLeaves",
+   "basis": "law",
+   "claims": [
+    "JO-06"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "government",
+   "attr": "successorRequired",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-06"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第53、54条，没有要求先定出接任人。",
+    "en": "Articles 53 and 54 do not require a successor to be named first."
+   }
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceMajority",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 2,
+    "of": "allSeats",
+    "more": true
+   },
+   "basis": "law",
+   "claims": [
+    "JO-06"
+   ]
+  },
+  {
+   "obj": "government",
+   "attr": "noConfidenceProposers",
+   "state": "stated",
+   "value": {
+    "num": 1,
+    "den": 4,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 53",
+    "quote": "بناء على طلب موقع من عدد لا يقل عن ربع عدد أعضاء مجلس النواب",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "首相也可以要求表决。",
+    "en": "The Prime Minister may also ask for the vote."
+   }
+  },
+  {
+   "obj": "parliament",
+   "attr": "chamberCount",
+   "state": "stated",
+   "value": 2,
+   "basis": "law",
+   "claims": [
+    "JO-11"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "chamberSize",
+   "state": "stated",
+   "value": 138,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "firstChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "JO-09"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 2,
+    "max": 7
+   },
+   "basis": "law",
+   "claims": [
+    "JO-E05"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "JO-E02"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JO-E02"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 7,
+    "den": 100,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E02"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeDistrict",
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E02"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JO-E02",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E01"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JO-E01"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "JO-E02"
+   ],
+   "note": {
+    "zh": "过线名单太少时，门槛每次降一个百分点。",
+    "en": "If too few lists pass, the threshold is lowered by one point at a time."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 70,
+   "basis": "law",
+   "claims": [
+    "JO-E05"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "note": {
+    "zh": "按投票日前90天计算。",
+    "en": "Counted 90 days before polling day."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第67至76条和第88、90条，没有人能以决定免去众议员。",
+    "en": "Articles 67 to 76, 88 and 90 let nobody dismiss a member of the House by decision."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二赞成。",
+    "en": "Two thirds of all members must agree."
+   }
+  },
+  {
+   "obj": "localCompetitive",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 75",
+    "quote": "تسقط عضويته حكما ويصبح محله شاغرا",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职资格，或违反不得同政府订约的规定时，当然失去席位。",
+    "en": "The seat is lost by law on disqualification or breach of the ban on contracting with the government."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": {
+    "min": 1,
+    "max": 3
+   },
+   "basis": "law",
+   "claims": [
+    "JO-E03"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "mostVotes",
+   "basis": "law",
+   "claims": [
+    "JO-E03"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JO-E03"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JO-E02",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "listWithPreference",
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E01"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JO-E01"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 27,
+   "basis": "law",
+   "claims": [
+    "JO-E03"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "note": {
+    "zh": "按投票日前90天计算。",
+    "en": "Counted 90 days before polling day."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "localReserved",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第67至76条和第88、90条，没有人能以决定免去众议员。",
+    "en": "Articles 67 to 76, 88 and 90 let nobody dismiss a member of the House by decision."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二赞成。",
+    "en": "Two thirds of all members must agree."
+   }
+  },
+  {
+   "obj": "localReserved",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 75",
+    "quote": "تسقط عضويته حكما ويصبح محله شاغرا",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职资格，或违反不得同政府订约的规定时，当然失去席位。",
+    "en": "The seat is lost by law on disqualification or breach of the ban on contracting with the government."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "directBallot",
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "seatsPerDistrict",
+   "state": "stated",
+   "value": 41,
+   "basis": "law",
+   "claims": [
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "winningFormula",
+   "state": "stated",
+   "value": "simpleQuotaRemainder",
+   "basis": "law",
+   "claims": [
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxRounds",
+   "state": "stated",
+   "value": 1,
+   "basis": "law",
+   "claims": [
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "listThreshold",
+   "state": "stated",
+   "value": {
+    "num": 25,
+    "den": 1000,
+    "of": "votesGiven"
+   },
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "thresholdScope",
+   "state": "stated",
+   "value": "scopeNation",
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "groupLink",
+   "state": "stated",
+   "value": "separateCount",
+   "basis": "law",
+   "claims": [
+    "JO-E02",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "ballotForm",
+   "state": "stated",
+   "value": "markList",
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "votesPerVoter",
+   "state": "stated",
+   "value": "oneVote",
+   "basis": "law",
+   "claims": [
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "thresholdExceptions",
+   "state": "stated",
+   "value": true,
+   "basis": "law",
+   "claims": [
+    "JO-E04"
+   ],
+   "note": {
+    "zh": "过线名单不足三份时，门槛每次降半个百分点。",
+    "en": "If fewer than three lists pass, the threshold is lowered by half a point at a time."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 41,
+   "basis": "law",
+   "claims": [
+    "JO-13",
+    "JO-E04"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "votingAge",
+   "state": "stated",
+   "value": 18,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "note": {
+    "zh": "按投票日前90天计算。",
+    "en": "Counted 90 days before polling day."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了宪法第67至76条和选举法第10条的参选条件，没有届数限制。",
+    "en": "Articles 67 to 76 of the constitution and the eligibility rules in Article 10 of the election law set no limit on terms."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "appointerDiscretion",
+   "state": "na",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-13"
+   ]
+  },
+  {
+   "obj": "nationalList",
+   "attr": "dismissalDiscretion",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "searched": "clause",
+   "note": {
+    "zh": "读了第67至76条和第88、90条，没有人能以决定免去众议员。",
+    "en": "Articles 67 to 76, 88 and 90 let nobody dismiss a member of the House by decision."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byFirstChamber",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 90",
+    "quote": "لا يجوز فصل أحد من عضوية أي من مجلسي الأعيان والنواب إلا بقرار صادر من المجلس الذي هو منتسب اليه",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "须全体议员三分之二赞成。",
+    "en": "Two thirds of all members must agree."
+   }
+  },
+  {
+   "obj": "nationalList",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 75",
+    "quote": "تسقط عضويته حكما ويصبح محله شاغرا",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职资格或违反不得同政府订约的规定时，当然失去席位。选举法第58条另写：退出所属政党、被该党以终局决定开除，或该党依法解散的，席位由下一人补上。",
+    "en": "The seat is lost by law on disqualification or breach of the ban on contracting with the government. Article 58 of the election law adds that the seat passes on if the member resigns from the party, is finally expelled from it, or the party is dissolved."
+   }
+  },
+  {
+   "obj": "secondChamber",
+   "attr": "dissolutionDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "complete": true
+  },
+  {
+   "obj": "senators",
+   "attr": "selectionRoute",
+   "state": "stated",
+   "value": "appointmentBy",
+   "basis": "law",
+   "claims": [
+    "JO-11",
+    "JO-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "seatCount",
+   "state": "stated",
+   "value": 69,
+   "basis": "law",
+   "claims": [
+    "JO-11",
+    "JO-13"
+   ],
+   "note": {
+    "zh": "这是上限：不超过众议院138席的一半，议长计算在内。实际人数由任命决定。",
+    "en": "This is a ceiling: no more than half of the 138 seats of the House, the Speaker included. The actual number depends on the appointments."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointer",
+   "state": "stated",
+   "value": "headOfState",
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "termYears",
+   "state": "stated",
+   "value": 4,
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "maxConsecutiveTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62至66条。第65条写任期届满的可以再任，没有写次数。",
+    "en": "Articles 62 to 66 were read. Article 65 allows reappointment and gives no number of times."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalTerms",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62至66条。第65条写任期届满的可以再任，没有写次数。",
+    "en": "Articles 62 to 66 were read. Article 65 allows reappointment and gives no number of times."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "maxTotalYears",
+   "state": "silent",
+   "value": null,
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "searched": "clause",
+   "note": {
+    "zh": "读了第62至66条。第65条写任期届满的可以再任，没有写次数。",
+    "en": "Articles 62 to 66 were read. Article 65 allows reappointment and gives no number of times."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "appointerDiscretion",
+   "state": "stated",
+   "value": "freeDecision",
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "note": {
+    "zh": "须满四十岁，并属于第64条列出的人员类别。任命不需要首相或大臣签名（第40条）。",
+    "en": "The person must be forty and belong to a category listed in Article 64. No minister countersigns the appointment (Article 40)."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "dismissalDiscretion",
+   "state": "stated",
+   "value": "dismissalFree",
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ]
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [
+    "JO-12"
+   ],
+   "complete": true,
+   "note": {
+    "zh": "参议院以三分之二决定开除的，也须国王批准（第90条）。",
+    "en": "A two-thirds decision of the Senate to expel a member also needs the King’s approval (Article 90)."
+   }
+  },
+  {
+   "obj": "senators",
+   "attr": "removalDecider",
+   "state": "stated",
+   "value": "noOneDecides",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 75",
+    "quote": "تسقط عضويته حكما ويصبح محله شاغرا",
+    "source": "constitution"
+   },
+   "complete": true,
+   "note": {
+    "zh": "失去任职资格时当然失去席位。",
+    "en": "The seat is lost by law on disqualification."
+   }
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "headBillPower",
+   "state": "stated",
+   "value": "askAgain",
+   "basis": "law",
+   "claims": [
+    "JO-17"
+   ]
+  },
+  {
+   "obj": "lawMaking",
+   "attr": "repassageMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "JO-17"
+   ],
+   "note": {
+    "zh": "两院各以全体议员三分之二再次通过。",
+    "en": "Two thirds of all members of each House."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentMajority",
+   "state": "stated",
+   "value": {
+    "num": 2,
+    "den": 3,
+    "of": "allSeats"
+   },
+   "basis": "law",
+   "claims": [
+    "JO-24"
+   ],
+   "note": {
+    "zh": "两院意见不一而开联席会议时，也须各院全体议员的三分之二。",
+    "en": "If the Houses disagree and sit jointly, two thirds of the members of each House are still required."
+   }
+  },
+  {
+   "obj": "amendmentRoute",
+   "attr": "amendmentReferendum",
+   "state": "stated",
+   "value": "referendumNotUsed",
+   "basis": "law",
+   "claims": [
+    "JO-24"
+   ],
+   "note": {
+    "zh": "第126条列出的步骤是两院表决和国王批准，没有公投。",
+    "en": "The steps in Article 126 are the vote of both Houses and the King’s ratification; there is no referendum."
+   }
+  },
+  {
+   "obj": "units",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 39",
+    "quote": "مناقشة وإقرار مشروعات الخطة الاستراتيجية والتنفيذية المتعلقة بالمحافظة",
+    "source": "localLaw"
+   },
+   "note": {
+    "zh": "宪法只写行政区划由条例规定（第120条）。2026年第16号法律写省议会讨论通过计划、需求清单和预算，没有写规章权。",
+    "en": "The constitution leaves administrative divisions to regulations (Article 120). Law 16 of 2026 has the governorate council adopt plans, a list of needs and the budget, and gives no regulatory power."
+   }
+  },
+  {
+   "obj": "unitsMunicipal",
+   "attr": "unitRulePower",
+   "state": "stated",
+   "value": "decidesAffairsOnly",
+   "basis": "law",
+   "claims": [
+    "JO-22"
+   ],
+   "note": {
+    "zh": "宪法第121条写由市镇议会依专门法律管理；执行该法的条例由中央制定。",
+    "en": "Article 121 of the constitution leaves municipal affairs to the councils under special laws; the regulations under that law are made centrally."
+   }
+  },
+  {
+   "obj": "emergencyDefence",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 124",
+    "quote": "عندما يعلن عن ذلك بإرادة ملكية تصدر بناء على قرار من مجلس الوزراء",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "国王命令要根据内阁的决定发布。",
+    "en": "The royal decree is issued on the basis of a decision of the Council of Ministers."
+   }
+  },
+  {
+   "obj": "emergencyMartial",
+   "attr": "emergencyDeclarer",
+   "state": "stated",
+   "value": "byStateHead",
+   "basis": "law",
+   "claims": [],
+   "cite": {
+    "article": "المادة 125",
+    "quote": "فللملك بناء على قرار مجلس الوزراء أن يعلن بإرادة ملكية الأحكام العرفية",
+    "source": "constitution"
+   },
+   "note": {
+    "zh": "根据内阁的决定。",
+    "en": "On the basis of a decision of the Council of Ministers."
+   }
+  }
+ ]
+}

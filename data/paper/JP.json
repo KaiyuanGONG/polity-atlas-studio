@@ -1,0 +1,1123 @@
+{
+ "name": [
+  "日本",
+  "Japan"
+ ],
+ "native": "日本国",
+ "figures": {
+  "seats": {
+   "from": "JP-43",
+   "read": "众议院{}席"
+  },
+  "councillors": {
+   "from": "JP-44",
+   "read": "参议院{}席"
+  },
+  "delegates": {
+   "from": "JP-25",
+   "read": "两院各出{}名委员"
+  },
+  "days": {
+   "from": "JP-05",
+   "read": "参议院{}日内未作决定"
+  }
+ },
+ "nodes": {
+  "president": {
+   "is": [
+    "emperor"
+   ],
+   "name": [
+    "天皇",
+    "Emperor"
+   ],
+   "native": "天皇",
+   "line": [
+    "按国会的指名任命首相，没有处理国政的权力",
+    "Appoints the Prime Minister the Diet designates. Has no powers of government.",
+    "JP-02 JP-20 jp6 jp4"
+   ]
+  },
+  "pm": {
+   "is": [
+    "primeMinister"
+   ],
+   "name": [
+    "首相",
+    "Prime Minister"
+   ],
+   "native": "内閣総理大臣",
+   "line": [
+    "由国会从议员中指名，任免其他国务大臣",
+    "Designated by the Diet from among its members. Appoints and removes the other Ministers of State.",
+    "JP-01 JP-21 JP-22 jp67 jp68"
+   ]
+  },
+  "cabinet": {
+   "is": [
+    "cabinet",
+    "ministers"
+   ],
+   "name": [
+    "内阁",
+    "Cabinet"
+   ],
+   "native": "内閣",
+   "line": [
+    "掌握行政权；失去众议院信任，可能要总辞职",
+    "Holds executive power. May have to resign if it loses the confidence of the House of Representatives.",
+    "JP-10 JP-03 jp65 jp69"
+   ]
+  },
+  "assembly": {
+   "is": [
+    "houseOfRepresentatives",
+    "houseMembers"
+   ],
+   "name": [
+    "众议院",
+    "House of Representatives"
+   ],
+   "native": "衆議院",
+   "tag": [
+    "",
+    "Representatives"
+   ],
+   "line": [
+    "两院对首相人选谈不拢时，以它的指名为准",
+    "If the Houses cannot agree on a Prime Minister, its choice stands.",
+    "JP-04 jp67"
+   ],
+   "seats": "seats"
+  },
+  "senate": {
+   "is": [
+    "houseOfCouncillors",
+    "councillors"
+   ],
+   "name": [
+    "参议院",
+    "House of Councillors"
+   ],
+   "native": "参議院",
+   "tag": [
+    "",
+    "Councillors"
+   ],
+   "line": [
+    "也要指名首相，但不能用不信任案迫使内阁总辞职",
+    "Also designates a Prime Minister, but cannot force the Cabinet to resign through a no-confidence vote.",
+    "JP-04 JP-60 jp67 jp69"
+   ],
+   "seats": "councillors"
+  },
+  "committee": {
+   "is": [
+    "jointCommittee",
+    "jointProposal"
+   ],
+   "name": [
+    "两院协议会",
+    "Joint committee of both Houses"
+   ],
+   "native": "両院協議会",
+   "tag": [
+    "",
+    "Joint committee"
+   ],
+   "line": [
+    "两院指名不同时在这里协商，每院出 {delegates} 名委员",
+    "Meets when the Houses designate different people. Each House sends {delegates} members.",
+    "JP-14 JP-25 jpD86 jpD89 jp67"
+   ]
+  },
+  "council": {
+   "is": [
+    "supremeCourt",
+    "chiefJustice",
+    "justices"
+   ],
+   "name": [
+    "最高法院",
+    "Supreme Court"
+   ],
+   "native": "最高裁判所",
+   "line": [
+    "终审法院，决定法律是否合宪",
+    "The court of last resort. Decides whether laws are constitutional.",
+    "JP-48 jp81"
+   ]
+  },
+  "voters": {
+   "is": [
+    "voters"
+   ],
+   "name": [
+    "选民",
+    "Voters"
+   ],
+   "native": "選挙人",
+   "line": [
+    "直接选举两院议员",
+    "Directly elect the members of both Houses.",
+    "JP-43 JP-44 jpE4"
+   ]
+  },
+  "funnel": {
+   "is": [
+    "singleSeatElection",
+    "listElection"
+   ],
+   "name": [
+    "选区和名单",
+    "Constituencies and lists"
+   ],
+   "native": "小選挙区と比例代表",
+   "tag": [
+    "",
+    "Two votes each"
+   ],
+   "line": [
+    "选众议院时，每人两票：一票选人，一票选名单",
+    "For the House of Representatives, each voter has one vote for a candidate and one for a list.",
+    "JP-46 JP-43 jpE36 jpE46 jpE4"
+   ]
+  },
+  "local": {
+   "is": [
+    "localGovernments",
+    "localOfficials"
+   ],
+   "name": [
+    "都道府县和市町村",
+    "Prefectures and municipalities"
+   ],
+   "native": "都道府県と市町村",
+   "tag": [
+    "",
+    "Local governments"
+   ],
+   "line": [
+    "管理本地事务，首长和议员由当地居民选举",
+    "Manage local affairs. Residents elect the chief executives and assembly members.",
+    "JP-54 JP-53 jp94 jp93"
+   ]
+  },
+  "revision": {
+   "is": [
+    "constitutionalAmendment",
+    "amendmentReferendum"
+   ],
+   "name": [
+    "修宪",
+    "Constitutional amendment"
+   ],
+   "native": "憲法改正",
+   "tag": [
+    "",
+    "Amendment"
+   ],
+   "line": [
+    "两院各三分之二赞成后提出，再由国民投票过半数通过",
+    "Initiated by two thirds of all members of each House, then approved by more than half of the votes in a referendum.",
+    "JP-58 JP-59 jp96"
+   ]
+  }
+ },
+ "relations": {
+  "elect-assembly": {
+   "from": "voters",
+   "to": "assembly",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "JP-43 jpE4"
+   ],
+   "say": [
+    "选民直接选举众议院议员",
+    "Voters directly elect the House of Representatives"
+   ]
+  },
+  "elect-senate": {
+   "from": "voters",
+   "to": "senate",
+   "verb": [
+    "直接选举",
+    "directly elect",
+    "JP-44 jpE4"
+   ],
+   "say": [
+    "选民直接选举参议院议员",
+    "Voters directly elect the House of Councillors"
+   ]
+  },
+  "designate-lower": {
+   "from": "assembly",
+   "to": "pm",
+   "verb": [
+    "指名首相",
+    "designates",
+    "JP-17 JP-16 JP-04 jpH18 jp67"
+   ],
+   "say": [
+    "众议院作出本院的首相指名",
+    "The House of Representatives makes its own designation of a Prime Minister"
+   ]
+  },
+  "designate-upper": {
+   "from": "senate",
+   "to": "pm",
+   "verb": [
+    "指名首相",
+    "designates",
+    "JP-P01 JP-04 JP-05 jpS20 jp67"
+   ],
+   "say": [
+    "参议院作出本院的首相指名",
+    "The House of Councillors makes its own designation of a Prime Minister"
+   ],
+   "apart": "资料里没有单独一条写参议院怎样指名，这里依据的是两院指名不同和参议院逾期未指名的条文"
+  },
+  "request-conference": {
+   "from": "senate",
+   "to": "committee",
+   "verb": [
+    "指名不同时必须请求协商",
+    "must request a joint committee",
+    "JP-14 jpD86 jp67"
+   ],
+   "say": [
+    "两院指名不同时，参议院必须请求召开两院协议会",
+    "When the Houses designate different people, the House of Councillors must request a joint committee"
+   ]
+  },
+  "prevail": {
+   "from": "committee",
+   "to": "assembly",
+   "verb": [
+    "谈不拢，以众议院为准",
+    "no agreement: its choice stands",
+    "JP-04 jp67"
+   ],
+   "say": [
+    "两院协议会仍不能取得一致时，以众议院的指名为准",
+    "If the joint committee cannot agree, the designation of the House of Representatives stands"
+   ],
+   "apart": "资料里是众议院的决定成为国会的决定，画面上国会没有单独的机构，线从协商的地方画到众议院"
+  },
+  "appoint-pm": {
+   "from": "president",
+   "to": "pm",
+   "verb": [
+    "按国会指名任命",
+    "appoints, as designated by the Diet",
+    "JP-02 jp6"
+   ],
+   "say": [
+    "天皇按国会的指名任命首相",
+    "The Emperor appoints the Prime Minister designated by the Diet"
+   ]
+  },
+  "appoint-ministers": {
+   "from": "pm",
+   "to": "cabinet",
+   "verb": [
+    "任免国务大臣",
+    "appoints and removes ministers",
+    "JP-21 JP-22 jp68"
+   ],
+   "say": [
+    "首相任命其他国务大臣，也可以自行罢免",
+    "The Prime Minister appoints the other Ministers of State and may remove them at will"
+   ]
+  },
+  "no-confidence": {
+   "from": "assembly",
+   "to": "cabinet",
+   "verb": [
+    "可以通过不信任案",
+    "can vote no confidence",
+    "JP-03 jp69"
+   ],
+   "say": [
+    "众议院可以通过对内阁的不信任案",
+    "The House of Representatives can pass a motion of no confidence in the Cabinet"
+   ]
+  },
+  "advise": {
+   "from": "cabinet",
+   "to": "president",
+   "verb": [
+    "建议和批准国事行为",
+    "advises on and approves acts of state",
+    "JP-32 jp3 jp7"
+   ],
+   "say": [
+    "天皇的国事行为，每一件都要内阁建议和批准",
+    "Each of the Emperor’s acts of state needs the advice and approval of the Cabinet"
+   ],
+   "apart": "资料里这条的主体是天皇，对象是国事行为；画面上从提出建议和批准的内阁画到天皇"
+  },
+  "dissolve": {
+   "from": "president",
+   "to": "assembly",
+   "verb": [
+    "依内阁建议和批准解散",
+    "dissolves on Cabinet advice",
+    "JP-33 jp7"
+   ],
+   "say": [
+    "天皇依内阁的建议和批准解散众议院，自己不能决定",
+    "The Emperor dissolves the House of Representatives on the advice and approval of the Cabinet, with no power to decide it"
+   ]
+  },
+  "name-judges": {
+   "from": "cabinet",
+   "to": "council",
+   "verb": [
+    "指名长官，任命其他法官",
+    "names the Chief Justice, appoints others",
+    "JP-49 JP-51 jp79"
+   ],
+   "say": [
+    "内阁指名最高法院长官，任命其他法官",
+    "The Cabinet designates the Chief Justice of the Supreme Court and appoints the other justices"
+   ]
+  },
+  "review-judges": {
+   "from": "voters",
+   "to": "council",
+   "verb": [
+    "国民审查",
+    "review the justices",
+    "JP-52 jp79"
+   ],
+   "say": [
+    "选民在众议院总选举时审查最高法院法官",
+    "Voters review the justices of the Supreme Court at general elections of the House of Representatives"
+   ],
+   "apart": "资料里的对象是国民审查这道程序，画面上线画到被审查的最高法院"
+  },
+  "elect-local": {
+   "from": "voters",
+   "to": "local",
+   "verb": [
+    "选举首长和议员",
+    "elect chief executives and assemblies",
+    "JP-53 jp93"
+   ],
+   "say": [
+    "当地居民直接选举地方首长和地方议员",
+    "Residents directly elect local chief executives and assembly members"
+   ],
+   "apart": "资料里写的是当地居民，画面上和选民画成同一群人"
+  }
+ },
+ "chapters": {
+  "exec": [
+   [
+    "天皇是象征，没有处理国政的权力。宪法没有写谁是国家元首。",
+    "The Emperor is a symbol and has no powers of government. The Constitution does not name a head of state.",
+    "JP-29 JP-20 JP-30 jp1 jp4"
+   ],
+   [
+    "首相由国会从议员中指名，天皇按指名任命，不能另选别人。",
+    "The Diet designates the Prime Minister from among its members. The Emperor must appoint that person and cannot choose another.",
+    "JP-01 JP-02 jp67 jp6"
+   ],
+   [
+    "众议院通过不信任案以后，十日内众议院没有解散，内阁必须总辞职。",
+    "Once the House of Representatives passes a motion of no confidence, the Cabinet must resign unless that House is dissolved within ten days.",
+    "JP-03 JP-06 jp69"
+   ]
+  ],
+  "parl": [
+   [
+    "国会由众议院和参议院组成，是唯一的立法机关。",
+    "The Diet consists of the House of Representatives and the House of Councillors. It is the sole law-making organ.",
+    "JP-39 jp41"
+   ],
+   [
+    "众议员任期四年，众议院提前解散，任期就提前结束。参议员任期六年，每三年改选一半，参议院不解散。",
+    "Representatives serve four years, or less if their House is dissolved. Councillors serve six years, with half elected every three years, and their House is not dissolved.",
+    "JP-42 JP-19 JP-37 jp45 jp46"
+   ],
+   [
+    "众议院通过的法案，参议院作出不同决定的，众议院以出席议员三分之二以上再次通过，就成为法律。",
+    "If the House of Councillors decides differently on a bill, the House of Representatives can make it law by passing it again with at least two thirds of the members present.",
+    "JP-40 jp59"
+   ]
+  ],
+  "elec": [
+   [
+    "众议院 {seats} 席：小选举区 289 席，比例代表 176 席。",
+    "The House of Representatives has {seats} seats: 289 in single-member constituencies and 176 by proportional representation.",
+    "JP-43 jpE4"
+   ],
+   [
+    "小选举区每区选一人。候选人不止一名时，得票最多，并达到有效票六分之一的人当选。",
+    "Each single-member constituency elects one person. With more than one candidate, winning takes the most votes, and at least one sixth of the valid votes.",
+    "JP-45 jpE95"
+   ],
+   [
+    "参议院 {councillors} 席：选区 148 席，全国比例代表 100 席。",
+    "The House of Councillors has {councillors} seats: 148 in constituencies and 100 by nationwide proportional representation.",
+    "JP-44 jpE4"
+   ]
+  ],
+  "jud": [
+   [
+    "最高法院是终审法院，有权决定法律、命令、规则和官方行为是否合宪。",
+    "The Supreme Court is the court of last resort. It decides whether laws, orders, regulations and official acts are constitutional.",
+    "JP-48 jp81"
+   ],
+   [
+    "最高法院长官由内阁指名，天皇任命。其他十四名法官由内阁任命。",
+    "The Chief Justice is designated by the Cabinet and appointed by the Emperor. The Cabinet appoints the other 14 justices.",
+    "JP-49 JP-50 JP-51 jpC5 jp79 jp6"
+   ],
+   [
+    "最高法院每位法官任命以后，在第一次众议院总选举时交给选民审查。以后每满十年，在下一次总选举时再审。",
+    "Voters review each justice at the first general election after the appointment, and again at the first one after each further ten years.",
+    "JP-52 jp79"
+   ]
+  ],
+  "local": [
+   [
+    "知事、市町村长和地方议员由当地选民直接选举，任期四年。",
+    "Local voters directly elect governors, municipal heads and local assembly members for four years.",
+    "JP-53 jp93"
+   ],
+   [
+    "都道府县和市町村自己管理财产，处理事务，执行行政。",
+    "Prefectures and municipalities manage their own property and affairs and run local administration.",
+    "JP-54 jp94"
+   ],
+   [
+    "它们可以在法律范围内制定条例。",
+    "They may enact ordinances within the law.",
+    "JP-54 jp94"
+   ]
+  ],
+  "party": [
+   [
+    "宪法保障结社自由，没有单独写政党。",
+    "The Constitution protects freedom of association. It does not mention parties separately.",
+    "JP-56 jpP"
+   ],
+   [
+    "领取政党补助，先要有法人资格。此外要有至少五名国会议员，或者至少有一名议员，并在指定的选举中得到有效票的 2%。",
+    "To receive party grants, a party needs legal personality and either at least five Diet members, or at least one member and 2% of the valid votes in a qualifying election.",
+    "JP-56 jpP"
+   ],
+   [
+    "修宪由两院各以全体议员三分之二以上赞成提出，再由国民投票过半数通过。",
+    "Amending the Constitution takes at least two thirds of all members of each House, then more than half of the votes in a referendum.",
+    "JP-58 JP-59 jp96"
+   ]
+  ]
+ },
+ "chapterNames": {
+  "exec": {
+   "zh": [
+    "天皇、首相与内阁",
+    "Emperor, Prime Minister and Cabinet"
+   ],
+   "short": [
+    "内阁",
+    "Cabinet"
+   ],
+   "q": [
+    "首相怎么产生，内阁什么时候总辞职",
+    "How a Prime Minister is chosen, when the Cabinet must resign"
+   ]
+  }
+ },
+ "practice": [
+  {
+   "ch": "exec",
+   "t": [
+    "实践中，众议院没有通过不信任案时，内阁也会决定解散。现行宪法下，到 2026 年 2 月共解散 27 次，其中 4 次紧接在不信任案通过之后。",
+    "In practice the Cabinet also decides on dissolution when no motion of no confidence has passed. Of 27 dissolutions under the present Constitution up to February 2026, four came right after such a motion.",
+    "JP-34"
+   ],
+   "src": [
+    "众议院网站的总选举一览表和解散资料",
+    "House of Representatives website, list of general elections and study of dissolutions"
+   ],
+   "source": "JP.electionList"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "天皇算不算国家元首，政府答辩说要看怎么定义。众议院的资料说，学说多认为不是。",
+    "Is the Emperor a head of state? The government has told the Diet that it depends on the definition. A House of Representatives study reports that most scholars say no.",
+    "JP-30"
+   ],
+   "src": [
+    "众议院宪法审查会事务局资料，2017 年",
+    "Secretariat of the Commission on the Constitution, House of Representatives, 2017"
+   ],
+   "source": "JP.emperorStudy"
+  },
+  {
+   "ch": "jud",
+   "t": [
+    "最高法院在 1960 年判决，解散众议院在法律上是否有效，不归法院审查。",
+    "In 1960 the Supreme Court held that the legal validity of a dissolution of the House of Representatives is outside the courts’ power of review.",
+    "JP-36"
+   ],
+   "src": [
+    "最高法院 1960 年 6 月 8 日判决",
+    "Supreme Court judgment of 8 June 1960"
+   ],
+   "source": "JP.dissolutionRuling"
+  },
+  {
+   "ch": "exec",
+   "t": [
+    "2008 年 9 月 24 日，两院指名了不同的人。两院协议会没有谈拢，众议院的指名当天成为国会的指名。",
+    "On 24 September 2008 the two Houses designated different people. The joint committee did not reach agreement, and the designation of the House of Representatives became that of the Diet the same day.",
+    "JP-P03 jp67"
+   ],
+   "src": [
+    "众议院网站，第 170 回国会议事经过",
+    "House of Representatives website, proceedings of the 170th Diet"
+   ],
+   "source": "JP.record"
+  }
+ ],
+ "lever": {
+  "name": [
+   "首相指名",
+   "Choosing a Prime Minister"
+  ],
+  "native": "内閣総理大臣の指名",
+  "why": {
+   "say": [
+    "这根拉杆演的是上任：国会两院各自指名一人，天皇按国会的指名任命首相，正式名称是内阁总理大臣。选这一段，因为两院的指名可能不一样。不一样时先开两院协议会，还是谈不拢，就以众议院的指名为准。",
+    "This lever shows how a Prime Minister takes office. Each House of the Diet names one person, and the Emperor appoints the person the Diet designates. This part was chosen because the Houses may name different people. They then hold a joint committee, and if it reaches no agreement, the choice of the House of Representatives stands.",
+    "JP-04 JP-02 JP-14 jp67 jp6 jpD86"
+   ],
+   "up": [
+    "国会从议员中指名首相，天皇必须按指名任命。",
+    "The Diet designates a Prime Minister from among its members, and the Emperor must appoint that person.",
+    "JP-01 JP-02 jp67 jp6"
+   ],
+   "down": [
+    "众议院通过不信任案以后，十日内没有解散众议院，内阁就要总辞职。",
+    "After the House of Representatives passes a motion of no confidence, the Cabinet must resign as a body unless the House is dissolved within ten days.",
+    "JP-03 JP-06"
+   ]
+  }
+ },
+ "script": {
+  "ready": {
+   "t": [
+    "把「首相指名」拉到底。",
+    "Pull the choice of\nPrime Minister\nall the way down.",
+    "ui"
+   ],
+   "s": [
+    "拉的时候，看看两院的名牌对不对得上。",
+    "As you pull, see whether the name plates of both Houses match.",
+    "ui"
+   ]
+  },
+  "vote": {
+   "t": [
+    "两院各投各的票，各指名一人。",
+    "Each House votes\nand designates\none person.",
+    "JP-04 JP-16 JP-P01 jpH18 jpS20"
+   ],
+   "s": [
+    "人选要是国会议员，而且是文民（非军人）。",
+    "The person must be a member of the Diet and a civilian.",
+    "JP-01 jp66"
+   ]
+  },
+  "jam": {
+   "t": [
+    "两院指名不同，对不上，卡住了。",
+    "The Houses chose\ndifferent people.\nIt jams.",
+    "JP-14 jpD86"
+   ],
+   "s": [
+    "推开「两院协议会」的门，让双方坐下来谈。",
+    "Push open the door of the joint committee so that both sides can talk.",
+    "ui"
+   ]
+  },
+  "meet": {
+   "t": [
+    "每院出 {delegates} 名委员，一起协商。",
+    "Each House sends\n{delegates} members\nto talk it over.",
+    "JP-25 jpD89"
+   ],
+   "s": [
+    "就算谈出了共同方案，也要送回两院审议。",
+    "Even if they reach a compromise, it goes back to both Houses.",
+    "JP-26 jpD93"
+   ]
+  },
+  "prevail": {
+   "t": [
+    "谈不拢，以众议院的指名为准。",
+    "No agreement.\nThe choice of the House\nof Representatives\nstands.",
+    "JP-04 jp67"
+   ],
+   "s": [
+    "众议院指名以后，参议院 {days} 日内没有指名，也一样。国会休会的日子不算。",
+    "The same happens if the House of Councillors makes no designation within {days} days after the House of Representatives does, not counting recess.",
+    "JP-05 jp67"
+   ]
+  },
+  "letter": {
+   "t": [
+    "国会的指名送到天皇那里。",
+    "The Diet’s\ndesignation goes\nto the Emperor.",
+    "JP-02"
+   ],
+   "s": [
+    "天皇必须照指名任命，不能另选别人。",
+    "The Emperor must appoint that person and cannot choose another.",
+    "JP-02"
+   ]
+  },
+  "thread": {
+   "t": [
+    "天皇任命首相。",
+    "The Emperor\nappoints the\nPrime Minister.",
+    "JP-02"
+   ],
+   "s": [
+    "这是国事行为，要有内阁的建议和批准。",
+    "This is an act of state. It needs the advice and approval of the Cabinet.",
+    "JP-18 jp3"
+   ]
+  },
+  "done": {
+   "t": [
+    "人选由国会定，天皇按指名任命。",
+    "The Diet makes\nthe choice.\nThe Emperor appoints\nas designated.",
+    "JP-01 JP-02"
+   ],
+   "s": [
+    "两院谈不拢时，众议院的指名就是国会的指名。",
+    "When the Houses cannot agree, the choice of the House of Representatives is the choice of the Diet.",
+    "JP-04"
+   ]
+  },
+  "fail": {
+   "t": [
+    "拉杆还没到底，首相还没有定下来。",
+    "The lever is not\nall the way down.\nThere is no\nPrime Minister yet.",
+    "ui"
+   ],
+   "s": [
+    "再拉一次，一直拉到底。",
+    "Pull again, all the way down.",
+    "ui"
+   ]
+  }
+ },
+ "motion": {
+  "jamAt": 0.3,
+  "phases": {
+   "vote": [
+    0.04,
+    0.3
+   ],
+   "meet": [
+    0.32,
+    0.54
+   ],
+   "prevail": [
+    0.54,
+    0.74
+   ],
+   "letter": [
+    0.74,
+    1
+   ]
+  },
+  "pullDur": 4.6
+ },
+ "story": [
+  "jp67",
+  "jp6",
+  "jp69"
+ ],
+ "articles": {
+  "jp67": {
+   "title": [
+    "国会指名首相",
+    "The Diet designates the Prime Minister"
+   ],
+   "gist": [
+    "两院谈不拢，或参议院十日内没有指名，以众议院的为准",
+    "If the Houses cannot agree, or the House of Councillors does not act within ten days, the choice of the House of Representatives stands"
+   ],
+   "zh": "内阁总理大臣由国会以议决从国会议员中指名。这项指名先于其他一切议案进行。众议院和参议院作出不同的指名议决时，依法律规定召开两院协议会仍不能取得一致意见，或者众议院作出指名议决后，除国会休会期间外，参议院在十日以内不作指名议决时，以众议院的议决为国会的议决。",
+   "en": "The Diet designates the Prime Minister, by resolution, from among the members of the Diet. This designation comes before all other business. If the House of Representatives and the House of Councillors pass different resolutions on the designation and no agreement is reached even in a joint committee of both Houses held as provided by law, or if the House of Councillors passes no resolution within ten days after the House of Representatives has passed its own, not counting periods when the Diet is in recess, the resolution of the House of Representatives is the resolution of the Diet."
+  },
+  "jp1": {
+   "title": [
+    "天皇的地位",
+    "Position of the Emperor"
+   ],
+   "gist": [
+    "天皇是象征，地位来自国民的共同意志",
+    "A symbol, whose position rests on the common will of the people"
+   ],
+   "zh": "天皇是日本国的象征，也是日本国民统合的象征。这一地位以拥有主权的日本国民的共同意志为依据。",
+   "en": "The Emperor is the symbol of the State of Japan and of the unity of the Japanese people. This position rests on the common will of the Japanese people, who hold sovereign power."
+  },
+  "jp4": {
+   "title": [
+    "天皇没有处理国政的权力",
+    "No powers of government"
+   ],
+   "gist": [
+    "天皇只办国事行为，没有处理国政的权力",
+    "The Emperor performs acts of state only"
+   ],
+   "para": "第一款",
+   "zh": "天皇只办理本宪法规定的国事行为，没有国政方面的权能。",
+   "en": "The Emperor carries out only the acts of state laid down in this Constitution, and has no powers of government."
+  },
+  "jp6": {
+   "title": [
+    "天皇任命首相和最高法院长官",
+    "Appointing the Prime Minister and the Chief Justice"
+   ],
+   "gist": [
+    "照国会的指名任命首相，照内阁的指名任命最高法院长官",
+    "The Prime Minister as designated by the Diet, the Chief Justice as designated by the Cabinet"
+   ],
+   "zh": "天皇根据国会的指名，任命内阁总理大臣。天皇根据内阁的指名，任命担任最高法院长官的法官。",
+   "en": "On the designation of the Diet, the Emperor appoints the Prime Minister. On the designation of the Cabinet, the Emperor appoints the judge who serves as Chief Justice of the Supreme Court."
+  },
+  "jp7": {
+   "title": [
+    "国事行为要内阁建议和批准",
+    "Acts of state need Cabinet advice and approval"
+   ],
+   "gist": [
+    "解散众议院也是国事行为",
+    "Dissolving the House of Representatives is one of them"
+   ],
+   "para": "节录",
+   "zh": "天皇根据内阁的建议和批准，为国民办理下列国事行为：一、公布宪法修正、法律、政令和条约。二、召集国会。三、解散众议院。四、公示举行国会议员总选举。……",
+   "en": "With the advice and approval of the Cabinet, the Emperor carries out the following acts of state for the people: (1) promulgating amendments to the Constitution, laws, cabinet orders and treaties; (2) convoking the Diet; (3) dissolving the House of Representatives; (4) giving public notice of general elections of members of the Diet; […]"
+  },
+  "jp41": {
+   "title": [
+    "国会的地位",
+    "Position of the Diet"
+   ],
+   "gist": [
+    "国权的最高机关，唯一的立法机关",
+    "The highest organ of state power and the sole law-making organ"
+   ],
+   "zh": "国会是国权的最高机关，是国家唯一的立法机关。",
+   "en": "The Diet is the highest organ of state power and the sole law-making organ of the State."
+  },
+  "jp46": {
+   "title": [
+    "参议院议员的任期",
+    "Term of the House of Councillors"
+   ],
+   "gist": [
+    "任期六年，每三年改选一半",
+    "Six years, with half elected every three years"
+   ],
+   "zh": "参议院议员的任期为六年，每三年改选半数议员。",
+   "en": "Members of the House of Councillors serve for six years. Half of them are elected every three years."
+  },
+  "jp59": {
+   "title": [
+    "法案怎么成为法律",
+    "How a bill becomes law"
+   ],
+   "gist": [
+    "两院通过即成法律；决定不同时，众议院可以由出席者三分之二再次通过",
+    "Both Houses pass it, or the House of Representatives passes it again with two thirds of those present"
+   ],
+   "para": "第一、二、四款",
+   "zh": "法律案除本宪法有特别规定外，在两院通过时成为法律。众议院通过、参议院作出不同议决的法律案，众议院以出席议员三分之二以上的多数再次通过时，成为法律。……参议院收到众议院通过的法律案后，除国会休会期间外，六十日以内不作议决时，众议院可以视为参议院已否决该法律案。",
+   "en": "Unless this Constitution specially provides otherwise, a bill becomes law when both Houses have passed it. A bill that the House of Representatives has passed and on which the House of Councillors has decided differently becomes law when the House of Representatives passes it again with at least two thirds of the members present. […] If the House of Councillors makes no decision within sixty days of receiving a bill passed by the House of Representatives, not counting periods when the Diet is in recess, the House of Representatives may treat the bill as rejected by the House of Councillors."
+  },
+  "jp68": {
+   "title": [
+    "首相任免国务大臣",
+    "Appointing and removing Ministers of State"
+   ],
+   "gist": [
+    "首相任命国务大臣，过半数要从国会议员里选；首相也可以任意罢免他们",
+    "The Prime Minister appoints them, more than half from the Diet, and may remove them at will"
+   ],
+   "zh": "内阁总理大臣任命国务大臣。但其中过半数须从国会议员中选出。内阁总理大臣可以任意罢免国务大臣。",
+   "en": "The Prime Minister appoints the Ministers of State. More than half of them must be chosen from among the members of the Diet. The Prime Minister may remove Ministers of State at will."
+  },
+  "jp69": {
+   "title": [
+    "不信任案与总辞职",
+    "No confidence and resignation"
+   ],
+   "gist": [
+    "十日内没有解散众议院，内阁必须总辞职",
+    "The Cabinet must resign unless the House of Representatives is dissolved within ten days"
+   ],
+   "zh": "众议院通过不信任决议案，或者否决信任决议案时，除非十日以内众议院被解散，内阁必须总辞职。",
+   "en": "If the House of Representatives passes a motion of no confidence or rejects a motion of confidence, the Cabinet must resign as a body unless the House of Representatives is dissolved within ten days."
+  },
+  "jp79": {
+   "title": [
+    "最高法院法官的任命和国民审查",
+    "Appointment and popular review of justices"
+   ],
+   "gist": [
+    "长官以外的法官由内阁任命；全体法官都要接受国民审查",
+    "The Cabinet appoints all but the Chief Justice. Every justice faces popular review"
+   ],
+   "para": "第一至三款",
+   "zh": "最高法院由担任长官的法官和法律规定人数的其他法官组成，长官以外的法官由内阁任命。最高法院法官的任命，在任命后首次举行众议院议员总选举时交付国民审查，此后经过十年，在其后首次举行众议院议员总选举时再次交付审查，以后也一样。在前款情形下，投票者的多数赞成罢免某法官时，该法官被罢免。",
+   "en": "The Supreme Court consists of the judge who serves as its Chief Justice and of other judges, in the number set by law. The Cabinet appoints the judges other than the Chief Justice. The appointment of a judge of the Supreme Court is put to review by the people at the first general election of the House of Representatives after the appointment, again at the first such election after ten years have passed, and in the same way from then on. In these cases, a judge is dismissed when most of those voting favour dismissal."
+  },
+  "jp81": {
+   "title": [
+    "最高法院审查合宪性",
+    "Constitutional review"
+   ],
+   "gist": [
+    "最高法院终审，决定法律合不合宪法",
+    "The Supreme Court has the last word on whether a law is constitutional"
+   ],
+   "zh": "最高法院是有权决定一切法律、命令、规则或处分是否符合宪法的终审法院。",
+   "en": "The Supreme Court is the court of last resort, with the power to decide whether any law, order, regulation or official act conforms to the Constitution."
+  },
+  "jp93": {
+   "title": [
+    "地方议会和直接选举",
+    "Local assemblies and direct election"
+   ],
+   "gist": [
+    "地方设议会，首长和议员由居民直接选举",
+    "Local assemblies, with chief executives and members elected directly by residents"
+   ],
+   "zh": "地方公共团体依法律规定设置议会，作为议事机关。地方公共团体的首长、议会议员和法律规定的其他官吏，由该地方公共团体的居民直接选举。",
+   "en": "Local public entities establish assemblies as their deliberative organs, as provided by law. The chief executives of local public entities, the members of their assemblies and such other officials as the law may specify are elected directly by the residents of the local public entity."
+  },
+  "jp94": {
+   "title": [
+    "地方公共团体的权能",
+    "Powers of local public entities"
+   ],
+   "gist": [
+    "管理本地事务，在法律范围内制定条例",
+    "They manage their own affairs and enact ordinances within the law"
+   ],
+   "zh": "地方公共团体有管理财产、处理事务和执行行政的权能，可以在法律范围内制定条例。",
+   "en": "Local public entities have the power to manage their property, handle their affairs and carry out administration. They may enact ordinances within the law."
+  },
+  "jp96": {
+   "title": [
+    "修改宪法",
+    "Amending the Constitution"
+   ],
+   "gist": [
+    "两院各三分之二以上赞成后提出，国民投票过半数通过",
+    "Initiated by two thirds of each House, approved by more than half in a popular vote"
+   ],
+   "zh": "修改本宪法，须经各议院全体议员三分之二以上赞成，由国会发议，向国民提案并得到承认。这项承认，须在特别国民投票中，或在国会规定的选举时进行的投票中，得到过半数赞成。宪法修改经前款承认后，天皇立即以国民的名义，把它作为与本宪法一体的内容予以公布。",
+   "en": "An amendment to this Constitution is initiated by the Diet with the support of at least two thirds of all the members of each House, and is then proposed to the people and needs their approval. That approval takes more than half of the votes, either in a special referendum or in a vote held together with an election chosen by the Diet. Once an amendment has been approved in this way, the Emperor immediately promulgates it in the name of the people as forming one whole with this Constitution."
+  },
+  "jpE4": {
+   "title": [
+    "两院议员人数",
+    "Number of members of each House"
+   ],
+   "gist": [
+    "众议院 465 人，参议院 248 人",
+    "465 in the House of Representatives, 248 in the House of Councillors"
+   ],
+   "para": "第一、二款",
+   "zh": "众议院议员的定数为四百六十五人，其中二百八十九人为小选举区选出议员，一百七十六人为比例代表选出议员。参议院议员的定数为二百四十八人，其中一百人为比例代表选出议员，一百四十八人为选举区选出议员。",
+   "en": "The House of Representatives has 465 members. Of these, 289 are elected in single-member constituencies and 176 by proportional representation. The House of Councillors has 248 members. Of these, 100 are elected by proportional representation and 148 in constituencies."
+  },
+  "jpE95": {
+   "title": [
+    "小选举区怎么当选",
+    "Winning a single-member constituency"
+   ],
+   "gist": [
+    "得票最多，并达到有效票的六分之一",
+    "The most votes, and at least one sixth of the valid votes"
+   ],
+   "para": "第一款节录",
+   "zh": "众议院比例代表、参议院比例代表议员以外的选举，得有效投票最多的人当选。但须达到下列各项规定的得票：一、众议院小选举区议员的选举，有效投票总数六分之一以上的得票。……",
+   "en": "Except in the proportional elections of the House of Representatives and of the House of Councillors, the person with the most valid votes is elected. The votes must, however, reach the level set in the following items: (1) in the election of a member of the House of Representatives for a single-member constituency, at least one sixth of all valid votes; […]"
+  },
+  "jpP": {
+   "num": "2",
+   "title": [
+    "什么算政党",
+    "What counts as a political party"
+   ],
+   "gist": [
+    "这一款列出议员人数和得票的条件；领补助还要看第二款和法人资格",
+    "This paragraph sets the tests on members and votes. Grants also depend on paragraph 2 and on legal personality"
+   ],
+   "para": "第一款",
+   "zh": "本法所称“政党”，指政治团体（政治资金规正法第三条第一款规定的政治团体，下同）中符合下列任一项的：一、有五名以上众议院议员或参议院议员所属于该团体的。二、有不属于前项所列政治团体的众议院议员或参议院议员，并且在最近一次众议院议员总选举的小选举区或比例代表选举，或者最近一次参议院议员通常选举、再前一次参议院议员通常选举的比例代表或选举区选举中，得票总数达到该选举有效投票总数百分之二以上的。",
+   "en": "In this Act, a “political party” is a political organisation, as defined in Article 3, paragraph 1 of the Political Funds Control Act, that meets either of the following: (1) at least five members of the House of Representatives or the House of Councillors belong to it; (2) it has a member of the House of Representatives or the House of Councillors who does not belong to a political organisation under the preceding item, and it received at least 2 per cent of all valid votes in the constituency or proportional election at the most recent general election of the House of Representatives, at the most recent regular election of the House of Councillors, or at the regular election before that."
+  },
+  "jp3": {
+   "title": [
+    "国事行为由内阁负责",
+    "The Cabinet answers for acts of state"
+   ],
+   "gist": [
+    "天皇的国事行为都要内阁建议和批准，责任由内阁承担",
+    "Every act of the Emperor in matters of state needs the advice and approval of the Cabinet, which bears the responsibility"
+   ],
+   "zh": "天皇有关国事的一切行为，都必须有内阁的建议和批准，由内阁承担责任。",
+   "en": "All acts of the Emperor in matters of state require the advice and approval of the Cabinet, and the Cabinet bears responsibility for them."
+  },
+  "jp45": {
+   "title": [
+    "众议院任期",
+    "Term of the House of Representatives"
+   ],
+   "gist": [
+    "任期四年，众议院解散就提前结束",
+    "Four years, ending early if the House is dissolved"
+   ],
+   "zh": "众议院议员的任期为四年。但众议院解散时，任期在期满以前结束。",
+   "en": "The term of members of the House of Representatives is four years. If the House of Representatives is dissolved, however, the term ends before it has run in full."
+  },
+  "jp65": {
+   "title": [
+    "行政权归内阁",
+    "Executive power belongs to the Cabinet"
+   ],
+   "gist": [
+    "行政权属于内阁",
+    "Executive power belongs to the Cabinet"
+   ],
+   "zh": "行政权属于内阁。",
+   "en": "Executive power belongs to the Cabinet."
+  },
+  "jp66": {
+   "title": [
+    "内阁的组成和责任",
+    "Composition and responsibility of the Cabinet"
+   ],
+   "gist": [
+    "首相是内阁首长，内阁集体向国会负责",
+    "The Prime Minister heads the Cabinet, which is collectively responsible to the Diet"
+   ],
+   "zh": "内阁依法律规定，由担任其首长的内阁总理大臣和其他国务大臣组成。\n内阁总理大臣和其他国务大臣必须是文民。\n内阁行使行政权，对国会连带负责。",
+   "en": "The Cabinet consists, as provided by law, of the Prime Minister, who is its head, and the other Ministers of State.\nThe Prime Minister and the other Ministers of State must be civilians.\nIn exercising executive power, the Cabinet is collectively responsible to the Diet."
+  },
+  "jpD86": {
+   "title": [
+    "两院指名不同，参议院请求协商",
+    "When the Houses disagree, the Councillors ask for a joint committee"
+   ],
+   "gist": [
+    "指名不同时，参议院必须请求召开两院协议会",
+    "If the designations differ, the House of Councillors must ask for a joint committee"
+   ],
+   "zh": "各议院议决指名内阁总理大臣后，应通知另一议院。\n两议院关于内阁总理大臣指名的议决不一致时，参议院必须请求召开两院协议会。",
+   "en": "When a House has resolved on the designation of the Prime Minister, it notifies the other House.\nIf the resolutions of the two Houses on the designation of the Prime Minister do not agree, the House of Councillors must request a joint committee of both Houses."
+  },
+  "jpD89": {
+   "title": [
+    "两院协议会的组成",
+    "Membership of the joint committee"
+   ],
+   "gist": [
+    "每院选出十名委员",
+    "Ten members elected by each House"
+   ],
+   "zh": "两院协议会由各议院选出的各十名委员组成。",
+   "en": "The joint committee of both Houses consists of ten members elected by each House."
+  },
+  "jpD93": {
+   "title": [
+    "成案送回两院",
+    "A compromise goes back to both Houses"
+   ],
+   "gist": [
+    "成案先由请求协商的一院审议，再送另一院，不能修改",
+    "The House that asked for the committee considers it first, then the other. It cannot be amended"
+   ],
+   "zh": "两院协议会的成案，先由请求召开两院协议会的议院审议，再送交另一议院。\n对成案不得再作修正。",
+   "en": "A compromise of the joint committee is first considered by the House that requested the committee, and is then sent to the other House.\nNo further amendment may be made to the compromise."
+  },
+  "jpH18": {
+   "title": [
+    "众议院怎样指名首相",
+    "How the House of Representatives designates"
+   ],
+   "gist": [
+    "记名投票，过半数的人获指名，没有人过半就决选",
+    "By open ballot. A majority is needed, or else a runoff is held"
+   ],
+   "zh": "关于内阁总理大臣的指名，以记名投票决定被指名的人。\n得到投票过半数的人为被指名的人，并视为已就此人作出指名的议决。\n没有人得到投票过半数时，准用第八条第二款的规定决定被指名的人，并视为已就此人作出指名的议决。\n议院可以不经投票，以动议或其他方法指名。",
+   "en": "For the designation of the Prime Minister, the person to be designated is decided by open ballot.\nThe person who obtains a majority of the votes is the person designated, and the House is taken to have resolved on that designation.\nIf nobody obtains a majority of the votes, the person to be designated is decided by applying Article 8, paragraph 2, and the House is taken to have resolved on that designation.\nThe House may designate without a ballot, by motion or by another method."
+  },
+  "jpS20": {
+   "title": [
+    "参议院怎样指名首相",
+    "How the House of Councillors designates"
+   ],
+   "gist": [
+    "记名投票，过半数的人获指名，没有人过半就决选",
+    "By open ballot. A majority is needed, or else a runoff is held"
+   ],
+   "zh": "内阁总理大臣的指名，以单记记名投票进行。\n得到投票过半数的人为被指名的人。\n没有人得到投票过半数时，由得票最多的二人进行决选投票，得到多数票的人为被指名的人。但得票数相同时，应进行决选投票的二人或者被指名的人，以抽签决定。\n议院可以不经投票，以动议或其他方法指名。",
+   "en": "The Prime Minister is designated by open ballot, with a single name on each ballot paper.\nThe person who obtains a majority of the votes is the person designated.\nIf nobody obtains a majority of the votes, a runoff is held between the two persons with the most votes, and the one who obtains more votes is the person designated. If the numbers of votes are equal, however, the two persons to enter the runoff, or the person designated, are decided by lot.\nThe House may designate without a ballot, by motion or by another method."
+  },
+  "jpE36": {
+   "title": [
+    "一人一票",
+    "One person, one vote"
+   ],
+   "gist": [
+    "众议院选举中，小选举区和比例代表各投一票",
+    "In a House of Representatives election, one vote for the constituency and one for the list"
+   ],
+   "zh": "投票，每项选举每人限投一票。但众议院议员选举，小选举区选出议员和比例代表选出议员各投一票；参议院议员选举，选区选出议员和比例代表选出议员各投一票。",
+   "en": "Voting is limited to one vote per person in each election. In an election of the House of Representatives, however, each person has one vote for members from single-member constituencies and one for members by proportional representation. In an election of the House of Councillors, each person has one vote for members from constituencies and one for members by proportional representation."
+  },
+  "jpE46": {
+   "title": [
+    "选票上写什么",
+    "What is written on the ballot paper"
+   ],
+   "gist": [
+    "小选举区写候选人姓名，众议院比例代表写政党等的名称",
+    "A candidate’s name in the constituency, a party’s name for the House of Representatives list"
+   ],
+   "para": "第一款，第二款节录",
+   "zh": "众议院（比例代表选出）议员选举和参议院（比例代表选出）议员选举以外的选举，选举人应在投票所，在选票上亲笔写下该选举的一名公职候选人的姓名，投入票箱。\n众议院（比例代表选出）议员选举，选举人应在投票所，在选票上亲笔写下一个众议院名单申报政党等……在同款申报中的名称或简称，投入票箱。",
+   "en": "In elections other than those of members of the House of Representatives by proportional representation and of members of the House of Councillors by proportional representation, the voter must, at the polling station, write in his or her own hand on the ballot paper the name of one candidate in that election, and put it into the ballot box.\nIn the election of members of the House of Representatives by proportional representation, the voter must, at the polling station, write in his or her own hand on the ballot paper the name or abbreviated name, as notified, of one party or other organization that has submitted a list for the House of Representatives […] and put it into the ballot box."
+  },
+  "jpC5": {
+   "title": [
+    "最高法院有几名法官",
+    "How many justices sit on the Supreme Court"
+   ],
+   "gist": [
+    "一名长官，十四名其他法官",
+    "One Chief Justice and 14 other justices"
+   ],
+   "para": "第一、三款",
+   "zh": "最高法院的法官中，担任其首长的法官为最高法院长官，其他法官为最高法院判事。\n……\n最高法院判事的人数为十四人，下级法院法官的人数另以法律规定。",
+   "en": "Of the judges of the Supreme Court, the one who is its head is the Chief Justice of the Supreme Court, and the others are justices of the Supreme Court.\n[…]\nThe number of justices of the Supreme Court is 14, and the number of judges of the lower courts is set separately by law."
+  }
+ }
+}
