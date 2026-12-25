@@ -1,4 +1,4 @@
-/* 地址：?lang=en 放在问号后面，页面、分簇、筛选、选中的东西都写在 # 后面，能分享，后退键有效。 */
+/* 地址：?lang=zh 或 ?lang=en 放在问号后面，页面、分簇、筛选、选中的东西都写在 # 后面，能分享，后退键有效。 */
 import type { Filter } from '../data/query';
 import type { Lang } from '../types';
 
@@ -51,10 +51,13 @@ export function write(r: Partial<Route>): string {
   return `#${path}${s ? '?' + s : ''}`;
 }
 
-export const langOf = (): Lang => (new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'zh');
+/** 地址里写了语言就照写的来，没写就跟着浏览器 */
+export function langOf(): Lang {
+  const l = new URLSearchParams(location.search).get('lang');
+  return l === 'zh' || l === 'en' ? l : /^zh\b/i.test(navigator.language) ? 'zh' : 'en';
+}
 export function setLang(l: Lang): void {
   const q = new URLSearchParams(location.search);
-  if (l === 'en') q.set('lang', 'en'); else q.delete('lang');
-  const s = q.toString();
-  history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash);
+  q.set('lang', l);
+  history.replaceState(null, '', `${location.pathname}?${q}${location.hash}`);
 }
