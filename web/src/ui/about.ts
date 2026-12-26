@@ -1,17 +1,21 @@
 /* 关于页、纸模目录、404 */
-import type { State } from '../types';
+import type { Lack, State } from '../types';
 import type { Ctx } from './ctx';
 import { countryName, mark } from './ctx';
 import { h } from './dom';
+import { away } from './evidence';
 import { hasPaper, PAPERS } from './papers';
 import { write } from './route';
 import { now, order, say, t } from './words';
 
 const L = (zh: string, en: string): string => say({ zh, en });
 
+/** 一国为什么还没有资料：属于哪种情况、查到哪一步，下面是依据 */
+const why = (x: Ctx, c: Lack): Element => h('div', { class: 'why' }, h('p', null, say(x.index.kinds.find((k) => k.id === c.kind)), L('。', '. '), c.why && say(c.why)), h('p', { class: 'small' }, L('依据：', 'Source: '), c.sources.map((s, i) => [i > 0 && L('；', '; '), away(s.url, say(s))])));
+
 export function aboutPage(x: Ctx): Element[] {
   const all = x.index.countries, claims = all.reduce((n, c) => n + c.claims, 0), gaps = all.map((c) => Object.values(c.facets).filter((f) => f.s === 'open').length), open = gaps.reduce((n, g) => n + g, 0), where = gaps.filter((g) => g > 0).length;
-  const names = x.index.without.map((c) => say(c)).sort(order);
+  const lack = [...x.index.without].sort((a, b) => order(say(a), say(b)));
   const p = (zh: string, en: string): Element => h('p', null, L(zh, en));
   const row = (k: State): Element => { const s = x.model.states.find((q) => q.id === k)!; return h('div', null, h('dt', null, mark(k), say(s)), h('dd', null, say(s.def))); };
   return [h('h1', null, L('关于政体星图', 'About Polity Atlas')),
@@ -32,8 +36,10 @@ export function aboutPage(x: Ctx): Element[] {
     h('dl', { class: 'states' }, (['stated', 'deferred', 'silent', 'excluded', 'na', 'open'] as State[]).map(row)),
     open ? h('p', null, L(`分簇用的各项里，现在还有 ${open} 处没核实，分在 ${where} 国，会陆续补上。`, `Among the items used for grouping, ${open} answers in ${where} countries are not verified yet. They will be filled in over time.`)) : null,
     h('h2', { id: 'without' }, L('还没有资料的国家', 'Countries without data yet')),
-    h('p', null, L(`收录范围按联合国会员国名单，一共 ${all.length + names.length} 国，这里有 ${all.length} 国。下面 ${names.length} 国还没有资料：`, `Coverage follows the list of United Nations member states. There are ${all.length + names.length}, and ${all.length} are here. There is no data yet for these ${names.length}:`)),
-    h('ul', { class: 'names' }, names.map((n) => h('li', null, n))),
+    h('p', null, L(`收录范围按联合国会员国名单，一共 ${all.length + lack.length} 国，这里有 ${all.length} 国。另外 ${lack.length} 国还没有资料，分成下面几种情况，核对到 ${x.index.checked}。点国名可以看依据。`, `Coverage follows the list of United Nations member states. There are ${all.length + lack.length}, and ${all.length} are here. The other ${lack.length} have no data yet, for the reasons below, checked on ${x.index.checked}. Choose a country to see the source.`)),
+    h('dl', { class: 'states' }, x.index.kinds.map((k) => h('div', null, h('dt', null, say(k)), h('dd', null, h('p', null, say(k.then)), h('ul', { class: 'names' }, lack.filter((c) => c.kind === k.id).map((c) => h('li', null, h('a', { href: write({ view: 'country', id: c.id }) }, say(c))))))))),
+    h('h2', null, L('国名和地名', 'Names of countries and places')),
+    h('p', null, L('国名和大洲分区照', 'Country names and regions follow the '), away('https://unstats.un.org/unsd/methodology/m49/', L('联合国统计司的名单', 'United Nations Statistics Division list')), L('，有常用简称的写简称。不是会员国的地方没有单独列出。各国内部的地方叫什么、有几个，照该国的宪法和法律写。这样写只是为了整理资料，不表示我们对任何地方的法律地位或边界有看法。', ', with a common short name where there is one. Places that are not member states are not listed separately. Places inside a country are named and counted as that country’s constitution and laws do. This is only for organising the material and implies no opinion on the legal status or borders of any place.')),
     h('h2', null, L('我们不写什么', 'What we leave out')),
     p('不写现任人物的名字，不画国旗、国徽、国界和地图，也不给国家贴“总统制”“议会制”这类标签。条文点名某个政党的，星图和列表里写成“宪法指明的政党”。', 'We do not name sitting office-holders, and we draw no flags, emblems, borders or maps. We do not label countries “presidential” or “parliamentary”. Where a constitution names a party, the star map and lists say “the party named in the constitution”.'),
     h('h2', null, L('字体', 'Typefaces')),
@@ -60,5 +66,6 @@ export function papersPage(x: Ctx): Element[] {
 export function lostPage(x?: Ctx, cc = ''): Element[] {
   const none = x?.index.without.find((c) => c.id === cc);
   return [h('h1', null, none ? say(none) : t('lostTitle')), h('p', { class: 'lead' }, none ? t('noData', { x: say(none) }) : cc ? t('lostCountry', { x: cc }) : t('lostText')),
-    h('p', { class: 'acts' }, h('a', { class: 'btn main', href: '#/' }, t('toSky')), none ? h('a', { class: 'btn', href: write({ view: 'about', sel: 'without' }) }, t('noDataAll')) : null)];
+    none && why(x!, none), none && h('p', { class: 'small' }, L(`核对到 ${x!.index.checked}。`, `Checked on ${x!.index.checked}.`)),
+    h('p', { class: 'acts' }, h('a', { class: 'btn main', href: '#/' }, t('toSky')), none ? h('a', { class: 'btn', href: write({ view: 'about', sel: 'without' }) }, t('noDataAll')) : null)].filter((e): e is HTMLElement => !!e);
 }

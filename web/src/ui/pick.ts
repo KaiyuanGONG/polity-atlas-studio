@@ -1,14 +1,15 @@
 /* 选国家的框：输入中文名、英文名或代码，上下键选，回车确定。两个框加一个对调钮，就是对比用的那一条。 */
 import type { CountryRow } from '../types';
 import type { Ctx } from './ctx';
-import { rowOf } from './ctx';
+import { lackOf, rowOf } from './ctx';
 import { h, icon, swap } from './dom';
 import type { Word } from './words';
-import { order, other, say, t } from './words';
+import { now, order, other, say, t } from './words';
 
 let made = 0;
 /** 不分大小写，不管字母上的符号：cote 也找得到 Côte */
 const flat = (s: string): string => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").trim().toLowerCase();
+const namesOf = (c: CountryRow): string[] => [c.zh, c.en, c.full?.zh, c.full?.en, ...(c.alias?.split('|') ?? [])].filter((n): n is string => !!n).map(flat);
 
 class CountryPick {
   readonly el: HTMLElement; readonly input: HTMLInputElement;
@@ -30,10 +31,10 @@ class CountryPick {
   get id(): string { return this.value; }
 
   private show(typed: string): void {
-    const q = flat(typed), all = this.x().index.countries, hit = (c: CountryRow): number => { const names = [flat(c.zh), flat(c.en)]; return c.id.toLowerCase() === q || names.some((n) => n.startsWith(q)) ? 0 : names.some((n) => n.includes(q)) ? 1 : 2; };
+    const q = flat(typed), all = this.x().index.countries, lack = lackOf(this.x(), typed), hit = (c: CountryRow): number => { const names = namesOf(c); return c.id.toLowerCase() === q || names.some((n) => n.startsWith(q)) ? 0 : names.some((n) => n.includes(q)) ? 1 : 2; };
     this.rows = all.map((c) => ({ c, k: q ? hit(c) : 0 })).filter((r) => r.k < 2).sort((a, b) => a.k - b.k || order(say(a.c), say(b.c))).map((r) => r.c);
     this.at = -1; this.box.hidden = false; this.input.setAttribute('aria-expanded', 'true'); this.input.removeAttribute('aria-activedescendant');
-    swap(this.box, this.rows.map((c, i) => h('li', { id: `${this.box.id}-${i}`, role: 'option', class: 'hit', 'aria-selected': 'false', 'data-now': c.id === this.value ? '' : null, onpointerdown: (e: Event) => e.preventDefault(), onclick: () => this.take(c.id) }, h('span', null, say(c)), h('small', null, other(c)))), !this.rows.length && h('li', { class: 'pick-none', role: 'option', 'aria-disabled': 'true', 'aria-selected': 'false' }, t('pickNone')));
+    swap(this.box, this.rows.map((c, i) => h('li', { id: `${this.box.id}-${i}`, role: 'option', class: 'hit', 'aria-selected': 'false', 'data-now': c.id === this.value ? '' : null, onpointerdown: (e: Event) => e.preventDefault(), onclick: () => this.take(c.id) }, h('span', null, say(c)), h('small', null, other(c)))), !this.rows.length && h('li', { class: 'pick-none', role: 'option', 'aria-disabled': 'true', 'aria-selected': 'false' }, lack.length ? t('noData', { x: lack.map((c) => say(c)).join(now() === 'zh' ? '、' : ', ') }) : t('pickNone')));
     this.box.scrollTop = 0;
     if (!q) this.box.querySelector<HTMLElement>('[data-now]')?.scrollIntoView({ block: 'nearest' });
   }
@@ -41,7 +42,7 @@ class CountryPick {
   private take(id: string): void { this.set(id); this.done(id); }
   /** 走开时：名字写全了就算选了，没写全就放回原来那一国 */
   private leave(): void {
-    const q = flat(this.input.value), c = q ? this.x().index.countries.find((r) => [r.zh, r.en, r.id].some((n) => flat(n) === q)) : undefined;
+    const q = flat(this.input.value), c = q ? this.x().index.countries.find((r) => flat(r.id) === q || namesOf(r).includes(q)) : undefined;
     if (c && c.id !== this.value) this.take(c.id); else this.set(this.value);
   }
   private move(to: number): void {

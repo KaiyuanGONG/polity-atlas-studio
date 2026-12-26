@@ -54,7 +54,7 @@ export function sumLine(x: Ctx, by: string, nested = false): Element {
 export function filterBar(x: Ctx, lit: Set<string> | null): Element {
   const r = x.route;
   return h('div', { class: 'filters' + (lit ? '' : ' none') },
-    h('p', { class: 'match', role: 'status' }, lit ? t('match', { n: countries(lit.size) }) : t('all', { n: x.index.countries.length }), lit && h('button', { type: 'button', class: 'link', onclick: () => x.go({ ...r, filters: [] }) }, t('clear'))),
+    h('p', { class: 'match', role: 'status' }, lit ? t('match', { n: countries(lit.size) }) : [h('span', null, t('all', { n: x.index.countries.length })), x.index.without.length > 0 && h('a', { class: 'link', href: write({ view: 'about', sel: 'without' }) }, t('noDataMore', { n: x.index.without.length }))], lit && h('button', { type: 'button', class: 'link', onclick: () => x.go({ ...r, filters: [] }) }, t('clear'))),
     lit && h('ul', { class: 'chips' }, r.filters.flatMap((f) => f.keys.map((k) => { const g = x.q.groupsOf(f.dim).find((q) => q.key === k), name = `${say(x.q.dimName(f.dim))}${now() === 'zh' ? '：' : ': '}${g ? say(g.name) : k}`; return h('li', null, h('button', { type: 'button', class: 'chip', 'aria-label': t('removeFilter', { x: name }), onclick: () => x.go(toggled(r, f.dim, k)) }, h('span', null, name), icon('close'))); }))),
     lit && !lit.size && h('p', { class: 'small' }, t('noMatch')));
 }

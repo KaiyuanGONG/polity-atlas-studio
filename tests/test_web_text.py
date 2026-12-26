@@ -1,4 +1,4 @@
-"""英文网页上的动词跟着主语变：The President elects，Voters elect。"""
+"""网页上的文字：英文动词跟着主语变（The President elects，Voters elect）；还没有资料的国家每国都写了原因。"""
 import json
 import sys
 import unittest
@@ -28,6 +28,41 @@ class VerbTests(unittest.TestCase):
         for key, act in json.loads((ROOT / "ontology/actions.json").read_text(encoding="utf-8")).items():
             word = next(w for w in W.base(act["en"]).split() if not w.endswith("ly"))
             self.assertNotRegex(word, r"[^s]s$|^is$", key)
+
+
+class PendingTests(unittest.TestCase):
+    """会员国要么有资料，要么写明为什么没有"""
+    def setUp(self):
+        self.pending = json.loads((ROOT / "data/pending.json").read_text(encoding="utf-8"))
+        self.members = {m["id"]: m for m in json.loads((ROOT / "data/members.json").read_text(encoding="utf-8"))["members"]}
+
+    def test_every_member_is_here_or_explained(self):
+        have = {p.stem for p in (ROOT / "data").glob("??.json")}
+        self.assertEqual(len(self.members), 193)
+        self.assertEqual(have | set(self.pending["countries"]), set(self.members))
+        self.assertFalse(have & set(self.pending["countries"]))
+
+    def test_reasons_in_both_languages_with_a_source(self):
+        self.assertRegex(self.pending["checked"], r"^20\d\d-\d\d-\d\d$")
+        kinds = {k["id"] for k in self.pending["kinds"]}
+        self.assertEqual({why["kind"] for why in self.pending["countries"].values()}, kinds)
+        for cc, why in [*self.pending["countries"].items(), *((k["id"], k["then"]) for k in self.pending["kinds"])]:
+            if "zh" in why or "en" in why or cc in kinds:
+                self.assertRegex(why["zh"], r"[\u4e00-\u9fff].*。$", cc)
+                self.assertRegex(why["en"], r"^[^\u4e00-\u9fff]+\.$", cc)
+                # 只写文本找不找得到、是不是过渡期，不写人物、党派和冲突
+                self.assertNotRegex(why["zh"], "总统|主席|当局|军|政变|违宪|冲突|制裁|认可|反对", cc)
+        for cc, why in self.pending["countries"].items():
+            self.assertTrue(why["sources"], cc)
+            for s in why["sources"]:
+                self.assertTrue(s["zh"] and s["en"] and s["url"].startswith("https://"), cc)
+
+    def test_row_for_the_site(self):
+        row = W.lack_row("KP", self.members["KP"], self.pending["countries"]["KP"])
+        self.assertEqual((row["zh"], row["full"]["zh"]), ("朝鲜", "朝鲜民主主义人民共和国"))
+        self.assertIn("North Korea", row["alias"].split("|"))
+        self.assertEqual((row["kind"], row["why"]["zh"]), ("text", self.pending["countries"]["KP"]["zh"]))
+        self.assertNotIn("why", W.lack_row("AF", self.members["AF"], self.pending["countries"]["AF"]))
 
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ import { PAPERS } from './papers';
 import { PairBar } from './pick';
 import type { Route } from './route';
 import { write } from './route';
-import { say, t } from './words';
+import { now, say, t } from './words';
 
 /** 法德这一对有单独画的一页，次序不论 */
 export const ownPair = (r: Route): boolean => PAPERS.compare && [r.id, r.to].sort().join() === 'DE,FR';
@@ -18,7 +18,7 @@ export const pairName = (x: Ctx, A: string, B: string): string => { const a = sh
 
 export function pairsPage(x: Ctx): Element[] {
   const { id: A, to: B } = x.route, bad = [...new Set([A, B])].filter((c) => c && !rowOf(x, c)), same = !!A && A === B && !bad.length;
-  const why = [...bad.map((c) => { const none = x.index.without.find((w) => w.id === c); return none ? t('pairNoData', { x: say(none) }) : t('pairBad', { x: c }); }), same ? t('pairSame') : ''].filter(Boolean);
+  const why = [...bad.map((c) => { const none = x.index.without.find((w) => w.id === c); return none ? [t('pairNoData', { x: say(none) }), now() === 'zh' ? '' : ' ', h('a', { href: write({ view: 'country', id: c }) }, t('seeWhy'))] : t('pairBad', { x: c }); }), same ? t('pairSame') : ''].filter(Boolean);
   let at: [string, string] = [bad.includes(A) ? '' : A, same || bad.includes(B) ? '' : B];
   const note = h('p', { class: 'small', role: 'status' }), go = h('button', { type: 'submit', class: 'btn main' }, t('pairGo'));
   const bar = new PairBar(() => x, ...at, (a, b) => { at = [a, b]; swap(note); if (a && b) go.focus(); else bar.need(); });

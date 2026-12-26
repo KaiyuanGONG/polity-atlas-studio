@@ -5,7 +5,7 @@
      所以 facets 的键不只是属性编号，还有“属性.对象”，例如 selectionRoute 是政府首脑，selectionRoute.headOfState 是国家元首。
      图谱收到的 by 就是 dims 里的 id（或 'region'），显示名字用 dims 的 zh/en，不要用 attributes 的。
    - Facet：没有 v 只有 n 的，用 n.en 当分组的键。s 不是 stated 的，各自成一簇。why 是不适用的原因，或者说明答案取自哪个职位。
-   - Index.without：联合国会员国里还没有资料的，只有代码和名字。Country.on：每个分簇项的答案取自哪几个对象。
+   - Index.without：联合国会员国里还没有资料的，写着属于哪种情况和依据，来自 data/pending.json；checked 是核对到哪一天。Country.on：每个分簇项的答案取自哪几个对象。
    - 去掉了 CountryRow.paper：有没有纸模改由打包时数文件，见 src/ui/papers.ts。纸模添了一国，资料文件不用跟着重做。
    - Index.uses：每个概念直接被哪几国用到（下级概念的不算进上级），本体图谱的星星大小按它的个数。
    - 分簇、筛选的算法在 src/data/query.ts（groupsOf、matchFilters），“和谁最接近”在 src/graph/near.ts，图上和面板上要用同一份。
@@ -46,10 +46,12 @@ export interface Model {
 /* ── 首页索引 ── */
 /** v 是概念编号；数字、期限、比例放在 n 里，写成能直接显示的双语短语 */
 export interface Facet { s: State; v?: string[]; n?: Bi; why?: 'highest' | 'collegial' | 'oneChamber' }
-export interface CountryRow extends Bi { id: string; region: string; claims: number; facets: Record<string, Facet>; full?: Bi; native?: string }
+export interface CountryRow extends Bi { id: string; region: string; claims: number; facets: Record<string, Facet>; full?: Bi; native?: string; /** 别的叫法，只用来搜索 */ alias?: string }
 /** 一个可以用来分簇、筛选的项。attr 是属性编号，role 是取哪个对象的答案 */
 export interface Dim extends Bi { id: string; attr: string; role?: string; block: string; kind: Attribute['kind']; tier: Tier; scheme?: string }
-export interface Index { asOf: string; without: (Bi & { id: string })[]; regions: (Bi & { id: string })[]; dims: Dim[]; common: string[]; uses: Record<string, string[]>; countries: CountryRow[] }
+/** 还没有资料的会员国 */
+export interface Lack extends Bi { id: string; full?: Bi; alias?: string; kind: string; why?: Bi; sources: (Bi & { url: string })[] }
+export interface Index { asOf: string; checked: string; /** 没有资料的几种情况，then 是以后怎么办 */ kinds: (Bi & { id: string; then: Bi })[]; without: Lack[]; regions: (Bi & { id: string })[]; dims: Dim[]; common: string[]; uses: Record<string, string[]>; countries: CountryRow[] }
 
 /* ── 一国 ── */
 export interface SourceRef { key: string; ref: string; title: string; url: string; grade: string; version?: string }

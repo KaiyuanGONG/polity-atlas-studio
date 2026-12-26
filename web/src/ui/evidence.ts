@@ -8,7 +8,8 @@ import type { Word } from './words';
 const GRADE: Record<string, Word> = { A: 'gradeA', B: 'gradeB', C: 'gradeC' };
 const BASIS: Record<string, [Word, Word]> = { practice: ['practice', 'practiceLong'], judgment: ['judgment', 'judgmentLong'] };
 
-const away = (url: string, text: string): Element | string => (url ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer', class: 'away' }, text, icon('out'), h('span', { class: 'sr' }, now() === 'zh' ? `（${t('newWindow')}）` : ` (${t('newWindow')})`)) : text);
+/** 开新窗口的外部链接 */
+export const away = (url: string, text: string): Element | string => (url ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer', class: 'away' }, text, icon('out'), h('span', { class: 'sr' }, now() === 'zh' ? `（${t('newWindow')}）` : ` (${t('newWindow')})`)) : text);
 /** 是惯例、判决或事例的，在取值旁边直接写出来 */
 export function basisTag(basis?: string, event?: boolean): Element | null {
   if (event) return h('span', { class: 'tag', title: t('eventLong') }, t('event'));

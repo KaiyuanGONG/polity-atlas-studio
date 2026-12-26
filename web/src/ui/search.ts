@@ -1,7 +1,7 @@
 /* 搜索框：结果分组，上下键选，回车直达 */
 import type { Ask, Doc, Hits, Kind, Reply } from '../data/search.worker';
 import type { Ctx } from './ctx';
-import { countryName, typeName } from './ctx';
+import { countryName, lackOf, typeName } from './ctx';
 import { h, icon, swap } from './dom';
 import { write } from './route';
 import type { Word } from './words';
@@ -77,13 +77,16 @@ export class Search {
     this.links = [];
     const q = this.input.value.trim().toLowerCase();
     const bold = (s: string): (Element | string)[] => { const i = s.toLowerCase().indexOf(q); return i < 0 || !q ? [s] : [s.slice(0, i), h('mark', null, s.slice(i, i + q.length)), s.slice(i + q.length)]; };
-    const row = (d: Doc): Element => { const a = h('a', { id: `hit-${this.links.length}`, role: 'option', 'aria-selected': 'false', tabindex: -1, class: d.kind === 'claim' ? 'hit long' : 'hit', href: this.href(d), onclick: () => this.leave() }, h('span', null, bold(now() === 'zh' ? d.zh : d.en)), h('small', null, this.sub(d))); this.links.push(a); return a; };
+    const hit = (href: string, name: string, note: string, long = false): Element => { const a = h('a', { id: `hit-${this.links.length}`, role: 'option', 'aria-selected': 'false', tabindex: -1, class: long ? 'hit long' : 'hit', href, onclick: () => this.leave() }, h('span', null, bold(name)), h('small', null, note)); this.links.push(a); return a; };
+    const row = (d: Doc): Element => hit(this.href(d), now() === 'zh' ? d.zh : d.en, this.sub(d), d.kind === 'claim');
     const early = this.stage === 'none' || this.stage === 'first' || this.stage === 'half';
-    const none = q.length > 1 ? this.ctx().index.without.filter((c) => c.zh.includes(q) || c.en.toLowerCase().includes(q)) : [];
+    // 还没有资料的会员国也列出来，点开看原因。名字正好是要找的排最前，不然排在有资料的国家后面
+    const lack = lackOf(this.ctx(), q), same = lack.some((c) => [c.zh, c.en, c.full?.zh, c.full?.en, ...(c.alias?.split('|') ?? [])].some((w) => w?.toLowerCase() === q));
+    const parts: (() => Element)[] = this.groups.map((g) => () => h('div', { role: 'group', 'aria-label': t(HEAD[g.kind]) }, h('p', { class: 'hit-h' }, t(HEAD[g.kind]), h('span', { class: 'n' }, g.total)), g.items.map(row), g.total > g.items.length && this.more !== g.kind ? h('button', { type: 'button', class: 'link', tabindex: -1, onclick: () => { this.more = g.kind; this.ask(); this.input.focus(); } }, t('more', { n: g.total - g.items.length })) : null));
+    if (lack.length) parts.splice(same ? 0 : this.groups.findIndex((g) => g.kind === 'country') + 1, 0, () => h('div', { role: 'group', 'aria-label': t('noDataHead') }, h('p', { class: 'hit-h' }, t('noDataHead')), lack.map((c) => hit(write({ view: 'country', id: c.id }), say(c), t('seeWhy')))));
     swap(this.box,
-      none.length ? h('p', { class: 'small nodata' }, t('noDataFor', { x: none.map((c) => say(c)).join(now() === 'zh' ? '、' : ', ') })) : null,
-      this.groups.map((g) => h('div', { role: 'group', 'aria-label': t(HEAD[g.kind]) }, h('p', { class: 'hit-h' }, t(HEAD[g.kind]), h('span', { class: 'n' }, g.total)), g.items.map(row), g.total > g.items.length && this.more !== g.kind ? h('button', { type: 'button', class: 'link', tabindex: -1, onclick: () => { this.more = g.kind; this.ask(); this.input.focus(); } }, t('more', { n: g.total - g.items.length })) : null)),
-      h('p', { class: 'small', role: 'status' }, this.stage === 'none' ? t('searchWait') : this.stage === 'fail' ? t('searchFail') : early ? t('searchMore') : this.groups.length || none.length ? '' : t('searchNone')),
+      parts.map((f) => f()),
+      h('p', { class: 'small', role: 'status' }, this.stage === 'none' ? t('searchWait') : this.stage === 'fail' ? t('searchFail') : early ? t('searchMore') : this.groups.length || lack.length ? '' : t('searchNone')),
       this.stage === 'fail' && h('button', { type: 'button', class: 'btn', onclick: () => this.again() }, t('retry')));
   }
   private leave(): void { this.input.value = ''; this.hide(); this.input.blur(); this.onDone(); }

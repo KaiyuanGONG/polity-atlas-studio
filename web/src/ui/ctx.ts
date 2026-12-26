@@ -1,5 +1,5 @@
 import type { Query } from '../data/query';
-import type { Facet, Index, Model, State } from '../types';
+import type { Facet, Index, Lack, Model, State } from '../types';
 import { h } from './dom';
 import type { Route } from './route';
 import { write } from './route';
@@ -17,6 +17,8 @@ export const rowOf = (x: Ctx, id: string) => x.index.countries.find((c) => c.id 
 export const countryName = (x: Ctx, id: string): string => say(rowOf(x, id)) || id;
 /** 标题里用的短国名，不带括号里的说明 */
 export const shortName = (x: Ctx, id: string): string => countryName(x, id).replace(/ \(.*\)$/, '').replace(/^(United Kingdom|United States) of .*/, '$1');
+/** 会员国里还没有资料的，按打的字找。全名和别的叫法也算 */
+export const lackOf = (x: Ctx, typed: string): Lack[] => { const q = typed.trim().toLowerCase(); return q.length > 1 ? x.index.without.filter((c) => [c.zh, c.en, c.full?.zh, c.full?.en, c.alias].some((w) => w?.toLowerCase().includes(q))) : []; };
 export const skyHref = (x: Ctx, more: Partial<Route> = {}): string => write({ ...x.sky, sel: '', ...more, view: 'sky' });
 
 /** 在当前页面里打开一个概念、属性之类的说明：一国页留在一国页，星空里的概念留在星空，其余去本体页 */

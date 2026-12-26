@@ -42,7 +42,7 @@ const get = async <T>(f: string): Promise<T> => { const r = await fetch(base + f
 async function start(): Promise<void> {
   const [index, model] = await Promise.all([get<Index>('index.json'), get<Model>('model.json')]);
   const doc = (kind: Kind, key: string, zh: string, en: string, alt = '', cc = '', type = ''): Doc => ({ id: `${kind}|${cc}|${key}`, kind, key, cc, type, zh, en, alt });
-  put(index.countries.map((c) => doc('country', c.id, c.zh, c.en, [c.id, c.full?.zh, c.full?.en, c.native].filter(Boolean).join('|'))));
+  put(index.countries.map((c) => doc('country', c.id, c.zh, c.en, [c.id, c.full?.zh, c.full?.en, c.native, c.alias].filter(Boolean).join('|'))));
   put(model.concepts.map((c) => doc('concept', c.id, c.zh, c.en, [c.short?.zh, c.short?.en, c.aliases].filter(Boolean).join('|'), '', c.scheme)));
   const own = new Set(index.dims.map((d) => d.attr));
   put(model.attributes.map((a) => { const names = own.has(a.id) ? index.dims.filter((d) => d.attr === a.id).flatMap((d) => [d.zh, d.en]) : []; return doc('attribute', a.id, a.zh, a.en, names.join('|'), '', a.block); }));

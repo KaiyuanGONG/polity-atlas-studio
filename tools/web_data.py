@@ -677,6 +677,13 @@ def build_dims(model):
     return sorted(dims, key=lambda d: (blocks.index(d["block"]), d["tier"] != "front"))
 
 
+def lack_row(cc, member, why):
+    """一个还没有资料的会员国：名字、属于哪种情况、查到哪一步、依据哪里"""
+    full, label = bi(member), bi((member.get("short") or member["zh"], member.get("shortEn") or member["en"]))
+    row = {"id": cc, **label, **({"full": full} if full != label else {}), **({"alias": member["aliases"]} if member.get("aliases") else {})}
+    return {**row, "kind": why["kind"], **({"why": bi(why)} if why.get("zh") else {}), "sources": [{**bi(s), "url": s["url"]} for s in why["sources"]]}
+
+
 def dump(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n"
 
@@ -724,6 +731,8 @@ def main():
             row["full"] = bi(full)
         if edition.get(cc) and edition[cc][2] not in (*label, *full):
             row["native"] = edition[cc][2]
+        if m.get("aliases"):
+            row["alias"] = m["aliases"]
         rows.append(row)
         for concept in sorted({c for v in country["values"] if not v.get("past") and not v.get("later") for c in v.get("concepts", [])} | {c for d in country["derived"] for c in d.get("is", [])}):
             uses.setdefault(concept, []).append(cc)
@@ -732,9 +741,13 @@ def main():
             files[f"a/{cc}.json"] = dump(articles)
         entities += [[cc, e["id"], e["type"], e["zh"], e["en"], e.get("native", "")] for e in country["entities"]]
         claims += [[c["id"], c["zh"], c["en"]] for c in country["claims"]]
-    # 联合国会员国里还没有资料的，只列名字
-    without = [{"id": cc, **bi((m.get("short") or m["zh"], m.get("shortEn") or m["en"]))} for cc, m in sorted(members.items()) if cc not in codes]
-    index = {"asOf": day, "without": without, "regions": [{"id": i, "zh": z, "en": e} for i, z, e in REGIONS], "common": [c for c in COMMON if c == "region" or any(d["id"] == c for d in dims)], "dims": dims, "uses": dict(sorted(uses.items())), "countries": rows}
+    # 联合国会员国里还没有资料的：名字、原因、依据。少写一国、多写一国都不行
+    pending = read(project / "data/pending.json")
+    lack = [cc for cc in sorted(members) if cc not in codes]
+    if sorted(pending["countries"]) != lack:
+        sys.exit("data/pending.json 要正好写齐没有资料的会员国。" + "；".join(f"{t}：{'、'.join(sorted(w))}" for t, w in (("没写原因", set(lack) - set(pending["countries"])), ("已经有资料，该删掉", set(pending["countries"]) - set(lack))) if w))
+    without = [lack_row(cc, members[cc], pending["countries"][cc]) for cc in lack]
+    index = {"asOf": day, "checked": pending["checked"], "kinds": pending["kinds"], "without": without, "regions": [{"id": i, "zh": z, "en": e} for i, z, e in REGIONS], "common": [c for c in COMMON if c == "region" or any(d["id"] == c for d in dims)], "dims": dims, "uses": dict(sorted(uses.items())), "countries": rows}
     details = split_model(model)
     files["index.json"], files["model.json"], files["details.json"] = dump(index), dump(model), dump(details)
     files["search.json"] = dump({"entities": entities, "claims": claims})
